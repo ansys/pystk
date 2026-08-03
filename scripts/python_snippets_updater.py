@@ -442,7 +442,7 @@ class SnippetsDocstringInjector(libcst.CSTTransformer):
 
         for snip in content:
             formatted_snippets_lines.append(snip["desc"] + ":")
-            formatted_snippets_lines.append(">>> " + snip["code"].replace("\n", "\n>>> "))
+            formatted_snippets_lines.append(">>> " + snip["code"].replace("\n", "\n>>> ").replace(">>> \n", ">>>\n"))
             formatted_snippets_lines.append("")
         formatted_snippets = "\n".join(formatted_snippets_lines)
         return formatted_snippets
