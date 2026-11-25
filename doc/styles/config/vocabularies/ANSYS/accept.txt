@@ -40,6 +40,7 @@ precessing
 PySTK
 Python
 sidelobe
+SEET
 STK
 STK Desktop
 STKEngine
@@ -49,5 +50,6 @@ Subpackages
 Tkinter
 Tox
 triangulator
+VDF
 waypoint
 waypoints

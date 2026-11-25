@@ -99,10 +99,8 @@ extensions = [
     "sphinx_design",
     "sphinx_jinja",
     "numpydoc",
-    "nbsphinx",
-    "myst_parser",
     "sphinxcontrib.jquery",
-    "sphinxcontrib.mermaid"
+    "sphinxcontrib.mermaid",
 ]
 
 # Intersphinx mapping
@@ -186,19 +184,12 @@ linkcheck_exclude_documents = ["artifacts", "changelog"]
 linkcheck_ignore = [
     r"https://www.ansys.com/*",
     # Requires sign-in
+    r"https://register.agi.com/training/*",
     r"https://support.agi.com/3d-models",
     r"https://support.agi.com/downloads",
     # Spurious failures
     r"https://www.khronos.org/collada/",
     r"https://www.khronos.org/gltf/",
-    # TODO: Determine a way to link to examples without breaking the linkcheck
-    # https://github.com/ansys/pystk/issues/657
-    r"../examples/",
-    # Ignore links to the examples pdf/ipynb/py files as they are not
-    # available until documentation is not published
-    rf"https://{cname}/version/{release}/examples/.*\.pdf",
-    rf"https://{cname}/version/{release}/examples/.*\.ipynb",
-    rf"https://{cname}/version/{release}/examples/.*\.py",
 ]
 
 # -- Declare the Jinja context -----------------------------------------------
@@ -209,6 +200,17 @@ if not BUILD_API:
 BUILD_EXAMPLES = True if os.environ.get("BUILD_EXAMPLES", "true") == "true" else False
 if not BUILD_EXAMPLES:
     exclude_patterns.extend(["examples/**"])
+    linkcheck_ignore.extend(
+        [
+            # Ignore links to the examples pdf/ipynb/py files as they are not
+            # available until documentation is published
+            rf"https://{cname}/version/{release}/examples/.*\.pdf",
+            rf"https://{cname}/version/{release}/examples/.*\.ipynb",
+            rf"https://{cname}/version/{release}/examples/.*\.py",
+            r"https://github\.com/ansys/pystk/blob/main/examples/create-load-scenarios\.py",
+            r"https://github\.com/ansys/pystk/blob/main/examples/results-graphs\.py",
+        ]
+    )
 else:
     extensions.extend(["myst_parser", "nbsphinx"])
     nbsphinx_execute = "always"
@@ -266,6 +268,9 @@ if not PYPROJECT_FILE.exists():
 
 PYPROJECT_CONTENT = toml.loads(PYPROJECT_FILE.read_text(encoding="utf-8"))
 OPTIONAL_DEPENDENCIES = PYPROJECT_CONTENT["project"]["optional-dependencies"]
+PROJECT_ROOT = pathlib.Path(__file__).resolve().parents[2]
+EXAMPLES_ROOT_DIRECTORY = PROJECT_ROOT / "examples"
+
 
 def zip_directory(directory_path: pathlib.Path, zip_filename: pathlib.Path, ignore_patterns=None):
     """Compress a directory using ZIP.
@@ -372,7 +377,7 @@ if not WHEELHOUSE_PATH.exists():
 
 
 jinja_globals = {
-    "SUPPORTED_PYTHON_VERSIONS": ["3.10", "3.11", "3.12", "3.13"],
+    "SUPPORTED_PYTHON_VERSIONS": ["3.11", "3.12", "3.13", "3.14"],
     "SUPPORTED_PLATFORMS": ["windows", "ubuntu"],
     "PYSTK_VERSION": version,
     "STK_VERSION": "13.1.0",
@@ -494,8 +499,9 @@ def copy_examples_to_output_dir(app: sphinx.application.Sphinx, exception: Excep
         Exception encountered during the building of the documentation.
 
     """
-    # TODO: investigate issues when using OUTPUT_EXAMPLES instead of SOURCE_EXAMPLES
-    # https://github.com/ansys/pystk/issues/415
+    if app.builder.name == "linkcheck":
+        return
+
     OUTPUT_EXAMPLES = pathlib.Path(app.outdir) / "examples"
     OUTPUT_DATA = OUTPUT_EXAMPLES / "data"
     OUTPUT_IMAGES = OUTPUT_EXAMPLES / "img"
@@ -503,8 +509,7 @@ def copy_examples_to_output_dir(app: sphinx.application.Sphinx, exception: Excep
         if not directory.exists():
             directory.mkdir(parents=True, exist_ok=True)
 
-    SOURCE_EXAMPLES = pathlib.Path(app.srcdir) / "examples"
-    EXAMPLES_DIRECTORY = SOURCE_EXAMPLES.parent.parent.parent / "examples"
+    EXAMPLES_DIRECTORY = EXAMPLES_ROOT_DIRECTORY
     EXAMPLES_DATA_DIRECTORY = EXAMPLES_DIRECTORY / "data"
     IMAGES_DIRECTORY = EXAMPLES_DIRECTORY / "img"
 
@@ -560,6 +565,10 @@ def copy_examples_files_to_source_dir(app: sphinx.application.Sphinx):
         Sphinx application instance containing the all the doc build configuration.
 
     """
+    if app.builder.name == "linkcheck":
+        app.config.nbsphinx_execute = "never"
+        app.config.suppress_warnings.append("nbsphinx.thumbnail")
+
     SOURCE_EXAMPLES = pathlib.Path(app.srcdir) / "examples"
     SOURCE_DATA = SOURCE_EXAMPLES / "data"
     SOURCE_IMAGES = SOURCE_EXAMPLES / "img"
@@ -567,7 +576,7 @@ def copy_examples_files_to_source_dir(app: sphinx.application.Sphinx):
         if not directory.exists():
             directory.mkdir(parents=True, exist_ok=True)
 
-    EXAMPLES_DIRECTORY = SOURCE_EXAMPLES.parent.parent.parent / "examples"
+    EXAMPLES_DIRECTORY = EXAMPLES_ROOT_DIRECTORY
     EXAMPLES_DATA_DIRECTORY = EXAMPLES_DIRECTORY / "data"
     IMAGES_DIRECTORY = EXAMPLES_DIRECTORY / "img"
 
@@ -647,9 +656,11 @@ def render_examples_as_pdf(app: sphinx.application.Sphinx, exception: Exception)
         Exception encountered during the building of the documentation.
 
     """
+    if app.builder.name == "linkcheck":
+        return
+
     try:
-        SOURCE_EXAMPLES = pathlib.Path(app.srcdir) / "examples"
-        RENDERED_EXAMPLES_DIRECTORY = SOURCE_EXAMPLES.parent.parent / "_build" / "html" / "examples"
+        RENDERED_EXAMPLES_DIRECTORY = pathlib.Path(app.outdir) / "examples"
         notebooks = list(RENDERED_EXAMPLES_DIRECTORY.glob("*.ipynb"))
 
         for notebook in status_iterator(
