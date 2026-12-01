@@ -121,7 +121,82 @@ Finally, here are some tips for writing examples:
   yourself. However, do include the graphics widgets (2D or 3D) at points in
   your example. When the documentation is built, a screenshot of the widget
   is inserted in its place. Jupyter widgets are included in
-  :py:mod:`~ansys.stk.core.experimental.jupyterwidgets`.
+  :py:mod:`~ansys.stk.core.experimental.jupyterwidgets`. Show the widget at
+  every point where a screenshot should appear.
+
+  To include a 2D widget, use:
+
+  .. code-block:: python
+
+      from ansys.stk.core.experimental.jupyterwidgets import MapWidget
+
+      map_plotter = MapWidget(root, 640, 480)
+
+      map_plotter.show()
+
+  To include a 3D widget, use:
+
+  .. code-block:: python
+
+      from ansys.stk.core.experimental.jupyterwidgets import GlobeWidget
+
+      globe_plotter = GlobeWidget(root, 640, 480)
+
+      globe_plotter.show()
+
+- The documentation build also inserts screenshots of graphs. Show the graph
+  with ``matplotlib`` or another Python plotting library at every point where
+  a screenshot of it should appear.
+
+- Use a fixed time frame for the scenario. This keeps the scenario consistent
+  across documentation builds, instead of changing with the current date.
+
+Set up the example
+------------------
+
+Create a branch off the PySTK repository. The branch name must follow the
+`PyAnsys branch naming conventions`_.
+
+Add the path to your example, such as ``examples/hohmann-transfer``, to
+``doc/source/examples.rst``. This file defines how the examples section of the
+documentation is built. Each ``.. nbgallery::`` directive renders a thumbnail
+gallery. Place your example under the gallery that matches its type. For
+example, examples about orbital maneuvers go under the ``Orbital maneuvers``
+gallery. If no gallery fits, add a new heading, caption, and gallery.
+
+If your example needs dependencies that are not already in the ``doc`` group of
+``pyproject.toml``, add them there. Use the version installed on your machine.
+The dependency bot keeps it up to date afterward.
+
+Follow the style conventions
+----------------------------
+
+- Follow the `PyAnsys documentation style`_. Write headings in sentence case
+  and use the present tense.
+- Avoid the first person and minimize the second person. Use the imperative
+  voice instead.
+- Use LaTeX for latitude and longitude coordinates, angles, and orbital
+  parameters.
+- Insert two blank lines between the import statements and the first
+  instruction after them.
+- Use inline highlights for paths to objects and for the names of interfaces,
+  classes, methods, properties, and enumerations.
+- Sort imports in three groups: standard library, third-party, and local
+  packages. Within each group, use alphabetical order.
+
+Check the code style
+--------------------
+
+All examples must pass the code-style check. It enforces rules such as the
+maximum line length, double quotes for strings, and no trailing spaces. Run it
+locally with:
+
+.. code-block:: text
+
+    tox -e code-style
+
+This command formats the committed files to follow the code-style rules. Stage
+the formatted files and commit them.
 
 .. _write-snippets:
 
