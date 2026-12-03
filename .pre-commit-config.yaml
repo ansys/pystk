@@ -58,7 +58,7 @@ repos:
     #   - tomli
 
   - repo: https://github.com/ansys/pre-commit-hooks
-    rev: 5040e1fffc2867225e12b55a15e11d207663f1a6  # frozen: v0.8.4
+    rev: fd1d6b0b4baeb08e32d4de0909999576695c0433  # frozen: v0.5.2
     hooks:
       - id: add-license-headers
         # Having a license on the examples causes it to render as Markdown in the
