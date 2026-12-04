@@ -21,7 +21,6 @@
 # SOFTWARE.
 
 import os
-import pytest
 import sys
 
 from ansys.stk.core.stkobjects import (
@@ -245,7 +244,6 @@ class SatelliteSnippets(CodeSnippetsTestBase):
         propagator.step = 60.0
         propagator.propagate()
 
-    @pytest.mark.skip(reason="Temporarily disabled due to connectivity.")
     def test_SGP4SatelliteSnippet(self):
         try:
             satellite = self.get_scenario().children.new(STKObjectType.SATELLITE, "satellite")
@@ -729,7 +727,7 @@ class SatelliteSnippets(CodeSnippetsTestBase):
 
     @code_snippet(
         name="GraphicsDetails",
-        description="Modify the Detail Thresholds Levels",
+        description="Modify the Detail Threshold Levels",
         category="STK Objects | Satellite | Graphics",
         eid="stkobjects~Graphics3DDetailThreshold",
     )
@@ -755,7 +753,7 @@ class SatelliteSnippets(CodeSnippetsTestBase):
 
     @code_snippet(
         name="GraphicsOrbitSystem",
-        description="Add Fixed System Orbit System in 3D Display",
+        description="Add Fixed Orbit System in 3D Display",
         category="STK Objects | Satellite | Graphics",
         eid="stkobjects~VehicleGraphics3DSystemsCollection",
     )
