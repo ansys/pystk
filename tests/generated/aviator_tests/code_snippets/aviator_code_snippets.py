@@ -61,7 +61,7 @@ class AviatorCodeSnippets(CodeSnippetsTestBase):
         scenario: "ISTKObject" = clr.CastAs(TestBase.Application.current_scenario, ISTKObject)
         AviatorCodeSnippets.AG_Scenario = scenario
         AviatorCodeSnippets.AG_AC = Aircraft((scenario.children.new(STKObjectType.AIRCRAFT, "AviatorAC")))
-        # Set to Propagator to Aviator
+        # Set Propagator to Aviator
         AviatorCodeSnippets.AG_AC.set_route_type(PropagatorType.AVIATOR)
         # Get the aircrafts route (still on the STKObjects side)
         aircraftRoute: "PropagatorAviator" = clr.CastAs(AviatorCodeSnippets.AG_AC.route, PropagatorAviator)
@@ -100,7 +100,7 @@ class AviatorCodeSnippets(CodeSnippetsTestBase):
         self.ConfigureAviatorPropagator(AviatorCodeSnippets.AG_AC)
 
     def ConfigureAviatorPropagator(self, aircraft: "Aircraft"):
-        # Set to Propagator to Aviator
+        # Set Propagator to Aviator
         aircraft.set_route_type(PropagatorType.AVIATOR)
         # Get the aircraft's route
         aircraftRoute: "PropagatorAviator" = clr.CastAs(aircraft.route, PropagatorAviator)
@@ -397,7 +397,7 @@ class AviatorCodeSnippets(CodeSnippetsTestBase):
     def ConfigureBasicAccelerationPerfModel(self, aircraft: "AircraftModel"):
         # Get the acceleration type
         acceleration: "AircraftAcceleration" = aircraft.acceleration
-        # Get the build in performance model
+        # Get the built-in performance model
         basicAccModel: "AircraftBasicAccelerationModel" = acceleration.get_built_in_model()
 
         # Get the level turns options
@@ -445,7 +445,7 @@ class AviatorCodeSnippets(CodeSnippetsTestBase):
     def ConfigureBasicCruisePerfModel(self, aircraft: "AircraftModel"):
         # Get the cruise type
         cruise: "AircraftCruise" = aircraft.cruise
-        # Get the build in performance model
+        # Get the built-in performance model
         basicCruiseModel: "AircraftBasicCruiseModel" = cruise.get_built_in_model()
 
         # Set the ceiling altitude
@@ -595,7 +595,7 @@ class AviatorCodeSnippets(CodeSnippetsTestBase):
         # Opt to maintain course (as opposed to maintain heading)
         straightAhead.reference_frame = StraightAheadReferenceFrame.MAINTAIN_COURSE
 
-        # Set the profile to use a Autopilot - Vertical Plane strategy
+        # Set the profile to use an Autopilot - Vertical Plane strategy
         basicManeuver.profile_strategy_type = "Autopilot - Vertical Plane"
         # Get the options for the profile strategy
         autopilot: "BasicManeuverStrategyAutopilotProf" = clr.CastAs(
