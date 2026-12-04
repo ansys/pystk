@@ -52,6 +52,13 @@ User guide
 
         Learn how to automate the most common STK capabilities with PySTK.
 
+    .. grid-item-card:: :fa:`plug` Plugins
+        :link: user-guide/plugins/index
+        :link-type: doc
+        :padding: 2 2 2 2
+
+        Extend STK computations with custom Python plugin components.
+
 
 .. toctree::
    :maxdepth: 3
@@ -64,3 +71,4 @@ User guide
    Data analysis <user-guide/data-analysis>
    Migration <user-guide/migration>
    Code snippets <user-guide/code-snippets>
+   Plugins <user-guide/plugins/index>
