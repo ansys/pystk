@@ -232,7 +232,7 @@ initial_state.coord_system_name = "CentralBody/Sun Inertial"
 initial_state.set_element_type(ElementSetType.CARTESIAN)
 # -
 
-# ### Modeling the nterplanetary transfer
+# ### Modeling the interplanetary transfer
 #
 # For the interplanetary transfer, a similar situation occurs. The different segments of the Lambert trajectory remain, no matter the launch and arrival dates. Therefore, it is possible configure only the constant parameters.
 

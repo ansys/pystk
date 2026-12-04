@@ -770,7 +770,7 @@ external_file_compute_strategy.filename = str(
 )
 # -
 
-# ## Computubg access
+# ## Computing access
 
 # Determine if the ship’s radar can track the test missile by computing access:
 

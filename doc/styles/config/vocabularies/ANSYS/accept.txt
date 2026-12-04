@@ -59,3 +59,4 @@ Tox
 triangulator
 VDF
 waypoint[s]?
+[Ww]ingman['s]?
