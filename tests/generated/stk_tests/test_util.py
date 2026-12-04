@@ -22,6 +22,7 @@
 
 from contextlib import contextmanager
 import enum
+import gc
 import math
 import inspect
 import os
@@ -1314,7 +1315,6 @@ class TestBase(unittest.TestCase):
 @contextmanager
 def DisabledGc():
     """Pause the garbage collector for a section of code."""
-    import gc
     was_enabled = gc.isenabled()
     gc.collect()
     gc.disable()
