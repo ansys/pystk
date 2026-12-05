@@ -10,6 +10,12 @@ improving documentation. Below are the guidelines to follow when contributing.
     This project adheres to the `Contributor Covenant Code of Conduct`_. By
     participating, you agree to uphold this code.
 
+Overall guidance on contributing to a PyAnsys library appears in the
+`Contributing`_ topic in the *PyAnsys developer's guide*. Ensure that you are
+thoroughly familiar with this guide before attempting to contribute to PySTK.
+
+.. _Contributing: https://dev.docs.pyansys.com/how-to/contributing.html
+
 You need a GitHub account to contribute to PySTK. Read the guidelines on
 `signing up for a new GitHub account`_ so you can participate in the
 project.
