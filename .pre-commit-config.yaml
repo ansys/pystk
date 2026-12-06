@@ -11,7 +11,7 @@ ci:
 repos:
 
   - repo: https://github.com/charliermarsh/ruff-pre-commit
-    rev: 3b4bc031619cde2e0a9f3c4441ac7cc8227245a4 # v0.14.1
+    rev: 9026c9127e153371d7a78dfcb0c45ae2046a3d10 # frozen: v0.17.6
     hooks:
       - id: ruff-check
         args: [--fix]
@@ -27,7 +27,7 @@ repos:
         pass_filenames: false
 
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: 1e30511413f07e516c1844ba91abce8aca984963 # 1.18.0
+    rev: c7d31dc612dffdd4d3b2f2b88b9660d3ab057ee8 # frozen: v1.33.1
     hooks:
       - id: zizmor
         args: ["--pedantic"]
@@ -35,10 +35,10 @@ repos:
   # NOTE: Ruff does not check for python code in some part of the documentation,
   # e.g. python code block, ..., see https://github.com/astral-sh/ruff/issues/8237
   - repo: https://github.com/adamchainz/blacken-docs
-    rev: fda77690955e9b63c6687d8806bafd56a526e45f # 1.20.0
+    rev: 747ea8f09d32450954f378aa0ab083216822c379 # frozen: 1.21.0
     hooks:
       - id: blacken-docs
-        additional_dependencies: [black==25.1.0]
+        additional_dependencies: [black==26.10.1]
         args: ["--line-length=120"]
 
   - repo: https://github.com/pre-commit/pre-commit-hooks
@@ -48,7 +48,7 @@ repos:
         exclude: "^tests/generated/data"
 
   - repo: https://github.com/codespell-project/codespell
-    rev: 63c8f8312b7559622c0d82815639671ae42132ac # v2.4.1
+    rev: 57b21406f092110c18776e39b0bda50d37c945c8 # frozen: v2.4.3
     hooks:
       - id: codespell
         # HACK: pre-commit is used during the code-style job in CI/CD. This job
@@ -65,7 +65,7 @@ repos:
     #   - tomli
 
   - repo: https://github.com/ansys/pre-commit-hooks
-    rev: fd1d6b0b4baeb08e32d4de0909999576695c0433 # v0.5.2
+    rev: dbcd0a4ad0060f78ac3c7d53d342f510edc48eab # frozen: v0.8.1
     hooks:
       - id: add-license-headers
         # Having a license on the examples causes it to render as Markdown in the
@@ -75,7 +75,7 @@ repos:
           - --start_year=2022
 
   - repo: https://github.com/google/yamlfmt
-    rev: 42486acb2b9ef7aa4850b754d933989bca887349 # v0.20.0
+    rev: b5ca1890231d5e1e5181fef75a1be609d1e25029 # frozen: v0.21.0
     hooks:
       - id: yamlfmt
         args:
@@ -83,7 +83,7 @@ repos:
           - "max_line_length=80,retain_line_breaks=true,retain_line_breaks_single=true"
 
   - repo: https://github.com/tox-dev/pyproject-fmt
-    rev: 69b77b8d2436cb00c886f129dda7f68f3b2909ac # v2.11.0
+    rev: 57a6a0179af6096bc1f791cf92d4b0c3aaa84c41 # frozen: v2.31.3
     hooks:
       - id: pyproject-fmt
         args: [--keep-full-version]
