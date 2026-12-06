@@ -171,6 +171,24 @@ lint.pep8-naming.extend-ignore-names = [ "leave_*", "visit_*" ]
 # Settings: https://docs.astral.sh/ruff/settings/#lintpydocstyle
 lint.pydocstyle.convention = "numpy"
 
+[tool.interrogate]
+fail-under = 100
+ignore-init-method = true
+ignore-init-module = true
+ignore-magic = true
+ignore-semiprivate = true
+ignore-private = true
+ignore-property-decorators = true
+ignore-module = true
+ignore-nested-functions = true
+exclude = [
+  "doc",
+  "examples",
+  "src/ansys/stk/core/internal",
+  "tests",
+]
+verbose = 1
+
 [tool.coverage]
 run.source = [ "src/ansys/stk" ]
 run.branch = true
