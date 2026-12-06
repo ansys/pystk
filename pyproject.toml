@@ -43,7 +43,7 @@ optional-dependencies.core = [
   # NOTE: no dependencies are installed by default ensuring a dependency-free installation of ansys-stk[core]
 ]
 optional-dependencies.extensions = [
-  "matplotlib==3.10.9",
+  "matplotlib==3.11.2",
   "pandas>=2.3.1",
 ]
 optional-dependencies.grpc = [
@@ -83,18 +83,18 @@ dev = [
 doc = [
   "ansys-sphinx-theme==1.9.0",
   "build==1.6.1",
-  "ipykernel==7.3.0",
+  "ipykernel==7.4.0",
   "jupyter-server==2.21.1",
   "jupyterlab==4.6.6",
-  "jupytext==1.19.6",
+  "jupytext==1.19.7",
   "libcst==1.9.0",
-  "matplotlib==3.10.9",
+  "matplotlib==3.11.2",
   "myst-parser==5.2.0",
   "nbconvert==7.17.2",
   "nbsphinx==0.9.8",
   "numpydoc==1.11.0",
   "pandas==3.1.1",
-  "plotly==7.1.0",
+  "plotly==7.2.0",
   "scipy==1.17.1",
   "sphinx==9.0.4",
   "sphinx-copybutton==0.5.2",
@@ -106,7 +106,7 @@ doc = [
 ]
 docstyle = [
   "rst2html==2020.7.4",
-  "vale==3.26.0.1",
+  "vale==3.28.1.0",
 ]
 tests = [
   "numpy==2.4.6",

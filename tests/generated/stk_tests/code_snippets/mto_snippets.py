@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -413,7 +413,7 @@ class MtoSnippets(CodeSnippetsTestBase):
         )
 
     def LoadMtoTrackPointsFromFile(self, track: "MTOTrack", filePath: str):
-        # LoadPoints expects the path an Ephemeris file path
+        # LoadPoints expects the path to an ephemeris file
         track.points.load_points(filePath)
 
     # endregion
