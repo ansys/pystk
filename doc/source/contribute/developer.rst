@@ -154,7 +154,6 @@ Verify the installation by checking the version of the library:
 
     from ansys.stk.core import __version__
 
-
     print(f"PySTK version is {__version__}")
 
 .. jinja::
