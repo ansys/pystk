@@ -188,7 +188,7 @@ Check the code style
 --------------------
 
 All examples must pass the code-style check. It enforces rules such as the
-maximum line length, double quotes for strings, no trailing spaces, and 
+maximum line length, double quotes for strings, no trailing spaces, and
 minimum docstring coverage. Run it locally with:
 
 .. code-block:: text

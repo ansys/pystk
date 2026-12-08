@@ -54,7 +54,8 @@ STK Engine
 STKRuntime
 Stationkeeping
 Subpackages
-(?i)Synopsys
+Synopsys
+synopsys
 Tkinter
 Tox
 triangulator
