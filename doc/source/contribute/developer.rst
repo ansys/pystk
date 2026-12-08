@@ -471,8 +471,8 @@ Pick the Python version in the environment name. For example,
 ``tox -f docker-lab-py314-ubuntu_container-linux_host`` uses an Ubuntu
 container with Python 3.14.
 
-Once Jupyter Lab is running, open http://127.0.0.1:8888/lab?token=pystk in your
-browser.
+Once Jupyter Lab is running, open ``http://127.0.0.1:8888/lab?token=pystk`` in
+your browser.
 
 Debug in UI mode
 ----------------
@@ -485,9 +485,9 @@ desktop inside the container:
 
     tox -f docker-novnc-{ubuntu}_container-{py311,py312,py313}
 
-Once the container is ready, open http://127.0.0.1:8888/vnc_auto.html in your
-browser. This gives you a minimal X11 desktop based on `fluxbox`_, served to the
-browser through VNC and `noVNC`_. The desktop opens an ``xterm`` with the
+Once the container is ready, open ``http://127.0.0.1:8888/vnc_auto.html`` in
+your browser. This gives you a minimal X11 desktop based on `fluxbox`_, served
+to the browser through VNC and `noVNC`_. The desktop opens an ``xterm`` with the
 virtual environment for the Python tests already activated.
 
 This mode also enables ``sudo`` for the ``stk`` user, whose password matches
