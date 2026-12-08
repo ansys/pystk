@@ -151,7 +151,7 @@ class FacilitySnippets(CodeSnippetsTestBase):
     )
     def GetPositionFacilitySnippet(self, facility):
         # Facility facility: Facility Object
-        (x, y, z) = facility.position.query_cartesian()
+        x, y, z = facility.position.query_cartesian()
 
     def test_AzElMaskFacilitySnippet(self):
         try:

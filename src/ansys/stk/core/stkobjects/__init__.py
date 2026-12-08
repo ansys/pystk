@@ -34908,7 +34908,7 @@ class Facility(ISTKObject, IGroundLocation, ILifetimeInformation, IDisplayTime, 
 
     Get the cartesian position of a facility:
     >>> # Facility facility: Facility Object
-    >>> (x, y, z) = facility.position.query_cartesian()
+    >>> x, y, z = facility.position.query_cartesian()
 
     Set the geodetic position of a facility:
     >>> # Facility facility: Facility Object

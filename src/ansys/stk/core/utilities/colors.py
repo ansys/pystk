@@ -55,7 +55,7 @@ class Color(object):
     >>>
     >>> facility.graphics.color = Colors.Blue
     >>> facility.graphics.color = Color.from_rgb(127, 255, 212)
-    >>> (r, g, b) = facility.graphics.color.get_rgb()
+    >>> r, g, b = facility.graphics.color.get_rgb()
     """
 
     def __init__(self):
@@ -180,7 +180,7 @@ class Colors(object):
     >>>
     >>> facility.graphics.color = Colors.Blue
     >>> facility.graphics.color = Color.from_rgb(127, 255, 212)
-    >>> (r, g, b) = facility.graphics.color.get_rgb()
+    >>> r, g, b = facility.graphics.color.get_rgb()
     """
 
     @staticmethod
