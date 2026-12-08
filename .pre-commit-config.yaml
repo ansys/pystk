@@ -11,7 +11,7 @@ ci:
 repos:
 
   - repo: https://github.com/charliermarsh/ruff-pre-commit
-    rev: f368fb366ff7f2f808dd324b83a6d32267799e19 # frozen: v0.17.2
+    rev: 9026c9127e153371d7a78dfcb0c45ae2046a3d10 # frozen: v0.17.6
     hooks:
       - id: ruff-check
         args: [--fix]
@@ -19,8 +19,15 @@ repos:
       - id: ruff-format
         exclude: "^src|^tests|^examples/.*_.*"
 
+  - repo: https://github.com/econchick/interrogate
+    rev: 1.7.0
+    hooks:
+      - id: interrogate
+        args: [--config=pyproject.toml]
+        pass_filenames: false
+
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: c92afdf2c6ca336aaa8f39e2bd8d48f62dbd8e1f # frozen: v1.31.1
+    rev: c7d31dc612dffdd4d3b2f2b88b9660d3ab057ee8 # frozen: v1.33.1
     hooks:
       - id: zizmor
         args: ["--pedantic"]
@@ -28,10 +35,10 @@ repos:
   # NOTE: Ruff does not check for python code in some part of the documentation,
   # e.g. python code block, ..., see https://github.com/astral-sh/ruff/issues/8237
   - repo: https://github.com/adamchainz/blacken-docs
-    rev: fda77690955e9b63c6687d8806bafd56a526e45f # 1.20.0
+    rev: 747ea8f09d32450954f378aa0ab083216822c379 # frozen: 1.21.0
     hooks:
       - id: blacken-docs
-        additional_dependencies: [black==25.1.0]
+        additional_dependencies: [black==26.10.1]
         args: ["--line-length=120"]
 
   - repo: https://github.com/pre-commit/pre-commit-hooks
@@ -58,7 +65,7 @@ repos:
     #   - tomli
 
   - repo: https://github.com/ansys/pre-commit-hooks
-    rev: fd1d6b0b4baeb08e32d4de0909999576695c0433 # frozen: v0.5.2
+    rev: 5040e1fffc2867225e12b55a15e11d207663f1a6 # frozen: v0.8.4
     hooks:
       - id: add-license-headers
         # Having a license on the examples causes it to render as Markdown in the
@@ -68,7 +75,7 @@ repos:
           - --start_year=2022
 
   - repo: https://github.com/google/yamlfmt
-    rev: 21ca5323a9c87ee37a434e0ca908efc0a89daa07 # frozen: v0.21.0
+    rev: b5ca1890231d5e1e5181fef75a1be609d1e25029 # frozen: v0.21.0
     hooks:
       - id: yamlfmt
         args:
@@ -76,7 +83,7 @@ repos:
           - "max_line_length=80,retain_line_breaks=true,retain_line_breaks_single=true"
 
   - repo: https://github.com/tox-dev/pyproject-fmt
-    rev: 50e0f3aee9dc5747a5f173f79a7417403c18dda6 # frozen: v2.30.3
+    rev: 57a6a0179af6096bc1f791cf92d4b0c3aaa84c41 # frozen: v2.31.3
     hooks:
       - id: pyproject-fmt
         args: [--keep-full-version]
