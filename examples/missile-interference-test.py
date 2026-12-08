@@ -314,7 +314,7 @@ ship_receiver.model_component_linking.set_component("Complex Receiver Model")
 receiver_model = ship_receiver.model_component_linking.component
 # -
 
-# One the type is set, you can edit its properties. Set the receiver track and lock onto the transmitter’s carrier frequency with the `track_frequency_automatically` property:
+# Once the type is set, you can edit its properties. Set the receiver track and lock onto the transmitter’s carrier frequency with the `track_frequency_automatically` property:
 
 # +
 receiver_model.track_frequency_automatically = True
@@ -350,7 +350,7 @@ from ansys.stk.core.stkobjects import AntennaVolumeGraphics
 volume = ship_receiver.graphics_3d.volume
 # -
 
-# Before anything else, you must set the `volume.show property` to “true.” Once this is set, you can edit the rest of the graphic properties.
+# Before anything else, you must set the `volume.show` property to “true.” Once this is set, you can edit the rest of the graphic properties.
 
 # +
 volume.show = True

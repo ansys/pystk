@@ -84,7 +84,7 @@ facility.position.assign_planetodetic(39.95, -75.16, 0)
 latitude, longitude, altitude = facility.position.query_planetodetic_array()
 print(f"{latitude = }", f"{longitude = }", f"{altitude = }", sep="\n")
 
-# ### Change=ing the Facility object’s label
+# ### Changing the Facility object’s label
 
 # <!-- Google.WordList.application = off -->
 # The STK Object Model follows the logic of the STK desktop application. For example, to change the label for the Facility object, the `IFacility` interface contains the `graphics` property, which in turn contains the `label_name` property. To change the label, the `Use Instance Name as Label` property must first be set to `False`.

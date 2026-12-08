@@ -1,4 +1,4 @@
-# Multifunction radar parametric study
+# # Multifunction radar parametric study
 
 # This tutorial demonstrates how to conduct a parametric study on a multifunction radar system using PySTK. It is inspired by [this tutorial]( https://help.agi.com/stk/Content/training/MFR_Analyzer.htm).
 
