@@ -64,7 +64,7 @@ class ColorSnippets(CodeSnippetsTestBase):
 
         facility.graphics.color = Colors.Blue
         facility.graphics.color = Color.from_rgb(127, 255, 212)
-        (r, g, b) = facility.graphics.color.get_rgb()
+        r, g, b = facility.graphics.color.get_rgb()
 
     def test_GetSetRGBAColorSnippet(self):
         self.GetSetRGBAColorSnippet(self.get_root())
