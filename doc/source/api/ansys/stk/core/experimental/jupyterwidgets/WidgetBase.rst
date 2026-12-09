@@ -23,46 +23,14 @@ Overview
 
             * - :py:attr:`~ansys.stk.core.experimental.jupyterwidgets.WidgetBase.animate`
               - Start forward animation using the specified time step.
-
-                Parameters
-                ----------
-                time_step : float
-
             * - :py:attr:`~ansys.stk.core.experimental.jupyterwidgets.WidgetBase.get_frame`
               - Get the current rendered frame.
-
-                Returns
-                -------
-                numpy.ndarray
-
             * - :py:attr:`~ansys.stk.core.experimental.jupyterwidgets.WidgetBase.handle_event`
               - Process a remote frame buffer input event.
-
-                Parameters
-                ----------
-                event : dict
-
             * - :py:attr:`~ansys.stk.core.experimental.jupyterwidgets.WidgetBase.set_title`
               - Set the widget title.
-
-                Parameters
-                ----------
-                title : str
-
             * - :py:attr:`~ansys.stk.core.experimental.jupyterwidgets.WidgetBase.show`
               - Display the widget.
-
-                Parameters
-                ----------
-                in_sidecar : bool, optional
-
-                **snapshot_kwargs : dict
-
-
-                Returns
-                -------
-                WidgetBase or None
-
 
 Import detail
 -------------
@@ -80,56 +48,44 @@ Method detail
 
     Start forward animation using the specified time step.
 
-    Parameters
-    ----------
-    time_step : float
-
+    :param time_step: Time between animation frames.
+    :type time_step: float
 
 .. py:method:: get_frame(self)
     :canonical: ansys.stk.core.experimental.jupyterwidgets.WidgetBase.get_frame
 
     Get the current rendered frame.
 
-    Returns
-    -------
-    numpy.ndarray
-
+    :returns: RGB image data for the current frame.
+    :rtype: numpy.ndarray
 
 .. py:method:: handle_event(self, event)
     :canonical: ansys.stk.core.experimental.jupyterwidgets.WidgetBase.handle_event
 
     Process a remote frame buffer input event.
 
-    Parameters
-    ----------
-    event : dict
-
+    :param event: Event data produced by the Jupyter remote frame buffer.
+    :type event: dict
 
 .. py:method:: set_title(self, title)
     :canonical: ansys.stk.core.experimental.jupyterwidgets.WidgetBase.set_title
 
     Set the widget title.
 
-    Parameters
-    ----------
-    title : str
-
+    :param title: Title to display for the widget.
+    :type title: str
 
 .. py:method:: show(self, in_sidecar)
     :canonical: ansys.stk.core.experimental.jupyterwidgets.WidgetBase.show
 
     Display the widget.
 
-    Parameters
-    ----------
-    in_sidecar : bool, optional
+    :param in_sidecar: Whether to display the widget in a Jupyter sidecar.
+    :type in_sidecar: bool, optional
+    :param \*\*snapshot_kwargs: Options reserved for snapshot rendering.
+    :type \*\*snapshot_kwargs: dict
 
-    **snapshot_kwargs : dict
-
-
-    Returns
-    -------
-    WidgetBase or None
-
+    :returns: This widget when displayed inline, otherwise ``None``.
+    :rtype: WidgetBase or None
 
 

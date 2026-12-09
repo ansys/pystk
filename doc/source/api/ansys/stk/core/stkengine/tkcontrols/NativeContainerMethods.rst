@@ -23,68 +23,16 @@ Overview
 
             * - :py:attr:`~ansys.stk.core.stkengine.tkcontrols.NativeContainerMethods.attach_container`
               - Attach a native container to a window.
-
-                Parameters
-                ----------
-                container : int
-
-                winid : int
-
-                display : int
-
             * - :py:attr:`~ansys.stk.core.stkengine.tkcontrols.NativeContainerMethods.create_container`
               - Create a native STK control container.
-
-                Parameters
-                ----------
-                progid : str
-
-
-                Returns
-                -------
-                ctypes.c_void_p
-
             * - :py:attr:`~ansys.stk.core.stkengine.tkcontrols.NativeContainerMethods.detach_container`
               - Detach a native container from its window.
-
-                Parameters
-                ----------
-                container : int
-
             * - :py:attr:`~ansys.stk.core.stkengine.tkcontrols.NativeContainerMethods.get_unknown`
               - Get the IUnknown pointer for a native container.
-
-                Parameters
-                ----------
-                container : int
-
-
-                Returns
-                -------
-                ctypes.c_void_p
-
             * - :py:attr:`~ansys.stk.core.stkengine.tkcontrols.NativeContainerMethods.release_container`
               - Release a native container.
-
-                Parameters
-                ----------
-                container : int
-
             * - :py:attr:`~ansys.stk.core.stkengine.tkcontrols.NativeContainerMethods.resize_container`
               - Resize a native container.
-
-                Parameters
-                ----------
-                container : int
-
-                x : int
-
-                y : int
-
-                width : int
-
-                height : int
-
 
 Import detail
 -------------
@@ -102,81 +50,65 @@ Method detail
 
     Attach a native container to a window.
 
-    Parameters
-    ----------
-    container : int
-
-    winid : int
-
-    display : int
-
+    :param container: Pointer to the native container.
+    :type container: int
+    :param winid: Native window identifier.
+    :type winid: int
+    :param display: Pointer to the native display.
+    :type display: int
 
 .. py:method:: create_container(self, progid)
     :canonical: ansys.stk.core.stkengine.tkcontrols.NativeContainerMethods.create_container
 
     Create a native STK control container.
 
-    Parameters
-    ----------
-    progid : str
+    :param progid: Programmatic identifier for the STK control.
+    :type progid: str
 
-
-    Returns
-    -------
-    ctypes.c_void_p
-
+    :returns: Pointer to the native container.
+    :rtype: ctypes.c_void_p
 
 .. py:method:: detach_container(self, container)
     :canonical: ansys.stk.core.stkengine.tkcontrols.NativeContainerMethods.detach_container
 
     Detach a native container from its window.
 
-    Parameters
-    ----------
-    container : int
-
+    :param container: Pointer to the native container.
+    :type container: int
 
 .. py:method:: get_unknown(self, container)
     :canonical: ansys.stk.core.stkengine.tkcontrols.NativeContainerMethods.get_unknown
 
     Get the IUnknown pointer for a native container.
 
-    Parameters
-    ----------
-    container : int
+    :param container: Pointer to the native container.
+    :type container: int
 
-
-    Returns
-    -------
-    ctypes.c_void_p
-
+    :returns: Pointer to the container's IUnknown interface.
+    :rtype: ctypes.c_void_p
 
 .. py:method:: release_container(self, container)
     :canonical: ansys.stk.core.stkengine.tkcontrols.NativeContainerMethods.release_container
 
     Release a native container.
 
-    Parameters
-    ----------
-    container : int
-
+    :param container: Pointer to the native container.
+    :type container: int
 
 .. py:method:: resize_container(self, container, x, y, width, height)
     :canonical: ansys.stk.core.stkengine.tkcontrols.NativeContainerMethods.resize_container
 
     Resize a native container.
 
-    Parameters
-    ----------
-    container : int
-
-    x : int
-
-    y : int
-
-    width : int
-
-    height : int
-
+    :param container: Pointer to the native container.
+    :type container: int
+    :param x: Horizontal position of the container.
+    :type x: int
+    :param y: Vertical position of the container.
+    :type y: int
+    :param width: Width of the container.
+    :type width: int
+    :param height: Height of the container.
+    :type height: int
 
 

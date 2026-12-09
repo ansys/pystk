@@ -158,7 +158,7 @@ class STKRuntime(object):
         (the application remains open) after terminating the Python API connection.
         no_graphics controls if runtime is started with or without graphics.
         Specify grpc_allow_remote_host = True to allow external connections, not allowed by default. Required when using 0.0.0.0 or
-            other remote address as the grpc_host.
+        other remote address as the grpc_host.
         grpc_server_cert is the path to the server certificate file. Required for mTLS authentication.
         grpc_server_key is the path to the server key file. Required for mTLS authentication.
         grpc_client_cert is the path to the client certificate file. Required for mTLS authentication.
@@ -167,7 +167,7 @@ class STKRuntime(object):
         grpc_uds_directory is an optional override of the path to the directory for UDS socket files. Only supported on Linux.
         grpc_uds_id is the optional ID for UDS socket file naming (stk-runtime-grpc<-id>.sock). Only supported on Linux.
         grpc_authentication_mode is the method of client-server authentication to use for gRPC. Default is SINGLE_USER on Windows,
-            UNIX_DOMAIN_SOCKET on Linux.
+        UNIX_DOMAIN_SOCKET on Linux.
         """
         if grpc_port < 0 or grpc_port > 65535:
             raise RuntimeError(f"{grpc_port} is not a valid port number for the gRPC server.")
@@ -278,14 +278,14 @@ class STKRuntime(object):
         grpc_timeout_sec specifies the time allocated to wait for a grpc connection (seconds).
         grpc_max_message_size is the maximum size in bytes that the gRPC client can receive. Set to zero to use the gRPC default.
         Specify grpc_allow_remote_host = True to allow external connections, not allowed by default. Required when using 0.0.0.0 or
-            other remote address as the grpc_host.
+        other remote address as the grpc_host.
         grpc_client_cert is the path to the client certificate file. Required for mTLS authentication.
         grpc_client_key is the path to the client key file. Required for mTLS authentication.
         grpc_ca is the path to the issuing certificate authority. Required for mTLS authentication.
         grpc_uds_directory is an optional override of the path to the directory for UDS socket files. Only supported on Linux.
         grpc_uds_id is the optional ID for UDS socket file naming (stk-runtime-grpc<-id>.sock). Only supported on Linux.
         grpc_authentication_mode is the method of client-server authentication to use for gRPC. Default is SINGLE_USER on Windows,
-            UNIX_DOMAIN_SOCKET on Linux.
+        UNIX_DOMAIN_SOCKET on Linux.
         """
         if grpc_host not in ["localhost", "127.0.0.1"] and not grpc_allow_remote_host:
             raise RuntimeError("Remote host connections are not allowed. Use grpc_allow_remote_host to enable.")
