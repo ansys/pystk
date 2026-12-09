@@ -29,6 +29,7 @@ from math2 import *
 from parameterized import *
 from ansys.stk.core.stkobjects import *
 from ansys.stk.core.analysis_workbench import *
+from ansys.stk.core.stkutil import *
 
 
 class EarlyBoundTests(TestBase):
