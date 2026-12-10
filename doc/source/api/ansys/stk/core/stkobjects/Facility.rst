@@ -92,7 +92,7 @@ Get the cartesian position of a facility
 .. code-block:: python
 
     # Facility facility: Facility Object
-    (x, y, z) = facility.position.query_cartesian()
+    x, y, z = facility.position.query_cartesian()
 
 
 Set the geodetic position of a facility

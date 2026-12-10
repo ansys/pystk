@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -29,6 +29,7 @@ from math2 import *
 from parameterized import *
 from ansys.stk.core.stkobjects import *
 from ansys.stk.core.analysis_workbench import *
+from ansys.stk.core.stkutil import *
 
 
 class EarlyBoundTests(TestBase):

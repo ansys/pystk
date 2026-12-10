@@ -660,7 +660,7 @@ Get and set a three-channel color for the graphics of an STK graphics primitive
 
     facility.graphics.color = Colors.Blue
     facility.graphics.color = Color.from_rgb(127, 255, 212)
-    (r, g, b) = facility.graphics.color.get_rgb()
+    r, g, b = facility.graphics.color.get_rgb()
 
 .. _ResultsConnectCommand:
 
@@ -2074,7 +2074,7 @@ Get the Cartesian position of a facility
 .. code-block:: python
 
     # Facility facility: Facility Object
-    (x, y, z) = facility.position.query_cartesian()
+    x, y, z = facility.position.query_cartesian()
 
 .. _SetPositionFacility:
 
