@@ -24,6 +24,8 @@ Overview
               - Create a scalar calculation equal to angular displacement obtained from any angle in VGT.
             * - :py:attr:`~ansys.stk.core.analysis_workbench.CalculationToolScalarFactory.create_average`
               - Create a scalar calculation that is the average of an input scalar computed with respect to time using one of the specified numerical methods and using one of the specified accumulation types.
+            * - :py:attr:`~ansys.stk.core.analysis_workbench.CalculationToolScalarFactory.create_calculation_along_trajectory`
+              - Create a scalar calculation along trajectory.
             * - :py:attr:`~ansys.stk.core.analysis_workbench.CalculationToolScalarFactory.create_constant`
               - Create a scalar calculation of constant value of the specified dimension.
             * - :py:attr:`~ansys.stk.core.analysis_workbench.CalculationToolScalarFactory.create_custom_inline_script`
@@ -38,12 +40,12 @@ Overview
               - Create a scalar calculation that is defined by a dot product between two vectors.
             * - :py:attr:`~ansys.stk.core.analysis_workbench.CalculationToolScalarFactory.create_elapsed_time`
               - Create a scalar calculation that is the time elapsed since a reference time instant.
-            * - :py:attr:`~ansys.stk.core.analysis_workbench.CalculationToolScalarFactory.create_from_file`
-              - Create scalar calculation specified by external data file.
             * - :py:attr:`~ansys.stk.core.analysis_workbench.CalculationToolScalarFactory.create_fixed_at_time_instant`
               - Create a scalar calculation defined by evaluating the input scalar calculation at the specified reference time instant.
             * - :py:attr:`~ansys.stk.core.analysis_workbench.CalculationToolScalarFactory.create_from_custom_script`
               - Create a calc scalar calculation that uses scripted algorithm in MATLAB (.m or .dll), Perl or VBScript to define its value and rate.
+            * - :py:attr:`~ansys.stk.core.analysis_workbench.CalculationToolScalarFactory.create_from_file`
+              - Create scalar calculation specified by external data file.
             * - :py:attr:`~ansys.stk.core.analysis_workbench.CalculationToolScalarFactory.create_function`
               - Create a scalar calculation that is defined by performing the specified function on the input scalar or time instant.
             * - :py:attr:`~ansys.stk.core.analysis_workbench.CalculationToolScalarFactory.create_function_of_2_variables`
@@ -52,8 +54,6 @@ Overview
               - Create a scalar calculation that is the integral of an input scalar computed with respect to time using one of the specified numerical methods and using one of the specified accumulation types.
             * - :py:attr:`~ansys.stk.core.analysis_workbench.CalculationToolScalarFactory.create_plugin_from_display_name`
               - Create a scalar calculation based on a COM plugin. For information how to implement and register VGT plugins, see <topic name='Engine Plugins: COM-based Engine Plugin Components'>COM-based Engine Plugins.</topic>.
-            * - :py:attr:`~ansys.stk.core.analysis_workbench.CalculationToolScalarFactory.create_calculation_along_trajectory`
-              - Create a scalar calculation along trajectory.
             * - :py:attr:`~ansys.stk.core.analysis_workbench.CalculationToolScalarFactory.create_standard_deviation`
               - Create a scalar calculation that is the standard deviation of an input scalar computed with respect to time using one of the specified numerical methods and using one of the specified accumulation types.
             * - :py:attr:`~ansys.stk.core.analysis_workbench.CalculationToolScalarFactory.create_surface_distance_between_points`
@@ -136,6 +136,22 @@ Method detail
     :canonical: ansys.stk.core.analysis_workbench.CalculationToolScalarFactory.create_average
 
     Create a scalar calculation that is the average of an input scalar computed with respect to time using one of the specified numerical methods and using one of the specified accumulation types.
+
+    :Parameters:
+
+        **name** : :obj:`~str`
+
+        **description** : :obj:`~str`
+
+
+    :Returns:
+
+        :obj:`~ICalculationToolScalar`
+
+.. py:method:: create_calculation_along_trajectory(self, name: str, description: str) -> ICalculationToolScalar
+    :canonical: ansys.stk.core.analysis_workbench.CalculationToolScalarFactory.create_calculation_along_trajectory
+
+    Create a scalar calculation along trajectory.
 
     :Parameters:
 
@@ -270,24 +286,6 @@ Method detail
 
         :obj:`~ICalculationToolScalar`
 
-.. py:method:: create_from_file(self, name: str, description: str, filepath: str) -> ICalculationToolScalar
-    :canonical: ansys.stk.core.analysis_workbench.CalculationToolScalarFactory.create_from_file
-
-    Create scalar calculation specified by external data file.
-
-    :Parameters:
-
-        **name** : :obj:`~str`
-
-        **description** : :obj:`~str`
-
-        **filepath** : :obj:`~str`
-
-
-    :Returns:
-
-        :obj:`~ICalculationToolScalar`
-
 .. py:method:: create_fixed_at_time_instant(self, name: str, description: str) -> ICalculationToolScalar
     :canonical: ansys.stk.core.analysis_workbench.CalculationToolScalarFactory.create_fixed_at_time_instant
 
@@ -308,6 +306,24 @@ Method detail
     :canonical: ansys.stk.core.analysis_workbench.CalculationToolScalarFactory.create_from_custom_script
 
     Create a calc scalar calculation that uses scripted algorithm in MATLAB (.m or .dll), Perl or VBScript to define its value and rate.
+
+    :Parameters:
+
+        **name** : :obj:`~str`
+
+        **description** : :obj:`~str`
+
+        **filepath** : :obj:`~str`
+
+
+    :Returns:
+
+        :obj:`~ICalculationToolScalar`
+
+.. py:method:: create_from_file(self, name: str, description: str, filepath: str) -> ICalculationToolScalar
+    :canonical: ansys.stk.core.analysis_workbench.CalculationToolScalarFactory.create_from_file
+
+    Create scalar calculation specified by external data file.
 
     :Parameters:
 
@@ -382,22 +398,6 @@ Method detail
         **description** : :obj:`~str`
 
         **display_name** : :obj:`~str`
-
-
-    :Returns:
-
-        :obj:`~ICalculationToolScalar`
-
-.. py:method:: create_calculation_along_trajectory(self, name: str, description: str) -> ICalculationToolScalar
-    :canonical: ansys.stk.core.analysis_workbench.CalculationToolScalarFactory.create_calculation_along_trajectory
-
-    Create a scalar calculation along trajectory.
-
-    :Parameters:
-
-        **name** : :obj:`~str`
-
-        **description** : :obj:`~str`
 
 
     :Returns:

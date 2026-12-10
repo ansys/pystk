@@ -20,10 +20,10 @@ Overview
 
             * - :py:attr:`~ansys.stk.core.analysis_workbench.SpatialAnalysisToolGridCoordinateDefinition.set_custom`
               - Set grid values type to custom values.
-            * - :py:attr:`~ansys.stk.core.analysis_workbench.SpatialAnalysisToolGridCoordinateDefinition.set_grid_values_fixed_number_of_steps`
-              - Set grid values type to fixed number of steps with min and max as Quantity.
             * - :py:attr:`~ansys.stk.core.analysis_workbench.SpatialAnalysisToolGridCoordinateDefinition.set_fixed_step`
               - Set grid values type to fixed step.
+            * - :py:attr:`~ansys.stk.core.analysis_workbench.SpatialAnalysisToolGridCoordinateDefinition.set_grid_values_fixed_number_of_steps`
+              - Set grid values type to fixed number of steps with min and max as Quantity.
 
     .. tab-item:: Properties
 
@@ -81,24 +81,6 @@ Method detail
 
         :obj:`~SpatialAnalysisToolGridValuesCustom`
 
-.. py:method:: set_grid_values_fixed_number_of_steps(self, min: Quantity, max: Quantity, num_steps: int) -> SpatialAnalysisToolGridValuesFixedNumberOfSteps
-    :canonical: ansys.stk.core.analysis_workbench.SpatialAnalysisToolGridCoordinateDefinition.set_grid_values_fixed_number_of_steps
-
-    Set grid values type to fixed number of steps with min and max as Quantity.
-
-    :Parameters:
-
-        **min** : :obj:`~Quantity`
-
-        **max** : :obj:`~Quantity`
-
-        **num_steps** : :obj:`~int`
-
-
-    :Returns:
-
-        :obj:`~SpatialAnalysisToolGridValuesFixedNumberOfSteps`
-
 .. py:method:: set_fixed_step(self, min: float, max: float, include_min_max: bool, ref_value: float, fixed_step: float) -> SpatialAnalysisToolGridValuesFixedStep
     :canonical: ansys.stk.core.analysis_workbench.SpatialAnalysisToolGridCoordinateDefinition.set_fixed_step
 
@@ -120,4 +102,22 @@ Method detail
     :Returns:
 
         :obj:`~SpatialAnalysisToolGridValuesFixedStep`
+
+.. py:method:: set_grid_values_fixed_number_of_steps(self, min: Quantity, max: Quantity, num_steps: int) -> SpatialAnalysisToolGridValuesFixedNumberOfSteps
+    :canonical: ansys.stk.core.analysis_workbench.SpatialAnalysisToolGridCoordinateDefinition.set_grid_values_fixed_number_of_steps
+
+    Set grid values type to fixed number of steps with min and max as Quantity.
+
+    :Parameters:
+
+        **min** : :obj:`~Quantity`
+
+        **max** : :obj:`~Quantity`
+
+        **num_steps** : :obj:`~int`
+
+
+    :Returns:
+
+        :obj:`~SpatialAnalysisToolGridValuesFixedNumberOfSteps`
 

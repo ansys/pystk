@@ -37,6 +37,9 @@
 .. _myst-parser: https://myst-parser.readthedocs.io/en/latest/
 .. _jupytext: https://jupytext.readthedocs.io/en/latest/
 .. _pytest: https://docs.pytest.org/en/stable/
+.. _uv: https://docs.astral.sh/uv/
+.. _fluxbox: http://fluxbox.org/
+.. _noVNC: https://novnc.com/info.html
 
 .. Docker links
 
@@ -57,3 +60,5 @@
 .. _Contributor Covenant Code of Conduct: https://www.contributor-covenant.org/version/2/1/code_of_conduct/
 .. _git: https://git-scm.com/
 .. _IntelliSense: https://code.visualstudio.com/docs/editing/intellisense
+.. _PyAnsys branch naming conventions: https://dev.docs.pyansys.com/how-to/contributing.html#branch-naming
+.. _PyAnsys documentation style: https://dev.docs.pyansys.com/doc-style/index.html#documentation-style

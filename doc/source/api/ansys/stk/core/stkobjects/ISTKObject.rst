@@ -34,10 +34,10 @@ Overview
               - Determine whether or not the object supports setting color.
             * - :py:attr:`~ansys.stk.core.stkobjects.ISTKObject.is_object_coverage_supported`
               - Determine whether or not the object supports ObjectCoverage.
-            * - :py:attr:`~ansys.stk.core.stkobjects.ISTKObject.supports_analysis_workbench`
-              - Return whether the object supports Vector Geometry.
             * - :py:attr:`~ansys.stk.core.stkobjects.ISTKObject.is_visibility_supported`
               - Determine whether or not the object supports setting graphics visibility.
+            * - :py:attr:`~ansys.stk.core.stkobjects.ISTKObject.supports_analysis_workbench`
+              - Return whether the object supports Vector Geometry.
             * - :py:attr:`~ansys.stk.core.stkobjects.ISTKObject.unload`
               - Remove the object from the scenario.
 
@@ -234,6 +234,7 @@ Method detail
 
 
 
+
 .. py:method:: copy_object(self, new_object_name: str) -> ISTKObject
     :canonical: ansys.stk.core.stkobjects.ISTKObject.copy_object
 
@@ -335,17 +336,6 @@ Method detail
 
         :obj:`~bool`
 
-
-
-.. py:method:: supports_analysis_workbench(self) -> bool
-    :canonical: ansys.stk.core.stkobjects.ISTKObject.supports_analysis_workbench
-
-    Return whether the object supports Vector Geometry.
-
-    :Returns:
-
-        :obj:`~bool`
-
 .. py:method:: is_visibility_supported(self) -> bool
     :canonical: ansys.stk.core.stkobjects.ISTKObject.is_visibility_supported
 
@@ -365,6 +355,17 @@ Method detail
 
 
 
+
+
+.. py:method:: supports_analysis_workbench(self) -> bool
+    :canonical: ansys.stk.core.stkobjects.ISTKObject.supports_analysis_workbench
+
+    Return whether the object supports Vector Geometry.
+
+    :Returns:
+
+        :obj:`~bool`
+
 .. py:method:: unload(self) -> None
     :canonical: ansys.stk.core.stkobjects.ISTKObject.unload
 
@@ -373,5 +374,4 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 

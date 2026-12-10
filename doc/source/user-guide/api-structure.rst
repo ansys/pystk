@@ -110,7 +110,7 @@ The multiple values are returned as a tuple.
   :language: py
   :tab-width: 4
   :start-after: def GetPositionFacilitySnippet
-  :end-at: (x, y, z) = facility.position.query_cartesian()
+  :end-at: x, y, z = facility.position.query_cartesian()
   :dedent:
 
 
@@ -137,7 +137,7 @@ The :py:mod:`~ansys.stk.core.utilities.colors` module contains the :py:class:`~a
   :language: py
   :tab-width: 4
   :start-after: def GetSetRGBColorSnippet
-  :end-at: (r, g, b) = facility.graphics.color.get_rgb()
+  :end-at: r, g, b = facility.graphics.color.get_rgb()
   :dedent:
 
 Certain methods require a list of 4-channel RGBA color values for defining

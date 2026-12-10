@@ -22,6 +22,7 @@ Overview
             :widths: auto
 
             * - :py:attr:`~ansys.stk.core.experimental.jupyterwidgets.AsyncioTimerManager.terminate`
+              - Remove all registered timers.
 
 Import detail
 -------------
@@ -36,5 +37,7 @@ Method detail
 
 .. py:method:: terminate(self)
     :canonical: ansys.stk.core.experimental.jupyterwidgets.AsyncioTimerManager.terminate
+
+    Remove all registered timers.
 
 
