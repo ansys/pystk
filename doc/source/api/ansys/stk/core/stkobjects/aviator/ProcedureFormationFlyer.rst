@@ -44,7 +44,7 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkobjects.aviator.ProcedureFormationFlyer.stop_fuel_state`
               - Get stop fuel state.
             * - :py:attr:`~ansys.stk.core.stkobjects.aviator.ProcedureFormationFlyer.stop_on_hover`
-              - Set Stop on hover mode.
+              - Get Stop on hover mode.
             * - :py:attr:`~ansys.stk.core.stkobjects.aviator.ProcedureFormationFlyer.stop_time`
               - Get stop time.
 
@@ -105,9 +105,9 @@ Property detail
 
 .. py:property:: stop_on_hover
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureFormationFlyer.stop_on_hover
-    :type: None
+    :type: bool
 
-    Set Stop on hover mode.
+    Get Stop on hover mode.
 
 .. py:property:: stop_time
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureFormationFlyer.stop_time

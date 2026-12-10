@@ -24,13 +24,13 @@ Overview
               - Create and registers a altitude to location volume calc type using specified name and description.
             * - :py:attr:`~ansys.stk.core.analysis_workbench.SpatialAnalysisToolCalculationFactory.create_angle_to_location`
               - Create and registers a angle to location volume calc type using specified name and description.
-            * - :py:attr:`~ansys.stk.core.analysis_workbench.SpatialAnalysisToolCalculationFactory.create_propagation_delay_to_location`
+            * - :py:attr:`~ansys.stk.core.analysis_workbench.SpatialAnalysisToolCalculationFactory.create_distance_to_location`
               - Create and registers a distance to location volume calc type using specified name and description.
-            * - :py:attr:`~ansys.stk.core.analysis_workbench.SpatialAnalysisToolCalculationFactory.create_from_file`
-              - Create and registers a file volume calc type using specified name and description.
             * - :py:attr:`~ansys.stk.core.analysis_workbench.SpatialAnalysisToolCalculationFactory.create_from_calculation_scalar`
               - Create and registers a scalar to location volume calc type using specified name and description.
-            * - :py:attr:`~ansys.stk.core.analysis_workbench.SpatialAnalysisToolCalculationFactory.create_distance_to_location`
+            * - :py:attr:`~ansys.stk.core.analysis_workbench.SpatialAnalysisToolCalculationFactory.create_from_file`
+              - Create and registers a file volume calc type using specified name and description.
+            * - :py:attr:`~ansys.stk.core.analysis_workbench.SpatialAnalysisToolCalculationFactory.create_propagation_delay_to_location`
               - Create and registers a distance to location volume calc type using specified name and description.
             * - :py:attr:`~ansys.stk.core.analysis_workbench.SpatialAnalysisToolCalculationFactory.create_solar_intensity`
               - Create and registers a solar intensity volume calc type using specified name and description.
@@ -102,26 +102,10 @@ Method detail
 
         :obj:`~ISpatialAnalysisToolSpatialCalculation`
 
-.. py:method:: create_propagation_delay_to_location(self, name: str, description: str) -> ISpatialAnalysisToolSpatialCalculation
-    :canonical: ansys.stk.core.analysis_workbench.SpatialAnalysisToolCalculationFactory.create_propagation_delay_to_location
+.. py:method:: create_distance_to_location(self, name: str, description: str) -> ISpatialAnalysisToolSpatialCalculation
+    :canonical: ansys.stk.core.analysis_workbench.SpatialAnalysisToolCalculationFactory.create_distance_to_location
 
     Create and registers a distance to location volume calc type using specified name and description.
-
-    :Parameters:
-
-        **name** : :obj:`~str`
-
-        **description** : :obj:`~str`
-
-
-    :Returns:
-
-        :obj:`~ISpatialAnalysisToolSpatialCalculation`
-
-.. py:method:: create_from_file(self, name: str, description: str) -> ISpatialAnalysisToolSpatialCalculation
-    :canonical: ansys.stk.core.analysis_workbench.SpatialAnalysisToolCalculationFactory.create_from_file
-
-    Create and registers a file volume calc type using specified name and description.
 
     :Parameters:
 
@@ -150,8 +134,24 @@ Method detail
 
         :obj:`~ISpatialAnalysisToolSpatialCalculation`
 
-.. py:method:: create_distance_to_location(self, name: str, description: str) -> ISpatialAnalysisToolSpatialCalculation
-    :canonical: ansys.stk.core.analysis_workbench.SpatialAnalysisToolCalculationFactory.create_distance_to_location
+.. py:method:: create_from_file(self, name: str, description: str) -> ISpatialAnalysisToolSpatialCalculation
+    :canonical: ansys.stk.core.analysis_workbench.SpatialAnalysisToolCalculationFactory.create_from_file
+
+    Create and registers a file volume calc type using specified name and description.
+
+    :Parameters:
+
+        **name** : :obj:`~str`
+
+        **description** : :obj:`~str`
+
+
+    :Returns:
+
+        :obj:`~ISpatialAnalysisToolSpatialCalculation`
+
+.. py:method:: create_propagation_delay_to_location(self, name: str, description: str) -> ISpatialAnalysisToolSpatialCalculation
+    :canonical: ansys.stk.core.analysis_workbench.SpatialAnalysisToolCalculationFactory.create_propagation_delay_to_location
 
     Create and registers a distance to location volume calc type using specified name and description.
 

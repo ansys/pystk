@@ -369,7 +369,7 @@ Property detail
 
 .. py:property:: notification_filter
     :canonical: ansys.stk.core.stkobjects.STKObjectRoot.notification_filter
-    :type: None
+    :type: NotificationFilterMask
 
     Temporarily disable only the root events to prevent them from being raised. The event filtering can be used to improve client application performance.
 
@@ -415,6 +415,7 @@ Method detail
     :Returns:
 
         :obj:`~str`
+
 
 
 .. py:method:: begin_update(self) -> None
@@ -579,6 +580,7 @@ Method detail
 
         :obj:`~None`
 
+
     Examples
     --------
 
@@ -635,6 +637,7 @@ Method detail
     :Returns:
 
         :obj:`~bool`
+
 
 
 .. py:method:: save(self) -> None
@@ -720,8 +723,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 

@@ -66,7 +66,7 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkobjects.Facility.save_terrain_mask_data_in_binary`
               - Save terrain az-el mask data in binary.
             * - :py:attr:`~ansys.stk.core.stkobjects.Facility.terrain_normal`
-              - Set the normal to the local terrain.
+              - Get the normal to the local terrain.
             * - :py:attr:`~ansys.stk.core.stkobjects.Facility.terrain_normal_data`
               - Data used in specifying terrain slope.
             * - :py:attr:`~ansys.stk.core.stkobjects.Facility.use_local_time_offset`
@@ -147,7 +147,7 @@ Property detail
 
 .. py:property:: altitude_reference
     :canonical: ansys.stk.core.stkobjects.Facility.altitude_reference
-    :type: None
+    :type: AltitudeReferenceType
 
     Get or set the altitude reference of the object.
 
@@ -171,7 +171,7 @@ Property detail
 
 .. py:property:: height_above_ground
     :canonical: ansys.stk.core.stkobjects.Facility.height_above_ground
-    :type: None
+    :type: float
 
     Height of facility above its model of the ground. Height is measured along the normal to surface defined by reference ellipsoid of the central body. Facility models the ground as an ellipsoid passing through the ground position. Uses Distance Dimension.
 
@@ -231,9 +231,9 @@ Property detail
 
 .. py:property:: terrain_normal
     :canonical: ansys.stk.core.stkobjects.Facility.terrain_normal
-    :type: None
+    :type: TerrainNormalType
 
-    Set the normal to the local terrain.
+    Get the normal to the local terrain.
 
 .. py:property:: terrain_normal_data
     :canonical: ansys.stk.core.stkobjects.Facility.terrain_normal_data
@@ -305,6 +305,7 @@ Method detail
 
 
 
+
 .. py:method:: set_az_el_mask(self, type: AzElMaskType, data: typing.Any) -> None
     :canonical: ansys.stk.core.stkobjects.Facility.set_az_el_mask
 
@@ -320,7 +321,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 
 
