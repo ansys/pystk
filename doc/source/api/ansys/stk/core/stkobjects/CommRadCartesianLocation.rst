@@ -40,19 +40,19 @@ Property detail
 
 .. py:property:: x
     :canonical: ansys.stk.core.stkobjects.CommRadCartesianLocation.x
-    :type: None
+    :type: float
 
     Get or set the X value.
 
 .. py:property:: y
     :canonical: ansys.stk.core.stkobjects.CommRadCartesianLocation.y
-    :type: None
+    :type: float
 
     Get or set the Y value.
 
 .. py:property:: z
     :canonical: ansys.stk.core.stkobjects.CommRadCartesianLocation.z
-    :type: None
+    :type: float
 
     Get or set the Z value.
 
