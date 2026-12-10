@@ -115,7 +115,7 @@ initial_state.element.true_anomaly = 0.00
 # - **Propagation**: the satellite is propagated along its transfer orbit until it reaches the apoapsis.
 # - **Last impulse**: it is applied at the apoapsis to circularize the orbit and complete the plane change.
 #
-# Differential correctors are required for solving both impulses. Therefore, these segments are modeled using a `TARGET_SEQUENCE` segment type. All maneuvers are modeled as `IMPULSIVE` maneuver type with a `THRUST_VECTOR` attitude control. By default, the thrust vector is defined in the velocity-normal-conormal (VNC) axes of the pre-burn orbit. The X component of the impulse is aligned with the pre-burn velocity and the Y component is aligned with the pre-burn orbit normal. Because rotating the velocity vector requires both an out-of-plane (Y) component and a retrograde along-track (X) adjustment, the two components act together to achieve the target orbital size and inclination.
+# Differential correctors are required for solving both impulses. Therefore, these segments are modeled using a `TARGET_SEQUENCE` segment type. All maneuvers are modeled as `IMPULSIVE` maneuver type with a `THRUST_VECTOR` attitude control. By default, the thrust vector is defined in the velocity-normal-conormal (VNC) axes of the pre-burn orbit. The X component of the impulse is aligned with the pre-burn velocity and the Y component is aligned with the pre-burn orbit normal. Because rotating the velocity vector requires both an out-of-plane (Y) component and an along-track (X) adjustment, the two components act together to achieve the target orbital size and inclination.
 
 # +
 from ansys.stk.core.stkobjects.astrogator import AttitudeControl, ManeuverType
@@ -195,15 +195,11 @@ desired_first_inclination.tolerance = 0.001
 
 # ### Propagation
 #
-# The satellite is propagated until it reaches the apoapsis of the transfer orbit. The segment is colored in red to differentiate it from the other segments:
+# The satellite is propagated until it reaches the apoapsis of the transfer orbit:
 
 # +
-from ansys.stk.core.utilities.colors import Colors
-
-
 transfer_propagate.stopping_conditions.add("Apoapsis")
 transfer_propagate.stopping_conditions.remove("Duration")
-transfer_propagate.properties.color = Colors.Red
 # -
 
 # ### Last impulse
@@ -249,6 +245,9 @@ desired_final_inclination.tolerance = 0.001
 # Once the last impulse has been applied, propagate the satellite along its final orbit for $12$ hours:
 
 # +
+from ansys.stk.core.utilities.colors import Colors
+
+
 propagate_final_orbit = satellite.propagator.main_sequence.insert(
     SegmentType.PROPAGATE, "Final State Propagate", "-"
 )
