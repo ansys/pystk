@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -151,7 +151,7 @@ class FacilitySnippets(CodeSnippetsTestBase):
     )
     def GetPositionFacilitySnippet(self, facility):
         # Facility facility: Facility Object
-        (x, y, z) = facility.position.query_cartesian()
+        x, y, z = facility.position.query_cartesian()
 
     def test_AzElMaskFacilitySnippet(self):
         try:

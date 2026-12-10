@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -34908,7 +34908,7 @@ class Facility(ISTKObject, IGroundLocation, ILifetimeInformation, IDisplayTime, 
 
     Get the cartesian position of a facility:
     >>> # Facility facility: Facility Object
-    >>> (x, y, z) = facility.position.query_cartesian()
+    >>> x, y, z = facility.position.query_cartesian()
 
     Set the geodetic position of a facility:
     >>> # Facility facility: Facility Object
