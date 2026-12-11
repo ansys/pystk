@@ -42,7 +42,6 @@ Overview
               - True if solar radius should come from the Sun.cb file.
 
 
-
 Import detail
 -------------
 

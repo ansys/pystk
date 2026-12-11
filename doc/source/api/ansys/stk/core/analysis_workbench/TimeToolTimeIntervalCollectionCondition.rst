@@ -34,7 +34,6 @@ Overview
               - Specify whether to use specified custom interval list (see CustomTimeLimits).
 
 
-
 Import detail
 -------------
 

@@ -24,7 +24,6 @@ Overview
               - Return a title of the sub-section.
 
 
-
 Import detail
 -------------
 

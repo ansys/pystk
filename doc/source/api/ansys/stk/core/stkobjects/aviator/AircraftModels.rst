@@ -57,8 +57,6 @@ Import detail
 
     from ansys.stk.core.stkobjects.aviator import AircraftModels
 
-
-
 Method detail
 -------------
 
@@ -98,4 +96,5 @@ Method detail
     :Returns:
 
         :obj:`~ICatalogSource`
+
 

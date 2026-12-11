@@ -31,8 +31,6 @@ Import detail
 
     from ansys.stk.core.graphics import DistanceDisplayConditionFactory
 
-
-
 Method detail
 -------------
 
@@ -60,4 +58,5 @@ Method detail
     :Returns:
 
         :obj:`~DistanceDisplayCondition`
+
 

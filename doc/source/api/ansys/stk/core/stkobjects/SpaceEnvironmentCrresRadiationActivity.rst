@@ -5,7 +5,6 @@ SpaceEnvironmentCrresRadiationActivity
 
    IntEnum
 
-
 .. py:currentmodule:: SpaceEnvironmentCrresRadiationActivity
 
 Overview

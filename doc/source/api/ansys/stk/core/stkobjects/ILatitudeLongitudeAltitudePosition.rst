@@ -54,7 +54,6 @@ Property detail
 
     Return the position type currently being used.
 
-
 Method detail
 -------------
 

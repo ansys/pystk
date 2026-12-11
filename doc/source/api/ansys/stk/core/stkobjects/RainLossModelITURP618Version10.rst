@@ -26,7 +26,6 @@ Overview
               - Get or set the surface temperature.
 
 
-
 Import detail
 -------------
 

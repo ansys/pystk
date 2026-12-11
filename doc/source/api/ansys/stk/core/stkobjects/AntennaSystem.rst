@@ -33,7 +33,6 @@ Overview
               - Get the beam selection strategy.
 
 
-
 Import detail
 -------------
 
@@ -57,11 +56,8 @@ Property detail
 
     Get the beam selection strategy.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: set_beam_selection_strategy_type(self, value: BeamSelectionStrategyType) -> None
     :canonical: ansys.stk.core.stkobjects.AntennaSystem.set_beam_selection_strategy_type
@@ -76,4 +72,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

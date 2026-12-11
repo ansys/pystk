@@ -5,7 +5,6 @@ VehicleSolarFluxGeomagneticType
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleSolarFluxGeomagneticType
 
 Overview

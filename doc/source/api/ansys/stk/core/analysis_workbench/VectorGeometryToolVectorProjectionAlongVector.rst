@@ -26,7 +26,6 @@ Overview
               - A source vector. Can be any VGT vector.
 
 
-
 Import detail
 -------------
 

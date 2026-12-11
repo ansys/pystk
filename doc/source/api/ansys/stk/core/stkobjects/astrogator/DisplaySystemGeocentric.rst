@@ -28,7 +28,6 @@ Overview
               - Get or set the radius of the launch location. Uses Distance Dimension.
 
 
-
 Import detail
 -------------
 

@@ -106,8 +106,6 @@ Import detail
 
     from ansys.stk.core.stkobjects.aviator import AircraftAcceleration
 
-
-
 Method detail
 -------------
 
@@ -156,4 +154,5 @@ Method detail
     :Returns:
 
         :obj:`~AircraftBasicAccelerationModel`
+
 

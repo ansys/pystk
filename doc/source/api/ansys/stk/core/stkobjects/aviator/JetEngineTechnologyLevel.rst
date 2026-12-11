@@ -5,7 +5,6 @@ JetEngineTechnologyLevel
 
    IntEnum
 
-
 .. py:currentmodule:: JetEngineTechnologyLevel
 
 Overview

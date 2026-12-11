@@ -28,7 +28,6 @@ Overview
               - The stop time offset value.
 
 
-
 Import detail
 -------------
 

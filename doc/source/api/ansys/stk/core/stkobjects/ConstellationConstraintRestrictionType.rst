@@ -5,7 +5,6 @@ ConstellationConstraintRestrictionType
 
    IntEnum
 
-
 .. py:currentmodule:: ConstellationConstraintRestrictionType
 
 Overview

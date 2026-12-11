@@ -26,7 +26,6 @@ Overview
               - Path and filename of Az-El mask file (.aem) or body mask file (.bmsk).
 
 
-
 Import detail
 -------------
 

@@ -22,7 +22,6 @@ Overview
               - Get whether or not the video card allows for more than one image globe overlay globe image overlay to be added.
 
 
-
 Import detail
 -------------
 

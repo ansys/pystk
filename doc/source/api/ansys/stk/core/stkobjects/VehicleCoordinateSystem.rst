@@ -5,7 +5,6 @@ VehicleCoordinateSystem
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleCoordinateSystem
 
 Overview

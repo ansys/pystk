@@ -39,7 +39,6 @@ Overview
               - Return the number of chosen objects in a collection.
 
 
-
 Import detail
 -------------
 
@@ -63,7 +62,6 @@ Property detail
 
     Return the number of chosen objects in a collection.
 
-
 Method detail
 -------------
 
@@ -80,7 +78,6 @@ Method detail
     :Returns:
 
         :obj:`~AdvCATChosenObject`
-
 
 .. py:method:: item(self, index: int) -> AdvCATChosenObject
     :canonical: ansys.stk.core.stkobjects.AdvCATChosenObjectCollection.item

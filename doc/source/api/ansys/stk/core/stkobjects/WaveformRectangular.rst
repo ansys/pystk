@@ -24,7 +24,6 @@ Overview
               - Get the pulse definition parameters.
 
 
-
 Import detail
 -------------
 

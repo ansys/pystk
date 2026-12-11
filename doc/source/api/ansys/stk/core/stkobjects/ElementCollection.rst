@@ -33,7 +33,6 @@ Overview
               - Return the number of elements in the collection.
 
 
-
 Import detail
 -------------
 
@@ -57,10 +56,8 @@ Property detail
 
     Return the number of elements in the collection.
 
-
 Method detail
 -------------
-
 
 .. py:method:: item(self, index: int) -> Element
     :canonical: ansys.stk.core.stkobjects.ElementCollection.item

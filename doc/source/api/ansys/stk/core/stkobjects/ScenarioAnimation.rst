@@ -61,7 +61,6 @@ Overview
               - Allow the user to configure the scenario's animation time period.
 
 
-
 Import detail
 -------------
 
@@ -145,23 +144,8 @@ Property detail
 
     Allow the user to configure the scenario's animation time period.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: get_time_array_component(self) -> IAnalysisWorkbenchComponent
     :canonical: ansys.stk.core.stkobjects.ScenarioAnimation.get_time_array_component
@@ -180,10 +164,6 @@ Method detail
     :Returns:
 
         :obj:`~str`
-
-
-
-
 
 .. py:method:: reset_time_array_component(self) -> None
     :canonical: ansys.stk.core.stkobjects.ScenarioAnimation.reset_time_array_component
@@ -221,9 +201,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
 
 

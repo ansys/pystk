@@ -43,7 +43,6 @@ Overview
               - 2D graphics properties of the FOM.
 
 
-
 Import detail
 -------------
 
@@ -79,13 +78,8 @@ Property detail
 
     2D graphics properties of the FOM.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: is_definition_type_supported(self, defn: FigureOfMeritDefinitionType) -> bool
     :canonical: ansys.stk.core.stkobjects.ObjectCoverageFigureOfMerit.is_definition_type_supported
@@ -142,4 +136,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

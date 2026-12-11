@@ -26,7 +26,6 @@ Overview
               - Get the position that was picked within the picked overlay. The array represents the picked position and has a size of 4. The elements are in the order x position, y position, x screen overlay unit, y screen overlay unit.
 
 
-
 Import detail
 -------------
 

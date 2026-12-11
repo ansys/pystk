@@ -98,18 +98,8 @@ Property detail
 
     The y-coordinate of the top edge of this rectangle.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set(self, left: int, top: int, right: int, bottom: int) -> None
     :canonical: ansys.stk.core.stkx.IDrawElementRect.set

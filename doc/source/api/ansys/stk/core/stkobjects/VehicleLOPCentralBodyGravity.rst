@@ -24,7 +24,6 @@ Overview
               - Get or set the maximum order of geopotential coefficients to be included for Central Body gravity computations. Valid range is from 0 to 90, depending on the gravity model. Dimensionless.
 
 
-
 Import detail
 -------------
 

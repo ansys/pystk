@@ -5,7 +5,6 @@ RotatingCoordinateSystem
 
    IntEnum
 
-
 .. py:currentmodule:: RotatingCoordinateSystem
 
 Overview

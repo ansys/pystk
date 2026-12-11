@@ -5,7 +5,6 @@ DelaunayGType
 
    IntEnum
 
-
 .. py:currentmodule:: DelaunayGType
 
 Overview

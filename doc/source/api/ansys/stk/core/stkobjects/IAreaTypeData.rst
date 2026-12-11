@@ -7,12 +7,12 @@ IAreaTypeData
 
 .. py:currentmodule:: IAreaTypeData
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects import IAreaTypeData
-
 
 

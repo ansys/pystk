@@ -5,7 +5,6 @@ VehicleGraphics3DAttributeType
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleGraphics3DAttributeType
 
 Overview

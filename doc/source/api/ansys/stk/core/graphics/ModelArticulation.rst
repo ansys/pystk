@@ -41,7 +41,6 @@ Overview
               - Get the name of the articulation.
 
 
-
 Import detail
 -------------
 
@@ -71,7 +70,6 @@ Property detail
 
     Get the name of the articulation.
 
-
 Method detail
 -------------
 
@@ -88,7 +86,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
 
 .. py:method:: get_by_name(self, name: str) -> ModelTransformation
     :canonical: ansys.stk.core.graphics.ModelArticulation.get_by_name
@@ -131,6 +128,5 @@ Method detail
     :Returns:
 
         :obj:`~ModelTransformation`
-
 
 

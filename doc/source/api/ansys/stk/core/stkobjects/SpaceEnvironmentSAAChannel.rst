@@ -5,7 +5,6 @@ SpaceEnvironmentSAAChannel
 
    IntEnum
 
-
 .. py:currentmodule:: SpaceEnvironmentSAAChannel
 
 Overview

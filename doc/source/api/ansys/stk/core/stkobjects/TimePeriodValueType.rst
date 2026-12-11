@@ -5,7 +5,6 @@ TimePeriodValueType
 
    IntEnum
 
-
 .. py:currentmodule:: TimePeriodValueType
 
 Overview

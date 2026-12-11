@@ -5,7 +5,6 @@ ShowProgressImage
 
    IntEnum
 
-
 .. py:currentmodule:: ShowProgressImage
 
 Overview

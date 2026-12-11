@@ -32,7 +32,6 @@ Overview
               - Step between subsequent coordinate values.
 
 
-
 Import detail
 -------------
 

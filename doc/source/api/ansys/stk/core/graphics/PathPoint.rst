@@ -34,7 +34,6 @@ Overview
               - The path point translucency.
 
 
-
 Import detail
 -------------
 

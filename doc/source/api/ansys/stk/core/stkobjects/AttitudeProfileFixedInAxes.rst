@@ -28,7 +28,6 @@ Overview
               - Reference axes with respect to which the body-fixed axes are oriented. The satellite's body axes or any axes dependent upon the satellite's body axes are invalid for this attitude profile; all other axes are valid choices for the reference axes.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ InheritDimensionType
 
    IntEnum
 
-
 .. py:currentmodule:: InheritDimensionType
 
 Overview

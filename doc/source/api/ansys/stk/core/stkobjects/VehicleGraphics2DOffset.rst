@@ -5,7 +5,6 @@ VehicleGraphics2DOffset
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleGraphics2DOffset
 
 Overview

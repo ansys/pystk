@@ -34,7 +34,6 @@ Overview
               - Specify a sense of signal transmission. This property is read-only if Apparent is set to false.
 
 
-
 Import detail
 -------------
 

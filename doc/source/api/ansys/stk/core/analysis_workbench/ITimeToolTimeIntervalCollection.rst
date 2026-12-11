@@ -58,7 +58,6 @@ Property detail
 
     Return the type of collection of interval lists.
 
-
 Method detail
 -------------
 
@@ -70,7 +69,6 @@ Method detail
     :Returns:
 
         :obj:`~TimeToolIntervalsVectorResult`
-
 
 .. py:method:: occurred(self, epoch: typing.Any) -> TimeToolTimeIntervalCollectionOccurredResult
     :canonical: ansys.stk.core.analysis_workbench.ITimeToolTimeIntervalCollection.occurred

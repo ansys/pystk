@@ -30,7 +30,6 @@ Overview
               - Y-axis vector in the specified reference system.
 
 
-
 Import detail
 -------------
 

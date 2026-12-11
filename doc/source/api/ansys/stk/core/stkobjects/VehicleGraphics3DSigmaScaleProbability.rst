@@ -24,7 +24,6 @@ Overview
               - Get or set the contour is sized indirectly by specifying the probability encompassed by the ellipsoid as a percent. Dimensionless.
 
 
-
 Import detail
 -------------
 

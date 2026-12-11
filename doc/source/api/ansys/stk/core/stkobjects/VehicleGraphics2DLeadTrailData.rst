@@ -53,7 +53,6 @@ Overview
               - Trail data type.
 
 
-
 Import detail
 -------------
 
@@ -113,11 +112,8 @@ Property detail
 
     Trail data type.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: is_lead_data_type_supported(self, lead_data: LeadTrailData) -> bool
     :canonical: ansys.stk.core.stkobjects.VehicleGraphics2DLeadTrailData.is_lead_data_type_supported
@@ -146,9 +142,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
 
 .. py:method:: set_lead_data_type(self, lead_data: LeadTrailData) -> None
     :canonical: ansys.stk.core.stkobjects.VehicleGraphics2DLeadTrailData.set_lead_data_type
@@ -186,7 +179,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 

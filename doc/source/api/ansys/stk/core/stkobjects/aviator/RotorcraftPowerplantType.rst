@@ -5,7 +5,6 @@ RotorcraftPowerplantType
 
    IntEnum
 
-
 .. py:currentmodule:: RotorcraftPowerplantType
 
 Overview

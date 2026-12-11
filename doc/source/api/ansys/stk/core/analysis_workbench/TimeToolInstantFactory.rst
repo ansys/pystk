@@ -49,7 +49,6 @@ Overview
               - Return Tomorrow time instant.
 
 
-
 Import detail
 -------------
 
@@ -72,7 +71,6 @@ Property detail
     :type: ITimeToolInstant
 
     Return Tomorrow time instant.
-
 
 Method detail
 -------------
@@ -216,6 +214,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
 
 

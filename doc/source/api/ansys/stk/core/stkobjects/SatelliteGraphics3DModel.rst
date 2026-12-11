@@ -36,7 +36,6 @@ Overview
               - The model's solar panels are defaulted to point toward the sun.
 
 
-
 Examples
 --------
 

@@ -93,7 +93,6 @@ Overview
               - Provide access to the Global Unit table.
 
 
-
 Examples
 --------
 
@@ -391,7 +390,6 @@ Property detail
 
     Provide access to the Global Unit table.
 
-
     Examples
     --------
 
@@ -416,8 +414,6 @@ Method detail
 
         :obj:`~str`
 
-
-
 .. py:method:: begin_update(self) -> None
     :canonical: ansys.stk.core.stkobjects.STKObjectRoot.begin_update
 
@@ -427,7 +423,6 @@ Method detail
 
         :obj:`~None`
 
-
 .. py:method:: close_scenario(self) -> None
     :canonical: ansys.stk.core.stkobjects.STKObjectRoot.close_scenario
 
@@ -436,8 +431,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
     Examples
     --------
@@ -521,7 +514,6 @@ Method detail
 
         :obj:`~None`
 
-
 .. py:method:: load(self, path: str) -> None
     :canonical: ansys.stk.core.stkobjects.STKObjectRoot.load
 
@@ -580,7 +572,6 @@ Method detail
 
         :obj:`~None`
 
-
     Examples
     --------
 
@@ -611,8 +602,6 @@ Method detail
 
         :obj:`~None`
 
-
-
     Examples
     --------
 
@@ -637,8 +626,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
 
 .. py:method:: save(self) -> None
     :canonical: ansys.stk.core.stkobjects.STKObjectRoot.save

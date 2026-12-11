@@ -5,7 +5,6 @@ ControlUpdate
 
    IntEnum
 
-
 .. py:currentmodule:: ControlUpdate
 
 Overview

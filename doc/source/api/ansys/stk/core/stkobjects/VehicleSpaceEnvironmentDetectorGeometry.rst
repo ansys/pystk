@@ -5,7 +5,6 @@ VehicleSpaceEnvironmentDetectorGeometry
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleSpaceEnvironmentDetectorGeometry
 
 Overview

@@ -82,7 +82,6 @@ Property detail
 
     Return the type of time instant.
 
-
 Method detail
 -------------
 
@@ -94,8 +93,6 @@ Method detail
     :Returns:
 
         :obj:`~TimeToolInstantOccurrenceResult`
-
-
 
 .. py:method:: occurs_before(self, epoch: typing.Any) -> bool
     :canonical: ansys.stk.core.analysis_workbench.ITimeToolInstant.occurs_before
@@ -110,7 +107,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
 
 

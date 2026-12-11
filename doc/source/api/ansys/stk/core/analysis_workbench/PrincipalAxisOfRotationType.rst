@@ -5,7 +5,6 @@ PrincipalAxisOfRotationType
 
    IntEnum
 
-
 .. py:currentmodule:: PrincipalAxisOfRotationType
 
 Overview

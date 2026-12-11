@@ -24,7 +24,6 @@ Overview
               - Control consideration of gaps at ends of the analysis interval.
 
 
-
 Import detail
 -------------
 

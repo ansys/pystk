@@ -24,7 +24,6 @@ Overview
               - The time of the rendering event (in STK's scenario epoch units).
 
 
-
 Import detail
 -------------
 

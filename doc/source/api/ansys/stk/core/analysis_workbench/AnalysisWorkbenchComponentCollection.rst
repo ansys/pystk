@@ -39,7 +39,6 @@ Overview
               - Return a number of elements in the collection.
 
 
-
 Import detail
 -------------
 
@@ -63,7 +62,6 @@ Property detail
 
     Return a number of elements in the collection.
 
-
 Method detail
 -------------
 
@@ -80,7 +78,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
 
 .. py:method:: get_item_by_index(self, index: int) -> IAnalysisWorkbenchComponent
     :canonical: ansys.stk.core.analysis_workbench.AnalysisWorkbenchComponentCollection.get_item_by_index

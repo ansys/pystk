@@ -42,7 +42,6 @@ Overview
               - Return a vector.
 
 
-
 Import detail
 -------------
 

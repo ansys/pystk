@@ -35,7 +35,6 @@ Overview
               - Size of the collection.
 
 
-
 Import detail
 -------------
 
@@ -59,10 +58,8 @@ Property detail
 
     Size of the collection.
 
-
 Method detail
 -------------
-
 
 .. py:method:: get_result_by_paths(self, object_path: str, result_path: str) -> SearchPluginResult
     :canonical: ansys.stk.core.stkobjects.astrogator.SearchPluginResultCollection.get_result_by_paths

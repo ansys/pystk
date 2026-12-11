@@ -5,7 +5,6 @@ ControlManeuver
 
    IntEnum
 
-
 .. py:currentmodule:: ControlManeuver
 
 Overview

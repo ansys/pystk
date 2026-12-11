@@ -105,7 +105,6 @@ Overview
               - Get or set whether the primitive is rendered in wireframe. This is useful for debugging.
 
 
-
 Import detail
 -------------
 
@@ -237,7 +236,6 @@ Property detail
 
     Get or set whether the primitive is rendered in wireframe. This is useful for debugging.
 
-
 Method detail
 -------------
 
@@ -279,27 +277,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set(self, positions: list) -> None
     :canonical: ansys.stk.core.graphics.MarkerBatchPrimitive.set
@@ -368,7 +345,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: set_partial(self, positions: list, indices: list) -> None
     :canonical: ansys.stk.core.graphics.MarkerBatchPrimitive.set_partial
@@ -560,12 +536,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
-
-
 .. py:method:: supported(self, rendering_method: MarkerBatchRenderingMethod) -> bool
     :canonical: ansys.stk.core.graphics.MarkerBatchPrimitive.supported
 
@@ -579,12 +549,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
-
-
-
-
 
 

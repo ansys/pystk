@@ -5,7 +5,6 @@ AircraftPropulsionStrategy
 
    IntEnum
 
-
 .. py:currentmodule:: AircraftPropulsionStrategy
 
 Overview

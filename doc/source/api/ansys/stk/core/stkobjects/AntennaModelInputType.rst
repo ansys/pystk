@@ -5,7 +5,6 @@ AntennaModelInputType
 
    IntEnum
 
-
 .. py:currentmodule:: AntennaModelInputType
 
 Overview

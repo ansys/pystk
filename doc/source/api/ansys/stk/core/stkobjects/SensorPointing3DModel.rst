@@ -26,7 +26,6 @@ Overview
               - Get the available elements of the 3D model.
 
 
-
 Import detail
 -------------
 

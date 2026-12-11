@@ -5,7 +5,6 @@ PRFMode
 
    IntEnum
 
-
 .. py:currentmodule:: PRFMode
 
 Overview

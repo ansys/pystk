@@ -41,8 +41,6 @@ Import detail
 
     from ansys.stk.core.graphics import MarkerBatchPrimitiveFactory
 
-
-
 Method detail
 -------------
 
@@ -150,4 +148,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
+
 

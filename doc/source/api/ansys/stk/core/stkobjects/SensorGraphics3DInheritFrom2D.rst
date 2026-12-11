@@ -5,7 +5,6 @@ SensorGraphics3DInheritFrom2D
 
    IntEnum
 
-
 .. py:currentmodule:: SensorGraphics3DInheritFrom2D
 
 Overview

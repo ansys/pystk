@@ -28,7 +28,6 @@ Overview
               - Get the parameters of the selected plugin.
 
 
-
 Import detail
 -------------
 

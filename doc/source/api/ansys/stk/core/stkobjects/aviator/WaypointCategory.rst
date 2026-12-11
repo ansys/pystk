@@ -42,7 +42,6 @@ Overview
               - Get the User Waypoints.
 
 
-
 Import detail
 -------------
 

@@ -7,12 +7,12 @@ IAnalysisWorkbenchSignalDelay
 
 .. py:currentmodule:: IAnalysisWorkbenchSignalDelay
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.analysis_workbench import IAnalysisWorkbenchSignalDelay
-
 
 

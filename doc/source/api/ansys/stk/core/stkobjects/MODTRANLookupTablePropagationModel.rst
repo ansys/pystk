@@ -41,7 +41,6 @@ Overview
               - Get or set the visibility.
 
 
-
 Import detail
 -------------
 
@@ -83,13 +82,8 @@ Property detail
 
     Get or set the visibility.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: set_aerosol_model_type_by_name(self, name: str) -> None
     :canonical: ansys.stk.core.stkobjects.MODTRANLookupTablePropagationModel.set_aerosol_model_type_by_name
@@ -104,9 +98,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
 
 

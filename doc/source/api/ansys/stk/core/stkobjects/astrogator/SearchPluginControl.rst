@@ -40,7 +40,6 @@ Overview
               - List of values of this independent variable at each iteration, including nominal run. Dimension depends on context.
 
 
-
 Import detail
 -------------
 

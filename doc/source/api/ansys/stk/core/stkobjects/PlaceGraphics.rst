@@ -48,7 +48,6 @@ Overview
               - Use the name of the object as the label for the place.
 
 
-
 Import detail
 -------------
 

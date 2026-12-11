@@ -61,7 +61,6 @@ Overview
               - Opt to use the fuel flow calculated by the acceleration performance model.
 
 
-
 Examples
 --------
 
@@ -205,15 +204,8 @@ Property detail
 
     Opt to use the fuel flow calculated by the acceleration performance model.
 
-
 Method detail
 -------------
-
-
-
-
-
-
 
 .. py:method:: get_as_catalog_item(self) -> ICatalogItem
     :canonical: ansys.stk.core.stkobjects.aviator.AircraftBasicCruiseModel.get_as_catalog_item
@@ -223,28 +215,5 @@ Method detail
     :Returns:
 
         :obj:`~ICatalogItem`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 

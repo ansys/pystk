@@ -33,7 +33,6 @@ Overview
               - Get or set the update delta of the projection stream in seconds. The update delta defines the interval at which the Update method will be called...
 
 
-
 Import detail
 -------------
 
@@ -50,7 +49,6 @@ Property detail
     :type: float
 
     Get or set the update delta of the projection stream in seconds. The update delta defines the interval at which the Update method will be called...
-
 
 Method detail
 -------------
@@ -70,6 +68,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
 
 

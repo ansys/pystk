@@ -28,7 +28,6 @@ Overview
               - Get the transmitter's antenna volume graphics interface.
 
 
-
 Import detail
 -------------
 

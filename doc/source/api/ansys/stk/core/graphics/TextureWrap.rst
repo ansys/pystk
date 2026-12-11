@@ -5,7 +5,6 @@ TextureWrap
 
    IntEnum
 
-
 .. py:currentmodule:: TextureWrap
 
 Overview

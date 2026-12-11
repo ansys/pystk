@@ -5,7 +5,6 @@ SmartEpochState
 
    IntEnum
 
-
 .. py:currentmodule:: SmartEpochState
 
 Overview

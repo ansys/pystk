@@ -5,7 +5,6 @@ CalculationObjectSunPosition
 
    IntEnum
 
-
 .. py:currentmodule:: CalculationObjectSunPosition
 
 Overview

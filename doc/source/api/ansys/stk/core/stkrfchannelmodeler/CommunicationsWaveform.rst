@@ -36,7 +36,6 @@ Overview
               - Get the unambiguous channel distance.
 
 
-
 Import detail
 -------------
 

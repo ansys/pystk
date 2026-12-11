@@ -126,15 +126,8 @@ Property detail
 
     Opt whether to compute lighting using terrain data.
 
-
 Method detail
 -------------
-
-
-
-
-
-
 
 .. py:method:: is_attitude_type_supported(self, attitude: VehicleAttitude) -> bool
     :canonical: ansys.stk.core.stkobjects.IGreatArcVehicle.is_attitude_type_supported
@@ -164,9 +157,6 @@ Method detail
 
         :obj:`~bool`
 
-
-
-
 .. py:method:: set_attitude_type(self, attitude: VehicleAttitude) -> None
     :canonical: ansys.stk.core.stkobjects.IGreatArcVehicle.set_attitude_type
 
@@ -194,6 +184,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

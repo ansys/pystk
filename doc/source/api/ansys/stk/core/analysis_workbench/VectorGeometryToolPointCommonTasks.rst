@@ -33,8 +33,6 @@ Import detail
 
     from ansys.stk.core.analysis_workbench import VectorGeometryToolPointCommonTasks
 
-
-
 Method detail
 -------------
 
@@ -101,4 +99,5 @@ Method detail
     :Returns:
 
         :obj:`~TimeToolPointSamplingResult`
+
 

@@ -26,7 +26,6 @@ Overview
               - Get or set the targeted maneuver segment.
 
 
-
 Import detail
 -------------
 

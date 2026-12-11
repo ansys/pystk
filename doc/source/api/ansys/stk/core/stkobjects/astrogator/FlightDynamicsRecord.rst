@@ -41,7 +41,6 @@ Overview
               - State Config. properties
 
 
-
 Import detail
 -------------
 
@@ -83,7 +82,6 @@ Property detail
 
     State Config. properties
 
-
 Method detail
 -------------
 
@@ -95,10 +93,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
 
 

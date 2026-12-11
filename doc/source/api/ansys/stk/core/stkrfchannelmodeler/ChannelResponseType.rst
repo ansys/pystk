@@ -5,7 +5,6 @@ ChannelResponseType
 
    IntEnum
 
-
 .. py:currentmodule:: ChannelResponseType
 
 Overview

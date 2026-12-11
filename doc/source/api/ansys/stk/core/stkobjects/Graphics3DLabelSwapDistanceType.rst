@@ -5,7 +5,6 @@ Graphics3DLabelSwapDistanceType
 
    IntEnum
 
-
 .. py:currentmodule:: Graphics3DLabelSwapDistanceType
 
 Overview

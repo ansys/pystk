@@ -5,7 +5,6 @@ ADDSMissingMessageType
 
    IntEnum
 
-
 .. py:currentmodule:: ADDSMissingMessageType
 
 Overview

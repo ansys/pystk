@@ -39,7 +39,6 @@ Overview
               - Return the number of elements in the collection.
 
 
-
 Import detail
 -------------
 
@@ -63,7 +62,6 @@ Property detail
 
     Return the number of elements in the collection.
 
-
 Method detail
 -------------
 
@@ -75,7 +73,6 @@ Method detail
     :Returns:
 
         :obj:`~IAntennaBeam`
-
 
 .. py:method:: insert_at(self, index: int) -> IAntennaBeam
     :canonical: ansys.stk.core.stkobjects.AntennaBeamCollection.insert_at

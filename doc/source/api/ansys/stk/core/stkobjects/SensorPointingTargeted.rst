@@ -40,7 +40,6 @@ Overview
               - Get the collection of objects assigned as targets for the sensor.
 
 
-
 Import detail
 -------------
 

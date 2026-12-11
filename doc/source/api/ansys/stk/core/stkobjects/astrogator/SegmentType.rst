@@ -5,7 +5,6 @@ SegmentType
 
    IntEnum
 
-
 .. py:currentmodule:: SegmentType
 
 Overview

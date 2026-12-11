@@ -43,7 +43,6 @@ Overview
               - Retrieve the Region Satisfaction data provider.
 
 
-
 Import detail
 -------------
 
@@ -85,7 +84,6 @@ Property detail
 
     Retrieve the Region Satisfaction data provider.
 
-
 Method detail
 -------------
 
@@ -97,11 +95,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
 
 .. py:method:: select_point(self, lat: typing.Any, lon: typing.Any) -> None
     :canonical: ansys.stk.core.stkobjects.FigureOfMeritGridInspector.select_point
@@ -132,4 +125,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

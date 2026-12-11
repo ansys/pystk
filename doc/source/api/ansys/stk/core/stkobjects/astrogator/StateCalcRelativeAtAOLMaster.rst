@@ -32,7 +32,6 @@ Overview
               - Get or set the reference object selection.
 
 
-
 Import detail
 -------------
 

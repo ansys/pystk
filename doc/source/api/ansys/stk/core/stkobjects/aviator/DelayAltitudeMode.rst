@@ -5,7 +5,6 @@ DelayAltitudeMode
 
    IntEnum
 
-
 .. py:currentmodule:: DelayAltitudeMode
 
 Overview

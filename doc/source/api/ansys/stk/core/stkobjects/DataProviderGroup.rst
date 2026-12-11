@@ -24,7 +24,6 @@ Overview
               - Return a collection of data providers in the group.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ FigureOfMeritNavigationComputeType
 
    IntEnum
 
-
 .. py:currentmodule:: FigureOfMeritNavigationComputeType
 
 Overview

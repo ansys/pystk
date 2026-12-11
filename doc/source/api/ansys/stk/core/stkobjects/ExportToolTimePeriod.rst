@@ -26,7 +26,6 @@ Overview
               - Specify the time period type to use.
 
 
-
 Import detail
 -------------
 

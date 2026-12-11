@@ -26,7 +26,6 @@ Overview
               - Get or set a value indicating whether to maintain the source raster's format after the filter is applied. When true, the source raster's format is maintained after swizzling.
 
 
-
 Import detail
 -------------
 

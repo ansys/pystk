@@ -24,7 +24,6 @@ Overview
               - Get or set the sequence whose DeltaV's are to be summed.
 
 
-
 Import detail
 -------------
 

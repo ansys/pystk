@@ -5,7 +5,6 @@ LogMessageDisplayID
 
    IntEnum
 
-
 .. py:currentmodule:: LogMessageDisplayID
 
 Overview

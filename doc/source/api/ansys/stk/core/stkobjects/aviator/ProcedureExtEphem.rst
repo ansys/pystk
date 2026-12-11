@@ -61,7 +61,6 @@ Overview
               - Get whether to use Start and Duration.
 
 
-
 Import detail
 -------------
 
@@ -157,24 +156,8 @@ Property detail
 
     Get whether to use Start and Duration.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: get_as_procedure(self) -> IProcedure
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureExtEphem.get_as_procedure
@@ -185,10 +168,6 @@ Method detail
 
         :obj:`~IProcedure`
 
-
-
-
-
 .. py:method:: shift_rotate_set(self) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureExtEphem.shift_rotate_set
 
@@ -197,12 +176,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
 
 

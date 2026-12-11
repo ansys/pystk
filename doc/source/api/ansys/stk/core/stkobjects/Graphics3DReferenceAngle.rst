@@ -28,7 +28,6 @@ Overview
               - Select to show dihedral angle supporting arcs. Only available for angles.
 
 
-
 Import detail
 -------------
 

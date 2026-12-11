@@ -24,7 +24,6 @@ Overview
               - Get or set the value of Delaunay H. Dimensionless.
 
 
-
 Import detail
 -------------
 

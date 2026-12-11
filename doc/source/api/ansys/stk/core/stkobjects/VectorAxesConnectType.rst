@@ -5,7 +5,6 @@ VectorAxesConnectType
 
    IntEnum
 
-
 .. py:currentmodule:: VectorAxesConnectType
 
 Overview

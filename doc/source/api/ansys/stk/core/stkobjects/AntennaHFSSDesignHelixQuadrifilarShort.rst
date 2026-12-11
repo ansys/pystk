@@ -38,7 +38,6 @@ Overview
               - Get or set the wire diameter.
 
 
-
 Import detail
 -------------
 

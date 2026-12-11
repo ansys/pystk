@@ -5,7 +5,6 @@ TabVecInterpolationMethod
 
    IntEnum
 
-
 .. py:currentmodule:: TabVecInterpolationMethod
 
 Overview

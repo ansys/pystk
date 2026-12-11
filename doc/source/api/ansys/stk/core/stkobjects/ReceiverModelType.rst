@@ -5,7 +5,6 @@ ReceiverModelType
 
    IntEnum
 
-
 .. py:currentmodule:: ReceiverModelType
 
 Overview

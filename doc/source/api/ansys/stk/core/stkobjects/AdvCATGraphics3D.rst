@@ -28,7 +28,6 @@ Overview
               - Type of visible Secondary Ellipsoids.
 
 
-
 Import detail
 -------------
 

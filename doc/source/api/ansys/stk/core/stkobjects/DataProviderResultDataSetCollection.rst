@@ -49,7 +49,6 @@ Overview
               - Return the number of rows in the dataset collection.
 
 
-
 Examples
 --------
 
@@ -204,11 +203,8 @@ Property detail
 
     Return the number of rows in the dataset collection.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: get_data_set_by_name(self, data_set_name: str) -> DataProviderResultDataSet
     :canonical: ansys.stk.core.stkobjects.DataProviderResultDataSetCollection.get_data_set_by_name
@@ -252,7 +248,6 @@ Method detail
 
         :obj:`~DataProviderResultDataSet`
 
-
 .. py:method:: to_array(self) -> list
     :canonical: ansys.stk.core.stkobjects.DataProviderResultDataSetCollection.to_array
 
@@ -278,6 +273,7 @@ Method detail
 
         :obj:`~list`
 
+
 .. py:method:: to_numpy_array(self) -> ndarray
     :canonical: ansys.stk.core.stkobjects.DataProviderResultDataSetCollection.to_numpy_array
 
@@ -300,7 +296,6 @@ Method detail
         **index_element_name** : :obj:`~str`
 
         **data_provider_elements** : :obj:`~DataProviderElements`
-
 
     :Returns:
 

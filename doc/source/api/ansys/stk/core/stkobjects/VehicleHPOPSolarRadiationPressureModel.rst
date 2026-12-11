@@ -37,7 +37,6 @@ Overview
               - Return a type of the active solar radiation pressure model.
 
 
-
 Import detail
 -------------
 
@@ -67,7 +66,6 @@ Property detail
 
     Return a type of the active solar radiation pressure model.
 
-
 Method detail
 -------------
 
@@ -85,9 +83,6 @@ Method detail
 
         :obj:`~bool`
 
-
-
-
 .. py:method:: set_model_type(self, srp_model: SolarRadiationPressureModelType) -> None
     :canonical: ansys.stk.core.stkobjects.VehicleHPOPSolarRadiationPressureModel.set_model_type
 
@@ -101,4 +96,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

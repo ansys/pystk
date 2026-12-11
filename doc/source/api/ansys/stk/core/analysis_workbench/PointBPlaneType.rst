@@ -5,7 +5,6 @@ PointBPlaneType
 
    IntEnum
 
-
 .. py:currentmodule:: PointBPlaneType
 
 Overview

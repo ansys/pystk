@@ -28,7 +28,6 @@ Overview
               - Choose an event within the window of opportunity to trigger each slew, or select Optimal to change attitude whenever the slew can be performed most efficiently.
 
 
-
 Import detail
 -------------
 

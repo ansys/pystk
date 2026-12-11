@@ -37,7 +37,6 @@ Overview
               - Indicate whether the object contains valid results.
 
 
-
 Import detail
 -------------
 
@@ -67,11 +66,8 @@ Property detail
 
     Indicate whether the object contains valid results.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: item(self, index: int) -> str
     :canonical: ansys.stk.core.stkutil.ExecuteCommandResult.item

@@ -26,7 +26,6 @@ Overview
               - Get or set the reference vector with respect to which the body-fixed vector is aligned or constrained.
 
 
-
 Import detail
 -------------
 

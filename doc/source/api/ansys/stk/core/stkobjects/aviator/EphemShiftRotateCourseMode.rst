@@ -5,7 +5,6 @@ EphemShiftRotateCourseMode
 
    IntEnum
 
-
 .. py:currentmodule:: EphemShiftRotateCourseMode
 
 Overview

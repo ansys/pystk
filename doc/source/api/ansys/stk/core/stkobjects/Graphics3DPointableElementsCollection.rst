@@ -41,7 +41,6 @@ Overview
               - Return the number of elements in a collection.
 
 
-
 Import detail
 -------------
 
@@ -65,7 +64,6 @@ Property detail
 
     Return the number of elements in a collection.
 
-
 Method detail
 -------------
 
@@ -77,7 +75,6 @@ Method detail
     :Returns:
 
         :obj:`~Graphics3DPointableElementsElement`
-
 
 .. py:method:: item(self, index: int) -> Graphics3DPointableElementsElement
     :canonical: ansys.stk.core.stkobjects.Graphics3DPointableElementsCollection.item

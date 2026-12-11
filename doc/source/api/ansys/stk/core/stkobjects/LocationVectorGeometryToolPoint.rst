@@ -24,7 +24,6 @@ Overview
               - Location based upon a Vector Geometry Tool Point.
 
 
-
 Import detail
 -------------
 

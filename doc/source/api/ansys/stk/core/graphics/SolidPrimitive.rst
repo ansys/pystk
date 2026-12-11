@@ -73,7 +73,6 @@ Overview
               - Get or set the silhouette' width, in pixels.
 
 
-
 Examples
 --------
 
@@ -288,39 +287,8 @@ Property detail
 
     Get or set the silhouette' width, in pixels.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set(self, positions: list, normals: list, indices: list, outline_indices: list, winding_order: WindingOrder, bounding_sphere: BoundingSphere, closed: bool) -> None
     :canonical: ansys.stk.core.graphics.SolidPrimitive.set
@@ -348,7 +316,6 @@ Method detail
 
         :obj:`~None`
 
-
 .. py:method:: set_with_result(self, solid_triangulator_result: SolidTriangulatorResult) -> None
     :canonical: ansys.stk.core.graphics.SolidPrimitive.set_with_result
 
@@ -362,10 +329,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
 
 

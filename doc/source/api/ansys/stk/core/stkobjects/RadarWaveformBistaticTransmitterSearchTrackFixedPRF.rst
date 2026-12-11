@@ -26,7 +26,6 @@ Overview
               - Get the interface for setting the pulse definition parameters.
 
 
-
 Import detail
 -------------
 

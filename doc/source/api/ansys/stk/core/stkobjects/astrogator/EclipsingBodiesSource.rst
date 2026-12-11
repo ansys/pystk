@@ -5,7 +5,6 @@ EclipsingBodiesSource
 
    IntEnum
 
-
 .. py:currentmodule:: EclipsingBodiesSource
 
 Overview

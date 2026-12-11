@@ -5,7 +5,6 @@ ConditionThresholdType
 
    IntEnum
 
-
 .. py:currentmodule:: ConditionThresholdType
 
 Overview

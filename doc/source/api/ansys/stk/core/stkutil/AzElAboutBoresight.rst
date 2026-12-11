@@ -5,7 +5,6 @@ AzElAboutBoresight
 
    IntEnum
 
-
 .. py:currentmodule:: AzElAboutBoresight
 
 Overview

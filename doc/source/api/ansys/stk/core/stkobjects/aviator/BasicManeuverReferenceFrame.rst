@@ -5,7 +5,6 @@ BasicManeuverReferenceFrame
 
    IntEnum
 
-
 .. py:currentmodule:: BasicManeuverReferenceFrame
 
 Overview

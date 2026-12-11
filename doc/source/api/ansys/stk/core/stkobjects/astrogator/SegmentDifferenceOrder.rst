@@ -5,7 +5,6 @@ SegmentDifferenceOrder
 
    IntEnum
 
-
 .. py:currentmodule:: SegmentDifferenceOrder
 
 Overview

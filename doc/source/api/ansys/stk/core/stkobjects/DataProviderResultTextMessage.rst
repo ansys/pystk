@@ -37,7 +37,6 @@ Overview
               - Return an array of strings in the message.
 
 
-
 Import detail
 -------------
 
@@ -73,11 +72,8 @@ Property detail
 
     Return an array of strings in the message.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: item(self, index: int) -> str
     :canonical: ansys.stk.core.stkobjects.DataProviderResultTextMessage.item
@@ -92,6 +88,5 @@ Method detail
     :Returns:
 
         :obj:`~str`
-
 
 

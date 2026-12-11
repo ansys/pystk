@@ -24,7 +24,6 @@ Overview
               - Get the fixed time step.
 
 
-
 Import detail
 -------------
 

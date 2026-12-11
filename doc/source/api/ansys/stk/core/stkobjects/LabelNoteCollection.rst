@@ -37,7 +37,6 @@ Overview
               - Number of label notes.
 
 
-
 Import detail
 -------------
 
@@ -61,7 +60,6 @@ Property detail
 
     Number of label notes.
 
-
 Method detail
 -------------
 
@@ -78,7 +76,6 @@ Method detail
     :Returns:
 
         :obj:`~LabelNote`
-
 
 .. py:method:: item(self, index: int) -> LabelNote
     :canonical: ansys.stk.core.stkobjects.LabelNoteCollection.item

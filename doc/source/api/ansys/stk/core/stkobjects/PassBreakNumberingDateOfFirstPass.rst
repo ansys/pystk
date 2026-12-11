@@ -24,7 +24,6 @@ Overview
               - Get the start time of the first pass.
 
 
-
 Import detail
 -------------
 

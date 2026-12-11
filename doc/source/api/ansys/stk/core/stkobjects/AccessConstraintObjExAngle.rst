@@ -41,7 +41,6 @@ Overview
               - Exclusion Angle value. Uses Angle Dimension.
 
 
-
 Import detail
 -------------
 
@@ -71,7 +70,6 @@ Property detail
 
     Exclusion Angle value. Uses Angle Dimension.
 
-
 Method detail
 -------------
 
@@ -88,10 +86,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
 
 .. py:method:: is_object_assigned(self, object_name: str) -> bool
     :canonical: ansys.stk.core.stkobjects.AccessConstraintObjExAngle.is_object_assigned
@@ -120,4 +114,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

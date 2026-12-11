@@ -37,8 +37,6 @@ Import detail
 
     from ansys.stk.core.graphics import SurfaceMeshPrimitiveFactory
 
-
-
 Method detail
 -------------
 
@@ -103,4 +101,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
+
 

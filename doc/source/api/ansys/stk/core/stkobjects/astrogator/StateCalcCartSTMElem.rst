@@ -28,7 +28,6 @@ Overview
               - Get or set the initial variation variable.
 
 
-
 Import detail
 -------------
 

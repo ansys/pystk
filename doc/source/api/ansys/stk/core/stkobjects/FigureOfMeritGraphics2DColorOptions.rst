@@ -24,7 +24,6 @@ Overview
               - Text color of legend.
 
 
-
 Import detail
 -------------
 

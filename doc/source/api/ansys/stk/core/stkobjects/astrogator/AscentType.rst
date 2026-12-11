@@ -5,7 +5,6 @@ AscentType
 
    IntEnum
 
-
 .. py:currentmodule:: AscentType
 
 Overview

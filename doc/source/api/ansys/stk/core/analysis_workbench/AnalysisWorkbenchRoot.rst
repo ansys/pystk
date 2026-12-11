@@ -35,7 +35,6 @@ Overview
               - Return the most commonly used systems (e.g. Sun Fixed, Earth Fixed, etc.).
 
 
-
 Import detail
 -------------
 
@@ -58,7 +57,6 @@ Property detail
     :type: VectorGeometryToolWellKnownSystems
 
     Return the most commonly used systems (e.g. Sun Fixed, Earth Fixed, etc.).
-
 
 Method detail
 -------------
@@ -90,6 +88,5 @@ Method detail
     :Returns:
 
         :obj:`~AnalysisWorkbenchComponentProvider`
-
 
 

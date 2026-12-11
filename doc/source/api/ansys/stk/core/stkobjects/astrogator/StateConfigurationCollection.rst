@@ -37,7 +37,6 @@ Overview
               - Return the size of the collection.
 
 
-
 Import detail
 -------------
 
@@ -61,11 +60,8 @@ Property detail
 
     Return the size of the collection.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: get_item_by_index(self, index: int) -> StateConfiguration
     :canonical: ansys.stk.core.stkobjects.astrogator.StateConfigurationCollection.get_item_by_index
@@ -108,4 +104,5 @@ Method detail
     :Returns:
 
         :obj:`~StateConfiguration`
+
 

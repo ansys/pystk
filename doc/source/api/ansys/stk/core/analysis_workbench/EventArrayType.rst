@@ -5,7 +5,6 @@ EventArrayType
 
    IntEnum
 
-
 .. py:currentmodule:: EventArrayType
 
 Overview

@@ -5,7 +5,6 @@ AtmosphericAbsorptionModelType
 
    IntEnum
 
-
 .. py:currentmodule:: AtmosphericAbsorptionModelType
 
 Overview

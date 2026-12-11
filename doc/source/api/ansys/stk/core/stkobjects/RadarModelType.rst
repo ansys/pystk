@@ -5,7 +5,6 @@ RadarModelType
 
    IntEnum
 
-
 .. py:currentmodule:: RadarModelType
 
 Overview

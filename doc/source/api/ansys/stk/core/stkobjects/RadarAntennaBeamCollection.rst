@@ -41,7 +41,6 @@ Overview
               - Return the number of elements in the collection.
 
 
-
 Import detail
 -------------
 
@@ -65,7 +64,6 @@ Property detail
 
     Return the number of elements in the collection.
 
-
 Method detail
 -------------
 
@@ -77,7 +75,6 @@ Method detail
     :Returns:
 
         :obj:`~RadarAntennaBeam`
-
 
 .. py:method:: duplicate_beam(self, index: int) -> RadarAntennaBeam
     :canonical: ansys.stk.core.stkobjects.RadarAntennaBeamCollection.duplicate_beam

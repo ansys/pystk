@@ -7,12 +7,12 @@ IDisplaySystem
 
 .. py:currentmodule:: IDisplaySystem
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects.astrogator import IDisplaySystem
-
 
 

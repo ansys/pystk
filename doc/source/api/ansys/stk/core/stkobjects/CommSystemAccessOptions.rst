@@ -34,7 +34,6 @@ Overview
               - Get or set the tolerance used when iterating to determine the light time delay. Uses Time Dimension.
 
 
-
 Import detail
 -------------
 

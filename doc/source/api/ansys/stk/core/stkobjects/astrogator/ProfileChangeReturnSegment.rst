@@ -35,7 +35,6 @@ Overview
               - Get or set the new state for the targeted return segment.
 
 
-
 Import detail
 -------------
 
@@ -59,11 +58,8 @@ Property detail
 
     Get or set the new state for the targeted return segment.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: set_segment(self, mcs_return: MCSReturn) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.ProfileChangeReturnSegment.set_segment
@@ -78,6 +74,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

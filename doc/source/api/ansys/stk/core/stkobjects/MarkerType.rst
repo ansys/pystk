@@ -5,7 +5,6 @@ MarkerType
 
    IntEnum
 
-
 .. py:currentmodule:: MarkerType
 
 Overview

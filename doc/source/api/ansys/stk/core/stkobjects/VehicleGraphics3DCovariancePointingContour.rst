@@ -53,7 +53,6 @@ Overview
               - Get the 'To object' for covariance pointing.
 
 
-
 Import detail
 -------------
 
@@ -119,12 +118,8 @@ Property detail
 
     Get the 'To object' for covariance pointing.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: is_attributes_type_supported(self, attributes: VehicleGraphics3DAttributeType) -> bool
     :canonical: ansys.stk.core.stkobjects.VehicleGraphics3DCovariancePointingContour.is_attributes_type_supported
@@ -139,8 +134,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
 
 .. py:method:: is_sigma_scale_type_supported(self, sigma_scale: VehicleGraphics3DSigmaScale) -> bool
     :canonical: ansys.stk.core.stkobjects.VehicleGraphics3DCovariancePointingContour.is_sigma_scale_type_supported
@@ -183,9 +176,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
 
 

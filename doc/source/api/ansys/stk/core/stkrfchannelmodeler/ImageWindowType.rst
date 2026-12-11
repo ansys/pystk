@@ -5,7 +5,6 @@ ImageWindowType
 
    IntEnum
 
-
 .. py:currentmodule:: ImageWindowType
 
 Overview

@@ -72,7 +72,6 @@ Property detail
 
     Return calc scalar's unit of measure, i.e. 'AngleUnit', 'DistanceUnit', etc.
 
-
 Method detail
 -------------
 
@@ -196,6 +195,5 @@ Method detail
     :Returns:
 
         :obj:`~list`
-
 
 

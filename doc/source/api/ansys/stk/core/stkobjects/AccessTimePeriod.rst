@@ -30,7 +30,6 @@ Overview
               - Get a stop time. Uses DateFormat Dimension.
 
 
-
 Import detail
 -------------
 

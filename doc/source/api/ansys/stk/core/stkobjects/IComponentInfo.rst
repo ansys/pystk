@@ -68,10 +68,8 @@ Property detail
 
     Get or set the user comment for this component.
 
-
 Method detail
 -------------
-
 
 .. py:method:: export(self) -> None
     :canonical: ansys.stk.core.stkobjects.IComponentInfo.export
@@ -104,8 +102,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
 
 

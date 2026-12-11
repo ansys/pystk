@@ -5,7 +5,6 @@ VTOLTransitionMode
 
    IntEnum
 
-
 .. py:currentmodule:: VTOLTransitionMode
 
 Overview

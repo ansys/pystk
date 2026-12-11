@@ -198,13 +198,8 @@ Property detail
 
     Opt whether to set altitude automatically by using terrain data.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: get_az_el_mask(self) -> AzElMaskType
     :canonical: ansys.stk.core.stkobjects.IGroundLocation.get_az_el_mask
@@ -224,21 +219,6 @@ Method detail
 
         :obj:`~typing.Any`
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 .. py:method:: reset_az_el_mask(self) -> None
     :canonical: ansys.stk.core.stkobjects.IGroundLocation.reset_az_el_mask
 
@@ -247,9 +227,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 .. py:method:: set_az_el_mask(self, type: AzElMaskType, data: typing.Any) -> None
     :canonical: ansys.stk.core.stkobjects.IGroundLocation.set_az_el_mask
@@ -266,11 +243,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
 
 

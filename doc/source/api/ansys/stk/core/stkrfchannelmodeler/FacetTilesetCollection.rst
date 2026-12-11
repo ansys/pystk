@@ -41,7 +41,6 @@ Overview
               - Return the number of elements in the collection.
 
 
-
 Import detail
 -------------
 
@@ -65,7 +64,6 @@ Property detail
 
     Return the number of elements in the collection.
 
-
 Method detail
 -------------
 
@@ -82,7 +80,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: item(self, index: int) -> FacetTileset
     :canonical: ansys.stk.core.stkrfchannelmodeler.FacetTilesetCollection.item

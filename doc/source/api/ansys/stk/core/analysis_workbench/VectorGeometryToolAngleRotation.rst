@@ -28,7 +28,6 @@ Overview
               - Specify an axes to rotate to.
 
 
-
 Import detail
 -------------
 

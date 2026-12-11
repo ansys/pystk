@@ -5,7 +5,6 @@ IntervalPruneFilterType
 
    IntEnum
 
-
 .. py:currentmodule:: IntervalPruneFilterType
 
 Overview

@@ -33,8 +33,6 @@ Import detail
 
     from ansys.stk.core.graphics import VideoStreamFactory
 
-
-
 Method detail
 -------------
 
@@ -83,4 +81,5 @@ Method detail
     :Returns:
 
         :obj:`~VideoStream`
+
 

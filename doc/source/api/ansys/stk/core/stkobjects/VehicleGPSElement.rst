@@ -28,7 +28,6 @@ Overview
               - The almanac reference week (VINA) for all almanacs in this (.al3) file per the ICD-GPS-200.
 
 
-
 Import detail
 -------------
 

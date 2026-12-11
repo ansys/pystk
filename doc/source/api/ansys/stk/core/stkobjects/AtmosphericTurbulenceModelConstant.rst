@@ -24,7 +24,6 @@ Overview
               - Get or set the constant refractive index structure parameter value.
 
 
-
 Import detail
 -------------
 

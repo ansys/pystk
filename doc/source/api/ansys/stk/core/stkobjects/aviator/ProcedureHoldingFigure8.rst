@@ -63,7 +63,6 @@ Overview
               - Get or set the width of the holding pattern.
 
 
-
 Import detail
 -------------
 
@@ -165,15 +164,8 @@ Property detail
 
     Get or set the width of the holding pattern.
 
-
 Method detail
 -------------
-
-
-
-
-
-
 
 .. py:method:: get_as_procedure(self) -> IProcedure
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureHoldingFigure8.get_as_procedure
@@ -192,23 +184,5 @@ Method detail
     :Returns:
 
         :obj:`~float`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 

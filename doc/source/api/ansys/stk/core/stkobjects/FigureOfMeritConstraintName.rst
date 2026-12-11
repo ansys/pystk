@@ -5,7 +5,6 @@ FigureOfMeritConstraintName
 
    IntEnum
 
-
 .. py:currentmodule:: FigureOfMeritConstraintName
 
 Overview

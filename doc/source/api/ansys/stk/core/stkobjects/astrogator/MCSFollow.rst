@@ -61,7 +61,6 @@ Overview
               - Get or set the distance that the spacecraft will be offset from the leader's body frame along the Z axis. Uses Distance Dimension.
 
 
-
 Import detail
 -------------
 
@@ -151,10 +150,8 @@ Property detail
 
     Get or set the distance that the spacecraft will be offset from the leader's body frame along the Z axis. Uses Distance Dimension.
 
-
 Method detail
 -------------
-
 
 .. py:method:: disable_control_parameter(self, param: ControlFollow) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSFollow.disable_control_parameter
@@ -184,7 +181,6 @@ Method detail
 
         :obj:`~None`
 
-
 .. py:method:: is_control_parameter_enabled(self, param: ControlFollow) -> bool
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSFollow.is_control_parameter_enabled
 
@@ -198,21 +194,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 

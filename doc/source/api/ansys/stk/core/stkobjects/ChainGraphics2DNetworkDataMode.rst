@@ -5,7 +5,6 @@ ChainGraphics2DNetworkDataMode
 
    IntEnum
 
-
 .. py:currentmodule:: ChainGraphics2DNetworkDataMode
 
 Overview

@@ -5,7 +5,6 @@ RadarPulseIntegrationType
 
    IntEnum
 
-
 .. py:currentmodule:: RadarPulseIntegrationType
 
 Overview

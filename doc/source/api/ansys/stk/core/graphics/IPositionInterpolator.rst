@@ -48,7 +48,6 @@ Property detail
 
     Get the polyline type of positions returned from interpolate.
 
-
 Method detail
 -------------
 

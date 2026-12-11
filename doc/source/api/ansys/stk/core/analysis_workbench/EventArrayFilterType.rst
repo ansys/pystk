@@ -5,7 +5,6 @@ EventArrayFilterType
 
    IntEnum
 
-
 .. py:currentmodule:: EventArrayFilterType
 
 Overview

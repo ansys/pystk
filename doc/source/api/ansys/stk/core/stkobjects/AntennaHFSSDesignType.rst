@@ -5,7 +5,6 @@ AntennaHFSSDesignType
 
    IntEnum
 
-
 .. py:currentmodule:: AntennaHFSSDesignType
 
 Overview

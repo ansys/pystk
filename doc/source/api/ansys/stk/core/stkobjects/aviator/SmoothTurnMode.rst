@@ -5,7 +5,6 @@ SmoothTurnMode
 
    IntEnum
 
-
 .. py:currentmodule:: SmoothTurnMode
 
 Overview

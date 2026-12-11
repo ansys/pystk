@@ -38,7 +38,6 @@ Overview
               - Heliocentric sublimation distance. Uses distance dimension.
 
 
-
 Import detail
 -------------
 

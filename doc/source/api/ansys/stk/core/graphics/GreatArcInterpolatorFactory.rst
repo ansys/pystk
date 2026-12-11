@@ -51,8 +51,6 @@ Import detail
 
     from ansys.stk.core.graphics import GreatArcInterpolatorFactory
 
-
-
 Method detail
 -------------
 
@@ -94,4 +92,5 @@ Method detail
     :Returns:
 
         :obj:`~GreatArcInterpolator`
+
 

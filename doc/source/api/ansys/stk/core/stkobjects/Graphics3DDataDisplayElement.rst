@@ -87,7 +87,6 @@ Overview
               - Get or set the vertical point of origin for the marker (top, center or bottom.).
 
 
-
 Examples
 --------
 
@@ -274,7 +273,6 @@ Property detail
 
     Get or set the vertical point of origin for the marker (top, center or bottom.).
 
-
 Method detail
 -------------
 
@@ -301,25 +299,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 .. py:method:: is_displayed_in_window(self, title: str) -> bool
     :canonical: ansys.stk.core.stkobjects.Graphics3DDataDisplayElement.is_displayed_in_window
 
@@ -334,9 +313,6 @@ Method detail
 
         :obj:`~bool`
 
-
-
-
 .. py:method:: remove_from_window(self, title: str) -> None
     :canonical: ansys.stk.core.stkobjects.Graphics3DDataDisplayElement.remove_from_window
 
@@ -350,32 +326,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 

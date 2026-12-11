@@ -68,7 +68,6 @@ Property detail
 
     Z coordinate.
 
-
 Method detail
 -------------
 
@@ -107,10 +106,5 @@ Method detail
     :Returns:
 
         :obj:`~list`
-
-
-
-
-
 
 

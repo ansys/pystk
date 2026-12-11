@@ -28,7 +28,6 @@ Overview
               - Get or set the length-to-wavelength ratio.
 
 
-
 Import detail
 -------------
 

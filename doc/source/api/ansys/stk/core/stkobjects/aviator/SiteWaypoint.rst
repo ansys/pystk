@@ -35,7 +35,6 @@ Overview
               - Get or set the waypoint longitude.
 
 
-
 Import detail
 -------------
 
@@ -59,7 +58,6 @@ Property detail
 
     Get or set the waypoint longitude.
 
-
 Method detail
 -------------
 
@@ -71,8 +69,5 @@ Method detail
     :Returns:
 
         :obj:`~ISite`
-
-
-
 
 

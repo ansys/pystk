@@ -32,7 +32,6 @@ Overview
               - Get the time at which the point occurs. Uses DateFormat Dimension.
 
 
-
 Import detail
 -------------
 

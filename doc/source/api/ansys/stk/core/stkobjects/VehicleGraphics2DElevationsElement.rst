@@ -36,7 +36,6 @@ Overview
               - Opt whether to display user defined text for the contour.
 
 
-
 Import detail
 -------------
 

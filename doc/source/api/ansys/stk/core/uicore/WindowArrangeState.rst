@@ -5,7 +5,6 @@ WindowArrangeState
 
    IntEnum
 
-
 .. py:currentmodule:: WindowArrangeState
 
 Overview

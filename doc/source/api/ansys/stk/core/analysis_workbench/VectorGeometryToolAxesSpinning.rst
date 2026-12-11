@@ -32,7 +32,6 @@ Overview
               - Specify a spin vector.
 
 
-
 Import detail
 -------------
 

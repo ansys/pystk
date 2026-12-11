@@ -28,7 +28,6 @@ Overview
               - Get or set the semi-minor axis. Uses Distance Dimension.
 
 
-
 Import detail
 -------------
 

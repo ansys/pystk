@@ -5,7 +5,6 @@ VehicleSGP4TLESelectionType
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleSGP4TLESelectionType
 
 Overview

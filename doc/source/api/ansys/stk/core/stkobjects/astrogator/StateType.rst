@@ -5,7 +5,6 @@ StateType
 
    IntEnum
 
-
 .. py:currentmodule:: StateType
 
 Overview

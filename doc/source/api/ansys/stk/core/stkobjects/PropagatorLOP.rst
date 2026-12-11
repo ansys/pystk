@@ -41,7 +41,6 @@ Overview
               - Step size. Uses Time Dimension.
 
 
-
 Import detail
 -------------
 
@@ -83,14 +82,8 @@ Property detail
 
     Step size. Uses Time Dimension.
 
-
 Method detail
 -------------
-
-
-
-
-
 
 .. py:method:: propagate(self) -> None
     :canonical: ansys.stk.core.stkobjects.PropagatorLOP.propagate
@@ -100,6 +93,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

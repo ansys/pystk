@@ -50,7 +50,6 @@ Overview
               - Get or set the maximum temperature that the turbine material can support.
 
 
-
 Import detail
 -------------
 

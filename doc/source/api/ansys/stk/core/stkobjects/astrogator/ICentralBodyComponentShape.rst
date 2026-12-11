@@ -7,12 +7,12 @@ ICentralBodyComponentShape
 
 .. py:currentmodule:: ICentralBodyComponentShape
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects.astrogator import ICentralBodyComponentShape
-
 
 

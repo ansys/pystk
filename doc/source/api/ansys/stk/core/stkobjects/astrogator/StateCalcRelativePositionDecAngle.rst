@@ -36,7 +36,6 @@ Overview
               - Get or set the sign of the angle when the relative position has a positive component along the orbit normal.
 
 
-
 Import detail
 -------------
 

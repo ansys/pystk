@@ -5,7 +5,6 @@ AttitudeStandardType
 
    IntEnum
 
-
 .. py:currentmodule:: AttitudeStandardType
 
 Overview

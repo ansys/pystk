@@ -5,7 +5,6 @@ AerodynamicPropulsionFlightMode
 
    IntEnum
 
-
 .. py:currentmodule:: AerodynamicPropulsionFlightMode
 
 Overview

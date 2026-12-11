@@ -37,8 +37,6 @@ Import detail
 
     from ansys.stk.core.analysis_workbench import VectorGeometryToolAxesReference
 
-
-
 Method detail
 -------------
 
@@ -92,4 +90,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

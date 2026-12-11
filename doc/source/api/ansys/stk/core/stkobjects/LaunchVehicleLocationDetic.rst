@@ -28,7 +28,6 @@ Overview
               - Geodetic launch longitude. Uses Longitude Dimension.
 
 
-
 Import detail
 -------------
 

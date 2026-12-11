@@ -66,7 +66,6 @@ Overview
               - Get the sensor's Vertex Offset properties.
 
 
-
 Import detail
 -------------
 

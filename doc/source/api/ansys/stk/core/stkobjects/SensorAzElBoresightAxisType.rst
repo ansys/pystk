@@ -5,7 +5,6 @@ SensorAzElBoresightAxisType
 
    IntEnum
 
-
 .. py:currentmodule:: SensorAzElBoresightAxisType
 
 Overview

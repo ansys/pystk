@@ -5,7 +5,6 @@ OnePointAccessSummary
 
    IntEnum
 
-
 .. py:currentmodule:: OnePointAccessSummary
 
 Overview

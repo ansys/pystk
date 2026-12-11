@@ -44,7 +44,6 @@ Overview
               - Get or set the graphics volume display type.
 
 
-
 Import detail
 -------------
 

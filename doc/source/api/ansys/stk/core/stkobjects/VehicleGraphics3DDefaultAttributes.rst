@@ -28,7 +28,6 @@ Overview
               - Get or set the translucency. Dimensionless.
 
 
-
 Import detail
 -------------
 

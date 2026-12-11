@@ -42,7 +42,6 @@ Overview
               - Get or set the minimum speed at which the aircraft begins to experience air compression.
 
 
-
 Import detail
 -------------
 

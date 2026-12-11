@@ -53,7 +53,6 @@ Overview
               - Get or set the automatic sequence to trigger if the highlighted stopping condition is satisfied.
 
 
-
 Import detail
 -------------
 
@@ -125,7 +124,6 @@ Property detail
 
     Get or set the automatic sequence to trigger if the highlighted stopping condition is satisfied.
 
-
 Method detail
 -------------
 
@@ -143,18 +141,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
-
-
-
-
-
-
-
-
 .. py:method:: remove_eclipsing_body(self, eclipsing_body: str) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.LightingStoppingCondition.remove_eclipsing_body
 
@@ -168,8 +154,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 

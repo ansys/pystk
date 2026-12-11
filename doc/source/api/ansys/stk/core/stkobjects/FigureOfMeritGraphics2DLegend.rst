@@ -30,7 +30,6 @@ Overview
               - Text options for contour legend.
 
 
-
 Import detail
 -------------
 

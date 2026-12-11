@@ -28,7 +28,6 @@ Overview
               - Get or set the PluginIdentifier - the ProgID of the COM component you are using for this model.
 
 
-
 Import detail
 -------------
 

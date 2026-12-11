@@ -50,7 +50,6 @@ Overview
               - Indicate that access will make additional samples, as part of its event detection algorithm, to precisely determine the time of access start and stop events.
 
 
-
 Import detail
 -------------
 

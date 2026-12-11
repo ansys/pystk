@@ -58,7 +58,6 @@ Overview
               - Get or set the thrust axes.
 
 
-
 Import detail
 -------------
 

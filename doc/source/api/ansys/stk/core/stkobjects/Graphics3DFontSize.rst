@@ -5,7 +5,6 @@ Graphics3DFontSize
 
    IntEnum
 
-
 .. py:currentmodule:: Graphics3DFontSize
 
 Overview

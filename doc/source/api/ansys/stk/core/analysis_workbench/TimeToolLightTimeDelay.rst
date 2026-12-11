@@ -30,7 +30,6 @@ Overview
               - Flag indicating whether to include minimum and maximum coordinate values in the defined set of values.
 
 
-
 Import detail
 -------------
 

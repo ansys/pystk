@@ -36,7 +36,6 @@ Overview
               - Get the spin rate and offset.
 
 
-
 Import detail
 -------------
 

@@ -72,7 +72,6 @@ Overview
               - Average solar Flux (Y10). Dimensionless.
 
 
-
 Import detail
 -------------
 

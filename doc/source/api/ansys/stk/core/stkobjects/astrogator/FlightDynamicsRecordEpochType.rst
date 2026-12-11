@@ -5,7 +5,6 @@ FlightDynamicsRecordEpochType
 
    IntEnum
 
-
 .. py:currentmodule:: FlightDynamicsRecordEpochType
 
 Overview

@@ -41,7 +41,6 @@ Overview
               - Get or set the type of takeoff the aircraft will perform.
 
 
-
 Examples
 --------
 
@@ -113,7 +112,6 @@ Property detail
 
     Get or set the type of takeoff the aircraft will perform.
 
-
 Method detail
 -------------
 
@@ -125,10 +123,5 @@ Method detail
     :Returns:
 
         :obj:`~IProcedure`
-
-
-
-
-
 
 

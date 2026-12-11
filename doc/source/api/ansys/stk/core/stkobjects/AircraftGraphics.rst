@@ -28,7 +28,6 @@ Overview
               - Get the aircraft's 2D swath graphics.
 
 
-
 Import detail
 -------------
 

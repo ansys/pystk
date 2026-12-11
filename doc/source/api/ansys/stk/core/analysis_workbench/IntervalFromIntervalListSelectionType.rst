@@ -5,7 +5,6 @@ IntervalFromIntervalListSelectionType
 
    IntEnum
 
-
 .. py:currentmodule:: IntervalFromIntervalListSelectionType
 
 Overview

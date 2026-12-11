@@ -117,13 +117,8 @@ Property detail
 
     Get animation time step.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: faster(self) -> None
     :canonical: ansys.stk.core.stkobjects.IAnimation.faster
@@ -133,10 +128,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
 
 .. py:method:: pause(self) -> None
     :canonical: ansys.stk.core.stkobjects.IAnimation.pause
@@ -183,7 +174,6 @@ Method detail
 
         :obj:`~None`
 
-
 .. py:method:: step_backward(self) -> None
     :canonical: ansys.stk.core.stkobjects.IAnimation.step_backward
 
@@ -201,4 +191,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

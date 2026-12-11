@@ -5,7 +5,6 @@ VolumeCombinedOperationType
 
    IntEnum
 
-
 .. py:currentmodule:: VolumeCombinedOperationType
 
 Overview

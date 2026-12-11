@@ -30,7 +30,6 @@ Overview
               - Opt whether to display boresight graphics for the transmitter's antenna.
 
 
-
 Import detail
 -------------
 

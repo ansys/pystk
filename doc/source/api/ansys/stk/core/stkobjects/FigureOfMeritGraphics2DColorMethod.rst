@@ -5,7 +5,6 @@ FigureOfMeritGraphics2DColorMethod
 
    IntEnum
 
-
 .. py:currentmodule:: FigureOfMeritGraphics2DColorMethod
 
 Overview

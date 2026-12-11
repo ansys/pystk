@@ -48,7 +48,6 @@ Overview
               - Use the name of the object as the label for the facility, place or target.
 
 
-
 Import detail
 -------------
 

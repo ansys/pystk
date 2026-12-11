@@ -5,7 +5,6 @@ FillStyle
 
    IntEnum
 
-
 .. py:currentmodule:: FillStyle
 
 Overview

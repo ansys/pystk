@@ -18,4 +18,3 @@ Import detail
     from ansys.stk.core.stkutil import CommRadOrientationQuaternion
 
 
-

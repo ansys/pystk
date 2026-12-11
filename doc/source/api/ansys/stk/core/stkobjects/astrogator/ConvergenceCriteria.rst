@@ -5,7 +5,6 @@ ConvergenceCriteria
 
    IntEnum
 
-
 .. py:currentmodule:: ConvergenceCriteria
 
 Overview

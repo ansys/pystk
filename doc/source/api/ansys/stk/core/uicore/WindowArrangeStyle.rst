@@ -5,7 +5,6 @@ WindowArrangeStyle
 
    IntEnum
 
-
 .. py:currentmodule:: WindowArrangeStyle
 
 Overview

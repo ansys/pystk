@@ -5,7 +5,6 @@ LaserTroposphericScintillationLossModelType
 
    IntEnum
 
-
 .. py:currentmodule:: LaserTroposphericScintillationLossModelType
 
 Overview

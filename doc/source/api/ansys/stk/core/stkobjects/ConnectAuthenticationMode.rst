@@ -5,7 +5,6 @@ ConnectAuthenticationMode
 
    IntEnum
 
-
 .. py:currentmodule:: ConnectAuthenticationMode
 
 Overview

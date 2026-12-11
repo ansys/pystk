@@ -5,7 +5,6 @@ AGLMSL
 
    IntEnum
 
-
 .. py:currentmodule:: AGLMSL
 
 Overview

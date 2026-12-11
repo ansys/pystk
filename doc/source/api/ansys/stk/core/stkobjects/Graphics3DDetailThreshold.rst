@@ -32,7 +32,6 @@ Overview
               - The maximum viewing distance at which a point representing the object is visible. Uses Distance Dimension.
 
 
-
 Examples
 --------
 

@@ -5,7 +5,6 @@ AngleMode
 
    IntEnum
 
-
 .. py:currentmodule:: AngleMode
 
 Overview

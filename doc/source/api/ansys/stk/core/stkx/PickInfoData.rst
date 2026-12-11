@@ -32,7 +32,6 @@ Overview
               - Path of the STK object picked if any (or empty string).
 
 
-
 Import detail
 -------------
 

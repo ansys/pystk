@@ -7,12 +7,12 @@ IRasterFilter
 
 .. py:currentmodule:: IRasterFilter
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.graphics import IRasterFilter
-
 
 

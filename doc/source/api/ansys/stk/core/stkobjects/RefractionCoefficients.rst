@@ -42,7 +42,6 @@ Overview
               - Get or set the coefficient C9. Dimensionless.
 
 
-
 Import detail
 -------------
 

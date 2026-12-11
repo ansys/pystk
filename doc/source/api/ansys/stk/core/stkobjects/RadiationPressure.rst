@@ -30,7 +30,6 @@ Overview
               - Opt whether to consider thermal radiation pressure effects (i.e., radiation pressure caused by blackbody heat radiation of the central body).
 
 
-
 Import detail
 -------------
 

@@ -26,7 +26,6 @@ Overview
               - Integer value of the enumeration.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ Origin
 
    IntEnum
 
-
 .. py:currentmodule:: Origin
 
 Overview

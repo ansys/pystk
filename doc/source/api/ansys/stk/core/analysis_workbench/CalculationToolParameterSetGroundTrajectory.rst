@@ -26,7 +26,6 @@ Overview
               - Get the point for which ground trajectory representations are computed.
 
 
-
 Import detail
 -------------
 

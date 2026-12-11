@@ -90,12 +90,8 @@ Property detail
 
     Return whether the data provider requires pre data.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: is_statistic_available(self, statistic: StatisticType, element_name: str) -> bool
     :canonical: ansys.stk.core.stkobjects.IDataProvider.is_statistic_available
@@ -128,9 +124,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
-
 
 

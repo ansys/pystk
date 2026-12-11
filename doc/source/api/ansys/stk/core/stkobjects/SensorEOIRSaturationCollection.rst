@@ -37,7 +37,6 @@ Overview
               - The number of items in the collection.
 
 
-
 Import detail
 -------------
 
@@ -61,7 +60,6 @@ Property detail
 
     The number of items in the collection.
 
-
 Method detail
 -------------
 
@@ -73,7 +71,6 @@ Method detail
     :Returns:
 
         :obj:`~SensorEOIRRadiometricPair`
-
 
 .. py:method:: item(self, index: int) -> SensorEOIRRadiometricPair
     :canonical: ansys.stk.core.stkobjects.SensorEOIRSaturationCollection.item

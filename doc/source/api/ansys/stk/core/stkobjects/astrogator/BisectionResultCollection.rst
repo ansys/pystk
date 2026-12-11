@@ -35,7 +35,6 @@ Overview
               - Return the size of the collection.
 
 
-
 Import detail
 -------------
 
@@ -59,10 +58,8 @@ Property detail
 
     Return the size of the collection.
 
-
 Method detail
 -------------
-
 
 .. py:method:: get_result_by_paths(self, object_path: str, result_path: str) -> BisectionResult
     :canonical: ansys.stk.core.stkobjects.astrogator.BisectionResultCollection.get_result_by_paths

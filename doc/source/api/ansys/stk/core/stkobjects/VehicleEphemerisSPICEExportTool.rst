@@ -43,7 +43,6 @@ Overview
               - Uses vehicle's central body.
 
 
-
 Import detail
 -------------
 
@@ -97,11 +96,8 @@ Property detail
 
     Uses vehicle's central body.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: export(self, file_name: str) -> None
     :canonical: ansys.stk.core.stkobjects.VehicleEphemerisSPICEExportTool.export
@@ -116,14 +112,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
 
 

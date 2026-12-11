@@ -28,7 +28,6 @@ Overview
               - The vector velocity.
 
 
-
 Import detail
 -------------
 

@@ -26,7 +26,6 @@ Overview
               - Solar radiation pressure coefficient. Dimensionless.
 
 
-
 Import detail
 -------------
 

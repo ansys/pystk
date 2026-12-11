@@ -24,7 +24,6 @@ Overview
               - A list of timeline intervals used to define a list of allowed access intervals.
 
 
-
 Import detail
 -------------
 

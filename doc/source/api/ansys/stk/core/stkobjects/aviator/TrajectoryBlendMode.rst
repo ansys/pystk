@@ -5,7 +5,6 @@ TrajectoryBlendMode
 
    IntEnum
 
-
 .. py:currentmodule:: TrajectoryBlendMode
 
 Overview

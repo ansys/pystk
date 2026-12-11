@@ -41,7 +41,6 @@ Overview
               - A programmatic ID associated with the component.
 
 
-
 Import detail
 -------------
 
@@ -71,11 +70,8 @@ Property detail
 
     A programmatic ID associated with the component.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: get_property(self, name: str) -> str
     :canonical: ansys.stk.core.analysis_workbench.VectorGeometryToolAxesPlugin.get_property
@@ -90,7 +86,6 @@ Method detail
     :Returns:
 
         :obj:`~str`
-
 
 .. py:method:: reset(self) -> None
     :canonical: ansys.stk.core.analysis_workbench.VectorGeometryToolAxesPlugin.reset
@@ -116,4 +111,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

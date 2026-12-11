@@ -5,7 +5,6 @@ LatticeType
 
    IntEnum
 
-
 .. py:currentmodule:: LatticeType
 
 Overview

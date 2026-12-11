@@ -43,7 +43,6 @@ Overview
               - Get the enroute turn direction options.
 
 
-
 Import detail
 -------------
 
@@ -91,15 +90,8 @@ Property detail
 
     Get the enroute turn direction options.
 
-
 Method detail
 -------------
-
-
-
-
-
-
 
 .. py:method:: get_as_procedure(self) -> IProcedure
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureArcEnroute.get_as_procedure
@@ -109,4 +101,5 @@ Method detail
     :Returns:
 
         :obj:`~IProcedure`
+
 

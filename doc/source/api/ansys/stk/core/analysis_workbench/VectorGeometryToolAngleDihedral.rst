@@ -32,7 +32,6 @@ Overview
               - Specify a second vector to measure the angle.
 
 
-
 Import detail
 -------------
 

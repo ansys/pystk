@@ -30,7 +30,6 @@ Overview
               - Get the time tolerance which determines the time accuracy of the converged value.
 
 
-
 Import detail
 -------------
 

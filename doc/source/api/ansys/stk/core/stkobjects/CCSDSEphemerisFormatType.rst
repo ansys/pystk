@@ -5,7 +5,6 @@ CCSDSEphemerisFormatType
 
    IntEnum
 
-
 .. py:currentmodule:: CCSDSEphemerisFormatType
 
 Overview

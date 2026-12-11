@@ -5,7 +5,6 @@ GridSearchDesiredOperation
 
    IntEnum
 
-
 .. py:currentmodule:: GridSearchDesiredOperation
 
 Overview

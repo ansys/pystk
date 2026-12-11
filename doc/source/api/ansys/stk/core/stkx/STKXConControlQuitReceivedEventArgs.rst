@@ -22,7 +22,6 @@ Overview
               - Indicate whether or not to acknowledge the connect command.
 
 
-
 Import detail
 -------------
 

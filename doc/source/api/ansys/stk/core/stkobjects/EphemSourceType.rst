@@ -5,7 +5,6 @@ EphemSourceType
 
    IntEnum
 
-
 .. py:currentmodule:: EphemSourceType
 
 Overview

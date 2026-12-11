@@ -51,7 +51,6 @@ Overview
               - Get the Grid inspector tool.
 
 
-
 Examples
 --------
 
@@ -135,14 +134,8 @@ Property detail
 
     Get the Grid inspector tool.
 
-
 Method detail
 -------------
-
-
-
-
-
 
 .. py:method:: is_definition_type_supported(self, defn: FigureOfMeritDefinitionType) -> bool
     :canonical: ansys.stk.core.stkobjects.FigureOfMerit.is_definition_type_supported

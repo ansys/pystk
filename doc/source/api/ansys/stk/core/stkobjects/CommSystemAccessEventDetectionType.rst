@@ -5,7 +5,6 @@ CommSystemAccessEventDetectionType
 
    IntEnum
 
-
 .. py:currentmodule:: CommSystemAccessEventDetectionType
 
 Overview

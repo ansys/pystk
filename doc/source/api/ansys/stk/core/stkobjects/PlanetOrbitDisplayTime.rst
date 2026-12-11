@@ -24,7 +24,6 @@ Overview
               - Display time of the planet's orbit. Uses Time Dimension.
 
 
-
 Import detail
 -------------
 

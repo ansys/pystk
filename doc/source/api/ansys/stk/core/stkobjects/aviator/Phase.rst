@@ -39,7 +39,6 @@ Overview
               - Return the procedure collection.
 
 
-
 Examples
 --------
 
@@ -100,7 +99,6 @@ Property detail
 
     Return the procedure collection.
 
-
 Method detail
 -------------
 
@@ -127,8 +125,6 @@ Method detail
 
         :obj:`~PerformanceModelOptions`
 
-
-
 .. py:method:: paste_performance_models(self) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.Phase.paste_performance_models
 
@@ -138,7 +134,6 @@ Method detail
 
         :obj:`~None`
 
-
 .. py:method:: set_default_performance_models(self) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.Phase.set_default_performance_models
 
@@ -147,4 +142,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

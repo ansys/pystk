@@ -5,7 +5,6 @@ VehicleGraphics2DVisibleSideType
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleGraphics2DVisibleSideType
 
 Overview

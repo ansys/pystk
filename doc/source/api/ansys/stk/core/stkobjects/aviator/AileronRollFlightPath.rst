@@ -5,7 +5,6 @@ AileronRollFlightPath
 
    IntEnum
 
-
 .. py:currentmodule:: AileronRollFlightPath
 
 Overview

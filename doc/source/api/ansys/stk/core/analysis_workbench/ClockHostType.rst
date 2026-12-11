@@ -5,7 +5,6 @@ ClockHostType
 
    IntEnum
 
-
 .. py:currentmodule:: ClockHostType
 
 Overview

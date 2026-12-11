@@ -5,7 +5,6 @@ VTOLTranslationFinalCourseMode
 
    IntEnum
 
-
 .. py:currentmodule:: VTOLTranslationFinalCourseMode
 
 Overview

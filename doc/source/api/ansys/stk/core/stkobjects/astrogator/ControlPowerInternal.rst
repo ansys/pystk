@@ -5,7 +5,6 @@ ControlPowerInternal
 
    IntEnum
 
-
 .. py:currentmodule:: ControlPowerInternal
 
 Overview

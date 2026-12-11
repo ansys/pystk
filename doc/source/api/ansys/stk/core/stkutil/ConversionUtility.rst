@@ -63,8 +63,6 @@ Import detail
 
     from ansys.stk.core.stkutil import ConversionUtility
 
-
-
 Method detail
 -------------
 
@@ -121,7 +119,6 @@ Method detail
     :Returns:
 
         :obj:`~list`
-
 
 .. py:method:: convert_quantity(self, dimension_name: str, from_unit: str, to_unit: str, from_value: float) -> typing.Any
     :canonical: ansys.stk.core.stkutil.ConversionUtility.convert_quantity
@@ -325,4 +322,5 @@ Method detail
     :Returns:
 
         :obj:`~list`
+
 

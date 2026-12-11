@@ -5,7 +5,6 @@ RelativeAbsoluteBearing
 
    IntEnum
 
-
 .. py:currentmodule:: RelativeAbsoluteBearing
 
 Overview

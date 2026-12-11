@@ -28,7 +28,6 @@ Overview
               - Geomagnetic Index (Kp): planetary geomagnetic flux index. Dimensionless.
 
 
-
 Import detail
 -------------
 

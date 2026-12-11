@@ -5,7 +5,6 @@ ScatteringPointProviderListType
 
    IntEnum
 
-
 .. py:currentmodule:: ScatteringPointProviderListType
 
 Overview

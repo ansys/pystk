@@ -28,7 +28,6 @@ Overview
               - Get the link/embed controller for managing the default scattering point model component.
 
 
-
 Import detail
 -------------
 

@@ -24,7 +24,6 @@ Overview
               - Point size of tick mark. Dimensionless.
 
 
-
 Import detail
 -------------
 

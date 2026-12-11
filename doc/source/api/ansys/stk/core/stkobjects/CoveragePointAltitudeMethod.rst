@@ -5,7 +5,6 @@ CoveragePointAltitudeMethod
 
    IntEnum
 
-
 .. py:currentmodule:: CoveragePointAltitudeMethod
 
 Overview

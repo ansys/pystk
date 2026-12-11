@@ -36,7 +36,6 @@ Overview
               - Get the stop time of the ephemeris interval. Uses DateFormat dimension.
 
 
-
 Import detail
 -------------
 

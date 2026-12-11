@@ -45,7 +45,6 @@ Overview
               - Return the number of elements in a collection.
 
 
-
 Import detail
 -------------
 
@@ -68,7 +67,6 @@ Property detail
     :type: int
 
     Return the number of elements in a collection.
-
 
 Method detail
 -------------
@@ -95,7 +93,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
 
 .. py:method:: index_of(self, time: typing.Any) -> int
     :canonical: ansys.stk.core.stkobjects.VehicleWaypointsCollection.index_of

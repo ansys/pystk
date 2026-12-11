@@ -5,7 +5,6 @@ ImpulsiveDeltaVRepresentation
 
    IntEnum
 
-
 .. py:currentmodule:: ImpulsiveDeltaVRepresentation
 
 Overview

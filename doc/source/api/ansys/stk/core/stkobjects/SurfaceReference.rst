@@ -5,7 +5,6 @@ SurfaceReference
 
    IntEnum
 
-
 .. py:currentmodule:: SurfaceReference
 
 Overview

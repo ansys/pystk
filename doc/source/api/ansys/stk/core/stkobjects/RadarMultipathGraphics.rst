@@ -38,7 +38,6 @@ Overview
               - Get or set the transmit radar to target ground reflection point marker style.
 
 
-
 Import detail
 -------------
 

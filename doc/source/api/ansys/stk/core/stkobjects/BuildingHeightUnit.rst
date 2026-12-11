@@ -5,7 +5,6 @@ BuildingHeightUnit
 
    IntEnum
 
-
 .. py:currentmodule:: BuildingHeightUnit
 
 Overview

@@ -5,7 +5,6 @@ PullMode
 
    IntEnum
 
-
 .. py:currentmodule:: PullMode
 
 Overview

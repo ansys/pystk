@@ -26,7 +26,6 @@ Overview
               - Get the associated object type.
 
 
-
 Import detail
 -------------
 

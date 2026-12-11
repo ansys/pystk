@@ -92,7 +92,6 @@ Property detail
 
     Get the type of position currently being used.
 
-
 Method detail
 -------------
 
@@ -236,7 +235,6 @@ Method detail
 
         :obj:`~None`
 
-
 .. py:method:: convert_to(self, type: PositionType) -> IPosition
     :canonical: ansys.stk.core.stkutil.IPosition.convert_to
 
@@ -250,7 +248,6 @@ Method detail
     :Returns:
 
         :obj:`~IPosition`
-
 
 .. py:method:: query_cartesian(self) -> typing.Tuple[float, float, float]
     :canonical: ansys.stk.core.stkutil.IPosition.query_cartesian
@@ -341,4 +338,5 @@ Method detail
     :Returns:
 
         :obj:`~list`
+
 

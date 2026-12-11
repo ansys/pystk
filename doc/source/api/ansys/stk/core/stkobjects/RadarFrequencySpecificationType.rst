@@ -5,7 +5,6 @@ RadarFrequencySpecificationType
 
    IntEnum
 
-
 .. py:currentmodule:: RadarFrequencySpecificationType
 
 Overview

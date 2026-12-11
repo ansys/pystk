@@ -75,7 +75,6 @@ Overview
               - True anomaly for initializing ideal secondary.
 
 
-
 Import detail
 -------------
 
@@ -171,16 +170,8 @@ Property detail
 
     True anomaly for initializing ideal secondary.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
 
 .. py:method:: create_calculation_objects(self) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.DesignER3BPSetup.create_calculation_objects
@@ -245,14 +236,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
-
-
-
-
 .. py:method:: reset_ideal_secondary_cb(self) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.DesignER3BPSetup.reset_ideal_secondary_cb
 
@@ -262,12 +245,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
-
-
 .. py:method:: update_ideal_secondary_cb(self) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.DesignER3BPSetup.update_ideal_secondary_cb
 
@@ -276,4 +253,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

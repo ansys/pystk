@@ -26,7 +26,6 @@ Overview
               - The interval duration.
 
 
-
 Import detail
 -------------
 

@@ -28,7 +28,6 @@ Overview
               - Get or set the longitude of the launch location. Uses Angle Dimension.
 
 
-
 Import detail
 -------------
 

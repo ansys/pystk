@@ -5,7 +5,6 @@ ControlPowerProcessed
 
    IntEnum
 
-
 .. py:currentmodule:: ControlPowerProcessed
 
 Overview

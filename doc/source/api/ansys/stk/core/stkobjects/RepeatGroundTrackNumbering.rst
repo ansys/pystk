@@ -24,7 +24,6 @@ Overview
               - Once the path number reaches the number of revolutions in the repeat cycle, the next path number is 1. Dimensionless.
 
 
-
 Import detail
 -------------
 

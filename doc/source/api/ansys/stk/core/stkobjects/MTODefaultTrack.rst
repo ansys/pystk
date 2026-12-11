@@ -24,7 +24,6 @@ Overview
               - Get or set the name assigned to the track.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ CEAFuelType
 
    IntEnum
 
-
 .. py:currentmodule:: CEAFuelType
 
 Overview
