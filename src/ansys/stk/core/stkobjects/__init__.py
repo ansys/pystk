@@ -389,8 +389,8 @@ __all__ = ["AberrationType", "Access", "AccessAdvancedSettings", "AccessAllowedT
 "StarGraphics", "StarGraphics3D", "StarInformation", "StarReferenceFrame", "StatisticType", "Subset",
 "SurfaceLinesTerrain", "SurfaceReference", "Swath", "SwathComputationalMethod", "SystemNoiseTemperature",
 "TIREMPolarizationType", "Target", "TargetGraphics", "TargetGraphics3D", "TargetSelectionMethod",
-"TargetSelectionMethod", "TargetSelectionMethodClosingVelocity", "TargetSelectionMethodPriority",
-"TargetSelectionMethodRange", "Terrain", "TerrainCollection", "TerrainFileType", "TerrainNormalSlopeAzimuth",
+"TargetSelectionMethodClosingVelocity", "TargetSelectionMethodPriority", "TargetSelectionMethodRange",
+"TargetSelectionMethodType", "Terrain", "TerrainCollection", "TerrainFileType", "TerrainNormalSlopeAzimuth",
 "TerrainNormalType", "TextOutlineStyle", "ThirdBodyGravitySourceType", "TickData", "Tileset3D", "Tileset3DCollection",
 "Tileset3DSourceType", "TimeIntervalCollection", "TimeIntervalCollectionReadOnly", "TimePeriod", "TimePeriodValue",
 "TimePeriodValueType", "TimeVaryingExtremum", "TrackMode", "TrajectoryType",
@@ -7669,7 +7669,7 @@ LimitsExceededBehaviorType.IGNORE_OBJECT.__doc__ = "Ignore Object limits exceede
 
 agcls.AgTypeNameMap["LimitsExceededBehaviorType"] = LimitsExceededBehaviorType
 
-class TargetSelectionMethod(IntEnum):
+class TargetSelectionMethodType(IntEnum):
     """Target Selection Method types."""
 
     RANGE = 0
@@ -7679,11 +7679,11 @@ class TargetSelectionMethod(IntEnum):
     PRIORITY = 2
     """Select an target based a user defined priority."""
 
-TargetSelectionMethod.RANGE.__doc__ = "Select a target based on the minimum range."
-TargetSelectionMethod.CLOSING_VELOCITY.__doc__ = "Select a target based on the maximum closing velocity."
-TargetSelectionMethod.PRIORITY.__doc__ = "Select an target based a user defined priority."
+TargetSelectionMethodType.RANGE.__doc__ = "Select a target based on the minimum range."
+TargetSelectionMethodType.CLOSING_VELOCITY.__doc__ = "Select a target based on the maximum closing velocity."
+TargetSelectionMethodType.PRIORITY.__doc__ = "Select an target based a user defined priority."
 
-agcls.AgTypeNameMap["TargetSelectionMethod"] = TargetSelectionMethod
+agcls.AgTypeNameMap["TargetSelectionMethodType"] = TargetSelectionMethodType
 
 class AntennaGraphicsCoordinateSystem(IntEnum):
     """Coordinate system for defining antenna graphics resolution."""
@@ -14469,9 +14469,9 @@ class ITargetSelectionMethod(object):
 
     _get_type_metadata = { "offset" : _get_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
-            "marshallers" : (agmarshall.EnumArg(TargetSelectionMethod),) }
+            "marshallers" : (agmarshall.EnumArg(TargetSelectionMethodType),) }
     @property
-    def type(self) -> "TargetSelectionMethod":
+    def type(self) -> "TargetSelectionMethodType":
         """Get the target selection method type enumeration."""
         return self._intf.get_property(ITargetSelectionMethod._metadata, ITargetSelectionMethod._get_type_metadata)
 
@@ -42440,8 +42440,8 @@ class Graphics3DDataDisplayElement(SupportsDeleteCallback):
     _set_y_origin_method_offset = 12
     _get_y_method_offset = 13
     _set_y_method_offset = 14
-    _get_title_method_offset = 15
-    _set_title_method_offset = 16
+    _get_show_title_method_offset = 15
+    _set_show_title_method_offset = 16
     _get_font_size_method_offset = 17
     _set_font_size_method_offset = 18
     _get_font_color_method_offset = 19
@@ -42593,20 +42593,20 @@ class Graphics3DDataDisplayElement(SupportsDeleteCallback):
     def y(self, y:int) -> None:
         return self._intf.set_property(Graphics3DDataDisplayElement._metadata, Graphics3DDataDisplayElement._set_y_metadata, y)
 
-    _get_title_metadata = { "offset" : _get_title_method_offset,
+    _get_show_title_metadata = { "offset" : _get_show_title_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def title(self) -> bool:
+    def show_title(self) -> bool:
         """Opt whether to show the title of the data display."""
-        return self._intf.get_property(Graphics3DDataDisplayElement._metadata, Graphics3DDataDisplayElement._get_title_metadata)
+        return self._intf.get_property(Graphics3DDataDisplayElement._metadata, Graphics3DDataDisplayElement._get_show_title_metadata)
 
-    _set_title_metadata = { "offset" : _set_title_method_offset,
+    _set_show_title_metadata = { "offset" : _set_show_title_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @title.setter
-    def title(self, title:bool) -> None:
-        return self._intf.set_property(Graphics3DDataDisplayElement._metadata, Graphics3DDataDisplayElement._set_title_metadata, title)
+    @show_title.setter
+    def show_title(self, title:bool) -> None:
+        return self._intf.set_property(Graphics3DDataDisplayElement._metadata, Graphics3DDataDisplayElement._set_show_title_metadata, title)
 
     _get_font_size_metadata = { "offset" : _get_font_size_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -42899,7 +42899,7 @@ class Graphics3DDataDisplayElement(SupportsDeleteCallback):
     _property_names[x] = "x"
     _property_names[y_origin] = "y_origin"
     _property_names[y] = "y"
-    _property_names[title] = "title"
+    _property_names[show_title] = "show_title"
     _property_names[font_size] = "font_size"
     _property_names[font_color] = "font_color"
     _property_names[format] = "format"
@@ -134429,17 +134429,17 @@ class DirectionProviderObject(IDirectionProvider, SupportsDeleteCallback):
 
     _get_target_selection_method_type_metadata = { "offset" : _get_target_selection_method_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
-            "marshallers" : (agmarshall.EnumArg(TargetSelectionMethod),) }
+            "marshallers" : (agmarshall.EnumArg(TargetSelectionMethodType),) }
     @property
-    def target_selection_method_type(self) -> "TargetSelectionMethod":
+    def target_selection_method_type(self) -> "TargetSelectionMethodType":
         """Get or set the method type used to determine which targets are selected for steering."""
         return self._intf.get_property(DirectionProviderObject._metadata, DirectionProviderObject._get_target_selection_method_type_metadata)
 
     _set_target_selection_method_type_metadata = { "offset" : _set_target_selection_method_type_method_offset,
             "arg_types" : (agcom.LONG,),
-            "marshallers" : (agmarshall.EnumArg(TargetSelectionMethod),) }
+            "marshallers" : (agmarshall.EnumArg(TargetSelectionMethodType),) }
     @target_selection_method_type.setter
-    def target_selection_method_type(self, value:"TargetSelectionMethod") -> None:
+    def target_selection_method_type(self, value:"TargetSelectionMethodType") -> None:
         return self._intf.set_property(DirectionProviderObject._metadata, DirectionProviderObject._set_target_selection_method_type_metadata, value)
 
     _get_target_selection_method_metadata = { "offset" : _get_target_selection_method_method_offset,

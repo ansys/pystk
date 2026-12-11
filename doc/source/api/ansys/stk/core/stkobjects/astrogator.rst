@@ -1239,10 +1239,10 @@ Summary
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.StateCalcVMagnitude`
               - VMag Calc objects.
 
-            * - :py:class:`~ansys.stk.core.stkobjects.astrogator.StateConfig`
+            * - :py:class:`~ansys.stk.core.stkobjects.astrogator.StateConfiguration`
               - State config. property.
 
-            * - :py:class:`~ansys.stk.core.stkobjects.astrogator.StateConfigCollection`
+            * - :py:class:`~ansys.stk.core.stkobjects.astrogator.StateConfigurationCollection`
               - State config. properties Collection.
 
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.StateTransformationFunction`
@@ -2179,8 +2179,8 @@ Object Model components specifically designed to support STK Astrogator.
      StateCalcVelocityAz<astrogator/StateCalcVelocityAz>
      StateCalcVelocityDifferenceOtherSegment<astrogator/StateCalcVelocityDifferenceOtherSegment>
      StateCalcVMagnitude<astrogator/StateCalcVMagnitude>
-     StateConfig<astrogator/StateConfig>
-     StateConfigCollection<astrogator/StateConfigCollection>
+     StateConfiguration<astrogator/StateConfiguration>
+     StateConfigurationCollection<astrogator/StateConfigurationCollection>
      StateTransformationFunction<astrogator/StateTransformationFunction>
      StochasticDensityCorrection<astrogator/StochasticDensityCorrection>
      StochasticModelParameters<astrogator/StochasticModelParameters>
