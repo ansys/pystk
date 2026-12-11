@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -147,16 +147,17 @@ __all__ = ["AccessCriterion", "AccessStoppingCondition", "AsTriggerCondition", "
 "StateCalcUnitAngularMomentumX", "StateCalcUnitAngularMomentumY", "StateCalcUnitAngularMomentumZ", "StateCalcUserValue",
 "StateCalcVMagnitude", "StateCalcValueAtSegment", "StateCalcValueAtSegmentOtherSat", "StateCalcVectorDec",
 "StateCalcVectorGeometryToolAngle", "StateCalcVectorMagnitude", "StateCalcVectorRA", "StateCalcVectorX",
-"StateCalcVectorY", "StateCalcVectorZ", "StateCalcVelocityAz", "StateCalcVelocityDifferenceOtherSegment", "StateConfig",
-"StateConfigCollection", "StateTransformationFunction", "StateType", "StochasticDensityCorrection", "StochasticModel",
-"StochasticModelParameters", "StochasticParameters", "StoppingCondition", "StoppingConditionCollection",
-"StoppingConditionElement", "StoppingConditionType", "SunPosition", "TabVecInterpolationMethod", "TargetSequenceAction",
-"TargeterGraph", "TargeterGraphActiveControl", "TargeterGraphActiveControlCollection", "TargeterGraphCollection",
-"TargeterGraphResult", "TargeterGraphResultCollection", "ThirdBodyFunction", "ThirdBodyMode",
-"ThrottleTableOperationMode", "ThrustType", "Thruster", "ThrusterDirection", "ThrusterSet", "ThrusterSetCollection",
-"TwoBodyFunction", "USStandardAtmosphere", "UpdateAction", "UpdateParameter", "UserVariable", "UserVariableCollection",
-"UserVariableDefinition", "UserVariableDefinitionCollection", "UserVariableUpdate", "UserVariableUpdateCollection",
-"VenusGRAM2005", "VenusGRAMDensityType", "YarkovskyFunc"]
+"StateCalcVectorY", "StateCalcVectorZ", "StateCalcVelocityAz", "StateCalcVelocityDifferenceOtherSegment",
+"StateConfiguration", "StateConfigurationCollection", "StateTransformationFunction", "StateType",
+"StochasticDensityCorrection", "StochasticModel", "StochasticModelParameters", "StochasticParameters",
+"StoppingCondition", "StoppingConditionCollection", "StoppingConditionElement", "StoppingConditionType", "SunPosition",
+"TabVecInterpolationMethod", "TargetSequenceAction", "TargeterGraph", "TargeterGraphActiveControl",
+"TargeterGraphActiveControlCollection", "TargeterGraphCollection", "TargeterGraphResult",
+"TargeterGraphResultCollection", "ThirdBodyFunction", "ThirdBodyMode", "ThrottleTableOperationMode", "ThrustType",
+"Thruster", "ThrusterDirection", "ThrusterSet", "ThrusterSetCollection", "TwoBodyFunction", "USStandardAtmosphere",
+"UpdateAction", "UpdateParameter", "UserVariable", "UserVariableCollection", "UserVariableDefinition",
+"UserVariableDefinitionCollection", "UserVariableUpdate", "UserVariableUpdateCollection", "VenusGRAM2005",
+"VenusGRAMDensityType", "YarkovskyFunc"]
 
 from ctypes import POINTER
 from enum import IntEnum
@@ -12078,7 +12079,7 @@ class AttitudeControlFinitePlugin(IAttitudeControlFinite, IAttitudeControl, IRun
     _vtable_offset = IAttitudeControlFinite._vtable_offset + IAttitudeControlFinite._num_methods
     _select_plugin_by_name_method_offset = 1
     _get_plugin_name_method_offset = 2
-    _get_plugin_config_method_offset = 3
+    _get_plugin_configuration_method_offset = 3
     _metadata = {
         "iid_data" : (4812995807923834646, 2141921776763325865),
         "vtable_reference" : IAttitudeControlFinite._vtable_offset + IAttitudeControlFinite._num_methods - 1,
@@ -12102,16 +12103,16 @@ class AttitudeControlFinitePlugin(IAttitudeControlFinite, IAttitudeControl, IRun
         """Get the selected plugin's name."""
         return self._intf.get_property(AttitudeControlFinitePlugin._metadata, AttitudeControlFinitePlugin._get_plugin_name_metadata)
 
-    _get_plugin_config_metadata = { "offset" : _get_plugin_config_method_offset,
+    _get_plugin_configuration_metadata = { "offset" : _get_plugin_configuration_method_offset,
             "arg_types" : (POINTER(agcom.PVOID),),
             "marshallers" : (agmarshall.InterfaceOutArg,) }
     @property
-    def plugin_config(self) -> "PluginProperties":
+    def plugin_configuration(self) -> "PluginProperties":
         """Get the properties of the selected plugin."""
-        return self._intf.get_property(AttitudeControlFinitePlugin._metadata, AttitudeControlFinitePlugin._get_plugin_config_metadata)
+        return self._intf.get_property(AttitudeControlFinitePlugin._metadata, AttitudeControlFinitePlugin._get_plugin_configuration_metadata)
 
     _property_names[plugin_name] = "plugin_name"
-    _property_names[plugin_config] = "plugin_config"
+    _property_names[plugin_configuration] = "plugin_configuration"
 
     def __init__(self, source_object=None):
         """Construct an object of type AttitudeControlFinitePlugin."""
@@ -13941,7 +13942,7 @@ class ProfileSearchPlugin(IProfile, IRuntimeTypeInfoProvider, SupportsDeleteCall
     _vtable_offset = IProfile._vtable_offset + IProfile._num_methods
     _get_controls_method_offset = 1
     _get_results_method_offset = 2
-    _get_plugin_config_method_offset = 3
+    _get_plugin_configuration_method_offset = 3
     _get_plugin_identifier_method_offset = 4
     _get_scripting_tool_method_offset = 5
     _get_reset_controls_before_run_method_offset = 6
@@ -13972,13 +13973,13 @@ class ProfileSearchPlugin(IProfile, IRuntimeTypeInfoProvider, SupportsDeleteCall
         """Get the selected equality constraints."""
         return self._intf.get_property(ProfileSearchPlugin._metadata, ProfileSearchPlugin._get_results_metadata)
 
-    _get_plugin_config_metadata = { "offset" : _get_plugin_config_method_offset,
+    _get_plugin_configuration_metadata = { "offset" : _get_plugin_configuration_method_offset,
             "arg_types" : (POINTER(agcom.PVOID),),
             "marshallers" : (agmarshall.InterfaceOutArg,) }
     @property
-    def plugin_config(self) -> "PluginProperties":
+    def plugin_configuration(self) -> "PluginProperties":
         """Get the properties of the selected plugin."""
-        return self._intf.get_property(ProfileSearchPlugin._metadata, ProfileSearchPlugin._get_plugin_config_metadata)
+        return self._intf.get_property(ProfileSearchPlugin._metadata, ProfileSearchPlugin._get_plugin_configuration_metadata)
 
     _get_plugin_identifier_metadata = { "offset" : _get_plugin_identifier_method_offset,
             "arg_types" : (POINTER(agcom.BSTR),),
@@ -14029,7 +14030,7 @@ class ProfileSearchPlugin(IProfile, IRuntimeTypeInfoProvider, SupportsDeleteCall
 
     _property_names[controls] = "controls"
     _property_names[results] = "results"
-    _property_names[plugin_config] = "plugin_config"
+    _property_names[plugin_configuration] = "plugin_configuration"
     _property_names[plugin_identifier] = "plugin_identifier"
     _property_names[scripting_tool] = "scripting_tool"
     _property_names[reset_controls_before_run] = "reset_controls_before_run"
@@ -16061,7 +16062,7 @@ class SearchPluginControl(SupportsDeleteCallback):
     _get_parent_segment_name_method_offset = 3
     _get_initial_value_method_offset = 4
     _get_plugin_identifier_method_offset = 5
-    _get_plugin_config_method_offset = 6
+    _get_plugin_configuration_method_offset = 6
     _get_dimension_method_offset = 7
     _get_use_custom_display_unit_method_offset = 8
     _set_use_custom_display_unit_method_offset = 9
@@ -16117,13 +16118,13 @@ class SearchPluginControl(SupportsDeleteCallback):
         """Get the plugin identifier."""
         return self._intf.get_property(SearchPluginControl._metadata, SearchPluginControl._get_plugin_identifier_metadata)
 
-    _get_plugin_config_metadata = { "offset" : _get_plugin_config_method_offset,
+    _get_plugin_configuration_metadata = { "offset" : _get_plugin_configuration_method_offset,
             "arg_types" : (POINTER(agcom.PVOID),),
             "marshallers" : (agmarshall.InterfaceOutArg,) }
     @property
-    def plugin_config(self) -> "PluginProperties":
+    def plugin_configuration(self) -> "PluginProperties":
         """Get the properties of the selected plugin."""
-        return self._intf.get_property(SearchPluginControl._metadata, SearchPluginControl._get_plugin_config_metadata)
+        return self._intf.get_property(SearchPluginControl._metadata, SearchPluginControl._get_plugin_configuration_metadata)
 
     _get_dimension_metadata = { "offset" : _get_dimension_method_offset,
             "arg_types" : (POINTER(agcom.BSTR),),
@@ -16183,7 +16184,7 @@ class SearchPluginControl(SupportsDeleteCallback):
     _property_names[parent_segment_name] = "parent_segment_name"
     _property_names[initial_value] = "initial_value"
     _property_names[plugin_identifier] = "plugin_identifier"
-    _property_names[plugin_config] = "plugin_config"
+    _property_names[plugin_configuration] = "plugin_configuration"
     _property_names[dimension] = "dimension"
     _property_names[use_custom_display_unit] = "use_custom_display_unit"
     _property_names[custom_display_unit] = "custom_display_unit"
@@ -16296,7 +16297,7 @@ class SearchPluginResult(SupportsDeleteCallback):
     _get_current_value_method_offset = 2
     _get_parent_segment_name_method_offset = 3
     _get_plugin_identifier_method_offset = 4
-    _get_plugin_config_method_offset = 5
+    _get_plugin_configuration_method_offset = 5
     _get_dimension_method_offset = 6
     _get_use_custom_display_unit_method_offset = 7
     _set_use_custom_display_unit_method_offset = 8
@@ -16343,13 +16344,13 @@ class SearchPluginResult(SupportsDeleteCallback):
         """Get the plugin identifier."""
         return self._intf.get_property(SearchPluginResult._metadata, SearchPluginResult._get_plugin_identifier_metadata)
 
-    _get_plugin_config_metadata = { "offset" : _get_plugin_config_method_offset,
+    _get_plugin_configuration_metadata = { "offset" : _get_plugin_configuration_method_offset,
             "arg_types" : (POINTER(agcom.PVOID),),
             "marshallers" : (agmarshall.InterfaceOutArg,) }
     @property
-    def plugin_config(self) -> "PluginProperties":
+    def plugin_configuration(self) -> "PluginProperties":
         """Get the properties of the selected plugin."""
-        return self._intf.get_property(SearchPluginResult._metadata, SearchPluginResult._get_plugin_config_metadata)
+        return self._intf.get_property(SearchPluginResult._metadata, SearchPluginResult._get_plugin_configuration_metadata)
 
     _get_dimension_metadata = { "offset" : _get_dimension_method_offset,
             "arg_types" : (POINTER(agcom.BSTR),),
@@ -16401,7 +16402,7 @@ class SearchPluginResult(SupportsDeleteCallback):
     _property_names[current_value] = "current_value"
     _property_names[parent_segment_name] = "parent_segment_name"
     _property_names[plugin_identifier] = "plugin_identifier"
-    _property_names[plugin_config] = "plugin_config"
+    _property_names[plugin_configuration] = "plugin_configuration"
     _property_names[dimension] = "dimension"
     _property_names[use_custom_display_unit] = "use_custom_display_unit"
     _property_names[custom_display_unit] = "custom_display_unit"
@@ -32369,7 +32370,7 @@ class DensityModelPlugin(IComponentInfo, ICloneable, SupportsDeleteCallback):
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_plugin_identifier_method_offset = 1
     _set_plugin_identifier_method_offset = 2
-    _get_plugin_config_method_offset = 3
+    _get_plugin_configuration_method_offset = 3
     _get_use_approximate_altitude_method_offset = 4
     _set_use_approximate_altitude_method_offset = 5
     _get_computes_temperature_method_offset = 6
@@ -32441,13 +32442,13 @@ class DensityModelPlugin(IComponentInfo, ICloneable, SupportsDeleteCallback):
     def plugin_identifier(self, value:str) -> None:
         return self._intf.set_property(DensityModelPlugin._metadata, DensityModelPlugin._set_plugin_identifier_metadata, value)
 
-    _get_plugin_config_metadata = { "offset" : _get_plugin_config_method_offset,
+    _get_plugin_configuration_metadata = { "offset" : _get_plugin_configuration_method_offset,
             "arg_types" : (POINTER(agcom.PVOID),),
             "marshallers" : (agmarshall.InterfaceOutArg,) }
     @property
-    def plugin_config(self) -> "PluginProperties":
+    def plugin_configuration(self) -> "PluginProperties":
         """Get the properties of the selected plugin."""
-        return self._intf.get_property(DensityModelPlugin._metadata, DensityModelPlugin._get_plugin_config_metadata)
+        return self._intf.get_property(DensityModelPlugin._metadata, DensityModelPlugin._get_plugin_configuration_metadata)
 
     _get_use_approximate_altitude_metadata = { "offset" : _get_use_approximate_altitude_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
@@ -32812,7 +32813,7 @@ class DensityModelPlugin(IComponentInfo, ICloneable, SupportsDeleteCallback):
         return self._intf.set_property(DensityModelPlugin._metadata, DensityModelPlugin._set_n_plate_definition_file_metadata, value)
 
     _property_names[plugin_identifier] = "plugin_identifier"
-    _property_names[plugin_config] = "plugin_config"
+    _property_names[plugin_configuration] = "plugin_configuration"
     _property_names[use_approximate_altitude] = "use_approximate_altitude"
     _property_names[computes_temperature] = "computes_temperature"
     _property_names[computes_pressure] = "computes_pressure"
@@ -39437,7 +39438,7 @@ class HPOPPluginFunction(IComponentInfo, ICloneable, SupportsDeleteCallback):
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_plugin_identifier_method_offset = 1
     _set_plugin_identifier_method_offset = 2
-    _get_plugin_config_method_offset = 3
+    _get_plugin_configuration_method_offset = 3
     _metadata = {
         "iid_data" : (5135535344191633106, 602002093220550285),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -39461,16 +39462,16 @@ class HPOPPluginFunction(IComponentInfo, ICloneable, SupportsDeleteCallback):
     def plugin_identifier(self, value:str) -> None:
         return self._intf.set_property(HPOPPluginFunction._metadata, HPOPPluginFunction._set_plugin_identifier_metadata, value)
 
-    _get_plugin_config_metadata = { "offset" : _get_plugin_config_method_offset,
+    _get_plugin_configuration_metadata = { "offset" : _get_plugin_configuration_method_offset,
             "arg_types" : (POINTER(agcom.PVOID),),
             "marshallers" : (agmarshall.InterfaceOutArg,) }
     @property
-    def plugin_config(self) -> "PluginProperties":
+    def plugin_configuration(self) -> "PluginProperties":
         """Get the properties of the selected plugin."""
-        return self._intf.get_property(HPOPPluginFunction._metadata, HPOPPluginFunction._get_plugin_config_metadata)
+        return self._intf.get_property(HPOPPluginFunction._metadata, HPOPPluginFunction._get_plugin_configuration_metadata)
 
     _property_names[plugin_identifier] = "plugin_identifier"
-    _property_names[plugin_config] = "plugin_config"
+    _property_names[plugin_configuration] = "plugin_configuration"
 
     def __init__(self, source_object=None):
         """Construct an object of type HPOPPluginFunction."""
@@ -39499,7 +39500,7 @@ class EOMFuncPluginFunction(IComponentInfo, ICloneable, SupportsDeleteCallback):
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_plugin_identifier_method_offset = 1
     _set_plugin_identifier_method_offset = 2
-    _get_plugin_config_method_offset = 3
+    _get_plugin_configuration_method_offset = 3
     _metadata = {
         "iid_data" : (5640738595954450013, 12839189695345551745),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -39523,16 +39524,16 @@ class EOMFuncPluginFunction(IComponentInfo, ICloneable, SupportsDeleteCallback):
     def plugin_identifier(self, value:str) -> None:
         return self._intf.set_property(EOMFuncPluginFunction._metadata, EOMFuncPluginFunction._set_plugin_identifier_metadata, value)
 
-    _get_plugin_config_metadata = { "offset" : _get_plugin_config_method_offset,
+    _get_plugin_configuration_metadata = { "offset" : _get_plugin_configuration_method_offset,
             "arg_types" : (POINTER(agcom.PVOID),),
             "marshallers" : (agmarshall.InterfaceOutArg,) }
     @property
-    def plugin_config(self) -> "PluginProperties":
+    def plugin_configuration(self) -> "PluginProperties":
         """Get the properties of the selected plugin."""
-        return self._intf.get_property(EOMFuncPluginFunction._metadata, EOMFuncPluginFunction._get_plugin_config_metadata)
+        return self._intf.get_property(EOMFuncPluginFunction._metadata, EOMFuncPluginFunction._get_plugin_configuration_metadata)
 
     _property_names[plugin_identifier] = "plugin_identifier"
-    _property_names[plugin_config] = "plugin_config"
+    _property_names[plugin_configuration] = "plugin_configuration"
 
     def __init__(self, source_object=None):
         """Construct an object of type EOMFuncPluginFunction."""
@@ -41835,7 +41836,7 @@ class DragModelPlugin(IComponentInfo, ICloneable, SupportsDeleteCallback):
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_plugin_identifier_method_offset = 1
     _set_plugin_identifier_method_offset = 2
-    _get_plugin_config_method_offset = 3
+    _get_plugin_configuration_method_offset = 3
     _metadata = {
         "iid_data" : (5420962221798197527, 7363402891109486008),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -41859,16 +41860,16 @@ class DragModelPlugin(IComponentInfo, ICloneable, SupportsDeleteCallback):
     def plugin_identifier(self, value:str) -> None:
         return self._intf.set_property(DragModelPlugin._metadata, DragModelPlugin._set_plugin_identifier_metadata, value)
 
-    _get_plugin_config_metadata = { "offset" : _get_plugin_config_method_offset,
+    _get_plugin_configuration_metadata = { "offset" : _get_plugin_configuration_method_offset,
             "arg_types" : (POINTER(agcom.PVOID),),
             "marshallers" : (agmarshall.InterfaceOutArg,) }
     @property
-    def plugin_config(self) -> "PluginProperties":
+    def plugin_configuration(self) -> "PluginProperties":
         """Get the properties of the selected plugin."""
-        return self._intf.get_property(DragModelPlugin._metadata, DragModelPlugin._get_plugin_config_metadata)
+        return self._intf.get_property(DragModelPlugin._metadata, DragModelPlugin._get_plugin_configuration_metadata)
 
     _property_names[plugin_identifier] = "plugin_identifier"
-    _property_names[plugin_config] = "plugin_config"
+    _property_names[plugin_configuration] = "plugin_configuration"
 
     def __init__(self, source_object=None):
         """Construct an object of type DragModelPlugin."""
@@ -41897,7 +41898,7 @@ class SRPReflectionPlugin(IComponentInfo, ICloneable, SupportsDeleteCallback):
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_plugin_identifier_method_offset = 1
     _set_plugin_identifier_method_offset = 2
-    _get_plugin_config_method_offset = 3
+    _get_plugin_configuration_method_offset = 3
     _get_atmosphere_altitude_method_offset = 4
     _set_atmosphere_altitude_method_offset = 5
     _get_shadow_model_method_offset = 6
@@ -41936,13 +41937,13 @@ class SRPReflectionPlugin(IComponentInfo, ICloneable, SupportsDeleteCallback):
     def plugin_identifier(self, value:str) -> None:
         return self._intf.set_property(SRPReflectionPlugin._metadata, SRPReflectionPlugin._set_plugin_identifier_metadata, value)
 
-    _get_plugin_config_metadata = { "offset" : _get_plugin_config_method_offset,
+    _get_plugin_configuration_metadata = { "offset" : _get_plugin_configuration_method_offset,
             "arg_types" : (POINTER(agcom.PVOID),),
             "marshallers" : (agmarshall.InterfaceOutArg,) }
     @property
-    def plugin_config(self) -> "PluginProperties":
+    def plugin_configuration(self) -> "PluginProperties":
         """Get the properties of the selected plugin."""
-        return self._intf.get_property(SRPReflectionPlugin._metadata, SRPReflectionPlugin._get_plugin_config_metadata)
+        return self._intf.get_property(SRPReflectionPlugin._metadata, SRPReflectionPlugin._get_plugin_configuration_metadata)
 
     _get_atmosphere_altitude_metadata = { "offset" : _get_atmosphere_altitude_method_offset,
             "arg_types" : (POINTER(agcom.DOUBLE),),
@@ -42058,7 +42059,7 @@ class SRPReflectionPlugin(IComponentInfo, ICloneable, SupportsDeleteCallback):
         return self._intf.set_property(SRPReflectionPlugin._metadata, SRPReflectionPlugin._set_use_stochastic_srp_coefficient_metadata, value)
 
     _property_names[plugin_identifier] = "plugin_identifier"
-    _property_names[plugin_config] = "plugin_config"
+    _property_names[plugin_configuration] = "plugin_configuration"
     _property_names[atmosphere_altitude] = "atmosphere_altitude"
     _property_names[shadow_model] = "shadow_model"
     _property_names[sun_position] = "sun_position"
@@ -42915,7 +42916,7 @@ class EnginePlugin(IComponentInfo, ICloneable, SupportsDeleteCallback):
     _set_g_method_offset = 2
     _get_plugin_identifier_method_offset = 3
     _set_plugin_identifier_method_offset = 4
-    _get_plugin_config_method_offset = 5
+    _get_plugin_configuration_method_offset = 5
     _metadata = {
         "iid_data" : (4645754171018441633, 17531116121104762554),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -42954,17 +42955,17 @@ class EnginePlugin(IComponentInfo, ICloneable, SupportsDeleteCallback):
     def plugin_identifier(self, value:str) -> None:
         return self._intf.set_property(EnginePlugin._metadata, EnginePlugin._set_plugin_identifier_metadata, value)
 
-    _get_plugin_config_metadata = { "offset" : _get_plugin_config_method_offset,
+    _get_plugin_configuration_metadata = { "offset" : _get_plugin_configuration_method_offset,
             "arg_types" : (POINTER(agcom.PVOID),),
             "marshallers" : (agmarshall.InterfaceOutArg,) }
     @property
-    def plugin_config(self) -> "PluginProperties":
+    def plugin_configuration(self) -> "PluginProperties":
         """Get the properties of the plugin."""
-        return self._intf.get_property(EnginePlugin._metadata, EnginePlugin._get_plugin_config_metadata)
+        return self._intf.get_property(EnginePlugin._metadata, EnginePlugin._get_plugin_configuration_metadata)
 
     _property_names[g] = "g"
     _property_names[plugin_identifier] = "plugin_identifier"
-    _property_names[plugin_config] = "plugin_config"
+    _property_names[plugin_configuration] = "plugin_configuration"
 
     def __init__(self, source_object=None):
         """Construct an object of type EnginePlugin."""
@@ -55411,7 +55412,7 @@ class FlightDynamicsRecord(IComponentInfo, ICloneable, SupportsDeleteCallback):
     _get_record_time_stamp_method_offset = 3
     _get_propagator_name_method_offset = 4
     _get_propagator_method_offset = 5
-    _get_state_config_properties_method_offset = 6
+    _get_state_configuration_properties_method_offset = 6
     _export_propulsion_to_browser_method_offset = 7
     _metadata = {
         "iid_data" : (5483155947268462567, 8876247271768353951),
@@ -55460,13 +55461,13 @@ class FlightDynamicsRecord(IComponentInfo, ICloneable, SupportsDeleteCallback):
         """The numerical propagator (force model and integrator) configuration associated with this record"""
         return self._intf.get_property(FlightDynamicsRecord._metadata, FlightDynamicsRecord._get_propagator_metadata)
 
-    _get_state_config_properties_metadata = { "offset" : _get_state_config_properties_method_offset,
+    _get_state_configuration_properties_metadata = { "offset" : _get_state_configuration_properties_method_offset,
             "arg_types" : (POINTER(agcom.PVOID),),
             "marshallers" : (agmarshall.InterfaceOutArg,) }
     @property
-    def state_config_properties(self) -> "StateConfigCollection":
+    def state_configuration_properties(self) -> "StateConfigurationCollection":
         """State Config. properties"""
-        return self._intf.get_property(FlightDynamicsRecord._metadata, FlightDynamicsRecord._get_state_config_properties_metadata)
+        return self._intf.get_property(FlightDynamicsRecord._metadata, FlightDynamicsRecord._get_state_configuration_properties_metadata)
 
     _export_propulsion_to_browser_metadata = { "offset" : _export_propulsion_to_browser_method_offset,
             "arg_types" : (),
@@ -55479,7 +55480,7 @@ class FlightDynamicsRecord(IComponentInfo, ICloneable, SupportsDeleteCallback):
     _property_names[record_time_stamp] = "record_time_stamp"
     _property_names[propagator_name] = "propagator_name"
     _property_names[propagator] = "propagator"
-    _property_names[state_config_properties] = "state_config_properties"
+    _property_names[state_configuration_properties] = "state_configuration_properties"
 
     def __init__(self, source_object=None):
         """Construct an object of type FlightDynamicsRecord."""
@@ -55501,7 +55502,7 @@ class FlightDynamicsRecord(IComponentInfo, ICloneable, SupportsDeleteCallback):
 agcls.AgClassCatalog.add_catalog_entry((4807092537151161144, 1177068905856649), FlightDynamicsRecord)
 agcls.AgTypeNameMap["FlightDynamicsRecord"] = FlightDynamicsRecord
 
-class StateConfig(SupportsDeleteCallback):
+class StateConfiguration(SupportsDeleteCallback):
     """The state configuration properties."""
 
     _num_methods = 3
@@ -55515,7 +55516,7 @@ class StateConfig(SupportsDeleteCallback):
     }
     _property_names = {}
     def _get_property(self, attrname):
-        return get_interface_property(attrname, StateConfig)
+        return get_interface_property(attrname, StateConfiguration)
 
     _get_name_metadata = { "offset" : _get_name_method_offset,
             "arg_types" : (POINTER(agcom.BSTR),),
@@ -55523,7 +55524,7 @@ class StateConfig(SupportsDeleteCallback):
     @property
     def name(self) -> str:
         """State config. property name"""
-        return self._intf.get_property(StateConfig._metadata, StateConfig._get_name_metadata)
+        return self._intf.get_property(StateConfiguration._metadata, StateConfiguration._get_name_metadata)
 
     _get_value_metadata = { "offset" : _get_value_method_offset,
             "arg_types" : (POINTER(agcom.Variant),),
@@ -55531,7 +55532,7 @@ class StateConfig(SupportsDeleteCallback):
     @property
     def value(self) -> typing.Any:
         """State config. property value"""
-        return self._intf.get_property(StateConfig._metadata, StateConfig._get_value_metadata)
+        return self._intf.get_property(StateConfiguration._metadata, StateConfiguration._get_value_metadata)
 
     _get_description_metadata = { "offset" : _get_description_method_offset,
             "arg_types" : (POINTER(agcom.BSTR),),
@@ -55539,16 +55540,16 @@ class StateConfig(SupportsDeleteCallback):
     @property
     def description(self) -> str:
         """State config. property description"""
-        return self._intf.get_property(StateConfig._metadata, StateConfig._get_description_metadata)
+        return self._intf.get_property(StateConfiguration._metadata, StateConfiguration._get_description_metadata)
 
     _property_names[name] = "name"
     _property_names[value] = "value"
     _property_names[description] = "description"
 
     def __init__(self, source_object=None):
-        """Construct an object of type StateConfig."""
+        """Construct an object of type StateConfiguration."""
         SupportsDeleteCallback.__init__(self)
-        initialize_from_source_object(self, source_object, StateConfig)
+        initialize_from_source_object(self, source_object, StateConfiguration)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
     def __eq__(self, other):
@@ -55556,12 +55557,12 @@ class StateConfig(SupportsDeleteCallback):
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, StateConfig, [StateConfig, ])
+        set_class_attribute(self, attrname, value, StateConfiguration, [StateConfiguration, ])
 
-agcls.AgClassCatalog.add_catalog_entry((5147056345731206153, 4050656358881841821), StateConfig)
-agcls.AgTypeNameMap["StateConfig"] = StateConfig
+agcls.AgClassCatalog.add_catalog_entry((5147056345731206153, 4050656358881841821), StateConfiguration)
+agcls.AgTypeNameMap["StateConfiguration"] = StateConfiguration
 
-class StateConfigCollection(SupportsDeleteCallback):
+class StateConfigurationCollection(SupportsDeleteCallback):
     """The list of state config. properties."""
 
     _num_methods = 5
@@ -55577,13 +55578,13 @@ class StateConfigCollection(SupportsDeleteCallback):
     }
     _property_names = {}
     def _get_property(self, attrname):
-        return get_interface_property(attrname, StateConfigCollection)
+        return get_interface_property(attrname, StateConfigurationCollection)
     def __iter__(self):
-        """Create an iterator for the StateConfigCollection object."""
+        """Create an iterator for the StateConfigurationCollection object."""
         self.__dict__["_enumerator"] = self._new_enum
         self._enumerator.reset()
         return self
-    def __next__(self) -> "StateConfig":
+    def __next__(self) -> "StateConfiguration":
         """Return the next element in the collection."""
         if self._enumerator is None:
             raise StopIteration
@@ -55595,9 +55596,9 @@ class StateConfigCollection(SupportsDeleteCallback):
     _item_metadata = { "offset" : _item_method_offset,
             "arg_types" : (agcom.Variant, POINTER(agcom.PVOID),),
             "marshallers" : (agmarshall.VariantArg, agmarshall.InterfaceOutArg,) }
-    def item(self, index_or_name:typing.Any) -> "StateConfig":
+    def item(self, index_or_name:typing.Any) -> "StateConfiguration":
         """Allow you to iterate through the collection."""
-        return self._intf.invoke(StateConfigCollection._metadata, StateConfigCollection._item_metadata, index_or_name, OutArg())
+        return self._intf.invoke(StateConfigurationCollection._metadata, StateConfigurationCollection._item_metadata, index_or_name, OutArg())
 
     _get__new_enum_metadata = { "offset" : _get__new_enum_method_offset,
             "arg_types" : (POINTER(agcom.PVOID),),
@@ -55605,7 +55606,7 @@ class StateConfigCollection(SupportsDeleteCallback):
     @property
     def _new_enum(self) -> EnumeratorProxy:
         """Allow you to enumerate through the collection."""
-        return self._intf.get_property(StateConfigCollection._metadata, StateConfigCollection._get__new_enum_metadata)
+        return self._intf.get_property(StateConfigurationCollection._metadata, StateConfigurationCollection._get__new_enum_metadata)
 
     _get_count_metadata = { "offset" : _get_count_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -55613,21 +55614,21 @@ class StateConfigCollection(SupportsDeleteCallback):
     @property
     def count(self) -> int:
         """Return the size of the collection."""
-        return self._intf.get_property(StateConfigCollection._metadata, StateConfigCollection._get_count_metadata)
+        return self._intf.get_property(StateConfigurationCollection._metadata, StateConfigurationCollection._get_count_metadata)
 
     _get_item_by_index_metadata = { "offset" : _get_item_by_index_method_offset,
             "arg_types" : (agcom.INT, POINTER(agcom.PVOID),),
             "marshallers" : (agmarshall.IntArg, agmarshall.InterfaceOutArg,) }
-    def get_item_by_index(self, index:int) -> "StateConfig":
+    def get_item_by_index(self, index:int) -> "StateConfiguration":
         """Retrieve a state config property in the collection by index."""
-        return self._intf.invoke(StateConfigCollection._metadata, StateConfigCollection._get_item_by_index_metadata, index, OutArg())
+        return self._intf.invoke(StateConfigurationCollection._metadata, StateConfigurationCollection._get_item_by_index_metadata, index, OutArg())
 
     _get_item_by_name_metadata = { "offset" : _get_item_by_name_method_offset,
             "arg_types" : (agcom.BSTR, POINTER(agcom.PVOID),),
             "marshallers" : (agmarshall.BStrArg, agmarshall.InterfaceOutArg,) }
-    def get_item_by_name(self, name:str) -> "StateConfig":
+    def get_item_by_name(self, name:str) -> "StateConfiguration":
         """Retrieve a state config property in the collection by name."""
-        return self._intf.invoke(StateConfigCollection._metadata, StateConfigCollection._get_item_by_name_metadata, name, OutArg())
+        return self._intf.invoke(StateConfigurationCollection._metadata, StateConfigurationCollection._get_item_by_name_metadata, name, OutArg())
 
     __getitem__ = item
 
@@ -55636,9 +55637,9 @@ class StateConfigCollection(SupportsDeleteCallback):
     _property_names[count] = "count"
 
     def __init__(self, source_object=None):
-        """Construct an object of type StateConfigCollection."""
+        """Construct an object of type StateConfigurationCollection."""
         SupportsDeleteCallback.__init__(self)
-        initialize_from_source_object(self, source_object, StateConfigCollection)
+        initialize_from_source_object(self, source_object, StateConfigurationCollection)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
     def __eq__(self, other):
@@ -55646,10 +55647,10 @@ class StateConfigCollection(SupportsDeleteCallback):
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, StateConfigCollection, [StateConfigCollection, ])
+        set_class_attribute(self, attrname, value, StateConfigurationCollection, [StateConfigurationCollection, ])
 
-agcls.AgClassCatalog.add_catalog_entry((5361079505222259205, 3206329748982143674), StateConfigCollection)
-agcls.AgTypeNameMap["StateConfigCollection"] = StateConfigCollection
+agcls.AgClassCatalog.add_catalog_entry((5361079505222259205, 3206329748982143674), StateConfigurationCollection)
+agcls.AgTypeNameMap["StateConfigurationCollection"] = StateConfigurationCollection
 
 class NPlateStochasticParameter(SupportsDeleteCallback):
     """Properties for individual NPlate Stochastic Parameter."""

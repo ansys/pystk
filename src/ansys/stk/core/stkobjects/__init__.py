@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -389,8 +389,8 @@ __all__ = ["AberrationType", "Access", "AccessAdvancedSettings", "AccessAllowedT
 "StarGraphics", "StarGraphics3D", "StarInformation", "StarReferenceFrame", "StatisticType", "Subset",
 "SurfaceLinesTerrain", "SurfaceReference", "Swath", "SwathComputationalMethod", "SystemNoiseTemperature",
 "TIREMPolarizationType", "Target", "TargetGraphics", "TargetGraphics3D", "TargetSelectionMethod",
-"TargetSelectionMethod", "TargetSelectionMethodClosingVelocity", "TargetSelectionMethodPriority",
-"TargetSelectionMethodRange", "Terrain", "TerrainCollection", "TerrainFileType", "TerrainNormalSlopeAzimuth",
+"TargetSelectionMethodClosingVelocity", "TargetSelectionMethodPriority", "TargetSelectionMethodRange",
+"TargetSelectionMethodType", "Terrain", "TerrainCollection", "TerrainFileType", "TerrainNormalSlopeAzimuth",
 "TerrainNormalType", "TextOutlineStyle", "ThirdBodyGravitySourceType", "TickData", "Tileset3D", "Tileset3DCollection",
 "Tileset3DSourceType", "TimeIntervalCollection", "TimeIntervalCollectionReadOnly", "TimePeriod", "TimePeriodValue",
 "TimePeriodValueType", "TimeVaryingExtremum", "TrackMode", "TrajectoryType",
@@ -7669,7 +7669,7 @@ LimitsExceededBehaviorType.IGNORE_OBJECT.__doc__ = "Ignore Object limits exceede
 
 agcls.AgTypeNameMap["LimitsExceededBehaviorType"] = LimitsExceededBehaviorType
 
-class TargetSelectionMethod(IntEnum):
+class TargetSelectionMethodType(IntEnum):
     """Target Selection Method types."""
 
     RANGE = 0
@@ -7679,11 +7679,11 @@ class TargetSelectionMethod(IntEnum):
     PRIORITY = 2
     """Select an target based a user defined priority."""
 
-TargetSelectionMethod.RANGE.__doc__ = "Select a target based on the minimum range."
-TargetSelectionMethod.CLOSING_VELOCITY.__doc__ = "Select a target based on the maximum closing velocity."
-TargetSelectionMethod.PRIORITY.__doc__ = "Select an target based a user defined priority."
+TargetSelectionMethodType.RANGE.__doc__ = "Select a target based on the minimum range."
+TargetSelectionMethodType.CLOSING_VELOCITY.__doc__ = "Select a target based on the maximum closing velocity."
+TargetSelectionMethodType.PRIORITY.__doc__ = "Select an target based a user defined priority."
 
-agcls.AgTypeNameMap["TargetSelectionMethod"] = TargetSelectionMethod
+agcls.AgTypeNameMap["TargetSelectionMethodType"] = TargetSelectionMethodType
 
 class AntennaGraphicsCoordinateSystem(IntEnum):
     """Coordinate system for defining antenna graphics resolution."""
@@ -11024,7 +11024,7 @@ class IAccessConstraint(object):
     >>>
     >>> access = scenario.get_access_between_objects_by_path(object1, object2)
 
-    Configure the access interval to the availability time span of the object where access is being computed to:
+    Configure the access interval to the availability time span of the object for which access is being computed:
     >>> # STKObjectRoot root: STK Object Model root
     >>>
     >>> satellite = root.get_object_from_path("Satellite/MySatellite")
@@ -11079,7 +11079,7 @@ class IAccessConstraint(object):
     >>> # AccessConstraintCollection accessConstraints: Access Constraint collection
     >>>
     >>> # To make this more efficient, wrap this method between calls to root.BeginUpdate() and root.EndUpdate()
-    >>> # Attitude constraint
+    >>> # Altitude constraint
     >>> altitude = accessConstraints.add_constraint(AccessConstraintType.ALTITUDE)
     >>> altitude.enable_minimum = True
     >>> altitude.minimum = 20.5  # km
@@ -14469,9 +14469,9 @@ class ITargetSelectionMethod(object):
 
     _get_type_metadata = { "offset" : _get_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
-            "marshallers" : (agmarshall.EnumArg(TargetSelectionMethod),) }
+            "marshallers" : (agmarshall.EnumArg(TargetSelectionMethodType),) }
     @property
-    def type(self) -> "TargetSelectionMethod":
+    def type(self) -> "TargetSelectionMethodType":
         """Get the target selection method type enumeration."""
         return self._intf.get_property(ITargetSelectionMethod._metadata, ITargetSelectionMethod._get_type_metadata)
 
@@ -20199,7 +20199,7 @@ class STKObjectRoot(ISTKObject, ILifetimeInformation, IAnimation, SupportsDelete
     >>> # Now switch control to the desktop application and create another facility.
     >>> # The user interface becomes unresponsive.
     >>>
-    >>> # Now open a tkinter window that processing Windows messages.
+    >>> # Now open a tkinter window that processes Windows messages.
     >>> from tkinter import Tk
     >>>
     >>> window = Tk()
@@ -21813,7 +21813,7 @@ class AccessConstraintCollection(SupportsDeleteCallback):
 
     Examples
     --------
-    Get handle to the object access constraints:
+    Get a handle to the object access constraints:
     >>> # Satellite satellite: Satellite object
     >>> accessConstraints = satellite.access_constraints
     """
@@ -22923,7 +22923,7 @@ class Graphics3DDetailThreshold(SupportsDeleteCallback):
 
     Examples
     --------
-    Modify the Detail Thresholds Levels:
+    Modify the Detail Threshold Levels:
     >>> # Satellite satellite: Satellite object
     >>> details = satellite.graphics_3d.model.detail_threshold
     >>> details.enable_detail_threshold = True
@@ -34908,7 +34908,7 @@ class Facility(ISTKObject, IGroundLocation, ILifetimeInformation, IDisplayTime, 
 
     Get the cartesian position of a facility:
     >>> # Facility facility: Facility Object
-    >>> (x, y, z) = facility.position.query_cartesian()
+    >>> x, y, z = facility.position.query_cartesian()
 
     Set the geodetic position of a facility:
     >>> # Facility facility: Facility Object
@@ -37436,7 +37436,7 @@ class DataProviderCollection(SupportsDeleteCallback):
     >>> satvy = satVelDP.data_sets.get_data_set_by_name("y").get_values()
     >>> satvz = satVelDP.data_sets.get_data_set_by_name("z").get_values()
 
-    Use a Time Dependent Data Provider and requesting only specified elements:
+    Use a time-dependent data provider and request only specified elements:
     >>> # STKObjectRoot root: STK Object Model root
     >>> # Satellite satellite: Satellite object
     >>> # Scenario scenario: Scenario object
@@ -38094,7 +38094,7 @@ class DataProviderResultDataSetCollection(SupportsDeleteCallback):
     >>> # convert dataset collection in a row format as a Pandas DataFrame with default numeric row index
     >>> coverage_df = coverage_data.data_sets.to_pandas_dataframe()
 
-    Load a Numpy array with flight profile data:
+    Load a NumPy array with flight profile data:
     >>> # Aircraft aircraft: Aircraft object
     >>> from scipy.spatial import ConvexHull
     >>> import matplotlib.pyplot as plt
@@ -38108,10 +38108,10 @@ class DataProviderResultDataSetCollection(SupportsDeleteCallback):
     >>>     self.get_scenario().start_time, self.get_scenario().stop_time, time_step_sec, field_names
     >>> )
     >>>
-    >>> # convert dataset collection in a row format as a Numpy array
+    >>> # convert dataset collection in a row format as a NumPy array
     >>> flight_profile_data_arr = flight_profile_data.data_sets.to_numpy_array()
     >>>
-    >>> # plot estimated fligth envelope as a convex hull
+    >>> # plot estimated flight envelope as a convex hull
     >>> hull = ConvexHull(flight_profile_data_arr)
     >>>
     >>> plt.figure(figsize=(15, 10))
@@ -42440,8 +42440,8 @@ class Graphics3DDataDisplayElement(SupportsDeleteCallback):
     _set_y_origin_method_offset = 12
     _get_y_method_offset = 13
     _set_y_method_offset = 14
-    _get_title_method_offset = 15
-    _set_title_method_offset = 16
+    _get_show_title_method_offset = 15
+    _set_show_title_method_offset = 16
     _get_font_size_method_offset = 17
     _set_font_size_method_offset = 18
     _get_font_color_method_offset = 19
@@ -42593,20 +42593,20 @@ class Graphics3DDataDisplayElement(SupportsDeleteCallback):
     def y(self, y:int) -> None:
         return self._intf.set_property(Graphics3DDataDisplayElement._metadata, Graphics3DDataDisplayElement._set_y_metadata, y)
 
-    _get_title_metadata = { "offset" : _get_title_method_offset,
+    _get_show_title_metadata = { "offset" : _get_show_title_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def title(self) -> bool:
+    def show_title(self) -> bool:
         """Opt whether to show the title of the data display."""
-        return self._intf.get_property(Graphics3DDataDisplayElement._metadata, Graphics3DDataDisplayElement._get_title_metadata)
+        return self._intf.get_property(Graphics3DDataDisplayElement._metadata, Graphics3DDataDisplayElement._get_show_title_metadata)
 
-    _set_title_metadata = { "offset" : _set_title_method_offset,
+    _set_show_title_metadata = { "offset" : _set_show_title_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @title.setter
-    def title(self, title:bool) -> None:
-        return self._intf.set_property(Graphics3DDataDisplayElement._metadata, Graphics3DDataDisplayElement._set_title_metadata, title)
+    @show_title.setter
+    def show_title(self, title:bool) -> None:
+        return self._intf.set_property(Graphics3DDataDisplayElement._metadata, Graphics3DDataDisplayElement._set_show_title_metadata, title)
 
     _get_font_size_metadata = { "offset" : _get_font_size_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -42899,7 +42899,7 @@ class Graphics3DDataDisplayElement(SupportsDeleteCallback):
     _property_names[x] = "x"
     _property_names[y_origin] = "y_origin"
     _property_names[y] = "y"
-    _property_names[title] = "title"
+    _property_names[show_title] = "show_title"
     _property_names[font_size] = "font_size"
     _property_names[font_color] = "font_color"
     _property_names[format] = "format"
@@ -59558,7 +59558,7 @@ class VehicleGraphics3DSystemsCollection(SupportsDeleteCallback):
 
     Examples
     --------
-    Add Fixed System Orbit System in 3D Display:
+    Add Fixed Orbit System in 3D Display:
     >>> # Satellite satellite: Satellite object
     >>> orbitsystems = satellite.graphics_3d.orbit_systems
     >>> orbitsystems.fixed_by_window.show_graphics = True
@@ -68999,7 +68999,7 @@ class MTO(ISTKObject, ILifetimeInformation, SupportsDeleteCallback):
     Examples
     --------
     Load multi-track object (MTO) track points from a file:
-    >>> # load_points expects the path an Ephemeris file path
+    >>> # load_points expects the path to an ephemeris file
     >>> # MTO mto: MTO Object
     >>> track2 = mto.tracks.add(2)
     >>> installPath = r"C:\Program Files\AGI\STK_ODTK 13" if os.name == "nt" else os.environ["STK_INSTALL_DIR"]
@@ -75301,7 +75301,7 @@ class Chain(ISTKObject, ILifetimeInformation, SupportsDeleteCallback):
 
     Examples
     --------
-    Print the strand intervals of chain object:
+    Print the strand intervals of the chain object:
     >>> # Chain chain: Chain Object
     >>> # Compute the chain access if not done already.
     >>> chain.compute_access()
@@ -78404,7 +78404,7 @@ class FigureOfMerit(ISTKObject, ILifetimeInformation, SupportsDeleteCallback):
     >>> contours.color_method = FigureOfMeritGraphics2DColorMethod.COLOR_RAMP
     >>> contours.level_attributes.remove_all()
     >>>
-    >>> contours.level_attributes.add_level_range(590, 660, 10)  # Start, Start, Step
+    >>> contours.level_attributes.add_level_range(590, 660, 10)  # Start, Stop, Step
     >>> contours.ramp_color.start_color = Colors.Red
     >>> contours.ramp_color.end_color = Colors.Blue
 
@@ -134429,17 +134429,17 @@ class DirectionProviderObject(IDirectionProvider, SupportsDeleteCallback):
 
     _get_target_selection_method_type_metadata = { "offset" : _get_target_selection_method_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
-            "marshallers" : (agmarshall.EnumArg(TargetSelectionMethod),) }
+            "marshallers" : (agmarshall.EnumArg(TargetSelectionMethodType),) }
     @property
-    def target_selection_method_type(self) -> "TargetSelectionMethod":
+    def target_selection_method_type(self) -> "TargetSelectionMethodType":
         """Get or set the method type used to determine which targets are selected for steering."""
         return self._intf.get_property(DirectionProviderObject._metadata, DirectionProviderObject._get_target_selection_method_type_metadata)
 
     _set_target_selection_method_type_metadata = { "offset" : _set_target_selection_method_type_method_offset,
             "arg_types" : (agcom.LONG,),
-            "marshallers" : (agmarshall.EnumArg(TargetSelectionMethod),) }
+            "marshallers" : (agmarshall.EnumArg(TargetSelectionMethodType),) }
     @target_selection_method_type.setter
-    def target_selection_method_type(self, value:"TargetSelectionMethod") -> None:
+    def target_selection_method_type(self, value:"TargetSelectionMethodType") -> None:
         return self._intf.set_property(DirectionProviderObject._metadata, DirectionProviderObject._set_target_selection_method_type_metadata, value)
 
     _get_target_selection_method_metadata = { "offset" : _get_target_selection_method_method_offset,

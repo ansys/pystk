@@ -45,7 +45,7 @@ Overview
 
             * - :py:attr:`~ansys.stk.core.stkx.STKXApplication.allow_external_connect`
               - Allow external connections.
-            * - :py:attr:`~ansys.stk.core.stkx.STKXApplication.connect_auth_mode`
+            * - :py:attr:`~ansys.stk.core.stkx.STKXApplication.connect_authentication_mode`
               - Get or set the authentication mode for connect.
             * - :py:attr:`~ansys.stk.core.stkx.STKXApplication.connect_max_connections`
               - Specify the maximum number of Connect connections to allow.
@@ -99,8 +99,8 @@ Property detail
 
     Allow external connections.
 
-.. py:property:: connect_auth_mode
-    :canonical: ansys.stk.core.stkx.STKXApplication.connect_auth_mode
+.. py:property:: connect_authentication_mode
+    :canonical: ansys.stk.core.stkx.STKXApplication.connect_authentication_mode
     :type: STKXConnectAuthenticationMode
 
     Get or set the authentication mode for connect.

@@ -38,7 +38,7 @@ Write documentation
 
 The documentation generator used in PySTK is `Sphinx`_. Most of the documents
 are written in `reStructuredText`_. Some parts of the documentation, like the
-:ref:`examples <Examples>`, use mix of `markdown`_ and Python. If
+:ref:`examples <Examples>`, use a mix of `markdown`_ and Python. If
 you are interested in writing examples, see the :ref:`writing examples <write-examples>`
 section.
 
@@ -51,9 +51,9 @@ files.
 The layout of the ``doc/source`` directory is reflected in the slug of the
 online documentation. For example, the
 ``doc/source/contribute/documentarian.rst`` renders as
-``https://docs.pystk.com/contribute/documentarian``.
+``https://stk.docs.pyansys.com/contribute/documentarian``.
 
-Thus, if you create a new file, it important to follow these rules:
+Thus, if you create a new file, it is important to follow these rules:
 
 - Use lowercase letters for file and directory names
 - Use short and descriptive names
@@ -62,7 +62,7 @@ Thus, if you create a new file, it important to follow these rules:
 
 All files need to be included in a table of contents. No dangling files are
 permitted. If a file is not included in the table of contents, Sphinx raises a
-warning that makes the build to fail.
+warning that causes the build to fail.
 
 A table of contents can be declared using a directive like this:
 
@@ -121,7 +121,82 @@ Finally, here are some tips for writing examples:
   yourself. However, do include the graphics widgets (2D or 3D) at points in
   your example. When the documentation is built, a screenshot of the widget
   is inserted in its place. Jupyter widgets are included in
-  :py:mod:`~ansys.stk.core.experimental.jupyterwidgets`.
+  :py:mod:`~ansys.stk.core.experimental.jupyterwidgets`. Show the widget at
+  every point where a screenshot should appear.
+
+  To include a 2D widget, use:
+
+  .. code-block:: python
+
+      from ansys.stk.core.experimental.jupyterwidgets import MapWidget
+
+      map_plotter = MapWidget(root, 640, 480)
+
+      map_plotter.show()
+
+  To include a 3D widget, use:
+
+  .. code-block:: python
+
+      from ansys.stk.core.experimental.jupyterwidgets import GlobeWidget
+
+      globe_plotter = GlobeWidget(root, 640, 480)
+
+      globe_plotter.show()
+
+- The documentation build also inserts screenshots of graphs. Show the graph
+  with ``matplotlib`` or another Python plotting library at every point where
+  a screenshot of it should appear.
+
+- Use a fixed time frame for the scenario. This keeps the scenario consistent
+  across documentation builds, instead of changing with the current date.
+
+Set up the example
+------------------
+
+Create a branch off the PySTK repository. The branch name must follow the
+`PyAnsys branch naming conventions`_.
+
+Add the path to your example, such as ``examples/hohmann-transfer``, to
+``doc/source/examples.rst``. This file defines how the examples section of the
+documentation is built. Each ``.. nbgallery::`` directive renders a thumbnail
+gallery. Place your example under the gallery that matches its type. For
+example, examples about orbital maneuvers go under the ``Orbital maneuvers``
+gallery. If no gallery fits, add a new heading, caption, and gallery.
+
+If your example needs dependencies that are not already in the ``doc`` group of
+``pyproject.toml``, add them there. Use the version installed on your machine.
+The dependency bot keeps it up to date afterward.
+
+Follow the style conventions
+----------------------------
+
+- Follow the `PyAnsys documentation style`_. Write headings in sentence case
+  and use the present tense.
+- Avoid the first person and minimize the second person. Use the imperative
+  voice instead.
+- Use LaTeX for latitude and longitude coordinates, angles, and orbital
+  parameters.
+- Insert two blank lines between the import statements and the first
+  instruction after them.
+- Use inline highlights for paths to objects and for the names of interfaces,
+  classes, methods, properties, and enumerations.
+- Sort imports in three groups: standard library, third-party, and local
+  packages. Within each group, use alphabetical order.
+
+Check the code style
+--------------------
+
+All examples must pass the code-style check. It enforces rules such as the
+maximum line length, double quotes for strings, no trailing spaces, and
+minimum docstring coverage. Run it locally with:
+
+.. code-block:: text
+
+    tox -e code-style
+
+This command formats the committed files to follow the code-style rules. Stage
+the formatted files and commit them.
 
 .. _write-snippets:
 
@@ -131,7 +206,7 @@ Write a new code snippet
 The :ref:`code snippets <PySTK code snippets>` demonstrate how to perform
 common tasks in PySTK. Code snippets are written in `pytest`_ test functions
 in the `code snippet directory`_ and are run as part of the
-tests. They are also included in the documentation, providing PySTK users
+tests. They are also included in the documentation, providing PySTK users with
 useful templates for the building blocks of PySTK scenario design. This
 enables the snippets to appear:
 
@@ -248,9 +323,6 @@ different environments for cleaning the build, running the tests, and building
 the documentation in different formats such as HTML or PDF. The following
 environments are available:
 
-The following
-environments are available:
-
 .. jinja:: toxenvs
 
     .. dropdown:: Documentation environments
@@ -281,5 +353,5 @@ Two environment variables are available for the documentation build:
   built.
 
 By using these environment variables, you can speed up the build process. This
-allows to shorten the build time when only certain parts of the documentation
+allows you to shorten the build time when only certain parts of the documentation
 are modified.
