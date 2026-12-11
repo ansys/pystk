@@ -5,7 +5,6 @@ MissileAerodynamicStrategy
 
    IntEnum
 
-
 .. py:currentmodule:: MissileAerodynamicStrategy
 
 Overview

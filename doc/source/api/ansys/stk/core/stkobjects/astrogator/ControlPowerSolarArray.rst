@@ -5,7 +5,6 @@ ControlPowerSolarArray
 
    IntEnum
 
-
 .. py:currentmodule:: ControlPowerSolarArray
 
 Overview

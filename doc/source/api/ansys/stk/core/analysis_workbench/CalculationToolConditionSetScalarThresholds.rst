@@ -41,7 +41,6 @@ Overview
               - The input threshold values, flags indicating whether to include conditions above the highest and below the lowest threhsolds, and corresponding labels.
 
 
-
 Import detail
 -------------
 
@@ -83,15 +82,8 @@ Property detail
 
     The input threshold values, flags indicating whether to include conditions above the highest and below the lowest threhsolds, and corresponding labels.
 
-
 Method detail
 -------------
-
-
-
-
-
-
 
 .. py:method:: set_thresholds_and_labels(self, thresholds: list, threshold_labels: list) -> None
     :canonical: ansys.stk.core.analysis_workbench.CalculationToolConditionSetScalarThresholds.set_thresholds_and_labels
@@ -108,6 +100,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

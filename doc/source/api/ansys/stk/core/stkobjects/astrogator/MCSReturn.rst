@@ -24,7 +24,6 @@ Overview
               - Get or set the state of the segment.
 
 
-
 Import detail
 -------------
 

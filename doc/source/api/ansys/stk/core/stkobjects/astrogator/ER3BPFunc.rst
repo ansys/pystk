@@ -40,7 +40,6 @@ Overview
               - Get the true anomaly used for initializing ideal secondary.
 
 
-
 Import detail
 -------------
 

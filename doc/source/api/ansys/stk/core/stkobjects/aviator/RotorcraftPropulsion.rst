@@ -26,7 +26,6 @@ Overview
               - Get or set the rotorcraft's powerplant type.
 
 
-
 Import detail
 -------------
 

@@ -41,7 +41,6 @@ Overview
               - Get a texture filter with the following properties: MinificationFilter: Nearest, MagnificationFilter: Nearest, WrapS: Repeat, WrapT: Repeat.
 
 
-
 Import detail
 -------------
 
@@ -76,7 +75,6 @@ Property detail
     :type: TextureFilter2D
 
     Get a texture filter with the following properties: MinificationFilter: Nearest, MagnificationFilter: Nearest, WrapS: Repeat, WrapT: Repeat.
-
 
 Method detail
 -------------
@@ -132,8 +130,5 @@ Method detail
     :Returns:
 
         :obj:`~TextureFilter2D`
-
-
-
 
 

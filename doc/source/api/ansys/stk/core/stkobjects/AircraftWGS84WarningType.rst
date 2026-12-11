@@ -5,7 +5,6 @@ AircraftWGS84WarningType
 
    IntEnum
 
-
 .. py:currentmodule:: AircraftWGS84WarningType
 
 Overview

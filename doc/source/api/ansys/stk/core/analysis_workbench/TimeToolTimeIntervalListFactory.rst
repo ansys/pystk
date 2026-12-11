@@ -47,8 +47,6 @@ Import detail
 
     from ansys.stk.core.analysis_workbench import TimeToolTimeIntervalListFactory
 
-
-
 Method detail
 -------------
 
@@ -213,4 +211,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
+
 

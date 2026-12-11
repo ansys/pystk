@@ -5,7 +5,6 @@ IonosphericFadingLossModelType
 
    IntEnum
 
-
 .. py:currentmodule:: IonosphericFadingLossModelType
 
 Overview

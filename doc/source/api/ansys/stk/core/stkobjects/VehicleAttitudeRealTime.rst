@@ -49,7 +49,6 @@ Overview
               - Look ahead method can be extrapolate or hold.
 
 
-
 Import detail
 -------------
 
@@ -84,7 +83,6 @@ Property detail
     :type: VehicleLookAheadMethod
 
     Look ahead method can be extrapolate or hold.
-
 
 Method detail
 -------------
@@ -199,8 +197,6 @@ Method detail
 
         :obj:`~None`
 
-
-
 .. py:method:: clear_all(self) -> None
     :canonical: ansys.stk.core.stkobjects.VehicleAttitudeRealTime.clear_all
 
@@ -209,8 +205,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 

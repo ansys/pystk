@@ -7,12 +7,12 @@ IVehicleHPOPDragModel
 
 .. py:currentmodule:: IVehicleHPOPDragModel
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects import IVehicleHPOPDragModel
-
 
 

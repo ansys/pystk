@@ -39,7 +39,6 @@ Overview
               - Return the number of elements in a collection.
 
 
-
 Import detail
 -------------
 
@@ -63,7 +62,6 @@ Property detail
 
     Return the number of elements in a collection.
 
-
 Method detail
 -------------
 
@@ -80,7 +78,6 @@ Method detail
     :Returns:
 
         :obj:`~IVehicleGraphics2DTimeComponentsElement`
-
 
 .. py:method:: item(self, index: int) -> IVehicleGraphics2DTimeComponentsElement
     :canonical: ansys.stk.core.stkobjects.VehicleGraphics2DTimeComponentsCollection.item

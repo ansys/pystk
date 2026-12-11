@@ -67,7 +67,6 @@ Overview
               - Get or set the temperature of the fuel tank. Uses Temperature Dimension.
 
 
-
 Import detail
 -------------
 
@@ -181,26 +180,8 @@ Property detail
 
     Get or set the temperature of the fuel tank. Uses Temperature Dimension.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: get_in_frame_name(self, frame_name: str) -> State
     :canonical: ansys.stk.core.stkobjects.astrogator.State.get_in_frame_name
@@ -216,16 +197,6 @@ Method detail
 
         :obj:`~State`
 
-
-
-
-
-
-
-
-
-
-
 .. py:method:: set_element_type(self, element_type: ElementSetType) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.State.set_element_type
 
@@ -239,8 +210,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 

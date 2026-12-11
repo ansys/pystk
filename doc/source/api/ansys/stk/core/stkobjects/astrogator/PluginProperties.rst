@@ -33,7 +33,6 @@ Overview
               - Return an array of all available properties.
 
 
-
 Import detail
 -------------
 
@@ -51,10 +50,8 @@ Property detail
 
     Return an array of all available properties.
 
-
 Method detail
 -------------
-
 
 .. py:method:: get_property(self, path: str) -> typing.Any
     :canonical: ansys.stk.core.stkobjects.astrogator.PluginProperties.get_property
@@ -85,4 +82,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

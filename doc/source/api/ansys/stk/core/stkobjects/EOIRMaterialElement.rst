@@ -40,7 +40,6 @@ Overview
               - Property used to access the temperature model.
 
 
-
 Import detail
 -------------
 

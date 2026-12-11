@@ -24,7 +24,6 @@ Overview
               - Longitude of a point used in defining an area target as a pattern. Uses Longitude Dimension.
 
 
-
 Import detail
 -------------
 

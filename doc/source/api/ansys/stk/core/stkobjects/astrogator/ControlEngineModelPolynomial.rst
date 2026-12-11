@@ -5,7 +5,6 @@ ControlEngineModelPolynomial
 
    IntEnum
 
-
 .. py:currentmodule:: ControlEngineModelPolynomial
 
 Overview

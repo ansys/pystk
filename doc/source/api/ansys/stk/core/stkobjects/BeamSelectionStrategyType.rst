@@ -5,7 +5,6 @@ BeamSelectionStrategyType
 
    IntEnum
 
-
 .. py:currentmodule:: BeamSelectionStrategyType
 
 Overview

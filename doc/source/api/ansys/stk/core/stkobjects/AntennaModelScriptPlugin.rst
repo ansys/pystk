@@ -24,7 +24,6 @@ Overview
               - Get or set the script plugin filename.
 
 
-
 Import detail
 -------------
 

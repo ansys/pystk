@@ -33,7 +33,6 @@ Overview
               - Get or set the maximum number of frames used to determine frame rate. More frames means that the frame rate is averaged over a longer period of time and will fluctuate less than fewer frames would. The minimum value is 2.
 
 
-
 Import detail
 -------------
 
@@ -57,12 +56,8 @@ Property detail
 
     Get or set the maximum number of frames used to determine frame rate. More frames means that the frame rate is averaged over a longer period of time and will fluctuate less than fewer frames would. The minimum value is 2.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: reset(self) -> None
     :canonical: ansys.stk.core.graphics.FrameRate.reset
@@ -72,4 +67,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

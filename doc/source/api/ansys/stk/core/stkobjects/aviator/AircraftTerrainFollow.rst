@@ -33,8 +33,6 @@ Import detail
 
     from ansys.stk.core.stkobjects.aviator import AircraftTerrainFollow
 
-
-
 Method detail
 -------------
 
@@ -60,4 +58,5 @@ Method detail
     :Returns:
 
         :obj:`~AircraftTerrainFollowModel`
+
 

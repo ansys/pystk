@@ -26,7 +26,6 @@ Overview
               - Get or set the altitude rate of the aircraft at the end of the procedure.
 
 
-
 Import detail
 -------------
 

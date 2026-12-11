@@ -24,7 +24,6 @@ Overview
               - Minimum and maximum time intervals for determining if two or more coverage intervals occur within a specified time interval.
 
 
-
 Import detail
 -------------
 

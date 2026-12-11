@@ -26,7 +26,6 @@ Overview
               - Step size value. Uses Time Dimension.
 
 
-
 Import detail
 -------------
 

@@ -45,7 +45,6 @@ Overview
               - Whether or not the SAR sensor tracks the altitude of the sensor's parent object.
 
 
-
 Import detail
 -------------
 
@@ -99,21 +98,8 @@ Property detail
 
     Whether or not the SAR sensor tracks the altitude of the sensor's parent object.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_elevation_angles(self, min: typing.Any, max: typing.Any) -> None
     :canonical: ansys.stk.core.stkobjects.SensorSARPattern.set_elevation_angles
@@ -130,6 +116,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

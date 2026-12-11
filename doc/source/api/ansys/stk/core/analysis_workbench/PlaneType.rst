@@ -5,7 +5,6 @@ PlaneType
 
    IntEnum
 
-
 .. py:currentmodule:: PlaneType
 
 Overview

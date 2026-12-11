@@ -30,7 +30,6 @@ Overview
               - Get the positions outlining the solid. Three array elements (in the order x, y, z) constitute one position.
 
 
-
 Import detail
 -------------
 

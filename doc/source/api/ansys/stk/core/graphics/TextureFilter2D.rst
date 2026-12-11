@@ -36,7 +36,6 @@ Overview
               - Get the texture wrap for the t direction.
 
 
-
 Import detail
 -------------
 

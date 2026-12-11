@@ -35,8 +35,6 @@ Import detail
 
     from ansys.stk.core.graphics import ConvolutionFilterFactory
 
-
-
 Method detail
 -------------
 
@@ -96,4 +94,5 @@ Method detail
     :Returns:
 
         :obj:`~IConvolutionFilter`
+
 

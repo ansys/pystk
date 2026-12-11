@@ -5,7 +5,6 @@ DisplayTimesType
 
    IntEnum
 
-
 .. py:currentmodule:: DisplayTimesType
 
 Overview

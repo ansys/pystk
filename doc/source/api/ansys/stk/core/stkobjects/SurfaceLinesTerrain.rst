@@ -5,7 +5,6 @@ SurfaceLinesTerrain
 
    IntEnum
 
-
 .. py:currentmodule:: SurfaceLinesTerrain
 
 Overview

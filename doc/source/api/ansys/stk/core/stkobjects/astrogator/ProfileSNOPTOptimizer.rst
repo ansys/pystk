@@ -48,7 +48,6 @@ Overview
               - Undocumented in the SNOPT literature, and included here for completeness in terms of tolerance options.
 
 
-
 Import detail
 -------------
 

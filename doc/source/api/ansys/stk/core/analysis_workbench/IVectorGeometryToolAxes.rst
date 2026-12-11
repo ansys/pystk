@@ -86,7 +86,6 @@ Property detail
 
     Return the Z axis of the component.
 
-
 Method detail
 -------------
 
@@ -121,7 +120,6 @@ Method detail
     :Returns:
 
         :obj:`~AnalysisWorkbenchAxesFindInAxesWithRateResult`
-
 
 .. py:method:: transform(self, epoch: typing.Any, output_axes: IVectorGeometryToolAxes, vector_in_my_axes: ICartesian3Vector) -> AnalysisWorkbenchAxesTransformResult
     :canonical: ansys.stk.core.analysis_workbench.IVectorGeometryToolAxes.transform
@@ -160,8 +158,5 @@ Method detail
     :Returns:
 
         :obj:`~AnalysisWorkbenchAxesTransformWithRateResult`
-
-
-
 
 

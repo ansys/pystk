@@ -5,7 +5,6 @@ SRPCorrectionType
 
    IntEnum
 
-
 .. py:currentmodule:: SRPCorrectionType
 
 Overview

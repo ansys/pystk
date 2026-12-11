@@ -5,7 +5,6 @@ ExtremumType
 
    IntFlag
 
-
 .. py:currentmodule:: ExtremumType
 
 Overview

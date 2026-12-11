@@ -39,7 +39,6 @@ Overview
               - Number of items in the collection.
 
 
-
 Import detail
 -------------
 
@@ -63,7 +62,6 @@ Property detail
 
     Number of items in the collection.
 
-
 Method detail
 -------------
 
@@ -82,7 +80,6 @@ Method detail
     :Returns:
 
         :obj:`~Graphics3DModelItem`
-
 
 .. py:method:: item(self, index: int) -> Graphics3DModelItem
     :canonical: ansys.stk.core.stkobjects.Graphics3DModelCollection.item

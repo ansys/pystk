@@ -5,7 +5,6 @@ Graphics3DMarkerOriginType
 
    IntEnum
 
-
 .. py:currentmodule:: Graphics3DMarkerOriginType
 
 Overview

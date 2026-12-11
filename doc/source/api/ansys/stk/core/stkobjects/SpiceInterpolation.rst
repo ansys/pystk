@@ -5,7 +5,6 @@ SpiceInterpolation
 
    IntEnum
 
-
 .. py:currentmodule:: SpiceInterpolation
 
 Overview

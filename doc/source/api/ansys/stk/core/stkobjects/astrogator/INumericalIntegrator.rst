@@ -7,12 +7,12 @@ INumericalIntegrator
 
 .. py:currentmodule:: INumericalIntegrator
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects.astrogator import INumericalIntegrator
-
 
 

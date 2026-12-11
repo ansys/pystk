@@ -24,7 +24,6 @@ Overview
               - The Sun's well-known axes.
 
 
-
 Import detail
 -------------
 

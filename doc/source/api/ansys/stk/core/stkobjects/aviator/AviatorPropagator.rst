@@ -35,7 +35,6 @@ Overview
               - Get the Aviator mission.
 
 
-
 Examples
 --------
 
@@ -89,13 +88,8 @@ Property detail
 
     Get the Aviator mission.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: propagate(self) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.AviatorPropagator.propagate
@@ -105,4 +99,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

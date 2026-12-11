@@ -59,7 +59,6 @@ Overview
               - Default text outline style.
 
 
-
 Examples
 --------
 
@@ -97,7 +96,6 @@ Property detail
     :type: int
 
     Chunk terrain cache size (MB).
-
 
 .. py:property:: draw_on_terrain
     :canonical: ansys.stk.core.stkobjects.ScenarioGraphics3D.draw_on_terrain
@@ -153,7 +151,6 @@ Property detail
 
     Default text outline style.
 
-
 Method detail
 -------------
 
@@ -165,14 +162,6 @@ Method detail
     :Returns:
 
         :obj:`~list`
-
-
-
-
-
-
-
-
 
 .. py:method:: hide_object(self, trunc_path: str, window_id: str) -> None
     :canonical: ansys.stk.core.stkobjects.ScenarioGraphics3D.hide_object
@@ -206,10 +195,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
 .. py:method:: show_object(self, trunc_path: str, window_id: str) -> None
     :canonical: ansys.stk.core.stkobjects.ScenarioGraphics3D.show_object
 
@@ -241,13 +226,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
 
 

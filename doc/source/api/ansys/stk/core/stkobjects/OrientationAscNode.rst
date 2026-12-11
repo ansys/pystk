@@ -5,7 +5,6 @@ OrientationAscNode
 
    IntEnum
 
-
 .. py:currentmodule:: OrientationAscNode
 
 Overview

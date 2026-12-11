@@ -26,7 +26,6 @@ Overview
               - Get or set the wind speed value.
 
 
-
 Import detail
 -------------
 

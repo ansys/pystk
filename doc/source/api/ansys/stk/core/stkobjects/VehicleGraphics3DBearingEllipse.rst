@@ -34,7 +34,6 @@ Overview
               - Define the minor axis for the ellipse. The value must be greater than 0. Uses Distance Dimension.
 
 
-
 Import detail
 -------------
 

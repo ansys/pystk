@@ -5,7 +5,6 @@ SpaceEnvironmentMagneticFieldColorScaleType
 
    IntEnum
 
-
 .. py:currentmodule:: SpaceEnvironmentMagneticFieldColorScaleType
 
 Overview

@@ -5,7 +5,6 @@ LagrangeLibrationPointType
 
    IntEnum
 
-
 .. py:currentmodule:: LagrangeLibrationPointType
 
 Overview

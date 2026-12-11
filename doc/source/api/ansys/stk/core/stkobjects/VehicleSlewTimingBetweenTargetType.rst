@@ -5,7 +5,6 @@ VehicleSlewTimingBetweenTargetType
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleSlewTimingBetweenTargetType
 
 Overview

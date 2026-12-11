@@ -5,7 +5,6 @@ FeatureCodes
 
    IntEnum
 
-
 .. py:currentmodule:: FeatureCodes
 
 Overview

@@ -49,7 +49,6 @@ Overview
               - Number of items in the collection.
 
 
-
 Import detail
 -------------
 
@@ -66,7 +65,6 @@ Property detail
     :type: int
 
     Number of items in the collection.
-
 
 Method detail
 -------------
@@ -104,7 +102,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: deconflict(self) -> None
     :canonical: ansys.stk.core.stkobjects.TimeIntervalCollection.deconflict
@@ -197,4 +194,5 @@ Method detail
     :Returns:
 
         :obj:`~list`
+
 

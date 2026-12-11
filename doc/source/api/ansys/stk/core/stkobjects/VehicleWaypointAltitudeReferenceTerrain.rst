@@ -26,7 +26,6 @@ Overview
               - Get or set the terrain interpolation method to be used to define the height of the vehicle with respect to terrain data.
 
 
-
 Import detail
 -------------
 

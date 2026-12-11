@@ -5,7 +5,6 @@ SensorAltitudeCrossingSideType
 
    IntEnum
 
-
 .. py:currentmodule:: SensorAltitudeCrossingSideType
 
 Overview

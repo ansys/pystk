@@ -7,12 +7,12 @@ ICatalogAirport
 
 .. py:currentmodule:: ICatalogAirport
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects.aviator import ICatalogAirport
-
 
 

@@ -36,7 +36,6 @@ Overview
               - Opt whether to display static graphics: all ellipses are displayed in the graphics windows.
 
 
-
 Import detail
 -------------
 

@@ -65,7 +65,6 @@ Overview
               - Enable the ability to view the volume as a wireframe.
 
 
-
 Import detail
 -------------
 
@@ -179,26 +178,8 @@ Property detail
 
     Enable the ability to view the volume as a wireframe.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_number_of_points(self, azimuth_start: float, azimuth_stop: float, azimuth_num_points: int, elevation_start: float, elevation_stop: float, elevation_num_points: int) -> None
     :canonical: ansys.stk.core.stkobjects.RadarCrossSectionVolumeGraphics.set_number_of_points
@@ -247,12 +228,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
 
 

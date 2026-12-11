@@ -48,7 +48,6 @@ Overview
               - Get or set the SNR contour type.
 
 
-
 Import detail
 -------------
 

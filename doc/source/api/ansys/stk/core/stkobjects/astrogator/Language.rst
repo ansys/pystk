@@ -5,7 +5,6 @@ Language
 
    IntEnum
 
-
 .. py:currentmodule:: Language
 
 Overview

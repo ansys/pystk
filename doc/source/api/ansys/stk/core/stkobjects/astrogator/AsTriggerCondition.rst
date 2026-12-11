@@ -45,7 +45,6 @@ Overview
               - Get or set the value to satisfy the condition. Dimension depends on CalcObject.
 
 
-
 Import detail
 -------------
 
@@ -93,13 +92,8 @@ Property detail
 
     Get or set the value to satisfy the condition. Dimension depends on CalcObject.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: copy_calculation_object_to_clipboard(self) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.AsTriggerCondition.copy_calculation_object_to_clipboard
@@ -110,8 +104,6 @@ Method detail
 
         :obj:`~None`
 
-
-
 .. py:method:: paste_calculation_object_from_clipboard(self) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.AsTriggerCondition.paste_calculation_object_from_clipboard
 
@@ -120,10 +112,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
 
 

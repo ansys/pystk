@@ -18,4 +18,3 @@ Import detail
     from ansys.stk.core.stkx import Draw2DElemCollection
 
 
-

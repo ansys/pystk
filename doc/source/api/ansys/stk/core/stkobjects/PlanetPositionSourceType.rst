@@ -5,7 +5,6 @@ PlanetPositionSourceType
 
    IntEnum
 
-
 .. py:currentmodule:: PlanetPositionSourceType
 
 Overview

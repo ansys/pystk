@@ -5,7 +5,6 @@ ChainOptimalStrandMetricType
 
    IntEnum
 
-
 .. py:currentmodule:: ChainOptimalStrandMetricType
 
 Overview

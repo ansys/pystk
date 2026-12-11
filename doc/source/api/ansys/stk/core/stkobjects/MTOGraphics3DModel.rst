@@ -34,7 +34,6 @@ Overview
               - Opt whether to have the Z axis point to nadir (to orient it as an aircraft) or not (to orient it as a surface vehicle).
 
 
-
 Import detail
 -------------
 

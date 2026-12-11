@@ -51,7 +51,6 @@ Overview
               - Get the current folder's name.
 
 
-
 Import detail
 -------------
 
@@ -93,11 +92,8 @@ Property detail
 
     Get the current folder's name.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: duplicate_component(self, index_or_component_name: typing.Any, new_component_name: str) -> IComponentInfo
     :canonical: ansys.stk.core.stkobjects.ComponentInfoCollection.duplicate_component
@@ -114,8 +110,6 @@ Method detail
     :Returns:
 
         :obj:`~IComponentInfo`
-
-
 
 .. py:method:: get_folder(self, index_or_name: typing.Any) -> ComponentInfoCollection
     :canonical: ansys.stk.core.stkobjects.ComponentInfoCollection.get_folder

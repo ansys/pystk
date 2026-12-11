@@ -28,7 +28,6 @@ Overview
               - The input scalar component used to compute the derivative.
 
 
-
 Import detail
 -------------
 

@@ -47,7 +47,6 @@ Overview
               - Get or set the number of times the aircraft will fly the pattern.
 
 
-
 Import detail
 -------------
 
@@ -107,21 +106,8 @@ Property detail
 
     Get or set the number of times the aircraft will fly the pattern.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_control_limit(self, control_limit_mode: BasicManeuverStrategyNavigationControlLimit, control_limit_value: float) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.BasicManeuverStrategyWeave.set_control_limit
@@ -138,4 +124,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

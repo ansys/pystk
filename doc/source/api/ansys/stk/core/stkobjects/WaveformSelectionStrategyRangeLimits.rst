@@ -52,7 +52,6 @@ Overview
               - Get or set the ultra long range waveform.
 
 
-
 Import detail
 -------------
 

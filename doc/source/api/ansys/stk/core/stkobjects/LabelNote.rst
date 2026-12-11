@@ -28,7 +28,6 @@ Overview
               - Property specifying when the note is displayed. A member of the NoteShowType enumeration.
 
 
-
 Import detail
 -------------
 

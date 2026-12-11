@@ -5,7 +5,6 @@ VolumeSatisfactionDurationType
 
    IntEnum
 
-
 .. py:currentmodule:: VolumeSatisfactionDurationType
 
 Overview

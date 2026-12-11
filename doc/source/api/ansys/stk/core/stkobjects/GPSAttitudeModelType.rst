@@ -5,7 +5,6 @@ GPSAttitudeModelType
 
    IntEnum
 
-
 .. py:currentmodule:: GPSAttitudeModelType
 
 Overview

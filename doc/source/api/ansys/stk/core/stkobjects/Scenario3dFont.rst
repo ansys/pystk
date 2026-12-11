@@ -39,7 +39,6 @@ Overview
               - Font size in points.
 
 
-
 Import detail
 -------------
 
@@ -81,12 +80,8 @@ Property detail
 
     Font size in points.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: is_font_available(self, name: str) -> bool
     :canonical: ansys.stk.core.stkobjects.Scenario3dFont.is_font_available
@@ -101,10 +96,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
-
-
 
 

@@ -26,7 +26,6 @@ Overview
               - Get or set whether the emitters from the active CommSystem object are included in their interference computation.
 
 
-
 Import detail
 -------------
 

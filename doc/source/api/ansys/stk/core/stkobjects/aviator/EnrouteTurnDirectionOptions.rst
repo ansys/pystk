@@ -24,7 +24,6 @@ Overview
               - Option for the second turn.
 
 
-
 Import detail
 -------------
 

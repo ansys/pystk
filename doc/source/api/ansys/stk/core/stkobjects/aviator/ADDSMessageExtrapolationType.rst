@@ -5,7 +5,6 @@ ADDSMessageExtrapolationType
 
    IntEnum
 
-
 .. py:currentmodule:: ADDSMessageExtrapolationType
 
 Overview

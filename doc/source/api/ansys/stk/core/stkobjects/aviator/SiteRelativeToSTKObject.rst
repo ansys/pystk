@@ -41,7 +41,6 @@ Overview
               - Return the valid object names.
 
 
-
 Import detail
 -------------
 
@@ -83,11 +82,8 @@ Property detail
 
     Return the valid object names.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: get_as_site(self) -> ISite
     :canonical: ansys.stk.core.stkobjects.aviator.SiteRelativeToSTKObject.get_as_site
@@ -97,11 +93,5 @@ Method detail
     :Returns:
 
         :obj:`~ISite`
-
-
-
-
-
-
 
 

@@ -5,7 +5,6 @@ BasicManeuverAltitudeLimit
 
    IntEnum
 
-
 .. py:currentmodule:: BasicManeuverAltitudeLimit
 
 Overview

@@ -5,7 +5,6 @@ SphericalFlightPathAzimuthType
 
    IntEnum
 
-
 .. py:currentmodule:: SphericalFlightPathAzimuthType
 
 Overview

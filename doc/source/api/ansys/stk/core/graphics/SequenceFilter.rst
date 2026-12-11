@@ -41,7 +41,6 @@ Overview
               - Get the number of filters in the collection.
 
 
-
 Import detail
 -------------
 
@@ -64,7 +63,6 @@ Property detail
     :type: int
 
     Get the number of filters in the collection.
-
 
 Method detail
 -------------
@@ -106,9 +104,6 @@ Method detail
 
         :obj:`~bool`
 
-
-
-
 .. py:method:: remove(self, filter: IRasterFilter) -> None
     :canonical: ansys.stk.core.graphics.SequenceFilter.remove
 
@@ -122,4 +117,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

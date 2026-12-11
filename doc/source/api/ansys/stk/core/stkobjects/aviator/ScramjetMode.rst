@@ -5,7 +5,6 @@ ScramjetMode
 
    IntEnum
 
-
 .. py:currentmodule:: ScramjetMode
 
 Overview

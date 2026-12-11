@@ -5,7 +5,6 @@ SensorGraphics3DPulseFrequencyPreset
 
    IntEnum
 
-
 .. py:currentmodule:: SensorGraphics3DPulseFrequencyPreset
 
 Overview

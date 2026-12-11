@@ -5,7 +5,6 @@ ExtEphemFlightMode
 
    IntEnum
 
-
 .. py:currentmodule:: ExtEphemFlightMode
 
 Overview

@@ -5,7 +5,6 @@ VehicleFrame
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleFrame
 
 Overview

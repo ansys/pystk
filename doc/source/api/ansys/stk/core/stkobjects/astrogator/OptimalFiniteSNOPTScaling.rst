@@ -5,7 +5,6 @@ OptimalFiniteSNOPTScaling
 
    IntEnum
 
-
 .. py:currentmodule:: OptimalFiniteSNOPTScaling
 
 Overview

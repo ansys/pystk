@@ -36,7 +36,6 @@ Overview
               - Get or set the goal SNR value.
 
 
-
 Import detail
 -------------
 

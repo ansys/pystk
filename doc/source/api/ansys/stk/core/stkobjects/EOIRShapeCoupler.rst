@@ -28,7 +28,6 @@ Overview
               - Property used to access the second radius dimension of a coupler shape.
 
 
-
 Import detail
 -------------
 

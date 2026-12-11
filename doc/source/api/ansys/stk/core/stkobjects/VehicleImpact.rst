@@ -5,7 +5,6 @@ VehicleImpact
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleImpact
 
 Overview

@@ -40,7 +40,6 @@ Overview
               - Whether the Polar grid is displayed with the template.
 
 
-
 Import detail
 -------------
 

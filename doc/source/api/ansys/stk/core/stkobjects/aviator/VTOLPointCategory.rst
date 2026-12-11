@@ -26,7 +26,6 @@ Overview
               - Get the User VTOL Points.
 
 
-
 Import detail
 -------------
 

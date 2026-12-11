@@ -36,7 +36,6 @@ Overview
               - Get or set the unambiguous velocity.
 
 
-
 Import detail
 -------------
 

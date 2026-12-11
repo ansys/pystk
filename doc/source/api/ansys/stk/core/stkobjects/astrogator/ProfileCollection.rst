@@ -57,7 +57,6 @@ Overview
               - Return the RuntimeTypeInfo interface to access properties at runtime.
 
 
-
 Import detail
 -------------
 
@@ -93,7 +92,6 @@ Property detail
 
     Return the RuntimeTypeInfo interface to access properties at runtime.
 
-
 Method detail
 -------------
 
@@ -128,8 +126,6 @@ Method detail
     :Returns:
 
         :obj:`~IProfile`
-
-
 
 .. py:method:: cut(self, index_or_name: typing.Any) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.ProfileCollection.cut
@@ -220,7 +216,6 @@ Method detail
     :Returns:
 
         :obj:`~IProfile`
-
 
 .. py:method:: remove(self, index_or_profile_name: typing.Any) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.ProfileCollection.remove

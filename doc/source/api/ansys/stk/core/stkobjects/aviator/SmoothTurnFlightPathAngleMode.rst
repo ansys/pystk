@@ -5,7 +5,6 @@ SmoothTurnFlightPathAngleMode
 
    IntEnum
 
-
 .. py:currentmodule:: SmoothTurnFlightPathAngleMode
 
 Overview

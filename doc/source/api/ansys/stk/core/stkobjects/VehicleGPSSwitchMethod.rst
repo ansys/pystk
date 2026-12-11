@@ -5,7 +5,6 @@ VehicleGPSSwitchMethod
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleGPSSwitchMethod
 
 Overview

@@ -35,7 +35,6 @@ Overview
               - Get the minimum pixel size supported by the video card.
 
 
-
 Import detail
 -------------
 
@@ -58,7 +57,6 @@ Property detail
     :type: float
 
     Get the minimum pixel size supported by the video card.
-
 
 Method detail
 -------------
@@ -85,6 +83,5 @@ Method detail
     :Returns:
 
         :obj:`~PointBatchPrimitive`
-
 
 

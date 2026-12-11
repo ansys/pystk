@@ -47,8 +47,6 @@ Import detail
 
     from ansys.stk.core.analysis_workbench import TimeToolTimeArrayFactory
 
-
-
 Method detail
 -------------
 
@@ -211,4 +209,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
+
 

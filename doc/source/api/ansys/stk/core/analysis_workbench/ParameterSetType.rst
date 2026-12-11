@@ -5,7 +5,6 @@ ParameterSetType
 
    IntEnum
 
-
 .. py:currentmodule:: ParameterSetType
 
 Overview

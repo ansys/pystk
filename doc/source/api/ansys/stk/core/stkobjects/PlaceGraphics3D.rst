@@ -42,7 +42,6 @@ Overview
               - Return the 3D vectorector properties.
 
 
-
 Import detail
 -------------
 

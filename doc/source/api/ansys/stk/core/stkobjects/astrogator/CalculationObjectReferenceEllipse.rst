@@ -5,7 +5,6 @@ CalculationObjectReferenceEllipse
 
    IntEnum
 
-
 .. py:currentmodule:: CalculationObjectReferenceEllipse
 
 Overview

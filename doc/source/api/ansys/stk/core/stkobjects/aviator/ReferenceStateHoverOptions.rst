@@ -63,7 +63,6 @@ Overview
               - Get the true airspeed acceleration.
 
 
-
 Import detail
 -------------
 
@@ -171,34 +170,8 @@ Property detail
 
     Get the true airspeed acceleration.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_attitude_rate(self, attitude_rate_type: ReferenceStateAttitudeMode, value: typing.Any) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.ReferenceStateHoverOptions.set_attitude_rate

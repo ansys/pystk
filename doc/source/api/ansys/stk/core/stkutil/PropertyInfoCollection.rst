@@ -37,7 +37,6 @@ Overview
               - Get the number of properties available.
 
 
-
 Import detail
 -------------
 
@@ -61,10 +60,8 @@ Property detail
 
     Get the number of properties available.
 
-
 Method detail
 -------------
-
 
 .. py:method:: get_item_by_index(self, index: int) -> PropertyInfo
     :canonical: ansys.stk.core.stkutil.PropertyInfoCollection.get_item_by_index

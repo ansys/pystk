@@ -75,7 +75,6 @@ Overview
               - Get the true airspeed acceleration.
 
 
-
 Import detail
 -------------
 
@@ -207,35 +206,8 @@ Property detail
 
     Get the true airspeed acceleration.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_airspeed(self, airspeed_type: AirspeedType, airspeed: float) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.ReferenceStateForwardFlightOptions.set_airspeed
@@ -300,7 +272,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 

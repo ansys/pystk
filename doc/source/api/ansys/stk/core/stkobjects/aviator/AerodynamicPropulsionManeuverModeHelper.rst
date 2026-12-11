@@ -51,7 +51,6 @@ Overview
               - Opt whether to use the afterburner if it is possible.
 
 
-
 Import detail
 -------------
 
@@ -129,24 +128,8 @@ Property detail
 
     Opt whether to use the afterburner if it is possible.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_reference_airspeed(self, airspeed_type: AirspeedType, airspeed: float) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.AerodynamicPropulsionManeuverModeHelper.set_reference_airspeed
@@ -163,7 +146,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 

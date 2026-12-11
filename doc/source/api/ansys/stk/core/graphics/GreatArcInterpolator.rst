@@ -26,7 +26,6 @@ Overview
               - Get or set the granularity used when interpolating with interpolate. Lower granularities are more precise but create more positions.
 
 
-
 Import detail
 -------------
 

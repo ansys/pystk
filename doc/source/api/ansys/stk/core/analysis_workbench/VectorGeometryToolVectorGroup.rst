@@ -45,7 +45,6 @@ Overview
               - Return a Factory object used to create custom vectors.
 
 
-
 Import detail
 -------------
 
@@ -81,7 +80,6 @@ Property detail
 
     Return a Factory object used to create custom vectors.
 
-
 Method detail
 -------------
 
@@ -98,9 +96,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
 
 .. py:method:: get_item_by_index(self, index: int) -> IVectorGeometryToolVector
     :canonical: ansys.stk.core.analysis_workbench.VectorGeometryToolVectorGroup.get_item_by_index

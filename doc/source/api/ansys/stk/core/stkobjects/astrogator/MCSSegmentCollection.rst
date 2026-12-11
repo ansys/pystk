@@ -55,7 +55,6 @@ Overview
               - Return the RuntimeTypeInfo interface to access properties at runtime.
 
 
-
 Import detail
 -------------
 
@@ -85,10 +84,8 @@ Property detail
 
     Return the RuntimeTypeInfo interface to access properties at runtime.
 
-
 Method detail
 -------------
-
 
 .. py:method:: cut(self, segment_name_to_cut: str) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSSegmentCollection.cut
@@ -209,7 +206,6 @@ Method detail
     :Returns:
 
         :obj:`~IMCSSegment`
-
 
 .. py:method:: remove(self, segment_name_to_remove: str) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSSegmentCollection.remove

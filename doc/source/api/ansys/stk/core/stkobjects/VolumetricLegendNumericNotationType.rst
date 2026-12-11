@@ -5,7 +5,6 @@ VolumetricLegendNumericNotationType
 
    IntEnum
 
-
 .. py:currentmodule:: VolumetricLegendNumericNotationType
 
 Overview

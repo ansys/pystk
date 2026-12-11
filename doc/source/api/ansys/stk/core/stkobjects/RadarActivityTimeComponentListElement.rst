@@ -24,7 +24,6 @@ Overview
               - Get or set whether or not the time component is active.
 
 
-
 Import detail
 -------------
 

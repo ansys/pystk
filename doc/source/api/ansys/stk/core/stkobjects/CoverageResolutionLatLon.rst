@@ -24,7 +24,6 @@ Overview
               - Get or set the latitude/longitude value used to define grid resolution. Uses Angle Dimension.
 
 
-
 Import detail
 -------------
 

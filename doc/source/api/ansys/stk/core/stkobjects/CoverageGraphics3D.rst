@@ -32,7 +32,6 @@ Overview
               - 3D static graphics options.
 
 
-
 Import detail
 -------------
 

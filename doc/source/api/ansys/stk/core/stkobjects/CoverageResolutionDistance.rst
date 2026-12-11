@@ -24,7 +24,6 @@ Overview
               - Get or set the distance used to define grid resolution. Uses Distance Dimension.
 
 
-
 Import detail
 -------------
 

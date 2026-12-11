@@ -32,7 +32,6 @@ Overview
               - The constraint vector for along vector sensor pointing alignment.
 
 
-
 Import detail
 -------------
 

@@ -30,7 +30,6 @@ Overview
               - Central body on which the surface distance between points is to be calculated.
 
 
-
 Import detail
 -------------
 

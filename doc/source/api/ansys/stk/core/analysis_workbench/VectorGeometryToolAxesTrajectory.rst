@@ -28,7 +28,6 @@ Overview
               - Specify a trajectory point.
 
 
-
 Import detail
 -------------
 

@@ -24,7 +24,6 @@ Overview
               - Upper bound for a boundary element.
 
 
-
 Import detail
 -------------
 

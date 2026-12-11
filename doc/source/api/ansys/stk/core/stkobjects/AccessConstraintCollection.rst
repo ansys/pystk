@@ -61,7 +61,6 @@ Overview
               - Flag indicating that the preferred max time step should be used in access computations.
 
 
-
 Examples
 --------
 
@@ -114,10 +113,8 @@ Property detail
 
     Flag indicating that the preferred max time step should be used in access computations.
 
-
 Method detail
 -------------
-
 
 .. py:method:: add_constraint(self, constraint: AccessConstraintType) -> IAccessConstraint
     :canonical: ansys.stk.core.stkobjects.AccessConstraintCollection.add_constraint
@@ -155,7 +152,6 @@ Method detail
     :Returns:
 
         :obj:`~list`
-
 
 .. py:method:: get_active_constraint(self, constraint: AccessConstraintType) -> IAccessConstraint
     :canonical: ansys.stk.core.stkobjects.AccessConstraintCollection.get_active_constraint
@@ -255,8 +251,6 @@ Method detail
 
         :obj:`~IAccessConstraint`
 
-
-
 .. py:method:: remove_constraint(self, constraint: AccessConstraintType) -> None
     :canonical: ansys.stk.core.stkobjects.AccessConstraintCollection.remove_constraint
 
@@ -284,7 +278,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 

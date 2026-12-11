@@ -45,7 +45,6 @@ Overview
               - Return the Sun central body.
 
 
-
 Import detail
 -------------
 
@@ -87,7 +86,6 @@ Property detail
 
     Return the Sun central body.
 
-
 Method detail
 -------------
 
@@ -104,8 +102,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
 
 .. py:method:: get_item_by_index(self, index: int) -> CentralBody
     :canonical: ansys.stk.core.stkobjects.CentralBodyCollection.get_item_by_index
@@ -148,7 +144,5 @@ Method detail
     :Returns:
 
         :obj:`~CentralBody`
-
-
 
 

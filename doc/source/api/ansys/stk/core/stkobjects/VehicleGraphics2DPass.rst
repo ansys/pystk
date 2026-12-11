@@ -5,7 +5,6 @@ VehicleGraphics2DPass
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleGraphics2DPass
 
 Overview

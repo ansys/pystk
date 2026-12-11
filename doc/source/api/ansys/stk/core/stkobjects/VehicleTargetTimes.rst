@@ -35,7 +35,6 @@ Overview
               - Opt whether to use access times as target times; otherwise, scheduled times are used.
 
 
-
 Import detail
 -------------
 
@@ -65,10 +64,8 @@ Property detail
 
     Opt whether to use access times as target times; otherwise, scheduled times are used.
 
-
 Method detail
 -------------
-
 
 .. py:method:: deconflict(self) -> None
     :canonical: ansys.stk.core.stkobjects.VehicleTargetTimes.deconflict
@@ -78,7 +75,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 

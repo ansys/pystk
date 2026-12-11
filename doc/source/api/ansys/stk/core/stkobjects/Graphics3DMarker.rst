@@ -45,7 +45,6 @@ Overview
               - The vertical point of origin for the marker (top, center or bottom.).
 
 
-
 Import detail
 -------------
 
@@ -105,18 +104,8 @@ Property detail
 
     The vertical point of origin for the marker (top, center or bottom.).
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_marker_image_filename(self, image_file: str) -> None
     :canonical: ansys.stk.core.stkobjects.Graphics3DMarker.set_marker_image_filename
@@ -131,10 +120,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
 
 

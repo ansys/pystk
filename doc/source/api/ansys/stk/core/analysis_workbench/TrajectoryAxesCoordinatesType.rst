@@ -5,7 +5,6 @@ TrajectoryAxesCoordinatesType
 
    IntEnum
 
-
 .. py:currentmodule:: TrajectoryAxesCoordinatesType
 
 Overview

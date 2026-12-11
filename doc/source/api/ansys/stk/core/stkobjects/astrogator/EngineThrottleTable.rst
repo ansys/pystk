@@ -51,7 +51,6 @@ Overview
               - A file containing the engine performance data in the tabular format.
 
 
-
 Import detail
 -------------
 
@@ -111,10 +110,8 @@ Property detail
 
     A file containing the engine performance data in the tabular format.
 
-
 Method detail
 -------------
-
 
 .. py:method:: disable_control_parameter(self, param: ControlEngineThrottleTable) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.EngineThrottleTable.disable_control_parameter
@@ -144,8 +141,6 @@ Method detail
 
         :obj:`~None`
 
-
-
 .. py:method:: is_control_parameter_enabled(self, param: ControlEngineThrottleTable) -> bool
     :canonical: ansys.stk.core.stkobjects.astrogator.EngineThrottleTable.is_control_parameter_enabled
 
@@ -159,16 +154,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
-
-
-
-
-
-
-
-
 
 

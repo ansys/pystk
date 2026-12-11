@@ -66,10 +66,8 @@ Property detail
 
     Return the type of interval list.
 
-
 Method detail
 -------------
-
 
 .. py:method:: find_intervals(self) -> TimeToolIntervalListResult
     :canonical: ansys.stk.core.analysis_workbench.ITimeToolTimeIntervalList.find_intervals
@@ -79,7 +77,6 @@ Method detail
     :Returns:
 
         :obj:`~TimeToolIntervalListResult`
-
 
 .. py:method:: occurred(self, epoch: typing.Any) -> bool
     :canonical: ansys.stk.core.analysis_workbench.ITimeToolTimeIntervalList.occurred

@@ -7,12 +7,12 @@ IRefractionModelBase
 
 .. py:currentmodule:: IRefractionModelBase
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects import IRefractionModelBase
-
 
 

@@ -24,7 +24,6 @@ Overview
               - The Sun's coordinate reference systems.
 
 
-
 Import detail
 -------------
 

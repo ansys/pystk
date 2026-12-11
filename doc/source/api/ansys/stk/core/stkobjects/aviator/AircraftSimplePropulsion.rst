@@ -37,7 +37,6 @@ Overview
               - Opt whether to scale the accel/decel performance by the density ratio.
 
 
-
 Examples
 --------
 
@@ -123,14 +122,8 @@ Property detail
 
     Opt whether to scale the accel/decel performance by the density ratio.
 
-
 Method detail
 -------------
-
-
-
-
-
 
 .. py:method:: set_density_scaling(self, use_scaling: bool, exponent: float) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.AircraftSimplePropulsion.set_density_scaling

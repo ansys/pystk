@@ -49,7 +49,6 @@ Overview
               - Detailed information about the intervals of time when each asset can provide coverage to the selected region.
 
 
-
 Import detail
 -------------
 
@@ -103,7 +102,6 @@ Property detail
 
     Detailed information about the intervals of time when each asset can provide coverage to the selected region.
 
-
 Method detail
 -------------
 
@@ -124,13 +122,6 @@ Method detail
     :Returns:
 
         :obj:`~CoverageGridPointSelection`
-
-
-
-
-
-
-
 
 .. py:method:: select_point(self, lat: typing.Any, lon: typing.Any) -> None
     :canonical: ansys.stk.core.stkobjects.CoverageGridInspector.select_point
@@ -161,4 +152,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

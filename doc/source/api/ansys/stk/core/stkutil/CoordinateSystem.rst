@@ -5,7 +5,6 @@ CoordinateSystem
 
    IntEnum
 
-
 .. py:currentmodule:: CoordinateSystem
 
 Overview

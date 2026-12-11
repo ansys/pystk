@@ -41,7 +41,6 @@ Overview
               - Get or set the wind model type as a string value. Use this for custom models.
 
 
-
 Examples
 --------
 
@@ -146,7 +145,6 @@ Property detail
 
     Get or set the wind model type as a string value. Use this for custom models.
 
-
 Method detail
 -------------
 
@@ -159,8 +157,6 @@ Method detail
 
         :obj:`~None`
 
-
-
 .. py:method:: paste(self) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.WindModel.paste
 
@@ -169,10 +165,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
 
 

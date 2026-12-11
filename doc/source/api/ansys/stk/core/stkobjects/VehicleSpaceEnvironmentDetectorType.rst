@@ -5,7 +5,6 @@ VehicleSpaceEnvironmentDetectorType
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleSpaceEnvironmentDetectorType
 
 Overview

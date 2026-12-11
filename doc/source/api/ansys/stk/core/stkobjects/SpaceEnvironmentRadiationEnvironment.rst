@@ -43,7 +43,6 @@ Overview
               - Activity level for the NASA models.
 
 
-
 Import detail
 -------------
 
@@ -79,13 +78,8 @@ Property detail
 
     Activity level for the NASA models.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: get_crres_electron_energies(self) -> list
     :canonical: ansys.stk.core.stkobjects.SpaceEnvironmentRadiationEnvironment.get_crres_electron_energies
@@ -122,7 +116,5 @@ Method detail
     :Returns:
 
         :obj:`~list`
-
-
 
 

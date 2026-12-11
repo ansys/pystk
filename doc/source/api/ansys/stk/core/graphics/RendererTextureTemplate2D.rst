@@ -26,7 +26,6 @@ Overview
               - Get a width of the texture in texels.
 
 
-
 Import detail
 -------------
 

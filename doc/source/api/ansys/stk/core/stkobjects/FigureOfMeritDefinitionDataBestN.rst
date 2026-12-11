@@ -37,7 +37,6 @@ Overview
               - Best N supported types.
 
 
-
 Import detail
 -------------
 
@@ -67,14 +66,8 @@ Property detail
 
     Best N supported types.
 
-
 Method detail
 -------------
-
-
-
-
-
 
 .. py:method:: is_best_n_metric_supported(self, best_n_metric: FigureOfMeritMethod) -> bool
     :canonical: ansys.stk.core.stkobjects.FigureOfMeritDefinitionDataBestN.is_best_n_metric_supported
@@ -89,4 +82,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
+
 

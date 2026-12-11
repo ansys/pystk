@@ -38,7 +38,6 @@ Overview
               - Opt whether to use VOP, a variation of parameters in universal variables formulation of the equations of motion. Valid in combination with the RKF7(8) and Burlirsch-Stoer integration methods.
 
 
-
 Import detail
 -------------
 

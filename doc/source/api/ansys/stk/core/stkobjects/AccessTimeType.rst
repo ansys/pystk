@@ -5,7 +5,6 @@ AccessTimeType
 
    IntEnum
 
-
 .. py:currentmodule:: AccessTimeType
 
 Overview

@@ -24,7 +24,6 @@ Overview
               - Return a list of paths to Python ephemeris file reader plugin.
 
 
-
 Import detail
 -------------
 

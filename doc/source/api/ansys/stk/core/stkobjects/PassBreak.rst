@@ -43,7 +43,6 @@ Overview
               - Return supported coordinate systems.
 
 
-
 Import detail
 -------------
 
@@ -97,17 +96,8 @@ Property detail
 
     Return supported coordinate systems.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
 
 .. py:method:: set_pass_numbering_type(self, pass_numbering: VehiclePassNumbering) -> None
     :canonical: ansys.stk.core.stkobjects.PassBreak.set_pass_numbering_type

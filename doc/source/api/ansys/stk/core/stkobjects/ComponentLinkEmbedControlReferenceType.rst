@@ -5,7 +5,6 @@ ComponentLinkEmbedControlReferenceType
 
    IntEnum
 
-
 .. py:currentmodule:: ComponentLinkEmbedControlReferenceType
 
 Overview

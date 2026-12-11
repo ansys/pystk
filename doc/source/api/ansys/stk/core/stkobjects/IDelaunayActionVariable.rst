@@ -7,12 +7,12 @@ IDelaunayActionVariable
 
 .. py:currentmodule:: IDelaunayActionVariable
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects import IDelaunayActionVariable
-
 
 

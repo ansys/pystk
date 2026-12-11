@@ -24,7 +24,6 @@ Overview
               - Get the leading/trailing ground track and trajectory data.
 
 
-
 Import detail
 -------------
 

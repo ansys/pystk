@@ -5,7 +5,6 @@ StatisticType
 
    IntEnum
 
-
 .. py:currentmodule:: StatisticType
 
 Overview

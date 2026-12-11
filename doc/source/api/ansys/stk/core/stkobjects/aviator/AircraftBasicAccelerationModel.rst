@@ -41,7 +41,6 @@ Overview
               - Get the propulsion interface.
 
 
-
 Examples
 --------
 
@@ -133,12 +132,8 @@ Property detail
 
     Get the propulsion interface.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: get_as_catalog_item(self) -> ICatalogItem
     :canonical: ansys.stk.core.stkobjects.aviator.AircraftBasicAccelerationModel.get_as_catalog_item
@@ -148,6 +143,5 @@ Method detail
     :Returns:
 
         :obj:`~ICatalogItem`
-
 
 

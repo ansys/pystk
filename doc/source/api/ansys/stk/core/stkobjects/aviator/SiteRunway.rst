@@ -51,7 +51,6 @@ Overview
               - Get or set the low end heading of the runway.
 
 
-
 Examples
 --------
 
@@ -157,7 +156,6 @@ Property detail
 
     Get or set the low end heading of the runway.
 
-
 Method detail
 -------------
 
@@ -174,10 +172,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
 
 .. py:method:: copy_from_catalog(self, runway: ICatalogRunway) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.SiteRunway.copy_from_catalog
@@ -201,16 +195,5 @@ Method detail
     :Returns:
 
         :obj:`~ISite`
-
-
-
-
-
-
-
-
-
-
-
 
 

@@ -5,7 +5,6 @@ MarkerBatchSortOrder
 
    IntEnum
 
-
 .. py:currentmodule:: MarkerBatchSortOrder
 
 Overview

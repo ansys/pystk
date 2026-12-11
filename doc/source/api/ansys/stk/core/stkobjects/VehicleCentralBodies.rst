@@ -39,7 +39,6 @@ Overview
               - Return an array of available Central Bodies.
 
 
-
 Import detail
 -------------
 
@@ -63,7 +62,6 @@ Property detail
 
     Return an array of available Central Bodies.
 
-
 Method detail
 -------------
 
@@ -80,8 +78,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 .. py:method:: is_central_body_assigned(self, central_body: str) -> bool
     :canonical: ansys.stk.core.stkobjects.VehicleCentralBodies.is_central_body_assigned
@@ -119,4 +115,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

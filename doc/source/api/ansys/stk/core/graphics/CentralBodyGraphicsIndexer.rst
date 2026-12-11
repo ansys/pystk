@@ -37,7 +37,6 @@ Overview
               - Get the central body graphics for the Sun.
 
 
-
 Import detail
 -------------
 
@@ -67,10 +66,8 @@ Property detail
 
     Get the central body graphics for the Sun.
 
-
 Method detail
 -------------
-
 
 .. py:method:: get_by_name(self, name: str) -> CentralBodyGraphics
     :canonical: ansys.stk.core.graphics.CentralBodyGraphicsIndexer.get_by_name
@@ -99,6 +96,5 @@ Method detail
     :Returns:
 
         :obj:`~CentralBodyGraphics`
-
 
 

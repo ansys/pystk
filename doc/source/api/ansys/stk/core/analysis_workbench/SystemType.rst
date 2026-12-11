@@ -5,7 +5,6 @@ SystemType
 
    IntEnum
 
-
 .. py:currentmodule:: SystemType
 
 Overview

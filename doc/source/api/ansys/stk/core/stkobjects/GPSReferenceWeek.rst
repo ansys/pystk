@@ -5,7 +5,6 @@ GPSReferenceWeek
 
    IntEnum
 
-
 .. py:currentmodule:: GPSReferenceWeek
 
 Overview

@@ -35,7 +35,6 @@ Overview
               - Return the valid object names.
 
 
-
 Import detail
 -------------
 
@@ -59,7 +58,6 @@ Property detail
 
     Return the valid object names.
 
-
 Method detail
 -------------
 
@@ -71,7 +69,5 @@ Method detail
     :Returns:
 
         :obj:`~ISite`
-
-
 
 

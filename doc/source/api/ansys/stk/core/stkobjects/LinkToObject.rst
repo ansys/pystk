@@ -37,7 +37,6 @@ Overview
               - Return a name of linked object.
 
 
-
 Import detail
 -------------
 
@@ -73,10 +72,8 @@ Property detail
 
     Return a name of linked object.
 
-
 Method detail
 -------------
-
 
 .. py:method:: bind_to_object(self, path: str) -> ISTKObject
     :canonical: ansys.stk.core.stkobjects.LinkToObject.bind_to_object
@@ -91,7 +88,5 @@ Method detail
     :Returns:
 
         :obj:`~ISTKObject`
-
-
 
 

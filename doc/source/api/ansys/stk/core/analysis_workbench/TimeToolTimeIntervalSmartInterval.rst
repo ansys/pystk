@@ -59,7 +59,6 @@ Overview
               - A state of the smart interval.
 
 
-
 Import detail
 -------------
 
@@ -89,11 +88,8 @@ Property detail
 
     A state of the smart interval.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: find_start_time(self) -> typing.Any
     :canonical: ansys.stk.core.analysis_workbench.TimeToolTimeIntervalSmartInterval.find_start_time
@@ -130,7 +126,6 @@ Method detail
     :Returns:
 
         :obj:`~TimeToolInstantSmartEpoch`
-
 
 .. py:method:: set_explicit_interval(self, start: typing.Any, stop: typing.Any) -> None
     :canonical: ansys.stk.core.analysis_workbench.TimeToolTimeIntervalSmartInterval.set_explicit_interval
@@ -253,6 +248,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

@@ -31,7 +31,6 @@ Overview
               - Get whether or not the video card supports the projected raster overlay.
 
 
-
 Import detail
 -------------
 
@@ -48,7 +47,6 @@ Property detail
     :type: bool
 
     Get whether or not the video card supports the projected raster overlay.
-
 
 Method detail
 -------------

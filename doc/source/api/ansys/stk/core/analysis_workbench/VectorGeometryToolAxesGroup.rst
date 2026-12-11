@@ -47,7 +47,6 @@ Overview
               - Return a Factory object used to create custom axes.
 
 
-
 Import detail
 -------------
 
@@ -89,10 +88,8 @@ Property detail
 
     Return a Factory object used to create custom axes.
 
-
 Method detail
 -------------
-
 
 .. py:method:: contains(self, name: str) -> bool
     :canonical: ansys.stk.core.analysis_workbench.VectorGeometryToolAxesGroup.contains
@@ -107,9 +104,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
 
 .. py:method:: get_item_by_index(self, index: int) -> IVectorGeometryToolAxes
     :canonical: ansys.stk.core.analysis_workbench.VectorGeometryToolAxesGroup.get_item_by_index

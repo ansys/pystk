@@ -5,7 +5,6 @@ SurfaceMeshRenderingMethod
 
    IntEnum
 
-
 .. py:currentmodule:: SurfaceMeshRenderingMethod
 
 Overview

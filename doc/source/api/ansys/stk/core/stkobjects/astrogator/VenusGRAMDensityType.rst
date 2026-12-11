@@ -5,7 +5,6 @@ VenusGRAMDensityType
 
    IntEnum
 
-
 .. py:currentmodule:: VenusGRAMDensityType
 
 Overview

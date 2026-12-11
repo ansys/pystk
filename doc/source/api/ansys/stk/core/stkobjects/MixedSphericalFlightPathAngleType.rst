@@ -5,7 +5,6 @@ MixedSphericalFlightPathAngleType
 
    IntEnum
 
-
 .. py:currentmodule:: MixedSphericalFlightPathAngleType
 
 Overview

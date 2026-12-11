@@ -5,7 +5,6 @@ DifferenceOrder
 
    IntEnum
 
-
 .. py:currentmodule:: DifferenceOrder
 
 Overview

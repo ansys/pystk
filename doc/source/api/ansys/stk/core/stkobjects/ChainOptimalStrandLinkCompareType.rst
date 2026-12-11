@@ -5,7 +5,6 @@ ChainOptimalStrandLinkCompareType
 
    IntEnum
 
-
 .. py:currentmodule:: ChainOptimalStrandLinkCompareType
 
 Overview

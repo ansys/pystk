@@ -5,7 +5,6 @@ SNOPTGoal
 
    IntEnum
 
-
 .. py:currentmodule:: SNOPTGoal
 
 Overview

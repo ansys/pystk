@@ -50,7 +50,6 @@ Overview
               - Return the 3D BPlane Target Point properties.
 
 
-
 Import detail
 -------------
 

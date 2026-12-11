@@ -5,7 +5,6 @@ LaunchDynamicStateCoordFrame
 
    IntEnum
 
-
 .. py:currentmodule:: LaunchDynamicStateCoordFrame
 
 Overview

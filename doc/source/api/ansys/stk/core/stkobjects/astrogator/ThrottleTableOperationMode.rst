@@ -5,7 +5,6 @@ ThrottleTableOperationMode
 
    IntEnum
 
-
 .. py:currentmodule:: ThrottleTableOperationMode
 
 Overview

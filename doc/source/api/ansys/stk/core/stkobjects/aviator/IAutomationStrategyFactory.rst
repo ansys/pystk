@@ -21,14 +21,13 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkobjects.aviator.IAutomationStrategyFactory.construct_strategy`
               - Construct the strategy.
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects.aviator import IAutomationStrategyFactory
-
-
 
 Method detail
 -------------
@@ -46,4 +45,5 @@ Method detail
     :Returns:
 
         :obj:`~IBasicManeuverStrategy`
+
 

@@ -53,7 +53,6 @@ Overview
               - Whether to use range constraint.
 
 
-
 Import detail
 -------------
 
@@ -131,25 +130,8 @@ Property detail
 
     Whether to use range constraint.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_range(self, minimum: float, maximum: float) -> None
     :canonical: ansys.stk.core.analysis_workbench.VectorGeometryToolPointCentralBodyIntersect.set_range
@@ -166,10 +148,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
 
 

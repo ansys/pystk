@@ -37,7 +37,6 @@ Overview
               - File name.
 
 
-
 Import detail
 -------------
 
@@ -55,7 +54,6 @@ Property detail
 
     File name.
 
-
 Method detail
 -------------
 
@@ -72,8 +70,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 .. py:method:: get_segments_from_file(self, ssc_num: str) -> list
     :canonical: ansys.stk.core.stkobjects.PropagatorSGP4LoadFile.get_segments_from_file
@@ -97,4 +93,5 @@ Method detail
     :Returns:
 
         :obj:`~list`
+
 

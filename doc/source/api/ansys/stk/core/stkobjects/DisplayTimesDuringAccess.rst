@@ -26,7 +26,6 @@ Overview
               - Get the display intervals property.
 
 
-
 Import detail
 -------------
 

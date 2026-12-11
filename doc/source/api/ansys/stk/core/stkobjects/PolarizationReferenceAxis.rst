@@ -5,7 +5,6 @@ PolarizationReferenceAxis
 
    IntEnum
 
-
 .. py:currentmodule:: PolarizationReferenceAxis
 
 Overview

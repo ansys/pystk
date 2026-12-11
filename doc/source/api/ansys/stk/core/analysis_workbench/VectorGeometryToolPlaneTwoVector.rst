@@ -28,7 +28,6 @@ Overview
               - Specify a Normal vector.
 
 
-
 Import detail
 -------------
 

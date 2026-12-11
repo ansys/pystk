@@ -50,7 +50,6 @@ Property detail
 
     Return a type of the point object.
 
-
 Method detail
 -------------
 

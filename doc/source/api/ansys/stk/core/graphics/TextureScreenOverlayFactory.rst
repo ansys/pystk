@@ -37,8 +37,6 @@ Import detail
 
     from ansys.stk.core.graphics import TextureScreenOverlayFactory
 
-
-
 Method detail
 -------------
 
@@ -120,4 +118,5 @@ Method detail
     :Returns:
 
         :obj:`~TextureScreenOverlay`
+
 

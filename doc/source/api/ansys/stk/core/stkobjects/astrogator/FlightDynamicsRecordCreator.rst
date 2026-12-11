@@ -43,7 +43,6 @@ Overview
               - Get or set the option for using the default record name.
 
 
-
 Import detail
 -------------
 
@@ -91,13 +90,8 @@ Property detail
 
     Get or set the option for using the default record name.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: export(self) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.FlightDynamicsRecordCreator.export
@@ -108,9 +102,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
 .. py:method:: reset(self) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.FlightDynamicsRecordCreator.reset
 
@@ -119,8 +110,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 

@@ -53,7 +53,6 @@ Overview
               - Get or set the duration after camera view movement stops that this network link will refresh, when view refresh mode is set to on stop.
 
 
-
 Import detail
 -------------
 
@@ -131,14 +130,8 @@ Property detail
 
     Get or set the duration after camera view movement stops that this network link will refresh, when view refresh mode is set to on stop.
 
-
 Method detail
 -------------
-
-
-
-
-
 
 .. py:method:: refresh(self) -> None
     :canonical: ansys.stk.core.graphics.KmlNetworkLink.refresh
@@ -148,15 +141,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
-
 
 

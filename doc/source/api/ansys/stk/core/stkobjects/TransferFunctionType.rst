@@ -5,7 +5,6 @@ TransferFunctionType
 
    IntEnum
 
-
 .. py:currentmodule:: TransferFunctionType
 
 Overview

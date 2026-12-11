@@ -30,7 +30,6 @@ Overview
               - Opt whether to display the orbit and/or ground track in the color assigned to the specified lighting condition.
 
 
-
 Import detail
 -------------
 

@@ -22,7 +22,6 @@ Overview
               - List of object paths selected.
 
 
-
 Import detail
 -------------
 

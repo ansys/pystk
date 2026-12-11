@@ -32,7 +32,6 @@ Overview
               - Get the 3rd-body gravity properties.
 
 
-
 Import detail
 -------------
 

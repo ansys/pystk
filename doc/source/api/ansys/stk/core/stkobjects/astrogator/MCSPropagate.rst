@@ -55,7 +55,6 @@ Overview
               - Get the list of stopping conditions defined for the segment.
 
 
-
 Import detail
 -------------
 
@@ -127,10 +126,8 @@ Property detail
 
     Get the list of stopping conditions defined for the segment.
 
-
 Method detail
 -------------
-
 
 .. py:method:: disable_control_parameter(self, param: ControlAdvanced) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSPropagate.disable_control_parameter
@@ -160,10 +157,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
 .. py:method:: is_control_parameter_enabled(self, param: ControlAdvanced) -> bool
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSPropagate.is_control_parameter_enabled
 
@@ -177,17 +170,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
-
-
-
-
-
-
-
-
-
 
 

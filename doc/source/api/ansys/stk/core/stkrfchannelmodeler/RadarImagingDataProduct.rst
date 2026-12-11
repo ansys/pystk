@@ -64,7 +64,6 @@ Overview
               - Get or set the velocity window type.
 
 
-
 Import detail
 -------------
 

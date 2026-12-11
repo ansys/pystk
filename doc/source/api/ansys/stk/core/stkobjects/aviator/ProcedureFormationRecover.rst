@@ -73,7 +73,6 @@ Overview
               - Get or set the option to insert a delay at the beginning of the procedure.
 
 
-
 Import detail
 -------------
 
@@ -199,19 +198,8 @@ Property detail
 
     Get or set the option to insert a delay at the beginning of the procedure.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: find_first_valid_start_time(self, min_time: typing.Any, max_time: typing.Any, step_time: float) -> typing.Any
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureFormationRecover.find_first_valid_start_time
@@ -230,16 +218,6 @@ Method detail
     :Returns:
 
         :obj:`~typing.Any`
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: get_as_procedure(self) -> IProcedure
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureFormationRecover.get_as_procedure
@@ -263,19 +241,5 @@ Method detail
     :Returns:
 
         :obj:`~typing.Any`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 

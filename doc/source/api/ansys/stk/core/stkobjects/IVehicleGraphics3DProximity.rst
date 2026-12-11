@@ -7,12 +7,12 @@ IVehicleGraphics3DProximity
 
 .. py:currentmodule:: IVehicleGraphics3DProximity
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects import IVehicleGraphics3DProximity
-
 
 

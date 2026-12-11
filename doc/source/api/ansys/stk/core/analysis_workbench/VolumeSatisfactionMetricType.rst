@@ -5,7 +5,6 @@ VolumeSatisfactionMetricType
 
    IntEnum
 
-
 .. py:currentmodule:: VolumeSatisfactionMetricType
 
 Overview

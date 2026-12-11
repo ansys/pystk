@@ -5,7 +5,6 @@ OverlayAspectRatioMode
 
    IntEnum
 
-
 .. py:currentmodule:: OverlayAspectRatioMode
 
 Overview

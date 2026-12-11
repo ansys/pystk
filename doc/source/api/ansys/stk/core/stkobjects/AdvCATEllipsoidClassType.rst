@@ -5,7 +5,6 @@ AdvCATEllipsoidClassType
 
    IntEnum
 
-
 .. py:currentmodule:: AdvCATEllipsoidClassType
 
 Overview

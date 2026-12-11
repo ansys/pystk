@@ -24,7 +24,6 @@ Overview
               - Get the 3D trajectory data.
 
 
-
 Import detail
 -------------
 

@@ -39,7 +39,6 @@ Overview
               - Get the list of propagator functions.
 
 
-
 Import detail
 -------------
 
@@ -75,14 +74,8 @@ Property detail
 
     Get the list of propagator functions.
 
-
 Method detail
 -------------
-
-
-
-
-
 
 .. py:method:: set_numerical_integrator(self, integrator: NumericalIntegrator) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.NumericalPropagatorWrapperCR3BP.set_numerical_integrator
@@ -97,4 +90,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

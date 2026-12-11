@@ -26,7 +26,6 @@ Overview
               - Get the user rotorcraft models.
 
 
-
 Examples
 --------
 

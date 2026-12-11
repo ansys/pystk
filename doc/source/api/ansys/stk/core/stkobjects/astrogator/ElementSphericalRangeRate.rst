@@ -34,7 +34,6 @@ Overview
               - The rate of change of the right ascension. Uses Angle Rate Dimension.
 
 
-
 Import detail
 -------------
 

@@ -32,7 +32,6 @@ Overview
               - Display the location at which the planet is overhead on the globe.
 
 
-
 Import detail
 -------------
 

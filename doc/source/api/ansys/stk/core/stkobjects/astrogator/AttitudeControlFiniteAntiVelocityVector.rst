@@ -26,7 +26,6 @@ Overview
               - Define a constraint vector in spacecraft body coordinates to complete the attitude definition.
 
 
-
 Import detail
 -------------
 

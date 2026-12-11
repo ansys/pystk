@@ -5,7 +5,6 @@ HoverHeadingMode
 
    IntEnum
 
-
 .. py:currentmodule:: HoverHeadingMode
 
 Overview

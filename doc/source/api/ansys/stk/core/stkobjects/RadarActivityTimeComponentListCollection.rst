@@ -41,7 +41,6 @@ Overview
               - Return the number of time component elements in the collection.
 
 
-
 Import detail
 -------------
 
@@ -64,7 +63,6 @@ Property detail
     :type: int
 
     Return the number of time component elements in the collection.
-
 
 Method detail
 -------------
@@ -91,7 +89,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: insert_at(self, index: int, component_identifier: str) -> RadarActivityTimeComponentListElement
     :canonical: ansys.stk.core.stkobjects.RadarActivityTimeComponentListCollection.insert_at

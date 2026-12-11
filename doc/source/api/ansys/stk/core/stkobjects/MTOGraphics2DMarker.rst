@@ -26,7 +26,6 @@ Overview
               - Select a marker style.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ OrbitStateType
 
    IntEnum
 
-
 .. py:currentmodule:: OrbitStateType
 
 Overview

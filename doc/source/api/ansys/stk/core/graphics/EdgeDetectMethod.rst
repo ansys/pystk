@@ -5,7 +5,6 @@ EdgeDetectMethod
 
    IntEnum
 
-
 .. py:currentmodule:: EdgeDetectMethod
 
 Overview

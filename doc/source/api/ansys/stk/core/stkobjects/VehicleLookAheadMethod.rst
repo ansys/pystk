@@ -5,7 +5,6 @@ VehicleLookAheadMethod
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleLookAheadMethod
 
 Overview

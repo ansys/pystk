@@ -44,7 +44,6 @@ Overview
               - Display the terrain mask at the specified number of steps from the minimum to the maximum range from the facility, place or target.
 
 
-
 Examples
 --------
 

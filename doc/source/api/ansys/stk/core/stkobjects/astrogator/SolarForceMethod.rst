@@ -5,7 +5,6 @@ SolarForceMethod
 
    IntEnum
 
-
 .. py:currentmodule:: SolarForceMethod
 
 Overview

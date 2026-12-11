@@ -5,7 +5,6 @@ GravitationalParameterSource
 
    IntEnum
 
-
 .. py:currentmodule:: GravitationalParameterSource
 
 Overview

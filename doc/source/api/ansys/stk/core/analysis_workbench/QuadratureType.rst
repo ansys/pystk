@@ -5,7 +5,6 @@ QuadratureType
 
    IntEnum
 
-
 .. py:currentmodule:: QuadratureType
 
 Overview

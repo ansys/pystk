@@ -5,7 +5,6 @@ AntennaHFSSDesignStatus
 
    IntEnum
 
-
 .. py:currentmodule:: AntennaHFSSDesignStatus
 
 Overview

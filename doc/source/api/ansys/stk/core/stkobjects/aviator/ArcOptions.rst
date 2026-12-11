@@ -34,7 +34,6 @@ Overview
               - Get or set the option to use a magnetic heading for the start bearing.
 
 
-
 Import detail
 -------------
 

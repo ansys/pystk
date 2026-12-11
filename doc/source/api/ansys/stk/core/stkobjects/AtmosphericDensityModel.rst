@@ -5,7 +5,6 @@ AtmosphericDensityModel
 
    IntEnum
 
-
 .. py:currentmodule:: AtmosphericDensityModel
 
 Overview

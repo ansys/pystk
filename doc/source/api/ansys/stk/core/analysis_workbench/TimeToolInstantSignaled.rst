@@ -32,7 +32,6 @@ Overview
               - The target clock location, which is a point from VGT.
 
 
-
 Import detail
 -------------
 

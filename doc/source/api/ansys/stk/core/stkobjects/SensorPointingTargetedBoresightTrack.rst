@@ -32,7 +32,6 @@ Overview
               - The antenna orientation option for the sensor. A member of the TrackMode enumeration.
 
 
-
 Import detail
 -------------
 

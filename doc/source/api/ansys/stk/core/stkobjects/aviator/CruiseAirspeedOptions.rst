@@ -35,7 +35,6 @@ Overview
               - Get the airspeed type for the other airspeed option.
 
 
-
 Examples
 --------
 
@@ -101,13 +100,8 @@ Property detail
 
     Get the airspeed type for the other airspeed option.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: set_other_airspeed(self, airspeed_type: AirspeedType, airspeed: float) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.CruiseAirspeedOptions.set_other_airspeed
@@ -124,4 +118,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

@@ -5,7 +5,6 @@ SpatialCalculationAltitudeReferenceType
 
    IntEnum
 
-
 .. py:currentmodule:: SpatialCalculationAltitudeReferenceType
 
 Overview

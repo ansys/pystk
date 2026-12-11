@@ -37,8 +37,6 @@ Import detail
 
     from ansys.stk.core.graphics import CameraSnapshot
 
-
-
 Method detail
 -------------
 
@@ -104,4 +102,5 @@ Method detail
     :Returns:
 
         :obj:`~RendererTexture2D`
+
 

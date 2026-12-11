@@ -24,7 +24,6 @@ Overview
               - Ground elevation angle as measured from the ground to the vehicle. Range 0-90. Uses Angle Dimension.
 
 
-
 Import detail
 -------------
 

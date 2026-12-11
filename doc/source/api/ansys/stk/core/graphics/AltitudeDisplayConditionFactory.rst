@@ -33,8 +33,6 @@ Import detail
 
     from ansys.stk.core.graphics import AltitudeDisplayConditionFactory
 
-
-
 Method detail
 -------------
 
@@ -80,4 +78,5 @@ Method detail
     :Returns:
 
         :obj:`~AltitudeDisplayCondition`
+
 

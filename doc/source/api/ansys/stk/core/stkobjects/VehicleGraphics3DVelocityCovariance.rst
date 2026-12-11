@@ -39,7 +39,6 @@ Overview
               - A scale value for the velocity ellipsoid size. Dimensionless.
 
 
-
 Import detail
 -------------
 
@@ -75,12 +74,8 @@ Property detail
 
     A scale value for the velocity ellipsoid size. Dimensionless.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: is_attributes_type_supported(self, attributes: VehicleGraphics3DAttributeType) -> bool
     :canonical: ansys.stk.core.stkobjects.VehicleGraphics3DVelocityCovariance.is_attributes_type_supported
@@ -96,8 +91,6 @@ Method detail
 
         :obj:`~bool`
 
-
-
 .. py:method:: set_attributes_type(self, attributes: VehicleGraphics3DAttributeType) -> None
     :canonical: ansys.stk.core.stkobjects.VehicleGraphics3DVelocityCovariance.set_attributes_type
 
@@ -111,4 +104,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

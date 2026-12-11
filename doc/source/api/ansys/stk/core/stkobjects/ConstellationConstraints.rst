@@ -43,7 +43,6 @@ Overview
               - Get the current restriction type when in the to access position.
 
 
-
 Import detail
 -------------
 
@@ -91,13 +90,8 @@ Property detail
 
     Get the current restriction type when in the to access position.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: set_from_restriction_type(self, restriction: ConstellationConstraintRestrictionType) -> None
     :canonical: ansys.stk.core.stkobjects.ConstellationConstraints.set_from_restriction_type
@@ -126,8 +120,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 

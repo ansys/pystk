@@ -28,7 +28,6 @@ Overview
               - Get the almanac reference time (Time of Appilcability) for all almanacs in the file per ICD-GPS-200.
 
 
-
 Import detail
 -------------
 

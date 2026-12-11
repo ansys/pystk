@@ -24,7 +24,6 @@ Overview
               - Get or set the brightness adjustment value for the filter. The value must be between -1 and 1, corresponding to least bright to most bright.
 
 
-
 Import detail
 -------------
 

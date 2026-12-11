@@ -43,7 +43,6 @@ Overview
               - Get the volume calc from the bounds.
 
 
-
 Import detail
 -------------
 
@@ -67,7 +66,6 @@ Property detail
 
     Get the volume calc from the bounds.
 
-
 Method detail
 -------------
 
@@ -88,8 +86,6 @@ Method detail
     :Returns:
 
         :obj:`~Quantity`
-
-
 
 .. py:method:: set(self, min: Quantity, max: Quantity) -> None
     :canonical: ansys.stk.core.analysis_workbench.SpatialAnalysisToolConditionSpatialCalculationBounds.set
@@ -134,6 +130,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

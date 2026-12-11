@@ -5,7 +5,6 @@ FigureOfMeritInvalidValueActionType
 
    IntEnum
 
-
 .. py:currentmodule:: FigureOfMeritInvalidValueActionType
 
 Overview

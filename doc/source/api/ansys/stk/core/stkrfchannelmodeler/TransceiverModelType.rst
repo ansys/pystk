@@ -5,7 +5,6 @@ TransceiverModelType
 
    IntEnum
 
-
 .. py:currentmodule:: TransceiverModelType
 
 Overview

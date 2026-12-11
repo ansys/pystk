@@ -55,7 +55,6 @@ Overview
               - Get or set the time required to transition from another maneuvering mode to vertical maneuver mode.
 
 
-
 Import detail
 -------------
 
@@ -145,23 +144,8 @@ Property detail
 
     Get or set the time required to transition from another maneuvering mode to vertical maneuver mode.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_forward_flight_airspeed(self, airspeed_type: AirspeedType, airspeed: float) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.AircraftVTOLModel.set_forward_flight_airspeed
@@ -178,14 +162,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
 
 

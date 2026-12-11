@@ -5,7 +5,6 @@ ModelGltfReflectionMapType
 
    IntEnum
 
-
 .. py:currentmodule:: ModelGltfReflectionMapType
 
 Overview

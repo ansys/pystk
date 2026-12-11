@@ -7,12 +7,12 @@ ISpatialAnalysisToolVolumeGrid
 
 .. py:currentmodule:: ISpatialAnalysisToolVolumeGrid
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.analysis_workbench import ISpatialAnalysisToolVolumeGrid
-
 
 

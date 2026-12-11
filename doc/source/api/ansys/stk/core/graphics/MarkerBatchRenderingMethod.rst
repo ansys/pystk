@@ -5,7 +5,6 @@ MarkerBatchRenderingMethod
 
    IntEnum
 
-
 .. py:currentmodule:: MarkerBatchRenderingMethod
 
 Overview

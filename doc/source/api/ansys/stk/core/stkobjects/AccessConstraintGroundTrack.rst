@@ -24,7 +24,6 @@ Overview
               - Ground track direction.
 
 
-
 Import detail
 -------------
 

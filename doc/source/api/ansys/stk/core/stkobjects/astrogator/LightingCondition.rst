@@ -5,7 +5,6 @@ LightingCondition
 
    IntEnum
 
-
 .. py:currentmodule:: LightingCondition
 
 Overview

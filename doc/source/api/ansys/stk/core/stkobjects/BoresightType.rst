@@ -5,7 +5,6 @@ BoresightType
 
    IntEnum
 
-
 .. py:currentmodule:: BoresightType
 
 Overview

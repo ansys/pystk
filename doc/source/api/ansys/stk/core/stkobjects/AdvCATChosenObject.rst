@@ -38,7 +38,6 @@ Overview
               - Get the File Type.
 
 
-
 Import detail
 -------------
 

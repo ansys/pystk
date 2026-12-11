@@ -30,7 +30,6 @@ Overview
               - Return a pointer to plugin object's IUnknown interface.
 
 
-
 Import detail
 -------------
 

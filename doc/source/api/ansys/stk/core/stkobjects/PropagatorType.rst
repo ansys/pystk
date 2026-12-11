@@ -5,7 +5,6 @@ PropagatorType
 
    IntEnum
 
-
 .. py:currentmodule:: PropagatorType
 
 Overview

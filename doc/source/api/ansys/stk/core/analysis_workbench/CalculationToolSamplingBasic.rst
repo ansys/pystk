@@ -26,7 +26,6 @@ Overview
               - Get the sampling definition, which can use a fixed step, relative tolerance or curvature tolerance. Relative tolerance uses a combination of relative and absolute changes in scalar values between samples...
 
 
-
 Import detail
 -------------
 

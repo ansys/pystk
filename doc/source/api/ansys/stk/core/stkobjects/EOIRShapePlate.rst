@@ -26,7 +26,6 @@ Overview
               - Property used to access the radius dimension of a plate shape.
 
 
-
 Import detail
 -------------
 

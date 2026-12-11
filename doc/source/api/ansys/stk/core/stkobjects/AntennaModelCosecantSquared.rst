@@ -34,7 +34,6 @@ Overview
               - Get the Cosecant Squared antenna sidelobe type enumeration.
 
 
-
 Import detail
 -------------
 

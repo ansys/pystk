@@ -5,7 +5,6 @@ RadarProbabilityOfDetectionType
 
    IntEnum
 
-
 .. py:currentmodule:: RadarProbabilityOfDetectionType
 
 Overview

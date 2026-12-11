@@ -5,7 +5,6 @@ VehicleGPSAlmanacType
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleGPSAlmanacType
 
 Overview

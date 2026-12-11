@@ -24,7 +24,6 @@ Overview
               - Get or set the value the display condition evaluates to.
 
 
-
 Import detail
 -------------
 

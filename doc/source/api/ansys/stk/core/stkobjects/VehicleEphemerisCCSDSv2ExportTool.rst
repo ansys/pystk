@@ -63,7 +63,6 @@ Overview
               - Use the satellite center and frame. Setting the property to 'True' will cause CentralBody and ReferenceFrame properties become read-only.
 
 
-
 Import detail
 -------------
 
@@ -177,15 +176,8 @@ Property detail
 
     Use the satellite center and frame. Setting the property to 'True' will cause CentralBody and ReferenceFrame properties become read-only.
 
-
 Method detail
 -------------
-
-
-
-
-
-
 
 .. py:method:: export(self, file_name: str) -> None
     :canonical: ansys.stk.core.stkobjects.VehicleEphemerisCCSDSv2ExportTool.export
@@ -200,28 +192,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 

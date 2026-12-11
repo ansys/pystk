@@ -5,7 +5,6 @@ RadarSTCAttenuationType
 
    IntEnum
 
-
 .. py:currentmodule:: RadarSTCAttenuationType
 
 Overview

@@ -5,7 +5,6 @@ SpaceEnvironmentSAAFluxLevel
 
    IntEnum
 
-
 .. py:currentmodule:: SpaceEnvironmentSAAFluxLevel
 
 Overview

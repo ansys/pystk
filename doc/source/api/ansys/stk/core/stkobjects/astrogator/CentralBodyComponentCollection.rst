@@ -43,7 +43,6 @@ Overview
               - Return the size of the collection.
 
 
-
 Import detail
 -------------
 
@@ -67,7 +66,6 @@ Property detail
 
     Return the size of the collection.
 
-
 Method detail
 -------------
 
@@ -84,7 +82,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: get_item_by_index(self, index: int) -> CentralBodyComponent
     :canonical: ansys.stk.core.stkobjects.astrogator.CentralBodyComponentCollection.get_item_by_index

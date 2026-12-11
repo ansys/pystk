@@ -5,7 +5,6 @@ BasicManeuverStrategyAirspeedPerformanceLimits
 
    IntEnum
 
-
 .. py:currentmodule:: BasicManeuverStrategyAirspeedPerformanceLimits
 
 Overview

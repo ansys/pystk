@@ -5,7 +5,6 @@ TroposphericScintillationAverageTimeChoiceType
 
    IntEnum
 
-
 .. py:currentmodule:: TroposphericScintillationAverageTimeChoiceType
 
 Overview

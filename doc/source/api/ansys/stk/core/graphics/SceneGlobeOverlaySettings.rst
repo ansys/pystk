@@ -28,7 +28,6 @@ Overview
               - Get or set the pixel error for terrain meshes. This is the number of pixels that the rendered terrain is different from the actual terrain data. The default is 2.0 pixels.
 
 
-
 Import detail
 -------------
 

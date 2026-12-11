@@ -45,7 +45,6 @@ Overview
               - Provide the option to generate files compatible with prior versions of STK.
 
 
-
 Import detail
 -------------
 
@@ -105,15 +104,8 @@ Property detail
 
     Provide the option to generate files compatible with prior versions of STK.
 
-
 Method detail
 -------------
-
-
-
-
-
-
 
 .. py:method:: export(self, file_name: str) -> None
     :canonical: ansys.stk.core.stkobjects.VehicleEphemerisBinaryExportTool.export
@@ -128,12 +120,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
 
 

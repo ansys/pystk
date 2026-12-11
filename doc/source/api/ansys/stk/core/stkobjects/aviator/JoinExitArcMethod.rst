@@ -5,7 +5,6 @@ JoinExitArcMethod
 
    IntEnum
 
-
 .. py:currentmodule:: JoinExitArcMethod
 
 Overview

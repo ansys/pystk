@@ -37,7 +37,6 @@ Overview
               - Get the maximum elevation.
 
 
-
 Import detail
 -------------
 
@@ -67,12 +66,8 @@ Property detail
 
     Get the maximum elevation.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: set_resolution(self, azimuth_resolution: float, elevation_resolution: float, max_elevation: float) -> None
     :canonical: ansys.stk.core.stkobjects.AntennaContourSpectralFluxDensity.set_resolution
@@ -91,4 +86,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

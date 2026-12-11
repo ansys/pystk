@@ -5,7 +5,6 @@ Criterion
 
    IntEnum
 
-
 .. py:currentmodule:: Criterion
 
 Overview

@@ -40,7 +40,6 @@ Overview
               - Get or set the distance to offset the box (left or right) along the bearing. A positive value moves the box to the right. Uses Distance Dimension.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ OptimalFiniteSNOPTObjective
 
    IntEnum
 
-
 .. py:currentmodule:: OptimalFiniteSNOPTObjective
 
 Overview

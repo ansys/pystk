@@ -26,7 +26,6 @@ Overview
               - Get the collection of MTO 3D graphics settings.
 
 
-
 Import detail
 -------------
 

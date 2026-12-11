@@ -5,7 +5,6 @@ ModtranAerosolModelType
 
    IntEnum
 
-
 .. py:currentmodule:: ModtranAerosolModelType
 
 Overview

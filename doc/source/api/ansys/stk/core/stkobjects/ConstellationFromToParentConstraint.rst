@@ -5,7 +5,6 @@ ConstellationFromToParentConstraint
 
    IntEnum
 
-
 .. py:currentmodule:: ConstellationFromToParentConstraint
 
 Overview

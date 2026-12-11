@@ -33,8 +33,6 @@ Import detail
 
     from ansys.stk.core.graphics import TextBatchPrimitiveFactory
 
-
-
 Method detail
 -------------
 
@@ -85,4 +83,5 @@ Method detail
     :Returns:
 
         :obj:`~TextBatchPrimitive`
+
 

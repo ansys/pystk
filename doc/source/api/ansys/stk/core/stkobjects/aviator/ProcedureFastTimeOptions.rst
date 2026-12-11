@@ -37,7 +37,6 @@ Overview
               - Stop time for the procedure.
 
 
-
 Import detail
 -------------
 
@@ -60,7 +59,6 @@ Property detail
     :type: typing.Any
 
     Stop time for the procedure.
-
 
 Method detail
 -------------
@@ -106,6 +104,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

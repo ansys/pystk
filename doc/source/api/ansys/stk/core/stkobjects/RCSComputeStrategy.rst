@@ -5,7 +5,6 @@ RCSComputeStrategy
 
    IntEnum
 
-
 .. py:currentmodule:: RCSComputeStrategy
 
 Overview

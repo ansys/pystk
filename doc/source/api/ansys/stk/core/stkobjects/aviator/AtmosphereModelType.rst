@@ -5,7 +5,6 @@ AtmosphereModelType
 
    IntEnum
 
-
 .. py:currentmodule:: AtmosphereModelType
 
 Overview

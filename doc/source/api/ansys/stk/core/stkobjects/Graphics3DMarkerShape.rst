@@ -24,7 +24,6 @@ Overview
               - The 2D marker type that represents the object in the 3D Graphics window. A member of the MarkerShape3d enumeration.
 
 
-
 Import detail
 -------------
 

@@ -30,7 +30,6 @@ Overview
               - Get or set the pitch angle of the flight path at the end of the arc.
 
 
-
 Import detail
 -------------
 
