@@ -26,7 +26,7 @@ Overview
               - Other eclipsing bodies.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.SRPReflectionPlugin.include_boundary_mitigation`
               - True if shadow boundary mitigation should be performed; the state of the satellite after crossing a shadow boundary will be corrected for errors possibly caused by the sudden change in SRP which occurred during the integration step.
-            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.SRPReflectionPlugin.plugin_config`
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.SRPReflectionPlugin.plugin_configuration`
               - Get the properties of the selected plugin.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.SRPReflectionPlugin.plugin_identifier`
               - Get or set the plugin name.
@@ -72,8 +72,8 @@ Property detail
 
     True if shadow boundary mitigation should be performed; the state of the satellite after crossing a shadow boundary will be corrected for errors possibly caused by the sudden change in SRP which occurred during the integration step.
 
-.. py:property:: plugin_config
-    :canonical: ansys.stk.core.stkobjects.astrogator.SRPReflectionPlugin.plugin_config
+.. py:property:: plugin_configuration
+    :canonical: ansys.stk.core.stkobjects.astrogator.SRPReflectionPlugin.plugin_configuration
     :type: PluginProperties
 
     Get the properties of the selected plugin.
