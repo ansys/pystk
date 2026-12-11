@@ -4968,7 +4968,7 @@ Summary
             * - :py:class:`~ansys.stk.core.stkobjects.SwathComputationalMethod`
               - Computationals methods for generating swaths.
 
-            * - :py:class:`~ansys.stk.core.stkobjects.TargetSelectionMethod`
+            * - :py:class:`~ansys.stk.core.stkobjects.TargetSelectionMethodType`
               - Target Selection Method types.
 
             * - :py:class:`~ansys.stk.core.stkobjects.TerrainFileType`
@@ -6897,7 +6897,7 @@ The following is an overview of the classes, interfaces and enumerations of the 
     ≔ SurfaceLinesTerrain<stkobjects/SurfaceLinesTerrain>
     ≔ SurfaceReference<stkobjects/SurfaceReference>
     ≔ SwathComputationalMethod<stkobjects/SwathComputationalMethod>
-    ≔ TargetSelectionMethod<stkobjects/TargetSelectionMethod>
+    ≔ TargetSelectionMethodType<stkobjects/TargetSelectionMethodType>
     ≔ TerrainFileType<stkobjects/TerrainFileType>
     ≔ TerrainNormalType<stkobjects/TerrainNormalType>
     ≔ TextOutlineStyle<stkobjects/TextOutlineStyle>

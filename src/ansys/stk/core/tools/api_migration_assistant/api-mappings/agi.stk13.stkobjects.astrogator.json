@@ -3717,7 +3717,7 @@
         {
             "ParentScope": "IAgVAAttitudeControlFinitePlugin",
             "OldName": "PluginConfig",
-            "NewName": "plugin_config"
+            "NewName": "plugin_configuration"
         },
         {
             "ParentScope": "IAgVAAttitudeControlOptimalFiniteLagrange",
@@ -4202,7 +4202,7 @@
         {
             "ParentScope": "IAgVASearchPluginControl",
             "OldName": "PluginConfig",
-            "NewName": "plugin_config"
+            "NewName": "plugin_configuration"
         },
         {
             "ParentScope": "IAgVASearchPluginControl",
@@ -4247,7 +4247,7 @@
         {
             "ParentScope": "IAgVASearchPluginResult",
             "OldName": "PluginConfig",
-            "NewName": "plugin_config"
+            "NewName": "plugin_configuration"
         },
         {
             "ParentScope": "IAgVASearchPluginResult",
@@ -4582,7 +4582,7 @@
         {
             "ParentScope": "IAgVAProfileSearchPlugin",
             "OldName": "PluginConfig",
-            "NewName": "plugin_config"
+            "NewName": "plugin_configuration"
         },
         {
             "ParentScope": "IAgVAProfileSearchPlugin",
@@ -8442,7 +8442,7 @@
         {
             "ParentScope": "IAgVADragModelPlugin",
             "OldName": "PluginConfig",
-            "NewName": "plugin_config"
+            "NewName": "plugin_configuration"
         },
         {
             "ParentScope": "IAgVACira72Function",
@@ -8707,7 +8707,7 @@
         {
             "ParentScope": "IAgVADensityModelPlugin",
             "OldName": "PluginConfig",
-            "NewName": "plugin_config"
+            "NewName": "plugin_configuration"
         },
         {
             "ParentScope": "IAgVADensityModelPlugin",
@@ -10712,7 +10712,7 @@
         {
             "ParentScope": "IAgVAHPOPPluginFunction",
             "OldName": "PluginConfig",
-            "NewName": "plugin_config"
+            "NewName": "plugin_configuration"
         },
         {
             "ParentScope": "IAgVAEOMFuncPluginFunction",
@@ -10722,7 +10722,7 @@
         {
             "ParentScope": "IAgVAEOMFuncPluginFunction",
             "OldName": "PluginConfig",
-            "NewName": "plugin_config"
+            "NewName": "plugin_configuration"
         },
         {
             "ParentScope": "IAgVASRPAeroT20",
@@ -11327,7 +11327,7 @@
         {
             "ParentScope": "IAgVASRPReflectionPlugin",
             "OldName": "PluginConfig",
-            "NewName": "plugin_config"
+            "NewName": "plugin_configuration"
         },
         {
             "ParentScope": "IAgVASRPReflectionPlugin",
@@ -11892,7 +11892,7 @@
         {
             "ParentScope": "IAgVAEnginePlugin",
             "OldName": "PluginConfig",
-            "NewName": "plugin_config"
+            "NewName": "plugin_configuration"
         },
         {
             "ParentScope": "IAgVAEngineModelPoly",
@@ -12857,7 +12857,7 @@
         {
             "ParentScope": "IAgVAFlightDynamicsRecord",
             "OldName": "StateConfigProperties",
-            "NewName": "state_config_properties"
+            "NewName": "state_configuration_properties"
         },
         {
             "ParentScope": "IAgVAFlightDynamicsRecord",
@@ -14595,7 +14595,7 @@
         },
         {
             "OldName": "IAgVAStateConfigCollection",
-            "NewName": "StateConfigCollection"
+            "NewName": "StateConfigurationCollection"
         },
         {
             "OldName": "IAgVAFlightDynamicsRecord",
@@ -14603,7 +14603,7 @@
         },
         {
             "OldName": "IAgVAStateConfig",
-            "NewName": "StateConfig"
+            "NewName": "StateConfiguration"
         }
     ],
     "ClassMappings": [
@@ -16241,11 +16241,11 @@
         },
         {
             "OldName": "AgVAStateConfig",
-            "NewName": "StateConfig"
+            "NewName": "StateConfiguration"
         },
         {
             "OldName": "AgVAStateConfigCollection",
-            "NewName": "StateConfigCollection"
+            "NewName": "StateConfigurationCollection"
         },
         {
             "OldName": "AgVANPlateStochasticParam",

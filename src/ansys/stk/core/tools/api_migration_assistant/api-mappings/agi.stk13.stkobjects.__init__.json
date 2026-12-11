@@ -3252,7 +3252,7 @@
         {
             "ParentScope": "IAgVODataDisplayElement",
             "OldName": "Title",
-            "NewName": "title"
+            "NewName": "show_title"
         },
         {
             "ParentScope": "IAgVODataDisplayElement",
@@ -42230,7 +42230,7 @@
         },
         {
             "OldName": "AgETargetSelectionMethodType",
-            "NewName": "TargetSelectionMethod"
+            "NewName": "TargetSelectionMethodType"
         },
         {
             "OldName": "AgEAntennaGraphicsCoordinateSystem",
