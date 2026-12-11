@@ -4625,7 +4625,7 @@ class EarlyBoundTests(TestBase):
             dens.variable_area_history_file = r"STKData\Astrogator\Bogus.dat"
 
     def TestCSharpSRPExample(self, hpopPlugin: "HPOPPluginFunction"):
-        pluginProps: "PluginProperties" = hpopPlugin.plugin_config
+        pluginProps: "PluginProperties" = hpopPlugin.plugin_configuration
         arProps = pluginProps.available_properties
         hpopPlugin.plugin_identifier = "TestHPOPPlugin"
         Assert.assertEqual("TestHPOPPlugin", hpopPlugin.plugin_identifier)
@@ -4654,7 +4654,7 @@ class EarlyBoundTests(TestBase):
             pluginProps.get_property("BogusProperty")
 
     def TestForceModelingExample(self, hpopPlugin: "HPOPPluginFunction"):
-        pluginProps: "PluginProperties" = hpopPlugin.plugin_config
+        pluginProps: "PluginProperties" = hpopPlugin.plugin_configuration
         arProps = pluginProps.available_properties
         hpopPlugin.plugin_identifier = "TestForceModelingExample"
         Assert.assertEqual("TestForceModelingExample", hpopPlugin.plugin_identifier)
@@ -4772,7 +4772,7 @@ class EarlyBoundTests(TestBase):
             srpVarArea.solar_radius = -1
 
     def TestSRPReflectionPlugin(self, srpReflectionPlugin: "SRPReflectionPlugin"):
-        properties: "PluginProperties" = srpReflectionPlugin.plugin_config
+        properties: "PluginProperties" = srpReflectionPlugin.plugin_configuration
         srpReflectionPlugin.plugin_identifier = "SRP Example XXX"
         Assert.assertEqual("SRP Example XXX", srpReflectionPlugin.plugin_identifier)
 
@@ -4818,7 +4818,7 @@ class EarlyBoundTests(TestBase):
         with pytest.raises(Exception, match=RegexSubstringMatch("invalid")):
             srpReflectionPlugin.solar_radius = -1
 
-        pluginProps: "PluginProperties" = srpReflectionPlugin.plugin_config
+        pluginProps: "PluginProperties" = srpReflectionPlugin.plugin_configuration
         arProps = pluginProps.available_properties
         # Assert.AreEqual(7, arProps.Length);
         pluginProps.set_property("SRPArea", 1)
@@ -4840,10 +4840,10 @@ class EarlyBoundTests(TestBase):
             pluginProps.get_property("BogusProperty")
 
     def TestCSharpEOMFuncExample(self, eom: "EOMFuncPluginFunction"):
-        properties: "PluginProperties" = eom.plugin_config
+        properties: "PluginProperties" = eom.plugin_configuration
         eom.plugin_identifier = "My EOM"
         Assert.assertEqual("My EOM", eom.plugin_identifier)
-        pluginProps: "PluginProperties" = eom.plugin_config
+        pluginProps: "PluginProperties" = eom.plugin_configuration
         arProps = pluginProps.available_properties
         Assert.assertEqual(1, Array.Length(arProps))
         pluginProps.set_property("DeltaVAxes", "MyDeltaVAxes")
@@ -8581,7 +8581,7 @@ class EarlyBoundTests(TestBase):
 
         plugin.g = 0.0097
         Assert.assertEqual(0.0097, plugin.g)
-        pluginProperties: "PluginProperties" = plugin.plugin_config
+        pluginProperties: "PluginProperties" = plugin.plugin_configuration
         plugin.plugin_identifier = "Test"
         Assert.assertEqual("Test", plugin.plugin_identifier)
 

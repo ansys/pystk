@@ -37,7 +37,7 @@ Overview
               - Propagator name.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.FlightDynamicsRecord.record_time_stamp`
               - Time stamp when the FD record was created from its source.
-            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.FlightDynamicsRecord.state_config_properties`
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.FlightDynamicsRecord.state_configuration_properties`
               - State Config. properties
 
 
@@ -77,9 +77,9 @@ Property detail
 
     Time stamp when the FD record was created from its source.
 
-.. py:property:: state_config_properties
-    :canonical: ansys.stk.core.stkobjects.astrogator.FlightDynamicsRecord.state_config_properties
-    :type: StateConfigCollection
+.. py:property:: state_configuration_properties
+    :canonical: ansys.stk.core.stkobjects.astrogator.FlightDynamicsRecord.state_configuration_properties
+    :type: StateConfigurationCollection
 
     State Config. properties
 

@@ -4748,7 +4748,7 @@ longitude = 121;"""
         Assert.assertEqual("These are my notes!", fdr.notes)
         Assert.assertTrue(("Record created on:" in fdr.record_time_stamp))
 
-        self.Test_IAgVAStateConfigCollection(fdr.state_config_properties)
+        self.Test_IAgVAStateConfigCollection(fdr.state_configuration_properties)
 
         compInfoPropagator: "IComponentInfo" = fdr.propagator
         Assert.assertEqual("Test Earth J2", compInfoPropagator.name)
@@ -4795,15 +4795,15 @@ longitude = 121;"""
         if Directory.Exists(exportDir):
             Directory.Delete(exportDir, True)
 
-    def Test_IAgVAStateConfigCollection(self, scc: "StateConfigCollection"):
+    def Test_IAgVAStateConfigCollection(self, scc: "StateConfigurationCollection"):
         counter: int = 0
-        scX: "StateConfig"
+        scX: "StateConfiguration"
         for scX in scc:
             counter += 1
 
         Assert.assertEqual(scc.count, counter)
 
-        sc: "StateConfig" = scc[0]
+        sc: "StateConfiguration" = scc[0]
         Assert.assertEqual("Epoch", sc.name)
         Assert.assertEqual("1 Jul 1999 00:00:00.000", sc.value)
         Assert.assertEqual("The epoch input for the requested state", sc.description)
@@ -4834,13 +4834,13 @@ longitude = 121;"""
         Assert.assertEqual("The nominal coefficient of drag of the spacecraft", sc.description)
 
         with pytest.raises(Exception, match=RegexSubstringMatch("could not be found")):
-            bogus: "StateConfig" = scc[counter]
+            bogus: "StateConfiguration" = scc[counter]
         with pytest.raises(Exception, match=RegexSubstringMatch("could not be found")):
-            bogus: "StateConfig" = scc["Bogus"]
+            bogus: "StateConfiguration" = scc["Bogus"]
         with pytest.raises(Exception, match=RegexSubstringMatch("could not be found")):
-            bogus: "StateConfig" = scc.get_item_by_index(counter)
+            bogus: "StateConfiguration" = scc.get_item_by_index(counter)
         with pytest.raises(Exception, match=RegexSubstringMatch("could not be found")):
-            bogus: "StateConfig" = scc.get_item_by_name("Bogus")
+            bogus: "StateConfiguration" = scc.get_item_by_name("Bogus")
 
     # endregion
 
