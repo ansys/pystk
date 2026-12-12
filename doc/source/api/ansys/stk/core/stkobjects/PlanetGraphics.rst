@@ -46,7 +46,6 @@ Overview
               - Specify whether the point on the Earth directly below the planet displays in the 2D Graphics window.
 
 
-
 Import detail
 -------------
 

@@ -47,7 +47,6 @@ Overview
               - Provide the option to generate files compatible with prior versions of STK.
 
 
-
 Import detail
 -------------
 
@@ -107,12 +106,8 @@ Property detail
 
     Provide the option to generate files compatible with prior versions of STK.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: export(self, file_name: str) -> None
     :canonical: ansys.stk.core.stkobjects.VehicleAttitudeExportTool.export
@@ -128,8 +123,6 @@ Method detail
 
         :obj:`~None`
 
-
-
 .. py:method:: set_coordinate_axes_type(self, coordinate_axes: AttitudeCoordinateAxes) -> None
     :canonical: ansys.stk.core.stkobjects.VehicleAttitudeExportTool.set_coordinate_axes_type
 
@@ -143,9 +136,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
 
 

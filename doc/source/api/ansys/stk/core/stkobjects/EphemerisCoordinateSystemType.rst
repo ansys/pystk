@@ -5,7 +5,6 @@ EphemerisCoordinateSystemType
 
    IntEnum
 
-
 .. py:currentmodule:: EphemerisCoordinateSystemType
 
 Overview

@@ -24,7 +24,6 @@ Overview
               - Get the list of droplines at intervals along the vehicle's trajectory.
 
 
-
 Import detail
 -------------
 

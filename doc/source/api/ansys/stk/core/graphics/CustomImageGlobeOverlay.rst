@@ -45,7 +45,6 @@ Overview
               - Get the map projection. Valid values are mercator and equidistant cylindrical.
 
 
-
 Import detail
 -------------
 
@@ -75,7 +74,6 @@ Property detail
 
     Get the map projection. Valid values are mercator and equidistant cylindrical.
 
-
 Method detail
 -------------
 
@@ -87,9 +85,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 .. py:method:: read(self, extent: list, user_tile_data: typing.Any, image: IPictureDisp) -> bool
     :canonical: ansys.stk.core.graphics.CustomImageGlobeOverlay.read
@@ -145,4 +140,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

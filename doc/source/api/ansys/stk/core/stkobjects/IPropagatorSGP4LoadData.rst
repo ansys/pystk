@@ -7,12 +7,12 @@ IPropagatorSGP4LoadData
 
 .. py:currentmodule:: IPropagatorSGP4LoadData
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects import IPropagatorSGP4LoadData
-
 
 

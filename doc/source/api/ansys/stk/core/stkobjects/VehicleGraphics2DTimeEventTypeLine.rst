@@ -49,7 +49,6 @@ Overview
               - User-defined unique ID.
 
 
-
 Import detail
 -------------
 
@@ -109,12 +108,8 @@ Property detail
 
     User-defined unique ID.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: is_offset_type_supported(self, offset: VehicleGraphics2DOffset) -> bool
     :canonical: ansys.stk.core.stkobjects.VehicleGraphics2DTimeEventTypeLine.is_offset_type_supported
@@ -130,14 +125,6 @@ Method detail
 
         :obj:`~bool`
 
-
-
-
-
-
-
-
-
 .. py:method:: set_offset_type(self, offset: VehicleGraphics2DOffset) -> None
     :canonical: ansys.stk.core.stkobjects.VehicleGraphics2DTimeEventTypeLine.set_offset_type
 
@@ -151,6 +138,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

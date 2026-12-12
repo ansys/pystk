@@ -5,7 +5,6 @@ GeoStationaryInclinationMagnitude
 
    IntEnum
 
-
 .. py:currentmodule:: GeoStationaryInclinationMagnitude
 
 Overview

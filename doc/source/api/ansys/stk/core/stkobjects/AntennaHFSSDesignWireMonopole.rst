@@ -30,7 +30,6 @@ Overview
               - Get or set the monopole radius.
 
 
-
 Import detail
 -------------
 

@@ -55,7 +55,6 @@ Overview
               - Get or set the option to use a magnetic heading.
 
 
-
 Import detail
 -------------
 
@@ -139,16 +138,8 @@ Property detail
 
     Get or set the option to use a magnetic heading.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
 
 .. py:method:: get_as_procedure(self) -> IProcedure
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureFlightLine.get_as_procedure
@@ -158,16 +149,5 @@ Method detail
     :Returns:
 
         :obj:`~IProcedure`
-
-
-
-
-
-
-
-
-
-
-
 
 

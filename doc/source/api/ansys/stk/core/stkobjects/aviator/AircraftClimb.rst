@@ -37,8 +37,6 @@ Import detail
 
     from ansys.stk.core.stkobjects.aviator import AircraftClimb
 
-
-
 Method detail
 -------------
 
@@ -87,4 +85,5 @@ Method detail
     :Returns:
 
         :obj:`~AircraftBasicClimbModel`
+
 

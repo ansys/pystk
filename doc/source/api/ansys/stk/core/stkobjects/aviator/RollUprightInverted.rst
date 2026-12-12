@@ -5,7 +5,6 @@ RollUprightInverted
 
    IntEnum
 
-
 .. py:currentmodule:: RollUprightInverted
 
 Overview

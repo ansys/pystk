@@ -48,7 +48,6 @@ Overview
               - Get or set the semi-major axis rate of change. Uses Rate Dimension.
 
 
-
 Import detail
 -------------
 

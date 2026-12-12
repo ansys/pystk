@@ -39,7 +39,6 @@ Overview
               - Return the number of elements in the collection.
 
 
-
 Import detail
 -------------
 
@@ -63,7 +62,6 @@ Property detail
 
     Return the number of elements in the collection.
 
-
 Method detail
 -------------
 
@@ -82,7 +80,6 @@ Method detail
     :Returns:
 
         :obj:`~TransferFunctionInputBackOffVsCOverImTableRow`
-
 
 .. py:method:: insert_at(self, index: int, input_back_off: float, c_over_im: float) -> TransferFunctionInputBackOffVsCOverImTableRow
     :canonical: ansys.stk.core.stkobjects.TransferFunctionInputBackOffVsCOverImTable.insert_at

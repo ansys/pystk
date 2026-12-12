@@ -5,7 +5,6 @@ SatisfactionCrossing
 
    IntEnum
 
-
 .. py:currentmodule:: SatisfactionCrossing
 
 Overview

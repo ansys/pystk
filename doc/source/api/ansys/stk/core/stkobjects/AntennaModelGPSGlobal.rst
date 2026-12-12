@@ -32,7 +32,6 @@ Overview
               - Get an array of supported block types.
 
 
-
 Import detail
 -------------
 

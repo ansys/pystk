@@ -5,7 +5,6 @@ TurbineMode
 
    IntEnum
 
-
 .. py:currentmodule:: TurbineMode
 
 Overview

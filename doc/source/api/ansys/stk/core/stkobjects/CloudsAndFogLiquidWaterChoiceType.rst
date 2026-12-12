@@ -5,7 +5,6 @@ CloudsAndFogLiquidWaterChoiceType
 
    IntEnum
 
-
 .. py:currentmodule:: CloudsAndFogLiquidWaterChoiceType
 
 Overview

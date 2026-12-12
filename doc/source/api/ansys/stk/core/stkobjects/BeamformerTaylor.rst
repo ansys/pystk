@@ -26,7 +26,6 @@ Overview
               - Get or set the sidelobe level relative to the maximum gain.
 
 
-
 Import detail
 -------------
 

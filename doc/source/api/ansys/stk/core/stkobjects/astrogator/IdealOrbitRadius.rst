@@ -5,7 +5,6 @@ IdealOrbitRadius
 
    IntEnum
 
-
 .. py:currentmodule:: IdealOrbitRadius
 
 Overview

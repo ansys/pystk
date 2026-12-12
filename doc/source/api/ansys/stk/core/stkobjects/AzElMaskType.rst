@@ -5,7 +5,6 @@ AzElMaskType
 
    IntEnum
 
-
 .. py:currentmodule:: AzElMaskType
 
 Overview

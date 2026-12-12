@@ -7,12 +7,12 @@ ICatalogWaypoint
 
 .. py:currentmodule:: ICatalogWaypoint
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects.aviator import ICatalogWaypoint
-
 
 

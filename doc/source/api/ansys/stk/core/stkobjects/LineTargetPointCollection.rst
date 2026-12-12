@@ -41,7 +41,6 @@ Overview
               - Return the number of latitude-longitude pairs.
 
 
-
 Import detail
 -------------
 
@@ -71,7 +70,6 @@ Property detail
 
     Return the number of latitude-longitude pairs.
 
-
 Method detail
 -------------
 
@@ -90,9 +88,6 @@ Method detail
     :Returns:
 
         :obj:`~LineTargetPoint`
-
-
-
 
 .. py:method:: item(self, index: int) -> LineTargetPoint
     :canonical: ansys.stk.core.stkobjects.LineTargetPointCollection.item

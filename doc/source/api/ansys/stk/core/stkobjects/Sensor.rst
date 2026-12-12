@@ -87,7 +87,6 @@ Overview
               - Flag controls whether refraction is applied when computing relative position in Access.
 
 
-
 Examples
 --------
 
@@ -257,18 +256,8 @@ Property detail
 
     Flag controls whether refraction is applied when computing relative position in Access.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
 
 .. py:method:: get_stars_in_field_of_view(self, epoch: typing.Any) -> ICelestialBodyInformationCollection
     :canonical: ansys.stk.core.stkobjects.Sensor.get_stars_in_field_of_view
@@ -284,7 +273,6 @@ Method detail
 
         :obj:`~ICelestialBodyInformationCollection`
 
-
 .. py:method:: is_refraction_type_supported(self, model: SensorRefractionType) -> bool
     :canonical: ansys.stk.core.stkobjects.Sensor.is_refraction_type_supported
 
@@ -298,16 +286,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: reset_az_el_mask(self) -> None
     :canonical: ansys.stk.core.stkobjects.Sensor.reset_az_el_mask
@@ -401,8 +379,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 

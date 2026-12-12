@@ -26,7 +26,6 @@ Overview
               - Name of file used to import a table of elevation-dependent uncertainty data.
 
 
-
 Import detail
 -------------
 

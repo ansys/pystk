@@ -30,7 +30,6 @@ Overview
               - Get or set the option for enabling polarization advantage.
 
 
-
 Import detail
 -------------
 

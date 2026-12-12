@@ -5,7 +5,6 @@ AntiAliasingMethod
 
    IntEnum
 
-
 .. py:currentmodule:: AntiAliasingMethod
 
 Overview

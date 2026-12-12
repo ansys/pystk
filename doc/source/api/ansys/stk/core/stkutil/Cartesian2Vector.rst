@@ -37,7 +37,6 @@ Overview
               - Y coordinate.
 
 
-
 Import detail
 -------------
 
@@ -60,7 +59,6 @@ Property detail
     :type: float
 
     Y coordinate.
-
 
 Method detail
 -------------
@@ -98,8 +96,5 @@ Method detail
     :Returns:
 
         :obj:`~list`
-
-
-
 
 

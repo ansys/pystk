@@ -63,7 +63,6 @@ Overview
               - Get the waypoints.
 
 
-
 Import detail
 -------------
 
@@ -135,21 +134,8 @@ Property detail
 
     Get the waypoints.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: import_waypoints_from_file(self, filename: str) -> None
     :canonical: ansys.stk.core.stkobjects.PropagatorGreatArc.import_waypoints_from_file
@@ -178,8 +164,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
 
 .. py:method:: propagate(self) -> None
     :canonical: ansys.stk.core.stkobjects.PropagatorGreatArc.propagate

@@ -26,7 +26,6 @@ Overview
               - Translucency of the contour legend display.
 
 
-
 Import detail
 -------------
 

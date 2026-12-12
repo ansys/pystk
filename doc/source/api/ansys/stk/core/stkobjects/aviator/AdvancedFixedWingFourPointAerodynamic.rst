@@ -65,7 +65,6 @@ Overview
               - Get or set the maximum AOA for the aircraft.
 
 
-
 Import detail
 -------------
 
@@ -179,43 +178,8 @@ Property detail
 
     Get or set the maximum AOA for the aircraft.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: validate_drag_design_points(self, d_mach_1: float, d_c_l_1: float, d_mach_2: float, d_c_l_2: float, d_mach_3: float, d_c_l_3: float, d_mach_4: float, d_c_l_4: float) -> bool
     :canonical: ansys.stk.core.stkobjects.aviator.AdvancedFixedWingFourPointAerodynamic.validate_drag_design_points
@@ -272,4 +236,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
+
 

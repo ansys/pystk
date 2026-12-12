@@ -5,7 +5,6 @@ LineStyle
 
    IntEnum
 
-
 .. py:currentmodule:: LineStyle
 
 Overview

@@ -41,7 +41,6 @@ Overview
               - Return the number of scattering point provider elements in the collection.
 
 
-
 Import detail
 -------------
 
@@ -65,7 +64,6 @@ Property detail
 
     Return the number of scattering point provider elements in the collection.
 
-
 Method detail
 -------------
 
@@ -86,7 +84,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: insert_at(self, index: int) -> ScatteringPointProviderCollectionElement
     :canonical: ansys.stk.core.stkobjects.ScatteringPointProviderCollection.insert_at

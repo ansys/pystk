@@ -37,8 +37,6 @@ Import detail
 
     from ansys.stk.core.graphics import Jpeg2000WriterInitializer
 
-
-
 Method detail
 -------------
 
@@ -171,4 +169,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

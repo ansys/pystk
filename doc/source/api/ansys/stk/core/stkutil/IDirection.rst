@@ -74,7 +74,6 @@ Property detail
 
     Return the type of direction currently being used.
 
-
 Method detail
 -------------
 
@@ -174,7 +173,6 @@ Method detail
 
         :obj:`~IDirection`
 
-
 .. py:method:: query_euler(self, sequence: EulerDirectionSequence) -> typing.Tuple[typing.Any, typing.Any]
     :canonical: ansys.stk.core.stkutil.IDirection.query_euler
 
@@ -266,4 +264,5 @@ Method detail
     :Returns:
 
         :obj:`~list`
+
 

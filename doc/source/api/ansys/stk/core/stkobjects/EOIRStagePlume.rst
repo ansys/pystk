@@ -30,7 +30,6 @@ Overview
               - Property used to access the Plume Temperature.
 
 
-
 Import detail
 -------------
 

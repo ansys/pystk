@@ -26,7 +26,6 @@ Overview
               - Get or set the option for using the seasonal/regional method.
 
 
-
 Import detail
 -------------
 

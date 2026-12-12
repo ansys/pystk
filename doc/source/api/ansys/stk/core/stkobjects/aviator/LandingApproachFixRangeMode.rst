@@ -5,7 +5,6 @@ LandingApproachFixRangeMode
 
    IntEnum
 
-
 .. py:currentmodule:: LandingApproachFixRangeMode
 
 Overview

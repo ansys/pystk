@@ -5,7 +5,6 @@ HoldingEntryManeuver
 
    IntEnum
 
-
 .. py:currentmodule:: HoldingEntryManeuver
 
 Overview

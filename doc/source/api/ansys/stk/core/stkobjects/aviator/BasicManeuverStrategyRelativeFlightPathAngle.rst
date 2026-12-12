@@ -69,7 +69,6 @@ Overview
               - Get the option to specify a minimum altitude offset from the target.
 
 
-
 Import detail
 -------------
 
@@ -171,24 +170,8 @@ Property detail
 
     Get the option to specify a minimum altitude offset from the target.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_control_limit(self, control_limit_mode: ProfileControlLimit, control_limit_value: typing.Any) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.BasicManeuverStrategyRelativeFlightPathAngle.set_control_limit
@@ -269,8 +252,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 

@@ -73,7 +73,6 @@ Overview
               - Secondary Body.
 
 
-
 Import detail
 -------------
 
@@ -163,16 +162,8 @@ Property detail
 
     Secondary Body.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
 
 .. py:method:: create_calculation_objects(self) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.DesignCR3BPSetup.create_calculation_objects
@@ -237,15 +228,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
-
-
-
-
-
 .. py:method:: reset_ideal_secondary_body(self) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.DesignCR3BPSetup.reset_ideal_secondary_body
 
@@ -255,10 +237,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
 .. py:method:: update_ideal_secondary_cb(self) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.DesignCR3BPSetup.update_ideal_secondary_cb
 
@@ -267,4 +245,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

@@ -5,7 +5,6 @@ DescentSpeedType
 
    IntEnum
 
-
 .. py:currentmodule:: DescentSpeedType
 
 Overview

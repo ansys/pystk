@@ -5,7 +5,6 @@ PointType
 
    IntEnum
 
-
 .. py:currentmodule:: PointType
 
 Overview

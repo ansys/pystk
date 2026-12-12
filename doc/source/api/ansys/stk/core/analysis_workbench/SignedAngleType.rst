@@ -5,7 +5,6 @@ SignedAngleType
 
    IntEnum
 
-
 .. py:currentmodule:: SignedAngleType
 
 Overview

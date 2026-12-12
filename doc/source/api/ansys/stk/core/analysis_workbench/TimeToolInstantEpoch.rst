@@ -24,7 +24,6 @@ Overview
               - An explicit date/time, set using any STK date format.
 
 
-
 Import detail
 -------------
 

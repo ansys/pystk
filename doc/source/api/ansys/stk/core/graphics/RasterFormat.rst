@@ -5,7 +5,6 @@ RasterFormat
 
    IntEnum
 
-
 .. py:currentmodule:: RasterFormat
 
 Overview

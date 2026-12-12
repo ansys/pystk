@@ -5,7 +5,6 @@ PolarizationType
 
    IntEnum
 
-
 .. py:currentmodule:: PolarizationType
 
 Overview

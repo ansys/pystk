@@ -24,7 +24,6 @@ Overview
               - Get or set the Y coordinate of the contour legend on the 2D map.
 
 
-
 Import detail
 -------------
 

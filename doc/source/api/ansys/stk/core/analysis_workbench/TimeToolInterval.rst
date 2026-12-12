@@ -24,7 +24,6 @@ Overview
               - The interval's stop time.
 
 
-
 Import detail
 -------------
 

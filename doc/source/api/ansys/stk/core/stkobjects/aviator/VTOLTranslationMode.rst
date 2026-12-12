@@ -5,7 +5,6 @@ VTOLTranslationMode
 
    IntEnum
 
-
 .. py:currentmodule:: VTOLTranslationMode
 
 Overview

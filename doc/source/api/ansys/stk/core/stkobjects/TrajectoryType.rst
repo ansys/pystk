@@ -5,7 +5,6 @@ TrajectoryType
 
    IntEnum
 
-
 .. py:currentmodule:: TrajectoryType
 
 Overview

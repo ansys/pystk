@@ -63,7 +63,6 @@ Overview
               - Flag to model sporadic meteors.
 
 
-
 Import detail
 -------------
 
@@ -129,11 +128,8 @@ Property detail
 
     Flag to model sporadic meteors.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: compute_debris_damage_impact_flux(self, time: typing.Any) -> float
     :canonical: ansys.stk.core.stkobjects.SpaceEnvironmentParticleFlux.compute_debris_damage_impact_flux
@@ -247,12 +243,6 @@ Method detail
 
         :obj:`~list`
 
-
-
-
-
-
-
 .. py:method:: get_particle_mass_array(self) -> list
     :canonical: ansys.stk.core.stkobjects.SpaceEnvironmentParticleFlux.get_particle_mass_array
 
@@ -261,14 +251,5 @@ Method detail
     :Returns:
 
         :obj:`~list`
-
-
-
-
-
-
-
-
-
 
 

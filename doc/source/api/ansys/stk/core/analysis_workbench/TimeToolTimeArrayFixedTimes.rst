@@ -33,7 +33,6 @@ Overview
               - The array of times.
 
 
-
 Import detail
 -------------
 
@@ -51,10 +50,8 @@ Property detail
 
     The array of times.
 
-
 Method detail
 -------------
-
 
 .. py:method:: set_array_times(self, times: list) -> None
     :canonical: ansys.stk.core.analysis_workbench.TimeToolTimeArrayFixedTimes.set_array_times
@@ -69,4 +66,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

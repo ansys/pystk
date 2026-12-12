@@ -55,7 +55,6 @@ Overview
               - Get or set the time to start writing MODTRAN output files.
 
 
-
 Import detail
 -------------
 
@@ -139,23 +138,8 @@ Property detail
 
     Get or set the time to start writing MODTRAN output files.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_aerosol_model_type_by_name(self, name: str) -> None
     :canonical: ansys.stk.core.stkobjects.MODTRANPropagationModel.set_aerosol_model_type_by_name
@@ -170,13 +154,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
 
 

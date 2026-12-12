@@ -5,7 +5,6 @@ WindModelType
 
    IntEnum
 
-
 .. py:currentmodule:: WindModelType
 
 Overview

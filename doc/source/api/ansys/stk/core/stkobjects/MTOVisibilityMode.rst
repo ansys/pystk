@@ -5,7 +5,6 @@ MTOVisibilityMode
 
    IntEnum
 
-
 .. py:currentmodule:: MTOVisibilityMode
 
 Overview

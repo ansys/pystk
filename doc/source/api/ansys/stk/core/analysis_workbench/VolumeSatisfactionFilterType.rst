@@ -5,7 +5,6 @@ VolumeSatisfactionFilterType
 
    IntEnum
 
-
 .. py:currentmodule:: VolumeSatisfactionFilterType
 
 Overview

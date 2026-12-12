@@ -5,7 +5,6 @@ ReferenceStateLateralAccelerationMode
 
    IntEnum
 
-
 .. py:currentmodule:: ReferenceStateLateralAccelerationMode
 
 Overview

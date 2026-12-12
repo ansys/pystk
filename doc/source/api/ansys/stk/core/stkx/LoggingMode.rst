@@ -5,7 +5,6 @@ LoggingMode
 
    IntEnum
 
-
 .. py:currentmodule:: LoggingMode
 
 Overview

@@ -55,7 +55,6 @@ Overview
               - Get or set the direction the aircraft will fly the route.
 
 
-
 Import detail
 -------------
 
@@ -115,12 +114,8 @@ Property detail
 
     Get or set the direction the aircraft will fly the route.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: copy_procedures(self) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureAirway.copy_procedures
@@ -130,12 +125,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
 
 .. py:method:: get_airway_names(self) -> list
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureAirway.get_airway_names
@@ -172,8 +161,5 @@ Method detail
     :Returns:
 
         :obj:`~list`
-
-
-
 
 

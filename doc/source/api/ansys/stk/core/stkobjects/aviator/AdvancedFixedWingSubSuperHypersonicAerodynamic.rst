@@ -36,7 +36,6 @@ Overview
               - Get or set the scalar value that models drag produced by shock waves at or near the aircraft's critical Mach number.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ ElementType
 
    IntEnum
 
-
 .. py:currentmodule:: ElementType
 
 Overview

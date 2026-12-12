@@ -26,7 +26,6 @@ Overview
               - Get or set the order of the difference calculation.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ CoverageRegionAccessAccelerationType
 
    IntEnum
 
-
 .. py:currentmodule:: CoverageRegionAccessAccelerationType
 
 Overview

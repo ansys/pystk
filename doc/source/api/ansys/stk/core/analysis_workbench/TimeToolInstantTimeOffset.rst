@@ -26,7 +26,6 @@ Overview
               - The time offset from the ReferenceTimeInstant. The value is in ``TimeUnit`` dimension.
 
 
-
 Import detail
 -------------
 

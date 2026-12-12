@@ -26,7 +26,6 @@ Overview
               - Get or set the element type - osculating or a mean type.
 
 
-
 Import detail
 -------------
 

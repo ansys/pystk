@@ -5,7 +5,6 @@ TransceiverMode
 
    IntEnum
 
-
 .. py:currentmodule:: TransceiverMode
 
 Overview

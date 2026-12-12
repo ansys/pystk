@@ -26,7 +26,6 @@ Overview
               - Time step used in numerical evaluation of derivatives using central differencing.
 
 
-
 Import detail
 -------------
 

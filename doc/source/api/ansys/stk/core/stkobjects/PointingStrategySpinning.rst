@@ -30,7 +30,6 @@ Overview
               - Get the spin rate.
 
 
-
 Import detail
 -------------
 

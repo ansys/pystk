@@ -47,7 +47,6 @@ Overview
               - Return the size of the collection.
 
 
-
 Import detail
 -------------
 
@@ -71,7 +70,6 @@ Property detail
 
     Return the size of the collection.
 
-
 Method detail
 -------------
 
@@ -88,7 +86,6 @@ Method detail
     :Returns:
 
         :obj:`~IComponentInfo`
-
 
 .. py:method:: cut(self, index_or_name: typing.Any) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.CalculationObjectCollection.cut

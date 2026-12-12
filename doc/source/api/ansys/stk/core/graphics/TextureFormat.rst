@@ -5,7 +5,6 @@ TextureFormat
 
    IntEnum
 
-
 .. py:currentmodule:: TextureFormat
 
 Overview

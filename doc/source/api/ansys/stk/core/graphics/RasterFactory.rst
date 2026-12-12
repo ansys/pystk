@@ -33,8 +33,6 @@ Import detail
 
     from ansys.stk.core.graphics import RasterFactory
 
-
-
 Method detail
 -------------
 
@@ -87,4 +85,5 @@ Method detail
     :Returns:
 
         :obj:`~IRaster`
+
 

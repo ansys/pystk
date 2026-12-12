@@ -5,7 +5,6 @@ ConstrainedUpAxis
 
    IntEnum
 
-
 .. py:currentmodule:: ConstrainedUpAxis
 
 Overview

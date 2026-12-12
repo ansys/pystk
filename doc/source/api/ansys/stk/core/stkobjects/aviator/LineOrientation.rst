@@ -5,7 +5,6 @@ LineOrientation
 
    IntEnum
 
-
 .. py:currentmodule:: LineOrientation
 
 Overview

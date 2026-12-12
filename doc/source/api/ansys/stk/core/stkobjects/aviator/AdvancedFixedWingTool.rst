@@ -83,7 +83,6 @@ Overview
               - Get or set the total surface area of the wing.
 
 
-
 Examples
 --------
 
@@ -299,20 +298,8 @@ Property detail
 
     Get or set the total surface area of the wing.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: create_all_performance_models(self, name: str, overwrite: bool, make_default: bool) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.AdvancedFixedWingTool.create_all_performance_models
@@ -331,34 +318,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 

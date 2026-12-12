@@ -39,7 +39,6 @@ Overview
               - Opt whether to use the master data file.
 
 
-
 Import detail
 -------------
 
@@ -69,7 +68,6 @@ Property detail
 
     Opt whether to use the master data file.
 
-
 Method detail
 -------------
 
@@ -95,10 +93,5 @@ Method detail
     :Returns:
 
         :obj:`~ICatalogSource`
-
-
-
-
-
 
 

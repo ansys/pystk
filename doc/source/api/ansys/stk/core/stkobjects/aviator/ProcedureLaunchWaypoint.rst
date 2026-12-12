@@ -53,7 +53,6 @@ Overview
               - Get or set the fuel flow value for a fuel flow type set to Override.
 
 
-
 Import detail
 -------------
 
@@ -125,17 +124,8 @@ Property detail
 
     Get or set the fuel flow value for a fuel flow type set to Override.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
 
 .. py:method:: get_as_procedure(self) -> IProcedure
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureLaunchWaypoint.get_as_procedure
@@ -145,16 +135,6 @@ Method detail
     :Returns:
 
         :obj:`~IProcedure`
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_airspeed(self, airspeed_type: AirspeedType, airspeed: float) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureLaunchWaypoint.set_airspeed
@@ -171,4 +151,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

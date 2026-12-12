@@ -43,7 +43,6 @@ Overview
               - Get the properties of the performance model.
 
 
-
 Examples
 --------
 
@@ -96,7 +95,6 @@ Property detail
 
     Get the properties of the performance model.
 
-
 Method detail
 -------------
 
@@ -137,7 +135,6 @@ Method detail
 
         :obj:`~None`
 
-
 .. py:method:: link_to_catalog(self, name: str) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.PerformanceModelOptions.link_to_catalog
 
@@ -152,8 +149,6 @@ Method detail
 
         :obj:`~None`
 
-
-
 .. py:method:: rename(self, type: str) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.PerformanceModelOptions.rename
 
@@ -167,4 +162,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

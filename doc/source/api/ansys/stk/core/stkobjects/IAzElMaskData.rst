@@ -7,12 +7,12 @@ IAzElMaskData
 
 .. py:currentmodule:: IAzElMaskData
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects import IAzElMaskData
-
 
 

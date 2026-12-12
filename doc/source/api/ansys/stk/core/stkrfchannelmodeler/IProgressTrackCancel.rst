@@ -48,10 +48,8 @@ Property detail
 
     Get whether or not cancel was requested.
 
-
 Method detail
 -------------
-
 
 .. py:method:: update_progress(self, progress: int, message: str) -> None
     :canonical: ansys.stk.core.stkrfchannelmodeler.IProgressTrackCancel.update_progress
@@ -68,4 +66,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

@@ -45,7 +45,6 @@ Overview
               - The number of items in the collection.
 
 
-
 Import detail
 -------------
 
@@ -68,7 +67,6 @@ Property detail
     :type: int
 
     The number of items in the collection.
-
 
 Method detail
 -------------
@@ -100,7 +98,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: item(self, index: int) -> SensorTarget
     :canonical: ansys.stk.core.stkobjects.SensorTargetCollection.item

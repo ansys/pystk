@@ -5,7 +5,6 @@ ControlInitState
 
    IntEnum
 
-
 .. py:currentmodule:: ControlInitState
 
 Overview

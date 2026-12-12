@@ -5,7 +5,6 @@ VolumetricDisplayQualityType
 
    IntEnum
 
-
 .. py:currentmodule:: VolumetricDisplayQualityType
 
 Overview

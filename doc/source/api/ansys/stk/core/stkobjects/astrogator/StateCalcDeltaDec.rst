@@ -28,7 +28,6 @@ Overview
               - Get or set the central body's reference type.
 
 
-
 Import detail
 -------------
 

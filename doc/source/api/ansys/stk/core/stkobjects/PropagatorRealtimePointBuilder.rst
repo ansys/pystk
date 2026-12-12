@@ -47,7 +47,6 @@ Overview
               - Valid values for ZoneStr are A, B, Y, Z or ddc, where 00<dd<61 and c is C-X. Easting, Northing and Alt are entered in distance units. LonRate and LatRate are entered in degrees/second. AltRate is entered in units/second.
 
 
-
 Import detail
 -------------
 
@@ -107,13 +106,8 @@ Property detail
 
     Valid values for ZoneStr are A, B, Y, Z or ddc, where 00<dd<61 and c is C-X. Easting, Northing and Alt are entered in distance units. LonRate and LatRate are entered in degrees/second. AltRate is entered in units/second.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: get_points_in_frame(self, reference_frame: str) -> PropagatorRealtimeCartesianPoints
     :canonical: ansys.stk.core.stkobjects.PropagatorRealtimePointBuilder.get_points_in_frame
@@ -128,9 +122,6 @@ Method detail
     :Returns:
 
         :obj:`~PropagatorRealtimeCartesianPoints`
-
-
-
 
 .. py:method:: remove_all_points(self) -> None
     :canonical: ansys.stk.core.stkobjects.PropagatorRealtimePointBuilder.remove_all_points

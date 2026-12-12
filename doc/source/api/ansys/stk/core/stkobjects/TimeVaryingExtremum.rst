@@ -5,7 +5,6 @@ TimeVaryingExtremum
 
    IntEnum
 
-
 .. py:currentmodule:: TimeVaryingExtremum
 
 Overview

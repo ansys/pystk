@@ -5,7 +5,6 @@ MTORangeMode
 
    IntEnum
 
-
 .. py:currentmodule:: MTORangeMode
 
 Overview

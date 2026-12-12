@@ -7,12 +7,12 @@ IDisplayCondition
 
 .. py:currentmodule:: IDisplayCondition
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.graphics import IDisplayCondition
-
 
 

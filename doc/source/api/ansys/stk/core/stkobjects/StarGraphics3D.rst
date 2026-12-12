@@ -30,7 +30,6 @@ Overview
               - Display the location at which the star is overhead on the globe.
 
 
-
 Import detail
 -------------
 

@@ -96,14 +96,8 @@ Property detail
 
     Get the snippet associated with this feature.
 
-
 Method detail
 -------------
-
-
-
-
-
 
 .. py:method:: fly_to(self) -> None
     :canonical: ansys.stk.core.graphics.IKmlFeature.fly_to
@@ -113,7 +107,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 

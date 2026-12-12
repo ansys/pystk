@@ -30,7 +30,6 @@ Overview
               - Whether the animation stop time is the same as the analysis's stop time.
 
 
-
 Import detail
 -------------
 

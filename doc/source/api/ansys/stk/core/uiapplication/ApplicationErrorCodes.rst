@@ -5,7 +5,6 @@ ApplicationErrorCodes
 
    IntEnum
 
-
 .. py:currentmodule:: ApplicationErrorCodes
 
 Overview

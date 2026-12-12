@@ -79,7 +79,6 @@ Overview
               - Get or set the option for computing rain loss.
 
 
-
 Import detail
 -------------
 
@@ -229,39 +228,8 @@ Property detail
 
     Get or set the option for computing rain loss.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_demodulator(self, name: str) -> None
     :canonical: ansys.stk.core.stkobjects.ReceiverModelComplex.set_demodulator
@@ -290,9 +258,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
 
 

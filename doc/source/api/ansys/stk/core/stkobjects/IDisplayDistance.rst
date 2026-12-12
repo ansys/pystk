@@ -7,12 +7,12 @@ IDisplayDistance
 
 .. py:currentmodule:: IDisplayDistance
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects import IDisplayDistance
-
 
 

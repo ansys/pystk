@@ -5,7 +5,6 @@ LoadMethod
 
    IntEnum
 
-
 .. py:currentmodule:: LoadMethod
 
 Overview

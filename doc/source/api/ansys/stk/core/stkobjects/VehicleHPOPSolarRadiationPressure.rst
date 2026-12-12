@@ -28,7 +28,6 @@ Overview
               - Opt whether to correct the state of the satellite after crossing a shadow boundary for errors that may have been introduced by the sudden change in the SRP which occurred during the integration step.
 
 
-
 Import detail
 -------------
 

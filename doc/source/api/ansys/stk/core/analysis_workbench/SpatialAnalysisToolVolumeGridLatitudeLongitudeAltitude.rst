@@ -32,7 +32,6 @@ Overview
               - Get the central body for the volume grid. Both the central body reference shape and its CBF (central body centered fixed) system are used by this volume grid.
 
 
-
 Import detail
 -------------
 

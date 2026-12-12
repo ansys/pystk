@@ -37,7 +37,6 @@ Overview
               - Get the number of associated objects in the set.
 
 
-
 Import detail
 -------------
 
@@ -61,10 +60,8 @@ Property detail
 
     Get the number of associated objects in the set.
 
-
 Method detail
 -------------
-
 
 .. py:method:: get_item_by_index(self, index: int) -> DesignER3BPObject
     :canonical: ansys.stk.core.stkobjects.astrogator.DesignER3BPObjectCollection.get_item_by_index

@@ -47,7 +47,6 @@ Overview
               - Return the number of elements in a collection.
 
 
-
 Import detail
 -------------
 
@@ -76,7 +75,6 @@ Property detail
     :type: int
 
     Return the number of elements in a collection.
-
 
 Method detail
 -------------
@@ -113,7 +111,6 @@ Method detail
 
         :obj:`~VehicleTargetPointingElement`
 
-
 .. py:method:: contains(self, path: str) -> bool
     :canonical: ansys.stk.core.stkobjects.VehicleTargetPointingCollection.contains
 
@@ -127,7 +124,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
 
 .. py:method:: item(self, index: int) -> VehicleTargetPointingElement
     :canonical: ansys.stk.core.stkobjects.VehicleTargetPointingCollection.item

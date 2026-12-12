@@ -5,7 +5,6 @@ ConditionSetType
 
    IntEnum
 
-
 .. py:currentmodule:: ConditionSetType
 
 Overview

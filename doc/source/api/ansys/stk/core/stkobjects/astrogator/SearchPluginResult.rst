@@ -26,7 +26,7 @@ Overview
               - Get the dimension of the values.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.SearchPluginResult.parent_segment_name`
               - Get the parent segment of the result variable.
-            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.SearchPluginResult.plugin_config`
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.SearchPluginResult.plugin_configuration`
               - Get the properties of the selected plugin.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.SearchPluginResult.plugin_identifier`
               - Get the plugin identifier.
@@ -36,7 +36,6 @@ Overview
               - If true, allows display of values in another unit.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.SearchPluginResult.values`
               - List of values of this dependent variable at each iteration, including nominal run. Dimension depends on context.
-
 
 
 Import detail
@@ -74,8 +73,8 @@ Property detail
 
     Get the parent segment of the result variable.
 
-.. py:property:: plugin_config
-    :canonical: ansys.stk.core.stkobjects.astrogator.SearchPluginResult.plugin_config
+.. py:property:: plugin_configuration
+    :canonical: ansys.stk.core.stkobjects.astrogator.SearchPluginResult.plugin_configuration
     :type: PluginProperties
 
     Get the properties of the selected plugin.

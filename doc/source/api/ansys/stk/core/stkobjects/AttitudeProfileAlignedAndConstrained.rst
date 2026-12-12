@@ -30,7 +30,6 @@ Overview
               - Constrained vector type displayed on GUI.
 
 
-
 Import detail
 -------------
 

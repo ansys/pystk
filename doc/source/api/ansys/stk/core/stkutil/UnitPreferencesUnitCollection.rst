@@ -37,7 +37,6 @@ Overview
               - Return the number of items in the collection.
 
 
-
 Import detail
 -------------
 
@@ -61,10 +60,8 @@ Property detail
 
     Return the number of items in the collection.
 
-
 Method detail
 -------------
-
 
 .. py:method:: get_item_by_index(self, index: int) -> UnitPreferencesUnit
     :canonical: ansys.stk.core.stkutil.UnitPreferencesUnitCollection.get_item_by_index

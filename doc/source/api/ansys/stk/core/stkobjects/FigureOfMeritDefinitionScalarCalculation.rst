@@ -28,7 +28,6 @@ Overview
               - Get or set the value to be used during the sampling of the dynamic definition for use in the static definition.
 
 
-
 Import detail
 -------------
 

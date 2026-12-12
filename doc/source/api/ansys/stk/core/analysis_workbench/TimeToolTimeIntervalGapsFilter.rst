@@ -26,7 +26,6 @@ Overview
               - Duration of the gap.
 
 
-
 Import detail
 -------------
 

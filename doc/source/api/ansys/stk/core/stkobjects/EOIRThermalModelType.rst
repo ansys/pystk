@@ -5,7 +5,6 @@ EOIRThermalModelType
 
    IntEnum
 
-
 .. py:currentmodule:: EOIRThermalModelType
 
 Overview

@@ -5,7 +5,6 @@ BlurMethod
 
    IntEnum
 
-
 .. py:currentmodule:: BlurMethod
 
 Overview

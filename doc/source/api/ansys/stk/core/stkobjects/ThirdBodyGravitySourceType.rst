@@ -5,7 +5,6 @@ ThirdBodyGravitySourceType
 
    IntEnum
 
-
 .. py:currentmodule:: ThirdBodyGravitySourceType
 
 Overview

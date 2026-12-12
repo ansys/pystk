@@ -43,7 +43,6 @@ Overview
               - Thermal shape model.
 
 
-
 Import detail
 -------------
 
@@ -97,7 +96,6 @@ Property detail
 
     Thermal shape model.
 
-
 Method detail
 -------------
 
@@ -114,18 +112,5 @@ Method detail
     :Returns:
 
         :obj:`~float`
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 

@@ -31,7 +31,6 @@ Overview
               - Get or set the name of the source file containing GP data (either TLEs or CCSDS OMM content).
 
 
-
 Import detail
 -------------
 
@@ -49,11 +48,8 @@ Property detail
 
     Get or set the name of the source file containing GP data (either TLEs or CCSDS OMM content).
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: preview(self) -> list
     :canonical: ansys.stk.core.stkobjects.PropagatorSGP4AutoUpdateFileSource.preview
@@ -63,4 +59,5 @@ Method detail
     :Returns:
 
         :obj:`~list`
+
 

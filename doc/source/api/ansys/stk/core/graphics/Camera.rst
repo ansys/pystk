@@ -103,7 +103,6 @@ Overview
               - Get the camera video recorder.
 
 
-
 Examples
 --------
 
@@ -270,13 +269,8 @@ Property detail
 
     Get the camera video recorder.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: cartographic_to_window(self, central_body: str, position: list) -> list
     :canonical: ansys.stk.core.graphics.Camera.cartographic_to_window
@@ -293,32 +287,6 @@ Method detail
     :Returns:
 
         :obj:`~list`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: try_cartographic_to_window(self, central_body: str, position: list) -> list
     :canonical: ansys.stk.core.graphics.Camera.try_cartographic_to_window
@@ -351,10 +319,6 @@ Method detail
     :Returns:
 
         :obj:`~list`
-
-
-
-
 
 .. py:method:: view(self, axes: IVectorGeometryToolAxes, camera_position: IVectorGeometryToolPoint, reference_point: IVectorGeometryToolPoint) -> None
     :canonical: ansys.stk.core.graphics.Camera.view
@@ -611,4 +575,5 @@ Method detail
     :Returns:
 
         :obj:`~list`
+
 

@@ -26,7 +26,6 @@ Overview
               - Get or set the gravitational parameter used by the VOP method, in the range 1.993002209e+14 to 7.972008836e+14 for Earth based vehicles. Dimensionless.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ DataProviderElementType
 
    IntEnum
 
-
 .. py:currentmodule:: DataProviderElementType
 
 Overview

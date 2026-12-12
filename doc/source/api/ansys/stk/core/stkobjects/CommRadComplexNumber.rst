@@ -24,7 +24,6 @@ Overview
               - Get or set the real part of the complex number.
 
 
-
 Import detail
 -------------
 

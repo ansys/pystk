@@ -49,7 +49,6 @@ Overview
               - Return the station names.
 
 
-
 Examples
 --------
 
@@ -117,7 +116,6 @@ Property detail
 
     Return the station names.
 
-
 Method detail
 -------------
 
@@ -152,7 +150,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
 
 .. py:method:: get_internal_fuel_tank_by_name(self, name: str) -> FuelTankInternal
     :canonical: ansys.stk.core.stkobjects.aviator.StationCollection.get_internal_fuel_tank_by_name
@@ -223,6 +220,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

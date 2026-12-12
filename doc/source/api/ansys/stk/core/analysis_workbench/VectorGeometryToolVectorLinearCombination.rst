@@ -38,7 +38,6 @@ Overview
               - Vector B can be any VGT vector.
 
 
-
 Import detail
 -------------
 

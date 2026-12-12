@@ -35,8 +35,6 @@ Import detail
 
     from ansys.stk.core.graphics import SceneDisplayCondition
 
-
-
 Method detail
 -------------
 
@@ -83,4 +81,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

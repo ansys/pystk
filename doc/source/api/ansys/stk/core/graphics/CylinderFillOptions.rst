@@ -5,7 +5,6 @@ CylinderFillOptions
 
    IntFlag
 
-
 .. py:currentmodule:: CylinderFillOptions
 
 Overview

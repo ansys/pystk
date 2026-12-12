@@ -5,7 +5,6 @@ ADDSMessageInterpolationType
 
    IntEnum
 
-
 .. py:currentmodule:: ADDSMessageInterpolationType
 
 Overview

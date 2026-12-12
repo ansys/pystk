@@ -45,7 +45,6 @@ Overview
               - Summary option that specifies the level of detail to provide in the computed results.
 
 
-
 Examples
 --------
 
@@ -125,7 +124,6 @@ Property detail
 
     Summary option that specifies the level of detail to provide in the computed results.
 
-
 Method detail
 -------------
 
@@ -158,10 +156,6 @@ Method detail
 
         :obj:`~TimeIntervalCollectionReadOnly`
 
-
-
-
-
 .. py:method:: remove(self) -> None
     :canonical: ansys.stk.core.stkobjects.OnePointAccess.remove
 
@@ -170,12 +164,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
 
 

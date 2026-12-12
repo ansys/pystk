@@ -54,7 +54,6 @@ Property detail
 
     Return a type of the angle object.
 
-
 Method detail
 -------------
 

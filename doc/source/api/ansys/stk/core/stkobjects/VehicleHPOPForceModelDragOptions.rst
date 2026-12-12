@@ -24,7 +24,6 @@ Overview
               - Opt whether to have the drag model use an approximate expression to determine altitude, instead of finding the exact altitude, when computing density.
 
 
-
 Import detail
 -------------
 

@@ -51,7 +51,6 @@ Overview
               - Vehicle ID.
 
 
-
 Import detail
 -------------
 
@@ -123,15 +122,8 @@ Property detail
 
     Vehicle ID.
 
-
 Method detail
 -------------
-
-
-
-
-
-
 
 .. py:method:: propagate(self) -> None
     :canonical: ansys.stk.core.stkobjects.PropagatorUserExternal.propagate
@@ -141,14 +133,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
 
 

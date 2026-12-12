@@ -5,7 +5,6 @@ VehicleSpaceEnvironmentApSource
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleSpaceEnvironmentApSource
 
 Overview

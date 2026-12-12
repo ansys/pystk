@@ -49,7 +49,6 @@ Overview
               - Certificate's valid date.
 
 
-
 Import detail
 -------------
 
@@ -115,17 +114,8 @@ Property detail
 
     Certificate's valid date.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
 
 .. py:method:: set_ignore_error(self, ignore_error: bool) -> None
     :canonical: ansys.stk.core.stkx.STKXSSLCertificateErrorEventArgs.set_ignore_error
@@ -154,6 +144,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

@@ -26,7 +26,6 @@ Overview
               - Get or set the size of the delta-V to be applied to the orbit along the velocity vector. Uses Rate Dimension.
 
 
-
 Import detail
 -------------
 

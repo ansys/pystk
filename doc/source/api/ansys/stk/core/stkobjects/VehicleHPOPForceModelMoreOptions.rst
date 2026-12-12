@@ -34,7 +34,6 @@ Overview
               - Get the static force model options concerning satellite mass and relativistic accelerations.
 
 
-
 Import detail
 -------------
 

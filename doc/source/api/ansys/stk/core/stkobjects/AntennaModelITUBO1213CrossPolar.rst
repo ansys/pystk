@@ -28,7 +28,6 @@ Overview
               - Get or set the main-lobe gain.
 
 
-
 Import detail
 -------------
 

@@ -28,7 +28,6 @@ Overview
               - Geocentric launch radius. Uses Distance Dimension.
 
 
-
 Import detail
 -------------
 

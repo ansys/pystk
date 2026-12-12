@@ -42,7 +42,6 @@ Overview
               - Get or set the pressure ratio from ambient conditions to the engine exit.
 
 
-
 Import detail
 -------------
 

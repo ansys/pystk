@@ -5,7 +5,6 @@ CalculationObjectOrbitPlaneSource
 
    IntEnum
 
-
 .. py:currentmodule:: CalculationObjectOrbitPlaneSource
 
 Overview

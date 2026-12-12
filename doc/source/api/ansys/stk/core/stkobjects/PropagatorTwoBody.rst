@@ -43,7 +43,6 @@ Overview
               - Return supported propagation frames.
 
 
-
 Import detail
 -------------
 
@@ -91,13 +90,8 @@ Property detail
 
     Return supported propagation frames.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: propagate(self) -> None
     :canonical: ansys.stk.core.stkobjects.PropagatorTwoBody.propagate
@@ -107,9 +101,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
 
 

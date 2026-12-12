@@ -37,7 +37,6 @@ Overview
               - Recycling is used for optimizing performance in iterative modification or addition of elements in a particular collection (see Remarks section for this property).
 
 
-
 Import detail
 -------------
 
@@ -67,10 +66,8 @@ Property detail
 
     Recycling is used for optimizing performance in iterative modification or addition of elements in a particular collection (see Remarks section for this property).
 
-
 Method detail
 -------------
-
 
 .. py:method:: get_track_from_identifier(self, track_id: int) -> MTOGraphics2DTrack
     :canonical: ansys.stk.core.stkobjects.MTOGraphics2DTrackCollection.get_track_from_identifier
@@ -99,7 +96,5 @@ Method detail
     :Returns:
 
         :obj:`~MTOGraphics2DTrack`
-
-
 
 

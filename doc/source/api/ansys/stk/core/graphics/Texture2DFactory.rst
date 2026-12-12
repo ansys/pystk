@@ -31,8 +31,6 @@ Import detail
 
     from ansys.stk.core.graphics import Texture2DFactory
 
-
-
 Method detail
 -------------
 
@@ -63,4 +61,5 @@ Method detail
     :Returns:
 
         :obj:`~RendererTexture2D`
+
 

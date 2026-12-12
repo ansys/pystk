@@ -24,7 +24,6 @@ Overview
               - Fixed time of flight: duration of the vehicle's flight. Uses Time Dimension.
 
 
-
 Import detail
 -------------
 

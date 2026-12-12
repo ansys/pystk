@@ -30,7 +30,6 @@ Overview
               - Thrust - the calculations that are effected by the thrust efficiency value.
 
 
-
 Import detail
 -------------
 

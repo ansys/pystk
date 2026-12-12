@@ -5,7 +5,6 @@ AirspeedType
 
    IntEnum
 
-
 .. py:currentmodule:: AirspeedType
 
 Overview

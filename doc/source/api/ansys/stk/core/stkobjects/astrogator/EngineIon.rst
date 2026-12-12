@@ -53,7 +53,6 @@ Overview
               - Get or set the date and Time used as reference epoch for degradation. Uses DateFormat Dimension.
 
 
-
 Import detail
 -------------
 
@@ -119,10 +118,8 @@ Property detail
 
     Get or set the date and Time used as reference epoch for degradation. Uses DateFormat Dimension.
 
-
 Method detail
 -------------
-
 
 .. py:method:: disable_control_parameter(self, param: ControlEngineIon) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.EngineIon.disable_control_parameter
@@ -152,9 +149,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
 .. py:method:: is_control_parameter_enabled(self, param: ControlEngineIon) -> bool
     :canonical: ansys.stk.core.stkobjects.astrogator.EngineIon.is_control_parameter_enabled
 
@@ -168,16 +162,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
-
-
-
-
-
-
-
-
 
 

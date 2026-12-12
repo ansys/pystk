@@ -26,7 +26,6 @@ Overview
               - Get the radar cross section model name.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ PropagatorDisplayCoordinateType
 
    IntEnum
 
-
 .. py:currentmodule:: PropagatorDisplayCoordinateType
 
 Overview

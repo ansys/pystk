@@ -5,7 +5,6 @@ JetEngineExhaustNozzleType
 
    IntEnum
 
-
 .. py:currentmodule:: JetEngineExhaustNozzleType
 
 Overview

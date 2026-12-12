@@ -77,7 +77,6 @@ Overview
               - Default text outline style.
 
 
-
 Import detail
 -------------
 
@@ -215,29 +214,8 @@ Property detail
 
     Default text outline style.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: hide_object(self, trunc_path: str, window_id: str) -> None
     :canonical: ansys.stk.core.stkobjects.ScenarioGraphics.hide_object
@@ -271,20 +249,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 .. py:method:: show_object(self, trunc_path: str, window_id: str) -> None
     :canonical: ansys.stk.core.stkobjects.ScenarioGraphics.show_object
 
@@ -316,12 +280,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
 
 

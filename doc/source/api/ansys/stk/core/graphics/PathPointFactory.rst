@@ -37,8 +37,6 @@ Import detail
 
     from ansys.stk.core.graphics import PathPointFactory
 
-
-
 Method detail
 -------------
 
@@ -118,4 +116,5 @@ Method detail
     :Returns:
 
         :obj:`~PathPoint`
+
 

@@ -43,7 +43,6 @@ Overview
               - Get or set the sort order for translucent primitives in this composite. This determines a trade-off between rendering speed and quality...
 
 
-
 Import detail
 -------------
 
@@ -72,7 +71,6 @@ Property detail
     :type: PrimitivesSortOrder
 
     Get or set the sort order for translucent primitives in this composite. This determines a trade-off between rendering speed and quality...
-
 
 Method detail
 -------------
@@ -114,7 +112,6 @@ Method detail
 
         :obj:`~bool`
 
-
 .. py:method:: remove(self, primitive: IPrimitive) -> None
     :canonical: ansys.stk.core.graphics.CompositePrimitive.remove
 
@@ -128,7 +125,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 

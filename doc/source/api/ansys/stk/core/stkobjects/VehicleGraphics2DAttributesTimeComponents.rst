@@ -26,7 +26,6 @@ Overview
               - A collection of time components and their 2D attributes.
 
 
-
 Import detail
 -------------
 

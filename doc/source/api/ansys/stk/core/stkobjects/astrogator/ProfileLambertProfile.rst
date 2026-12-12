@@ -87,7 +87,6 @@ Overview
               - Get or set the time of flight between departure and arrival for the Lambert solution.
 
 
-
 Import detail
 -------------
 
@@ -267,35 +266,8 @@ Property detail
 
     Get or set the time of flight between departure and arrival for the Lambert solution.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_target_coord_type(self, element_type: LambertTargetCoordinateType) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.set_target_coord_type
@@ -310,33 +282,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 

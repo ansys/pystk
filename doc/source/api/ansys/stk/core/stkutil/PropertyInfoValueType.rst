@@ -5,7 +5,6 @@ PropertyInfoValueType
 
    IntEnum
 
-
 .. py:currentmodule:: PropertyInfoValueType
 
 Overview

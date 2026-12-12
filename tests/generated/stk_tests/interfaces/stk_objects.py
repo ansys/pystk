@@ -1360,14 +1360,14 @@ class VODataDisplayHelper(object):
         Assert.assertTrue(oVODataDisplayElement.use_background_texture)
         self.UseBackgroundTextureCheck(oVODataDisplayElement)
 
-        oVODataDisplayElement.title = False
-        self.m_logger.WriteLine4("\t\tNew Title flag: {0}", oVODataDisplayElement.title)
-        Assert.assertFalse(oVODataDisplayElement.title)
+        oVODataDisplayElement.show_title = False
+        self.m_logger.WriteLine4("\t\tNew Title flag: {0}", oVODataDisplayElement.show_title)
+        Assert.assertFalse(oVODataDisplayElement.show_title)
         self.NotUseTitleCheck(oVODataDisplayElement)
 
-        oVODataDisplayElement.title = True
-        self.m_logger.WriteLine4("\t\tNew Title flag: {0}", oVODataDisplayElement.title)
-        Assert.assertTrue(oVODataDisplayElement.title)
+        oVODataDisplayElement.show_title = True
+        self.m_logger.WriteLine4("\t\tNew Title flag: {0}", oVODataDisplayElement.show_title)
+        Assert.assertTrue(oVODataDisplayElement.show_title)
         self.UseTitleCheck(oVODataDisplayElement)
 
         arAvailableWindows = oVODataDisplayElement.available_windows
@@ -1422,7 +1422,7 @@ class VODataDisplayHelper(object):
             oVODataDisplayElement.y = 21
         # Title
         with pytest.raises(Exception):
-            oVODataDisplayElement.title = True
+            oVODataDisplayElement.show_title = True
         # FontSize
         with pytest.raises(Exception):
             oVODataDisplayElement.font_size = Graphics3DFontSize.SMALL
@@ -1508,13 +1508,13 @@ class VODataDisplayHelper(object):
         self.m_logger.WriteLine3("\t\t\tThe new Y is: {0}", oVODataDisplayElement.y)
         Assert.assertEqual(21, oVODataDisplayElement.y)
         # Title
-        self.m_logger.WriteLine4("\t\t\tThe current Title is: {0}", oVODataDisplayElement.title)
-        oVODataDisplayElement.title = False
-        self.m_logger.WriteLine4("\t\t\tThe new Title is: {0}", oVODataDisplayElement.title)
-        Assert.assertEqual(False, oVODataDisplayElement.title)
-        oVODataDisplayElement.title = True
-        self.m_logger.WriteLine4("\t\t\tThe new Title is: {0}", oVODataDisplayElement.title)
-        Assert.assertEqual(True, oVODataDisplayElement.title)
+        self.m_logger.WriteLine4("\t\t\tThe current Title is: {0}", oVODataDisplayElement.show_title)
+        oVODataDisplayElement.show_title = False
+        self.m_logger.WriteLine4("\t\t\tThe new Title is: {0}", oVODataDisplayElement.show_title)
+        Assert.assertEqual(False, oVODataDisplayElement.show_title)
+        oVODataDisplayElement.show_title = True
+        self.m_logger.WriteLine4("\t\t\tThe new Title is: {0}", oVODataDisplayElement.show_title)
+        Assert.assertEqual(True, oVODataDisplayElement.show_title)
         # FontSize
         self.m_logger.WriteLine6("\t\t\tThe current Font Size is: {0}", oVODataDisplayElement.font_size)
         oVODataDisplayElement.font_size = Graphics3DFontSize.LARGE

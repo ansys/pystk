@@ -30,7 +30,6 @@ Overview
               - An array of found times.
 
 
-
 Import detail
 -------------
 

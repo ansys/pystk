@@ -26,7 +26,6 @@ Overview
               - Control alignment of samples with a UTC time grid. Using proper time bound can improve computational performance if the ephemeris lies on a fixed UTC time grid. The time bound determines the reference time for taking fixed step samples.
 
 
-
 Import detail
 -------------
 

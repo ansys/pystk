@@ -5,7 +5,6 @@ RendererShadingModel
 
    IntEnum
 
-
 .. py:currentmodule:: RendererShadingModel
 
 Overview

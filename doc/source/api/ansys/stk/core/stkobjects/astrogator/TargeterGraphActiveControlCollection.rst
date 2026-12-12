@@ -37,7 +37,6 @@ Overview
               - Return the RuntimeTypeInfo interface to access properties at runtime.
 
 
-
 Import detail
 -------------
 
@@ -67,10 +66,8 @@ Property detail
 
     Return the RuntimeTypeInfo interface to access properties at runtime.
 
-
 Method detail
 -------------
-
 
 .. py:method:: item(self, index: int) -> TargeterGraphActiveControl
     :canonical: ansys.stk.core.stkobjects.astrogator.TargeterGraphActiveControlCollection.item
@@ -85,6 +82,5 @@ Method detail
     :Returns:
 
         :obj:`~TargeterGraphActiveControl`
-
 
 

@@ -7,12 +7,12 @@ IClassicalLocation
 
 .. py:currentmodule:: IClassicalLocation
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects import IClassicalLocation
-
 
 

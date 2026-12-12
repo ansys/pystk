@@ -69,7 +69,6 @@ Overview
               - Get whether to use stop fuel state.
 
 
-
 Examples
 --------
 
@@ -238,19 +237,8 @@ Property detail
 
     Get whether to use stop fuel state.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: get_as_procedure(self) -> IProcedure
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureBasicManeuver.get_as_procedure
@@ -260,30 +248,5 @@ Method detail
     :Returns:
 
         :obj:`~IProcedure`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 

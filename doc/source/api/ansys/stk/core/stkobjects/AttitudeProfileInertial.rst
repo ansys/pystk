@@ -24,7 +24,6 @@ Overview
               - Get inertial axes.
 
 
-
 Import detail
 -------------
 

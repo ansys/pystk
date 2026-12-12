@@ -42,7 +42,6 @@ Overview
               - Whether to use the out-of-process console monitor for the optimizer.
 
 
-
 Import detail
 -------------
 

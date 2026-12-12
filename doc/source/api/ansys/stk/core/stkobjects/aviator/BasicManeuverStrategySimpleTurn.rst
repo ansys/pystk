@@ -30,7 +30,6 @@ Overview
               - Get or set the turn radius factor for the simple turn.
 
 
-
 Import detail
 -------------
 

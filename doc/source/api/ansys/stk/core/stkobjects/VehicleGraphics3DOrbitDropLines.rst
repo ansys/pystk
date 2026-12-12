@@ -24,7 +24,6 @@ Overview
               - Get list of droplines from the vehicle's current positions.
 
 
-
 Import detail
 -------------
 

@@ -30,7 +30,6 @@ Overview
               - Scale Factor for Density Correction Sigma.
 
 
-
 Import detail
 -------------
 

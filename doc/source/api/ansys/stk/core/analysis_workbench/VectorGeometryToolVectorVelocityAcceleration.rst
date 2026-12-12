@@ -28,7 +28,6 @@ Overview
               - A reference (coordinate) system. Can be any VGT system.
 
 
-
 Import detail
 -------------
 

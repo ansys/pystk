@@ -37,7 +37,6 @@ Overview
               - Return the stop time of the interval. Uses DateFormat Dimension.
 
 
-
 Import detail
 -------------
 
@@ -67,10 +66,8 @@ Property detail
 
     Return the stop time of the interval. Uses DateFormat Dimension.
 
-
 Method detail
 -------------
-
 
 .. py:method:: multiple_threshold_crossings(self, elem_name: str, thresholds: list) -> list
     :canonical: ansys.stk.core.stkobjects.DataProviderResultInterval.multiple_threshold_crossings
@@ -88,8 +85,6 @@ Method detail
 
         :obj:`~list`
 
-
-
 .. py:method:: threshold_crossings(self, elem_name: str, threshold: typing.Any) -> list
     :canonical: ansys.stk.core.stkobjects.DataProviderResultInterval.threshold_crossings
 
@@ -105,4 +100,5 @@ Method detail
     :Returns:
 
         :obj:`~list`
+
 

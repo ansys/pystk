@@ -26,7 +26,6 @@ Overview
               - Get or set the stop time of the custom interval. Uses DateFormat Dimension.
 
 
-
 Import detail
 -------------
 

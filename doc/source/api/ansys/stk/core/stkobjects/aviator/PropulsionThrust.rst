@@ -51,7 +51,6 @@ Overview
               - Get or set the option to use a constant thrust for a thrust model.
 
 
-
 Import detail
 -------------
 
@@ -123,19 +122,8 @@ Property detail
 
     Get or set the option to use a constant thrust for a thrust model.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_max_airspeed(self, airspeed_type: AirspeedType, airspeed: float) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.PropulsionThrust.set_max_airspeed
@@ -168,10 +156,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
 
 

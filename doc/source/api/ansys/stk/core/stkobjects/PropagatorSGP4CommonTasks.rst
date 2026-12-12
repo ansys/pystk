@@ -31,8 +31,6 @@ Import detail
 
     from ansys.stk.core.stkobjects import PropagatorSGP4CommonTasks
 
-
-
 Method detail
 -------------
 
@@ -65,4 +63,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

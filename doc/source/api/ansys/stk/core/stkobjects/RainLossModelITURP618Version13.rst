@@ -32,7 +32,6 @@ Overview
               - Get or set the option to use the annual average surface temperature for ITU-R P.1510.
 
 
-
 Import detail
 -------------
 

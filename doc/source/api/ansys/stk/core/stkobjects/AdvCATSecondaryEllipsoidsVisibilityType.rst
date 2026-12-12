@@ -5,7 +5,6 @@ AdvCATSecondaryEllipsoidsVisibilityType
 
    IntEnum
 
-
 .. py:currentmodule:: AdvCATSecondaryEllipsoidsVisibilityType
 
 Overview

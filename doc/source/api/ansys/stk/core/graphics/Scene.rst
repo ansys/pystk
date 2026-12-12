@@ -65,7 +65,6 @@ Overview
               - Get the visual effects associated with the scene.
 
 
-
 Examples
 --------
 
@@ -175,18 +174,8 @@ Property detail
 
     Get the visual effects associated with the scene.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
 
 .. py:method:: pick(self, x: int, y: int) -> PickResultCollection
     :canonical: ansys.stk.core.graphics.Scene.pick
@@ -248,16 +237,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
-
-
 
 

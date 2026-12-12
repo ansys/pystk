@@ -33,7 +33,6 @@ Overview
               - Control whether to reuse the same spatial state object in subsequent calls to GetState.
 
 
-
 Import detail
 -------------
 
@@ -50,7 +49,6 @@ Property detail
     :type: bool
 
     Control whether to reuse the same spatial state object in subsequent calls to GetState.
-
 
 Method detail
 -------------

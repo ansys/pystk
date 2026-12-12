@@ -5,7 +5,6 @@ VehicleCorrelationListType
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleCorrelationListType
 
 Overview

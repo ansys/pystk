@@ -22,7 +22,6 @@ Overview
               - Get a template from which the texture was created.
 
 
-
 Import detail
 -------------
 

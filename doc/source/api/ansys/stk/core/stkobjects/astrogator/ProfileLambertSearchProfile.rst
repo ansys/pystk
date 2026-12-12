@@ -95,7 +95,6 @@ Overview
               - Get or set the Z component of the target velocity for the end of the Lambert transfer.
 
 
-
 Import detail
 -------------
 
@@ -299,47 +298,8 @@ Property detail
 
     Get or set the Z component of the target velocity for the end of the Lambert transfer.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_target_coord_type(self, element_type: LambertTargetCoordinateType) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.ProfileLambertSearchProfile.set_target_coord_type
@@ -354,29 +314,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 

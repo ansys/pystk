@@ -60,8 +60,6 @@ Import detail
 
     from ansys.stk.core.stkobjects import SatelliteExportTools
 
-
-
 Method detail
 -------------
 
@@ -145,4 +143,5 @@ Method detail
     :Returns:
 
         :obj:`~PropagatorDefinitionExportTool`
+
 

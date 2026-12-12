@@ -114,7 +114,6 @@ Property detail
 
     Get or set the name of the catalog item.
 
-
 Method detail
 -------------
 
@@ -148,8 +147,6 @@ Method detail
 
         :obj:`~ICatalogItem`
 
-
-
 .. py:method:: contains_child_item(self, child_item: str) -> bool
     :canonical: ansys.stk.core.stkobjects.aviator.ICatalogItem.contains_child_item
 
@@ -163,7 +160,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
 
 .. py:method:: duplicate(self) -> ICatalogItem
     :canonical: ansys.stk.core.stkobjects.aviator.ICatalogItem.duplicate
@@ -188,9 +184,6 @@ Method detail
 
         :obj:`~ICatalogItem`
 
-
-
-
 .. py:method:: remove(self) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.ICatalogItem.remove
 
@@ -208,4 +201,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

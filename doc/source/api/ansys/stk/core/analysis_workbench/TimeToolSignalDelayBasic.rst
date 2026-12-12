@@ -32,7 +32,6 @@ Overview
               - Get the signal propagation speed value which is used if the speed option is set to Custom.
 
 
-
 Import detail
 -------------
 

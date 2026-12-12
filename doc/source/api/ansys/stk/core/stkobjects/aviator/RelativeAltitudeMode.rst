@@ -5,7 +5,6 @@ RelativeAltitudeMode
 
    IntEnum
 
-
 .. py:currentmodule:: RelativeAltitudeMode
 
 Overview

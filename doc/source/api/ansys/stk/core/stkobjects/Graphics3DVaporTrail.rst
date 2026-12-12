@@ -40,7 +40,6 @@ Overview
               - Control whether to display the vapor trail in the 3D window.
 
 
-
 Import detail
 -------------
 

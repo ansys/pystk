@@ -5,7 +5,6 @@ SensorEOIRBandQuantumEfficiencyMode
 
    IntEnum
 
-
 .. py:currentmodule:: SensorEOIRBandQuantumEfficiencyMode
 
 Overview

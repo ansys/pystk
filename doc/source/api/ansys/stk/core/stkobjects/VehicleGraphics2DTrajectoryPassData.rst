@@ -24,7 +24,6 @@ Overview
               - Trajectory display properties.
 
 
-
 Import detail
 -------------
 

@@ -35,8 +35,6 @@ Import detail
 
     from ansys.stk.core.stkobjects.aviator import SiteAirportFromCatalog
 
-
-
 Method detail
 -------------
 
@@ -71,4 +69,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

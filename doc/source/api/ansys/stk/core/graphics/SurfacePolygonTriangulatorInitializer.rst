@@ -70,8 +70,6 @@ Import detail
 
     from ansys.stk.core.graphics import SurfacePolygonTriangulatorInitializer
 
-
-
 Method detail
 -------------
 
@@ -190,4 +188,5 @@ Method detail
     :Returns:
 
         :obj:`~SurfaceTriangulatorResult`
+
 

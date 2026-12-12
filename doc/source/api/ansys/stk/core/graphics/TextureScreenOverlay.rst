@@ -28,7 +28,6 @@ Overview
               - Get or set the filter used for the texture associated with this overlay.
 
 
-
 Examples
 --------
 

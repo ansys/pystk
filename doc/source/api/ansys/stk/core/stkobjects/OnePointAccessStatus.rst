@@ -5,7 +5,6 @@ OnePointAccessStatus
 
    IntEnum
 
-
 .. py:currentmodule:: OnePointAccessStatus
 
 Overview

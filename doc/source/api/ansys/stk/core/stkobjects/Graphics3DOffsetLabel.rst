@@ -30,7 +30,6 @@ Overview
               - The Z value of the offset, used only when the offset frame is Cartesian, where positive and negative values move the label out of and into the screen, respectively. Uses SmallDistanceUnit Dimension.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ SensorGraphics3DProjectionTimeDependencyType
 
    IntEnum
 
-
 .. py:currentmodule:: SensorGraphics3DProjectionTimeDependencyType
 
 Overview

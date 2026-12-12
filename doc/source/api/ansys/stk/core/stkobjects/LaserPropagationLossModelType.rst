@@ -5,7 +5,6 @@ LaserPropagationLossModelType
 
    IntEnum
 
-
 .. py:currentmodule:: LaserPropagationLossModelType
 
 Overview

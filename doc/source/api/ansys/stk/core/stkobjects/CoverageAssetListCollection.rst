@@ -49,7 +49,6 @@ Overview
               - Return the number of elements in a collection.
 
 
-
 Import detail
 -------------
 
@@ -79,7 +78,6 @@ Property detail
 
     Return the number of elements in a collection.
 
-
 Method detail
 -------------
 
@@ -97,7 +95,6 @@ Method detail
 
         :obj:`~CoverageAssetListElement`
 
-
 .. py:method:: can_assign_asset(self, object_path: str) -> bool
     :canonical: ansys.stk.core.stkobjects.CoverageAssetListCollection.can_assign_asset
 
@@ -111,7 +108,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
 
 .. py:method:: get_asset_from_path(self, object_path: str) -> CoverageAssetListElement
     :canonical: ansys.stk.core.stkobjects.CoverageAssetListCollection.get_asset_from_path

@@ -5,7 +5,6 @@ Graphics3DLocation
 
    IntEnum
 
-
 .. py:currentmodule:: Graphics3DLocation
 
 Overview

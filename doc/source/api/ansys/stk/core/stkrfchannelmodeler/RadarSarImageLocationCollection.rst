@@ -45,7 +45,6 @@ Overview
               - Return the number of elements in the collection.
 
 
-
 Import detail
 -------------
 
@@ -68,7 +67,6 @@ Property detail
     :type: int
 
     Return the number of elements in the collection.
-
 
 Method detail
 -------------
@@ -95,7 +93,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
 
 .. py:method:: find(self, name_str: str) -> RadarSarImageLocation
     :canonical: ansys.stk.core.stkrfchannelmodeler.RadarSarImageLocationCollection.find

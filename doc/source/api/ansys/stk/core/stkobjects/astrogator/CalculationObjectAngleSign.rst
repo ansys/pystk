@@ -5,7 +5,6 @@ CalculationObjectAngleSign
 
    IntEnum
 
-
 .. py:currentmodule:: CalculationObjectAngleSign
 
 Overview

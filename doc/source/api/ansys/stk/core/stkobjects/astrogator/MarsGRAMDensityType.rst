@@ -5,7 +5,6 @@ MarsGRAMDensityType
 
    IntEnum
 
-
 .. py:currentmodule:: MarsGRAMDensityType
 
 Overview

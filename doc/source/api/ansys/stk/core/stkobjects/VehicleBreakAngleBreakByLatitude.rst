@@ -22,7 +22,6 @@ Overview
               - Get or set the value of the latitude crossing at which a new pass begins. Uses Latitude Dimension.
 
 
-
 Import detail
 -------------
 

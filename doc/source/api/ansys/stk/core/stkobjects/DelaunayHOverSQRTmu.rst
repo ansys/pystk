@@ -24,7 +24,6 @@ Overview
               - Get or set the value of H/SQRT(mu). Dimensionless.
 
 
-
 Import detail
 -------------
 

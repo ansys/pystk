@@ -28,7 +28,6 @@ Overview
               - PR direction sequence. Must be set before Pitch,Roll values. Otherwise the current Pitch,Roll values will be converted to the Sequence specified.
 
 
-
 Import detail
 -------------
 

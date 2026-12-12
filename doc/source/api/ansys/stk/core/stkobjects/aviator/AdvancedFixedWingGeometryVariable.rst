@@ -41,7 +41,6 @@ Overview
               - Get or set the mach number at which the wings are swept to the max sweep angle.
 
 
-
 Import detail
 -------------
 
@@ -83,14 +82,8 @@ Property detail
 
     Get or set the mach number at which the wings are swept to the max sweep angle.
 
-
 Method detail
 -------------
-
-
-
-
-
 
 .. py:method:: set_aspect_ratio(self, aspect_ratio: float) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.AdvancedFixedWingGeometryVariable.set_aspect_ratio
@@ -105,8 +98,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 

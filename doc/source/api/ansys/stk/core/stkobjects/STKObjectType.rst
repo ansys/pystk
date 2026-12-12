@@ -5,7 +5,6 @@ STKObjectType
 
    IntEnum
 
-
 .. py:currentmodule:: STKObjectType
 
 Overview

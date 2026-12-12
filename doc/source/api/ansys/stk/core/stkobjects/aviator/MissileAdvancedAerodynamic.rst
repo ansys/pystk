@@ -68,7 +68,6 @@ Overview
               - Get or set the area of one of the missile's wings.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ AnimationOptionType
 
    IntEnum
 
-
 .. py:currentmodule:: AnimationOptionType
 
 Overview

@@ -43,7 +43,6 @@ Overview
               - Return the number of elements in the collection.
 
 
-
 Import detail
 -------------
 
@@ -66,7 +65,6 @@ Property detail
     :type: int
 
     Return the number of elements in the collection.
-
 
 Method detail
 -------------
@@ -93,7 +91,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
 
 .. py:method:: item(self, index: int) -> RadarTransceiverConfiguration
     :canonical: ansys.stk.core.stkrfchannelmodeler.RadarTransceiverConfigurationCollection.item

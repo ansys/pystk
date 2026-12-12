@@ -26,7 +26,6 @@ Overview
               - Magnitude to use when computing the inclination vector.
 
 
-
 Import detail
 -------------
 

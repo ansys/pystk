@@ -28,7 +28,6 @@ Overview
               - Get the integral type which determines the method of integration and can be set to trapezoidal, Simplson or adaptive Lobatto.
 
 
-
 Import detail
 -------------
 

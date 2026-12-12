@@ -28,7 +28,6 @@ Overview
               - When true, configure eclipsing bodies list based on that of parent STK Object.
 
 
-
 Import detail
 -------------
 

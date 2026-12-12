@@ -5,7 +5,6 @@ MinimizeSiteProcedureTimeDiff
 
    IntEnum
 
-
 .. py:currentmodule:: MinimizeSiteProcedureTimeDiff
 
 Overview

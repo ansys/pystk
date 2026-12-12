@@ -35,8 +35,6 @@ Import detail
 
     from ansys.stk.core.graphics import ModelPrimitiveFactory
 
-
-
 Method detail
 -------------
 
@@ -92,4 +90,5 @@ Method detail
     :Returns:
 
         :obj:`~ModelPrimitive`
+
 

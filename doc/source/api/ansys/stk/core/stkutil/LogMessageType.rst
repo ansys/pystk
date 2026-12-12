@@ -5,7 +5,6 @@ LogMessageType
 
    IntEnum
 
-
 .. py:currentmodule:: LogMessageType
 
 Overview

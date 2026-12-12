@@ -30,7 +30,6 @@ Overview
               - Get or set the force normal to the velocity vector used to transition into a descent or to a transition from a climb into the next flight segment.
 
 
-
 Examples
 --------
 

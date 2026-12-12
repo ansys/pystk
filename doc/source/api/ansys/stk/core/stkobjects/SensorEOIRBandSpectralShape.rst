@@ -5,7 +5,6 @@ SensorEOIRBandSpectralShape
 
    IntEnum
 
-
 .. py:currentmodule:: SensorEOIRBandSpectralShape
 
 Overview

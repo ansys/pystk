@@ -39,7 +39,6 @@ Overview
               - Get or set the target pos vel as a string value. Use this for custom models.
 
 
-
 Import detail
 -------------
 
@@ -75,7 +74,6 @@ Property detail
 
     Get or set the target pos vel as a string value. Use this for custom models.
 
-
 Method detail
 -------------
 
@@ -96,10 +94,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
 
 

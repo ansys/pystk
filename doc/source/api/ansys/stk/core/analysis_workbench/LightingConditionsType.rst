@@ -5,7 +5,6 @@ LightingConditionsType
 
    IntFlag
 
-
 .. py:currentmodule:: LightingConditionsType
 
 Overview

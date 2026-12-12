@@ -5,7 +5,6 @@ ScenarioEndLoopType
 
    IntEnum
 
-
 .. py:currentmodule:: ScenarioEndLoopType
 
 Overview

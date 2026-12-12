@@ -45,7 +45,6 @@ Overview
               - Return the number of elements in the collection.
 
 
-
 Import detail
 -------------
 
@@ -68,7 +67,6 @@ Property detail
     :type: int
 
     Return the number of elements in the collection.
-
 
 Method detail
 -------------
@@ -104,7 +102,6 @@ Method detail
     :Returns:
 
         :obj:`~Transceiver`
-
 
 .. py:method:: find_by_identifier(self, identifier: str) -> Transceiver
     :canonical: ansys.stk.core.stkrfchannelmodeler.TransceiverCollection.find_by_identifier

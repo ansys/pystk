@@ -65,7 +65,6 @@ Overview
               - Recycling is used for optimizing performance in iterative modification or addition of elements in a particular collection (see Remarks section for this property).
 
 
-
 Import detail
 -------------
 
@@ -94,7 +93,6 @@ Property detail
     :type: bool
 
     Recycling is used for optimizing performance in iterative modification or addition of elements in a particular collection (see Remarks section for this property).
-
 
 Method detail
 -------------
@@ -186,7 +184,6 @@ Method detail
 
         :obj:`~None`
 
-
 .. py:method:: extend_tracks_with_position_data(self, track_ids_array: list, num_pts_per_track_array: list, datatype: MTOInputDataType, times_array: list, x_or_lats_array: list, y_or_lons_array: list, z_or_alts_array: list) -> None
     :canonical: ansys.stk.core.stkobjects.MTOTrackCollection.extend_tracks_with_position_data
 
@@ -254,8 +251,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 .. py:method:: remove(self, track: MTOTrack) -> None
     :canonical: ansys.stk.core.stkobjects.MTOTrackCollection.remove

@@ -5,7 +5,6 @@ AttitudeCoordinateAxes
 
    IntEnum
 
-
 .. py:currentmodule:: AttitudeCoordinateAxes
 
 Overview

@@ -5,7 +5,6 @@ VideoFormat
 
    IntEnum
 
-
 .. py:currentmodule:: VideoFormat
 
 Overview

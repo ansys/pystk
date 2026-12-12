@@ -69,7 +69,6 @@ Overview
               - Get or set the ending magnetic latitude field line to show. Uses Latitude Dimension.
 
 
-
 Import detail
 -------------
 
@@ -183,17 +182,8 @@ Property detail
 
     Get or set the ending magnetic latitude field line to show. Uses Latitude Dimension.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
 
 .. py:method:: compute_b_field_as_array(self, time: typing.Any, lat: float, lon: float, alt: float) -> list
     :canonical: ansys.stk.core.stkobjects.SpaceEnvironmentMagnitudeFieldGraphics2D.compute_b_field_as_array
@@ -274,30 +264,5 @@ Method detail
     :Returns:
 
         :obj:`~float`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 

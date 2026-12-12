@@ -30,7 +30,6 @@ Overview
               - Get or set the variable identifying the component within an Eigenvector.
 
 
-
 Import detail
 -------------
 

@@ -39,7 +39,6 @@ Overview
               - Return the RuntimeTypeInfo interface to access properties at runtime.
 
 
-
 Import detail
 -------------
 
@@ -69,10 +68,8 @@ Property detail
 
     Return the RuntimeTypeInfo interface to access properties at runtime.
 
-
 Method detail
 -------------
-
 
 .. py:method:: get_result_by_paths(self, object_path: str, result_path: str) -> DifferentialCorrectorResult
     :canonical: ansys.stk.core.stkobjects.astrogator.DifferentialCorrectorResultCollection.get_result_by_paths
@@ -103,6 +100,5 @@ Method detail
     :Returns:
 
         :obj:`~DifferentialCorrectorResult`
-
 
 

@@ -26,7 +26,6 @@ Overview
               - Specify whether to use the model scale.
 
 
-
 Import detail
 -------------
 

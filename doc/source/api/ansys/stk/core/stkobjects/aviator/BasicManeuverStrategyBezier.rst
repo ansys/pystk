@@ -65,7 +65,6 @@ Overview
               - Get the option to specify the flight path angle or the altitude rate.
 
 
-
 Import detail
 -------------
 
@@ -161,21 +160,8 @@ Property detail
 
     Get the option to specify the flight path angle or the altitude rate.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_airspeed(self, airspeed_type: AirspeedType, airspeed: float) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.BasicManeuverStrategyBezier.set_airspeed
@@ -242,10 +228,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
 
 

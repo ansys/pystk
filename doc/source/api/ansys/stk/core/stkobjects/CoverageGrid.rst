@@ -28,7 +28,6 @@ Overview
               - Type of criterion used to define grid resolution.
 
 
-
 Import detail
 -------------
 

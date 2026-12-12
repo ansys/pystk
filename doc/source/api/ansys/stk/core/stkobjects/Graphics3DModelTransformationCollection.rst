@@ -35,7 +35,6 @@ Overview
               - Name of the Model Transformation.
 
 
-
 Import detail
 -------------
 
@@ -65,10 +64,8 @@ Property detail
 
     Name of the Model Transformation.
 
-
 Method detail
 -------------
-
 
 .. py:method:: item(self, index: int) -> Graphics3DModelTransformation
     :canonical: ansys.stk.core.stkobjects.Graphics3DModelTransformationCollection.item
@@ -83,6 +80,5 @@ Method detail
     :Returns:
 
         :obj:`~Graphics3DModelTransformation`
-
 
 

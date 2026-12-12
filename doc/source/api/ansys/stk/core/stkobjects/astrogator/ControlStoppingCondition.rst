@@ -5,7 +5,6 @@ ControlStoppingCondition
 
    IntEnum
 
-
 .. py:currentmodule:: ControlStoppingCondition
 
 Overview

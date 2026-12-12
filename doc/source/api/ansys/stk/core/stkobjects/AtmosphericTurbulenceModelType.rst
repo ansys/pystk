@@ -5,7 +5,6 @@ AtmosphericTurbulenceModelType
 
    IntEnum
 
-
 .. py:currentmodule:: AtmosphericTurbulenceModelType
 
 Overview

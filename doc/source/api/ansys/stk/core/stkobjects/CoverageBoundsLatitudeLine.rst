@@ -28,7 +28,6 @@ Overview
               - Longitude at which the latitude line ends. Uses Longitude Dimension.
 
 
-
 Import detail
 -------------
 

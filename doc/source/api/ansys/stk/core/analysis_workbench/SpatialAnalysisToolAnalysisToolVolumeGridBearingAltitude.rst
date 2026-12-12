@@ -36,7 +36,6 @@ Overview
               - Get lat/lon for reference location.
 
 
-
 Import detail
 -------------
 

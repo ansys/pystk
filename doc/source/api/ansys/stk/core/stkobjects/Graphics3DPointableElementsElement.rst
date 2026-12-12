@@ -26,7 +26,6 @@ Overview
               - Name of a movable element associated with a pointing parameter.
 
 
-
 Import detail
 -------------
 

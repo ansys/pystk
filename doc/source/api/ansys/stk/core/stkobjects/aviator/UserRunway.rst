@@ -51,7 +51,6 @@ Overview
               - Get or set the low end heading of the runway.
 
 
-
 Import detail
 -------------
 
@@ -105,11 +104,8 @@ Property detail
 
     Get or set the low end heading of the runway.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: copy_site(self) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.UserRunway.copy_site
@@ -138,18 +134,6 @@ Method detail
 
         :obj:`~float`
 
-
-
-
-
-
-
-
-
-
-
-
-
 .. py:method:: paste_site(self) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.UserRunway.paste_site
 
@@ -158,4 +142,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

@@ -5,7 +5,6 @@ InterceptMode
 
    IntEnum
 
-
 .. py:currentmodule:: InterceptMode
 
 Overview

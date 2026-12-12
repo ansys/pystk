@@ -26,7 +26,6 @@ Overview
               - The altitude at which the boresight vector grazes the central body. Uses Distance Dimension.
 
 
-
 Import detail
 -------------
 

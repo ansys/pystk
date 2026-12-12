@@ -5,7 +5,6 @@ RollLeftRight
 
    IntEnum
 
-
 .. py:currentmodule:: RollLeftRight
 
 Overview

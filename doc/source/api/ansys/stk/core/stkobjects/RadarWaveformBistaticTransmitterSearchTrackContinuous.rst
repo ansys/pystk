@@ -24,7 +24,6 @@ Overview
               - Get the interface for setting the modulator parameters.
 
 
-
 Import detail
 -------------
 

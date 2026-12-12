@@ -65,7 +65,6 @@ Overview
               - Enable/disable use range measure.
 
 
-
 Import detail
 -------------
 
@@ -161,10 +160,8 @@ Property detail
 
     Enable/disable use range measure.
 
-
 Method detail
 -------------
-
 
 .. py:method:: compute(self) -> None
     :canonical: ansys.stk.core.stkobjects.AdvCAT.compute
@@ -174,8 +171,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 .. py:method:: get_available_objects(self) -> AdvCATAvailableObjectCollection
     :canonical: ansys.stk.core.stkobjects.AdvCAT.get_available_objects
@@ -203,26 +198,5 @@ Method detail
     :Returns:
 
         :obj:`~AdvCATChosenObjectCollection`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 

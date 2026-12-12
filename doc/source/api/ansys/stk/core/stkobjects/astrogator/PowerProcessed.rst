@@ -43,7 +43,6 @@ Overview
               - Get or set the power diverted from power source and unavailable to PPU. Uses Power Dimension.
 
 
-
 Import detail
 -------------
 
@@ -79,10 +78,8 @@ Property detail
 
     Get or set the power diverted from power source and unavailable to PPU. Uses Power Dimension.
 
-
 Method detail
 -------------
-
 
 .. py:method:: disable_control_parameter(self, param: ControlPowerProcessed) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.PowerProcessed.disable_control_parameter
@@ -98,8 +95,6 @@ Method detail
 
         :obj:`~None`
 
-
-
 .. py:method:: enable_control_parameter(self, param: ControlPowerProcessed) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.PowerProcessed.enable_control_parameter
 
@@ -114,8 +109,6 @@ Method detail
 
         :obj:`~None`
 
-
-
 .. py:method:: is_control_parameter_enabled(self, param: ControlPowerProcessed) -> bool
     :canonical: ansys.stk.core.stkobjects.astrogator.PowerProcessed.is_control_parameter_enabled
 
@@ -129,6 +122,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
 
 

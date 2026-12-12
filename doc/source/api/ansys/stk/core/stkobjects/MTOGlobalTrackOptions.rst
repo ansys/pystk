@@ -32,7 +32,6 @@ Overview
               - Opt whether to save the tracks you define with the scenario. Otherwise, the MTO will be saved with the scenario, but all track data will be discarded.
 
 
-
 Import detail
 -------------
 

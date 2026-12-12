@@ -40,7 +40,6 @@ Overview
               - Get or set the roll turn direction for a Fly AOA basic maneuver strategy.
 
 
-
 Import detail
 -------------
 

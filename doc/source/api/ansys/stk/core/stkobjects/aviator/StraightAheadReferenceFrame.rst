@@ -5,7 +5,6 @@ StraightAheadReferenceFrame
 
    IntEnum
 
-
 .. py:currentmodule:: StraightAheadReferenceFrame
 
 Overview

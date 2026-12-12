@@ -5,7 +5,6 @@ VehicleSGP4AutomaticUpdateSourceType
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleSGP4AutomaticUpdateSourceType
 
 Overview

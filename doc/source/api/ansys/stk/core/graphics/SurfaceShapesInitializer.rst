@@ -51,8 +51,6 @@ Import detail
 
     from ansys.stk.core.graphics import SurfaceShapesInitializer
 
-
-
 Method detail
 -------------
 
@@ -323,4 +321,5 @@ Method detail
     :Returns:
 
         :obj:`~SurfaceShapesResult`
+
 

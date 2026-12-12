@@ -5,7 +5,6 @@ EquinoctialFormulation
 
    IntEnum
 
-
 .. py:currentmodule:: EquinoctialFormulation
 
 Overview

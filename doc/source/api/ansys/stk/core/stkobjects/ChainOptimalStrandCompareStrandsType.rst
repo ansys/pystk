@@ -5,7 +5,6 @@ ChainOptimalStrandCompareStrandsType
 
    IntEnum
 
-
 .. py:currentmodule:: ChainOptimalStrandCompareStrandsType
 
 Overview

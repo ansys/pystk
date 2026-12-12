@@ -24,7 +24,6 @@ Overview
               - Condition uses the ConstraintLighting enum.
 
 
-
 Import detail
 -------------
 

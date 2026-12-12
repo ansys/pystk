@@ -5,7 +5,6 @@ AreaType
 
    IntEnum
 
-
 .. py:currentmodule:: AreaType
 
 Overview
