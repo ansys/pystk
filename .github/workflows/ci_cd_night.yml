@@ -58,6 +58,10 @@ jobs:
         python-version: ['3.11', '3.12', '3.13', '3.14']
         target: ['all']
     steps:
+      - name: "Install unzip on Windows"
+        # make sure unzip is available on Windows to be able to install syft
+        if: runner.os == 'Windows'
+        run: choco install unzip -y --no-progress
       - uses: ansys/actions/build-wheelhouse@06390ed64756cfc992121a6d6626a811e352c0e9 # v11.2.1
         with:
           library-name: ${{ env.ANSYS_STK }}
