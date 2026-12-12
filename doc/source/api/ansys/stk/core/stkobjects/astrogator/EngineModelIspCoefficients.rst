@@ -52,7 +52,6 @@ Overview
               - Reference temperature for data. Uses Temperature Dimension.
 
 
-
 Import detail
 -------------
 

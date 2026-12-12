@@ -5,7 +5,6 @@ SquaredType
 
    IntEnum
 
-
 .. py:currentmodule:: SquaredType
 
 Overview

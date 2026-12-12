@@ -5,7 +5,6 @@ DepartureSpeedMode
 
    IntEnum
 
-
 .. py:currentmodule:: DepartureSpeedMode
 
 Overview

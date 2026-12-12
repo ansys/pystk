@@ -47,7 +47,6 @@ Overview
               - Specify the time after which look ahead values are considered to be ``stale`` (that is, the data has dropped out). Valid value is between 1.0 and 1000000.0 seconds.
 
 
-
 Import detail
 -------------
 
@@ -101,12 +100,8 @@ Property detail
 
     Specify the time after which look ahead values are considered to be ``stale`` (that is, the data has dropped out). Valid value is between 1.0 and 1000000.0 seconds.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: is_look_ahead_propagator_supported(self, propagator: LookAheadPropagator) -> bool
     :canonical: ansys.stk.core.stkobjects.PropagatorRealtime.is_look_ahead_propagator_supported
@@ -122,9 +117,6 @@ Method detail
 
         :obj:`~bool`
 
-
-
-
 .. py:method:: propagate(self) -> None
     :canonical: ansys.stk.core.stkobjects.PropagatorRealtime.propagate
 
@@ -133,9 +125,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
 
 

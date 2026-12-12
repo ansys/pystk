@@ -38,7 +38,6 @@ Overview
               - Specify whether accesses are saved with the coverage definition and, if not, whether they are recomputed on load.
 
 
-
 Import detail
 -------------
 

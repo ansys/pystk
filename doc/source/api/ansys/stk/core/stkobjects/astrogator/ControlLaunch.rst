@@ -5,7 +5,6 @@ ControlLaunch
 
    IntEnum
 
-
 .. py:currentmodule:: ControlLaunch
 
 Overview

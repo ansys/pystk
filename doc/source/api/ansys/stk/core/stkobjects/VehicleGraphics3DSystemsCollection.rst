@@ -49,7 +49,6 @@ Overview
               - Return a list of element types that can be added to the collection.
 
 
-
 Examples
 --------
 
@@ -105,7 +104,6 @@ Property detail
 
     Return a list of element types that can be added to the collection.
 
-
 Method detail
 -------------
 
@@ -136,9 +134,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
 
 .. py:method:: item(self, index: int) -> VehicleGraphics3DSystemsElement
     :canonical: ansys.stk.core.stkobjects.VehicleGraphics3DSystemsCollection.item
@@ -190,6 +185,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

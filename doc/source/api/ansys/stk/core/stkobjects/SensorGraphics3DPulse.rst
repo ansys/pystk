@@ -45,7 +45,6 @@ Overview
               - Select an available sine or box style from the SensorGraphics3DPulseStyle enumeration. Box styles display a very sharp transition from enabled to disabled for the sensor's modulation, while the Sine styles display a smooth transition.
 
 
-
 Import detail
 -------------
 
@@ -105,23 +104,8 @@ Property detail
 
     Select an available sine or box style from the SensorGraphics3DPulseStyle enumeration. Box styles display a very sharp transition from enabled to disabled for the sensor's modulation, while the Sine styles display a smooth transition.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: reset_to_defaults(self) -> None
     :canonical: ansys.stk.core.stkobjects.SensorGraphics3DPulse.reset_to_defaults
@@ -131,6 +115,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

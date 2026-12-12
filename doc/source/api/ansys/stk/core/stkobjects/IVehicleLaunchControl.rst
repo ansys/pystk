@@ -7,12 +7,12 @@ IVehicleLaunchControl
 
 .. py:currentmodule:: IVehicleLaunchControl
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects import IVehicleLaunchControl
-
 
 

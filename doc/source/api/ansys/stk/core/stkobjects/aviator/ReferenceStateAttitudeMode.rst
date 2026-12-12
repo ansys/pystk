@@ -5,7 +5,6 @@ ReferenceStateAttitudeMode
 
    IntEnum
 
-
 .. py:currentmodule:: ReferenceStateAttitudeMode
 
 Overview

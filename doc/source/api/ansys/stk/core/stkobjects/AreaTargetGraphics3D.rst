@@ -34,7 +34,6 @@ Overview
               - Get Vector.
 
 
-
 Import detail
 -------------
 

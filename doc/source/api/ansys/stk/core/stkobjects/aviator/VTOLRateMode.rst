@@ -5,7 +5,6 @@ VTOLRateMode
 
    IntEnum
 
-
 .. py:currentmodule:: VTOLRateMode
 
 Overview

@@ -28,7 +28,6 @@ Overview
               - Get the smart epoch component to access the trajectory epoch.
 
 
-
 Import detail
 -------------
 

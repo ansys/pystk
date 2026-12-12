@@ -5,7 +5,6 @@ StochasticModel
 
    IntEnum
 
-
 .. py:currentmodule:: StochasticModel
 
 Overview

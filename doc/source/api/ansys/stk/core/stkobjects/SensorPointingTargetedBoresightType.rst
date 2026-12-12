@@ -5,7 +5,6 @@ SensorPointingTargetedBoresightType
 
    IntEnum
 
-
 .. py:currentmodule:: SensorPointingTargetedBoresightType
 
 Overview

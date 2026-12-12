@@ -26,7 +26,6 @@ Overview
               - The output vector in the current axes.
 
 
-
 Import detail
 -------------
 

@@ -81,7 +81,6 @@ Overview
               - Get the primitive's set hint. See the Set Hint Performance Overview for selecting an appropriate value to construct the primitive with.
 
 
-
 Examples
 --------
 
@@ -183,27 +182,8 @@ Property detail
 
     Get the primitive's set hint. See the Set Hint Performance Overview for selecting an appropriate value to construct the primitive with.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set(self, positions: list) -> None
     :canonical: ansys.stk.core.graphics.PointBatchPrimitive.set
@@ -272,7 +252,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: set_partial(self, positions: list, indices: list) -> None
     :canonical: ansys.stk.core.graphics.PointBatchPrimitive.set_partial
@@ -483,4 +462,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

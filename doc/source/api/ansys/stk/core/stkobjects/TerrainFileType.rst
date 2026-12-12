@@ -5,7 +5,6 @@ TerrainFileType
 
    IntEnum
 
-
 .. py:currentmodule:: TerrainFileType
 
 Overview

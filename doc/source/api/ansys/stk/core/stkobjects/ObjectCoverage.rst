@@ -49,7 +49,6 @@ Overview
               - Use object interval times.
 
 
-
 Examples
 --------
 
@@ -128,11 +127,8 @@ Property detail
 
     Use object interval times.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: clear(self) -> None
     :canonical: ansys.stk.core.stkobjects.ObjectCoverage.clear
@@ -160,14 +156,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
 
 

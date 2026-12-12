@@ -120,13 +120,8 @@ Property detail
 
     Visual magnitude.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: get_last_computed_direction_in_icrf(self) -> ICartesian3Vector
     :canonical: ansys.stk.core.stkobjects.ICelestialBodyInformation.get_last_computed_direction_in_icrf
@@ -136,10 +131,5 @@ Method detail
     :Returns:
 
         :obj:`~ICartesian3Vector`
-
-
-
-
-
 
 

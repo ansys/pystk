@@ -5,7 +5,6 @@ AccessCriterion
 
    IntEnum
 
-
 .. py:currentmodule:: AccessCriterion
 
 Overview

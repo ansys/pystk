@@ -36,7 +36,6 @@ Overview
               - Specify whether a Static Highlight appears in the 2D Graphics window. The Static Highlight is a thick line overlaying portions of a vehicle's ground track during access periods.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ STKObjectWaypointOffsetMode
 
    IntEnum
 
-
 .. py:currentmodule:: STKObjectWaypointOffsetMode
 
 Overview

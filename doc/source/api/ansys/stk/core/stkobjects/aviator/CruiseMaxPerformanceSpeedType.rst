@@ -5,7 +5,6 @@ CruiseMaxPerformanceSpeedType
 
    IntEnum
 
-
 .. py:currentmodule:: CruiseMaxPerformanceSpeedType
 
 Overview

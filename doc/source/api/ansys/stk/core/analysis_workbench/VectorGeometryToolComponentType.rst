@@ -5,7 +5,6 @@ VectorGeometryToolComponentType
 
    IntEnum
 
-
 .. py:currentmodule:: VectorGeometryToolComponentType
 
 Overview

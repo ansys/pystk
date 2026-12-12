@@ -34,7 +34,6 @@ Overview
               - Time of the ellipse. Uses DateFormat Dimension.
 
 
-
 Import detail
 -------------
 

@@ -41,7 +41,6 @@ Overview
               - Return the number of elements in a collection.
 
 
-
 Import detail
 -------------
 
@@ -64,7 +63,6 @@ Property detail
     :type: int
 
     Return the number of elements in a collection.
-
 
 Method detail
 -------------
@@ -96,7 +94,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: item(self, index: int) -> Propagator11ParametersDescriptor
     :canonical: ansys.stk.core.stkobjects.Propagator11ParametersDescriptorCollection.item

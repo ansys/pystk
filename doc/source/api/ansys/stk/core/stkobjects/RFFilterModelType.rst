@@ -5,7 +5,6 @@ RFFilterModelType
 
    IntEnum
 
-
 .. py:currentmodule:: RFFilterModelType
 
 Overview

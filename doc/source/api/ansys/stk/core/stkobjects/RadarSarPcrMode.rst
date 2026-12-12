@@ -5,7 +5,6 @@ RadarSarPcrMode
 
    IntEnum
 
-
 .. py:currentmodule:: RadarSarPcrMode
 
 Overview

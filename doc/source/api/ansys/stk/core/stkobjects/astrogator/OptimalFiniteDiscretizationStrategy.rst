@@ -5,7 +5,6 @@ OptimalFiniteDiscretizationStrategy
 
    IntEnum
 
-
 .. py:currentmodule:: OptimalFiniteDiscretizationStrategy
 
 Overview

@@ -5,7 +5,6 @@ GridValuesMethodType
 
    IntEnum
 
-
 .. py:currentmodule:: GridValuesMethodType
 
 Overview

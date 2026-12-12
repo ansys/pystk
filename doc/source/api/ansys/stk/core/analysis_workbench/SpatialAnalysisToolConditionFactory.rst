@@ -22,16 +22,16 @@ Overview
               - Create and registers a volume using specified name and description.
             * - :py:attr:`~ansys.stk.core.analysis_workbench.SpatialAnalysisToolConditionFactory.create_combined`
               - Create a volume type combined.
-            * - :py:attr:`~ansys.stk.core.analysis_workbench.SpatialAnalysisToolConditionFactory.create_from_spatial_calculation`
-              - Create a volume type from calc.
+            * - :py:attr:`~ansys.stk.core.analysis_workbench.SpatialAnalysisToolConditionFactory.create_from_access`
+              - Create a volume type Inview.
             * - :py:attr:`~ansys.stk.core.analysis_workbench.SpatialAnalysisToolConditionFactory.create_from_condition`
               - Create a volume type condition.
             * - :py:attr:`~ansys.stk.core.analysis_workbench.SpatialAnalysisToolConditionFactory.create_from_grid`
               - Create a volume type from grid.
+            * - :py:attr:`~ansys.stk.core.analysis_workbench.SpatialAnalysisToolConditionFactory.create_from_spatial_calculation`
+              - Create a volume type from calc.
             * - :py:attr:`~ansys.stk.core.analysis_workbench.SpatialAnalysisToolConditionFactory.create_from_time_satisfaction`
               - Create a volume type from time satisfaction.
-            * - :py:attr:`~ansys.stk.core.analysis_workbench.SpatialAnalysisToolConditionFactory.create_from_access`
-              - Create a volume type Inview.
             * - :py:attr:`~ansys.stk.core.analysis_workbench.SpatialAnalysisToolConditionFactory.create_lighting`
               - Create a volume type lighting.
             * - :py:attr:`~ansys.stk.core.analysis_workbench.SpatialAnalysisToolConditionFactory.create_volume_over_time`
@@ -46,8 +46,6 @@ Import detail
 .. code-block:: python
 
     from ansys.stk.core.analysis_workbench import SpatialAnalysisToolConditionFactory
-
-
 
 Method detail
 -------------
@@ -86,10 +84,10 @@ Method detail
 
         :obj:`~ISpatialAnalysisToolVolume`
 
-.. py:method:: create_from_spatial_calculation(self, name: str, description: str) -> ISpatialAnalysisToolVolume
-    :canonical: ansys.stk.core.analysis_workbench.SpatialAnalysisToolConditionFactory.create_from_spatial_calculation
+.. py:method:: create_from_access(self, name: str, description: str) -> ISpatialAnalysisToolVolume
+    :canonical: ansys.stk.core.analysis_workbench.SpatialAnalysisToolConditionFactory.create_from_access
 
-    Create a volume type from calc.
+    Create a volume type Inview.
 
     :Parameters:
 
@@ -134,10 +132,10 @@ Method detail
 
         :obj:`~ISpatialAnalysisToolVolume`
 
-.. py:method:: create_from_time_satisfaction(self, name: str, description: str) -> ISpatialAnalysisToolVolume
-    :canonical: ansys.stk.core.analysis_workbench.SpatialAnalysisToolConditionFactory.create_from_time_satisfaction
+.. py:method:: create_from_spatial_calculation(self, name: str, description: str) -> ISpatialAnalysisToolVolume
+    :canonical: ansys.stk.core.analysis_workbench.SpatialAnalysisToolConditionFactory.create_from_spatial_calculation
 
-    Create a volume type from time satisfaction.
+    Create a volume type from calc.
 
     :Parameters:
 
@@ -150,10 +148,10 @@ Method detail
 
         :obj:`~ISpatialAnalysisToolVolume`
 
-.. py:method:: create_from_access(self, name: str, description: str) -> ISpatialAnalysisToolVolume
-    :canonical: ansys.stk.core.analysis_workbench.SpatialAnalysisToolConditionFactory.create_from_access
+.. py:method:: create_from_time_satisfaction(self, name: str, description: str) -> ISpatialAnalysisToolVolume
+    :canonical: ansys.stk.core.analysis_workbench.SpatialAnalysisToolConditionFactory.create_from_time_satisfaction
 
-    Create a volume type Inview.
+    Create a volume type from time satisfaction.
 
     :Parameters:
 
@@ -211,4 +209,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
+
 

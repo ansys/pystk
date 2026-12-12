@@ -30,7 +30,6 @@ Overview
               - Get or set the value of Theta (polar). Uses Angle Dimension.
 
 
-
 Import detail
 -------------
 

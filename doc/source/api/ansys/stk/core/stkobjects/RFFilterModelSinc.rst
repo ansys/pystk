@@ -24,7 +24,6 @@ Overview
               - Get or set the analog filter cut off frequency.
 
 
-
 Import detail
 -------------
 

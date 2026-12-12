@@ -34,7 +34,6 @@ Overview
               - Get or set the option for enabling the mainlobe model.
 
 
-
 Import detail
 -------------
 

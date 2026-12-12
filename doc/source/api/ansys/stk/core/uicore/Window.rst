@@ -57,7 +57,6 @@ Overview
               - The window state.
 
 
-
 Import detail
 -------------
 
@@ -135,7 +134,6 @@ Property detail
 
     The window state.
 
-
 Method detail
 -------------
 
@@ -148,8 +146,6 @@ Method detail
 
         :obj:`~None`
 
-
-
 .. py:method:: close(self) -> None
     :canonical: ansys.stk.core.uicore.Window.close
 
@@ -158,8 +154,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 .. py:method:: get_service_by_name(self, name: str) -> typing.Any
     :canonical: ansys.stk.core.uicore.Window.get_service_by_name
@@ -188,20 +182,5 @@ Method detail
     :Returns:
 
         :obj:`~typing.Any`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 

@@ -5,7 +5,6 @@ CruiseSpeed
 
    IntEnum
 
-
 .. py:currentmodule:: CruiseSpeed
 
 Overview

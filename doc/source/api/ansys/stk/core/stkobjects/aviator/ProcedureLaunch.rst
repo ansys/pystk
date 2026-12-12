@@ -55,7 +55,6 @@ Overview
               - Get or set the true course used when the vehicle's direction vector is set to Zenith.
 
 
-
 Import detail
 -------------
 
@@ -133,19 +132,8 @@ Property detail
 
     Get or set the true course used when the vehicle's direction vector is set to Zenith.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: get_as_procedure(self) -> IProcedure
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureLaunch.get_as_procedure
@@ -155,12 +143,6 @@ Method detail
     :Returns:
 
         :obj:`~IProcedure`
-
-
-
-
-
-
 
 .. py:method:: set_airspeed(self, airspeed_type: AirspeedType, airspeed: float) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureLaunch.set_airspeed
@@ -177,8 +159,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 

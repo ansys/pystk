@@ -5,7 +5,6 @@ ClassicalLocation
 
    IntEnum
 
-
 .. py:currentmodule:: ClassicalLocation
 
 Overview

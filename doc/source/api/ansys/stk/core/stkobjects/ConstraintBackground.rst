@@ -5,7 +5,6 @@ ConstraintBackground
 
    IntEnum
 
-
 .. py:currentmodule:: ConstraintBackground
 
 Overview

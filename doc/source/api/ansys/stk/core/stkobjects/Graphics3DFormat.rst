@@ -5,7 +5,6 @@ Graphics3DFormat
 
    IntEnum
 
-
 .. py:currentmodule:: Graphics3DFormat
 
 Overview

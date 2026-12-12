@@ -5,7 +5,6 @@ OffsetFrameType
 
    IntEnum
 
-
 .. py:currentmodule:: OffsetFrameType
 
 Overview

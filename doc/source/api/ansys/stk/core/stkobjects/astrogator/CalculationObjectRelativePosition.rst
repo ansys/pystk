@@ -5,7 +5,6 @@ CalculationObjectRelativePosition
 
    IntEnum
 
-
 .. py:currentmodule:: CalculationObjectRelativePosition
 
 Overview

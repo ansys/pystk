@@ -5,7 +5,6 @@ RectangularApertureInputType
 
    IntEnum
 
-
 .. py:currentmodule:: RectangularApertureInputType
 
 Overview

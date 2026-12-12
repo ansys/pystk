@@ -28,7 +28,6 @@ Overview
               - Get the collection of scattering points.
 
 
-
 Import detail
 -------------
 

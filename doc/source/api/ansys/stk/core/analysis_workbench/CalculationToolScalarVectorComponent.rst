@@ -28,7 +28,6 @@ Overview
               - Axes used to resolve the vector's components.
 
 
-
 Import detail
 -------------
 

@@ -28,7 +28,6 @@ Overview
               - Get the spreading gain.
 
 
-
 Import detail
 -------------
 

@@ -30,7 +30,6 @@ Overview
               - True if including accelerations derived from thermal radiation pressure from the central body.
 
 
-
 Import detail
 -------------
 

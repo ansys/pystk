@@ -26,7 +26,6 @@ Overview
               - Get or set the time required to change attitude.
 
 
-
 Import detail
 -------------
 

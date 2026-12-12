@@ -5,7 +5,6 @@ WindAtmosphereModelSource
 
    IntEnum
 
-
 .. py:currentmodule:: WindAtmosphereModelSource
 
 Overview

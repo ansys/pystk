@@ -24,7 +24,6 @@ Overview
               - Get or set the filter cut off frequency.
 
 
-
 Import detail
 -------------
 

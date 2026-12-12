@@ -5,7 +5,6 @@ FormationFlyerStopCondition
 
    IntEnum
 
-
 .. py:currentmodule:: FormationFlyerStopCondition
 
 Overview

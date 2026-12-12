@@ -7,12 +7,12 @@ IVehicleGraphics3DBPlaneTargetPointPosition
 
 .. py:currentmodule:: IVehicleGraphics3DBPlaneTargetPointPosition
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects import IVehicleGraphics3DBPlaneTargetPointPosition
-
 
 

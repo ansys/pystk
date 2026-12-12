@@ -24,7 +24,6 @@ Overview
               - Maximum number of intervals.
 
 
-
 Import detail
 -------------
 

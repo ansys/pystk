@@ -28,7 +28,6 @@ Overview
               - The point velocity in the specified coordinate system.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ FileInterpolatorType
 
    IntEnum
 
-
 .. py:currentmodule:: FileInterpolatorType
 
 Overview

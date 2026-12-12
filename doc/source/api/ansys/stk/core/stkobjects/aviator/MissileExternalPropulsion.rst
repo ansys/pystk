@@ -37,7 +37,6 @@ Overview
               - Opt to have no thrust if the fuel is empty.
 
 
-
 Import detail
 -------------
 
@@ -67,13 +66,8 @@ Property detail
 
     Opt to have no thrust if the fuel is empty.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: reload(self) -> str
     :canonical: ansys.stk.core.stkobjects.aviator.MissileExternalPropulsion.reload
@@ -97,4 +91,5 @@ Method detail
     :Returns:
 
         :obj:`~str`
+
 

@@ -5,7 +5,6 @@ SensorEOIRJitterType
 
    IntEnum
 
-
 .. py:currentmodule:: SensorEOIRJitterType
 
 Overview

@@ -53,6 +53,8 @@ Examples
         examples/bielliptic-transfer
         examples/lambert-transfer
         examples/phasing-geo-orbits
+        examples/inclination-maneuver
+        examples/low-thrust-spiral-transfer
 
     .. nbgallery::
         :caption: Mission analysis

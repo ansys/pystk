@@ -18,7 +18,6 @@ Summary
             :header-rows: 0
             :widths: auto
 
-
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.IAttitudeControl`
               - Properties for attitude options for a maneuver segment.
 
@@ -76,7 +75,6 @@ Summary
         .. list-table::
             :header-rows: 0
             :widths: auto
-
 
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.AccessStoppingCondition`
               - The Access stopping condition.
@@ -1239,10 +1237,10 @@ Summary
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.StateCalcVMagnitude`
               - VMag Calc objects.
 
-            * - :py:class:`~ansys.stk.core.stkobjects.astrogator.StateConfig`
+            * - :py:class:`~ansys.stk.core.stkobjects.astrogator.StateConfiguration`
               - State config. property.
 
-            * - :py:class:`~ansys.stk.core.stkobjects.astrogator.StateConfigCollection`
+            * - :py:class:`~ansys.stk.core.stkobjects.astrogator.StateConfigurationCollection`
               - State config. properties Collection.
 
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.StateTransformationFunction`
@@ -1332,7 +1330,6 @@ Summary
         .. list-table::
             :header-rows: 0
             :widths: auto
-
 
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.AccessCriterion`
               - The criteria of an Access stopping condition.
@@ -2179,8 +2176,8 @@ Object Model components specifically designed to support STK Astrogator.
      StateCalcVelocityAz<astrogator/StateCalcVelocityAz>
      StateCalcVelocityDifferenceOtherSegment<astrogator/StateCalcVelocityDifferenceOtherSegment>
      StateCalcVMagnitude<astrogator/StateCalcVMagnitude>
-     StateConfig<astrogator/StateConfig>
-     StateConfigCollection<astrogator/StateConfigCollection>
+     StateConfiguration<astrogator/StateConfiguration>
+     StateConfigurationCollection<astrogator/StateConfigurationCollection>
      StateTransformationFunction<astrogator/StateTransformationFunction>
      StochasticDensityCorrection<astrogator/StochasticDensityCorrection>
      StochasticModelParameters<astrogator/StochasticModelParameters>

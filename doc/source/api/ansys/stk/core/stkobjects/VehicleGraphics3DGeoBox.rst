@@ -41,7 +41,6 @@ Overview
               - Opt whether to show the plane.
 
 
-
 Import detail
 -------------
 
@@ -89,21 +88,8 @@ Property detail
 
     Opt whether to show the plane.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: reposition(self) -> None
     :canonical: ansys.stk.core.stkobjects.VehicleGraphics3DGeoBox.reposition
@@ -113,4 +99,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

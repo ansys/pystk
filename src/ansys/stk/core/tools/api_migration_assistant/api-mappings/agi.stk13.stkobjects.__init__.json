@@ -241,16 +241,6 @@
         },
         {
             "ParentScope": "IAgDrDataSetCollection",
-            "OldName": "ToNumpyArray",
-            "NewName": "to_numpy_array"
-        },
-        {
-            "ParentScope": "IAgDrDataSetCollection",
-            "OldName": "ToPandasDataFrame",
-            "NewName": "to_pandas_dataframe"
-        },
-        {
-            "ParentScope": "IAgDrDataSetCollection",
             "OldName": "Count",
             "NewName": "count"
         },
@@ -3252,7 +3242,7 @@
         {
             "ParentScope": "IAgVODataDisplayElement",
             "OldName": "Title",
-            "NewName": "title"
+            "NewName": "show_title"
         },
         {
             "ParentScope": "IAgVODataDisplayElement",
@@ -5601,6 +5591,11 @@
         },
         {
             "ParentScope": "IAgScVO",
+            "OldName": "DrawOnTerrain",
+            "NewName": "draw_on_terrain"
+        },
+        {
+            "ParentScope": "IAgScVO",
             "OldName": "ChunkImageCacheSize",
             "NewName": "chunk_image_cache_size"
         },
@@ -5628,11 +5623,6 @@
             "ParentScope": "IAgScVO",
             "OldName": "SurfaceReference",
             "NewName": "surface_reference"
-        },
-        {
-            "ParentScope": "IAgScVO",
-            "OldName": "DrawOnTerrain",
-            "NewName": "draw_on_terrain"
         },
         {
             "ParentScope": "IAgScVO",
@@ -31433,6 +31423,16 @@
             "ParentScope": "IAgStkObjectCutCopyPasteEventArgs",
             "OldName": "PastedObjectPaths",
             "NewName": "pasted_object_paths"
+        },
+        {
+            "ParentScope": "IAgDrDataSetCollection",
+            "OldName": "ToNumpyArray",
+            "NewName": "to_numpy_array"
+        },
+        {
+            "ParentScope": "IAgDrDataSetCollection",
+            "OldName": "ToPandasDataFrame",
+            "NewName": "to_pandas_dataframe"
         }
     ],
     "InterfaceMappings": [
@@ -42041,24 +42041,8 @@
             "NewName": "ComponentLinkEmbedControlReferenceType"
         },
         {
-            "OldName": "AgEExecMultiCmdResultAction",
-            "NewName": "ExecuteMultipleCommandsMode"
-        },
-        {
-            "OldName": "AgENotificationFilterMask",
-            "NewName": "NotificationFilterMask"
-        },
-        {
             "OldName": "AgESwathComputationalMethod",
             "NewName": "SwathComputationalMethod"
-        },
-        {
-            "OldName": "AgELineStyle",
-            "NewName": "LineStyle"
-        },
-        {
-            "OldName": "AgEFillStyle",
-            "NewName": "FillStyle"
         },
         {
             "OldName": "AgEClassicalLocation",
@@ -42103,26 +42087,6 @@
         {
             "OldName": "AgEEquinoctialFormulation",
             "NewName": "EquinoctialFormulation"
-        },
-        {
-            "OldName": "AgECoordinateSystem",
-            "NewName": "CoordinateSystem"
-        },
-        {
-            "OldName": "AgEOrbitStateType",
-            "NewName": "OrbitStateType"
-        },
-        {
-            "OldName": "AgEAzElAboutBoresight",
-            "NewName": "AzElAboutBoresight"
-        },
-        {
-            "OldName": "AgEEulerOrientationSequence",
-            "NewName": "EulerOrientationSequenceType"
-        },
-        {
-            "OldName": "AgEYPRAnglesSequence",
-            "NewName": "YPRAnglesSequence"
         },
         {
             "OldName": "AgEScatteringPointProviderType",
@@ -42230,7 +42194,7 @@
         },
         {
             "OldName": "AgETargetSelectionMethodType",
-            "NewName": "TargetSelectionMethod"
+            "NewName": "TargetSelectionMethodType"
         },
         {
             "OldName": "AgEAntennaGraphicsCoordinateSystem",
@@ -42469,10 +42433,6 @@
             "NewName": "CommSystemLinkSelectionCriteriaType"
         },
         {
-            "OldName": "AgEDirectionType",
-            "NewName": "DirectionType"
-        },
-        {
             "OldName": "AgESpEnvNasaModelsActivity",
             "NewName": "SpaceEnvironmentNasaModelsActivity"
         },
@@ -42539,6 +42499,46 @@
         {
             "OldName": "AgEVeSpEnvApSource",
             "NewName": "VehicleSpaceEnvironmentApSource"
+        },
+        {
+            "OldName": "AgENotificationFilterMask",
+            "NewName": "NotificationFilterMask"
+        },
+        {
+            "OldName": "AgEExecMultiCmdResultAction",
+            "NewName": "ExecuteMultipleCommandsMode"
+        },
+        {
+            "OldName": "AgELineStyle",
+            "NewName": "LineStyle"
+        },
+        {
+            "OldName": "AgEFillStyle",
+            "NewName": "FillStyle"
+        },
+        {
+            "OldName": "AgECoordinateSystem",
+            "NewName": "CoordinateSystem"
+        },
+        {
+            "OldName": "AgEOrbitStateType",
+            "NewName": "OrbitStateType"
+        },
+        {
+            "OldName": "AgEAzElAboutBoresight",
+            "NewName": "AzElAboutBoresight"
+        },
+        {
+            "OldName": "AgEEulerOrientationSequence",
+            "NewName": "EulerOrientationSequenceType"
+        },
+        {
+            "OldName": "AgEYPRAnglesSequence",
+            "NewName": "YPRAnglesSequence"
+        },
+        {
+            "OldName": "AgEDirectionType",
+            "NewName": "DirectionType"
         },
         {
             "OldName": "AgELogMsgType",

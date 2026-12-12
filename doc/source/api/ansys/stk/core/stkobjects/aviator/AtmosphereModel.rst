@@ -37,7 +37,6 @@ Overview
               - Get the options for a Basic Atmosphere model.
 
 
-
 Examples
 --------
 
@@ -130,13 +129,8 @@ Property detail
 
     Get the options for a Basic Atmosphere model.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: copy(self) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.AtmosphereModel.copy
@@ -147,7 +141,6 @@ Method detail
 
         :obj:`~None`
 
-
 .. py:method:: paste(self) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.AtmosphereModel.paste
 
@@ -156,4 +149,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

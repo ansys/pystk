@@ -5,7 +5,6 @@ ModelUpAxis
 
    IntEnum
 
-
 .. py:currentmodule:: ModelUpAxis
 
 Overview

@@ -5,7 +5,6 @@ DifferentialCorrectorScalingMethod
 
    IntEnum
 
-
 .. py:currentmodule:: DifferentialCorrectorScalingMethod
 
 Overview

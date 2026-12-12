@@ -5,7 +5,6 @@ CCSDSReferenceFrame
 
    IntEnum
 
-
 .. py:currentmodule:: CCSDSReferenceFrame
 
 Overview

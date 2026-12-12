@@ -28,7 +28,6 @@ Overview
               - Property used to access the width dimension of a box shape.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ VolumetricLevelOrder
 
    IntEnum
 
-
 .. py:currentmodule:: VolumetricLevelOrder
 
 Overview

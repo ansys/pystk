@@ -5,7 +5,6 @@ PhaseOfFlight
 
    IntEnum
 
-
 .. py:currentmodule:: PhaseOfFlight
 
 Overview

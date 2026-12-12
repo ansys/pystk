@@ -26,7 +26,6 @@ Overview
               - Get an array of supported waveform names.
 
 
-
 Import detail
 -------------
 

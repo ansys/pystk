@@ -26,7 +26,6 @@ Overview
               - Percentage translucency of the static graphics when grid points are filled.
 
 
-
 Import detail
 -------------
 

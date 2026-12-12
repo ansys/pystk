@@ -33,7 +33,6 @@ Overview
               - Get the total count of MRUs in the collection.
 
 
-
 Import detail
 -------------
 
@@ -57,10 +56,8 @@ Property detail
 
     Get the total count of MRUs in the collection.
 
-
 Method detail
 -------------
-
 
 .. py:method:: item(self, index: typing.Any) -> str
     :canonical: ansys.stk.core.uiapplication.MostRecentlyUsedCollection.item

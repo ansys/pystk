@@ -5,7 +5,6 @@ SensorEOIRBandWavelengthType
 
    IntEnum
 
-
 .. py:currentmodule:: SensorEOIRBandWavelengthType
 
 Overview

@@ -26,7 +26,6 @@ Overview
               - Opt whether to integrate the orbit with respect to regularized time.
 
 
-
 Import detail
 -------------
 

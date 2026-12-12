@@ -5,7 +5,6 @@ AnalysisConfigurationComputeStepMode
 
    IntEnum
 
-
 .. py:currentmodule:: AnalysisConfigurationComputeStepMode
 
 Overview

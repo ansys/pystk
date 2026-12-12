@@ -24,7 +24,6 @@ Overview
               - Custom set of coordinate values.
 
 
-
 Import detail
 -------------
 

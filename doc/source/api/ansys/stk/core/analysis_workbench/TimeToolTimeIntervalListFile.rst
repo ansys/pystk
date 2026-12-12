@@ -35,7 +35,6 @@ Overview
               - The path of an external file that contains the time interval list.
 
 
-
 Import detail
 -------------
 
@@ -53,11 +52,8 @@ Property detail
 
     The path of an external file that contains the time interval list.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: get_file_span(self) -> TimeToolTimeIntervalResult
     :canonical: ansys.stk.core.analysis_workbench.TimeToolTimeIntervalListFile.get_file_span
@@ -76,4 +72,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

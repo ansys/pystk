@@ -5,7 +5,6 @@ AccelerationManeuverAerodynamicPropulsionMode
 
    IntEnum
 
-
 .. py:currentmodule:: AccelerationManeuverAerodynamicPropulsionMode
 
 Overview

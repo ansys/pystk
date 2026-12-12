@@ -53,7 +53,6 @@ Overview
               - Get or set whether the primitive is rendered in wireframe. This is useful for debugging.
 
 
-
 Examples
 --------
 
@@ -142,10 +141,8 @@ Property detail
 
     Get or set whether the primitive is rendered in wireframe. This is useful for debugging.
 
-
 Method detail
 -------------
-
 
 .. py:method:: set(self, surface_triangulator: SurfaceTriangulatorResult) -> None
     :canonical: ansys.stk.core.graphics.SurfaceMeshPrimitive.set
@@ -160,7 +157,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: set_without_texturing(self, surface_triangulator: SurfaceTriangulatorResult) -> None
     :canonical: ansys.stk.core.graphics.SurfaceMeshPrimitive.set_without_texturing
@@ -198,15 +194,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
-
-
-
-
-
-
-
 
 

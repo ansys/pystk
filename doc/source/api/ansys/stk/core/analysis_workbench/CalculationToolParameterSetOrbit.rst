@@ -34,7 +34,6 @@ Overview
               - Get the option that determines whether to specify the reference coordinate system or to the inherit inertial reference system from the central body.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ SpaceEnvironmentMagneticFieldColorMode
 
    IntEnum
 
-
 .. py:currentmodule:: SpaceEnvironmentMagneticFieldColorMode
 
 Overview

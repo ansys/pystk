@@ -43,7 +43,6 @@ Overview
               - Get or set the current value.
 
 
-
 Import detail
 -------------
 
@@ -72,7 +71,6 @@ Property detail
     :type: float
 
     Get or set the current value.
-
 
 Method detail
 -------------
@@ -104,7 +102,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: divide_qty(self, quantity: Quantity) -> Quantity
     :canonical: ansys.stk.core.stkutil.Quantity.divide_qty
@@ -147,7 +144,5 @@ Method detail
     :Returns:
 
         :obj:`~Quantity`
-
-
 
 

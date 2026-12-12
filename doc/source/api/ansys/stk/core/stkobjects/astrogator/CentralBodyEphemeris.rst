@@ -5,7 +5,6 @@ CentralBodyEphemeris
 
    IntEnum
 
-
 .. py:currentmodule:: CentralBodyEphemeris
 
 Overview

@@ -126,7 +126,7 @@ class CAgStkRadarClutterMapPlugin(object):
             )
         return self.scope
 
-    def VerifyPluginConfig(self, pPluginCfgResult: "IUtPluginConfigVerifyResult") -> None:
+    def VerifyPluginConfig(self, pPluginCfgResult: "IUtPluginConfigurationVerifyResult") -> None:
         pass
 
 

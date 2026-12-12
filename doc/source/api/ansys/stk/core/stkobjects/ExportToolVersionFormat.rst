@@ -5,7 +5,6 @@ ExportToolVersionFormat
 
    IntEnum
 
-
 .. py:currentmodule:: ExportToolVersionFormat
 
 Overview

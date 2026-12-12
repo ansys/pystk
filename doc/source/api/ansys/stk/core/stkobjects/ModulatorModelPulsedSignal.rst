@@ -28,7 +28,6 @@ Overview
               - Get or set the pulse width.
 
 
-
 Import detail
 -------------
 

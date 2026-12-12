@@ -28,7 +28,6 @@ Overview
               - Get or set the propagation speed factor.
 
 
-
 Import detail
 -------------
 

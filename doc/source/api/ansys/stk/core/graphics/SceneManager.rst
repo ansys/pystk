@@ -43,7 +43,6 @@ Overview
               - Get the texture 2d factory, which can be used to create textures from various sources.
 
 
-
 Import detail
 -------------
 
@@ -97,13 +96,8 @@ Property detail
 
     Get the texture 2d factory, which can be used to create textures from various sources.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: render(self) -> None
     :canonical: ansys.stk.core.graphics.SceneManager.render
@@ -113,7 +107,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 

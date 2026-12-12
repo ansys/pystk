@@ -26,7 +26,6 @@ Overview
               - Get or set the image location name.
 
 
-
 Import detail
 -------------
 

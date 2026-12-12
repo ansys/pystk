@@ -5,7 +5,6 @@ MarkerBatchSizeUnit
 
    IntEnum
 
-
 .. py:currentmodule:: MarkerBatchSizeUnit
 
 Overview

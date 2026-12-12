@@ -37,7 +37,6 @@ Overview
               - Get an array of the supported contour types.
 
 
-
 Import detail
 -------------
 
@@ -67,10 +66,8 @@ Property detail
 
     Get an array of the supported contour types.
 
-
 Method detail
 -------------
-
 
 .. py:method:: is_contour_type_supported(self, value: AntennaContourType) -> bool
     :canonical: ansys.stk.core.stkobjects.AntennaContourGraphics.is_contour_type_supported
@@ -99,7 +96,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 

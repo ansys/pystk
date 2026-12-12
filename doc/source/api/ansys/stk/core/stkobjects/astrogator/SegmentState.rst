@@ -5,7 +5,6 @@ SegmentState
 
    IntEnum
 
-
 .. py:currentmodule:: SegmentState
 
 Overview

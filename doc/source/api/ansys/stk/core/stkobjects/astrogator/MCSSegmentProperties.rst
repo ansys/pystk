@@ -41,7 +41,6 @@ Overview
               - If true, Astrogator will set the animation time to the final epoch of the segment when the segment finishes running.
 
 
-
 Import detail
 -------------
 
@@ -83,7 +82,6 @@ Property detail
 
     If true, Astrogator will set the animation time to the final epoch of the segment when the segment finishes running.
 
-
 Method detail
 -------------
 
@@ -95,12 +93,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
 
 

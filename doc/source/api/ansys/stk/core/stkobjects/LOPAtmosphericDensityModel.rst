@@ -5,7 +5,6 @@ LOPAtmosphericDensityModel
 
    IntEnum
 
-
 .. py:currentmodule:: LOPAtmosphericDensityModel
 
 Overview

@@ -93,7 +93,6 @@ Overview
               - Provide access to the Global Unit table.
 
 
-
 Examples
 --------
 
@@ -369,7 +368,7 @@ Property detail
 
 .. py:property:: notification_filter
     :canonical: ansys.stk.core.stkobjects.STKObjectRoot.notification_filter
-    :type: None
+    :type: NotificationFilterMask
 
     Temporarily disable only the root events to prevent them from being raised. The event filtering can be used to improve client application performance.
 
@@ -390,7 +389,6 @@ Property detail
     :type: IUnitPreferencesDimensionCollection
 
     Provide access to the Global Unit table.
-
 
     Examples
     --------
@@ -416,7 +414,6 @@ Method detail
 
         :obj:`~str`
 
-
 .. py:method:: begin_update(self) -> None
     :canonical: ansys.stk.core.stkobjects.STKObjectRoot.begin_update
 
@@ -426,7 +423,6 @@ Method detail
 
         :obj:`~None`
 
-
 .. py:method:: close_scenario(self) -> None
     :canonical: ansys.stk.core.stkobjects.STKObjectRoot.close_scenario
 
@@ -435,8 +431,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
     Examples
     --------
@@ -519,7 +513,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: load(self, path: str) -> None
     :canonical: ansys.stk.core.stkobjects.STKObjectRoot.load
@@ -609,8 +602,6 @@ Method detail
 
         :obj:`~None`
 
-
-
     Examples
     --------
 
@@ -635,7 +626,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
 
 .. py:method:: save(self) -> None
     :canonical: ansys.stk.core.stkobjects.STKObjectRoot.save
@@ -720,8 +710,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 

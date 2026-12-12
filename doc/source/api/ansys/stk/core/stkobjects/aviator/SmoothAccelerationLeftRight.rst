@@ -5,7 +5,6 @@ SmoothAccelerationLeftRight
 
    IntEnum
 
-
 .. py:currentmodule:: SmoothAccelerationLeftRight
 
 Overview

@@ -34,7 +34,6 @@ Overview
               - Opt whether to set the waypoint color to the color of the vehicle.
 
 
-
 Import detail
 -------------
 

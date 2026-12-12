@@ -5,7 +5,6 @@ Coverage3dDrawAtAltitudeMode
 
    IntEnum
 
-
 .. py:currentmodule:: Coverage3dDrawAtAltitudeMode
 
 Overview

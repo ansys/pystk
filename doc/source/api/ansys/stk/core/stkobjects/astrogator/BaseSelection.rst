@@ -5,7 +5,6 @@ BaseSelection
 
    IntEnum
 
-
 .. py:currentmodule:: BaseSelection
 
 Overview

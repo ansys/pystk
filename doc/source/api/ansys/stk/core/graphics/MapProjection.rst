@@ -5,7 +5,6 @@ MapProjection
 
    IntEnum
 
-
 .. py:currentmodule:: MapProjection
 
 Overview

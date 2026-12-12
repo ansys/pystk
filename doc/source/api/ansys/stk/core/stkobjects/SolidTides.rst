@@ -26,7 +26,6 @@ Overview
               - True if solid tide terms (including permanent tide) won't be included beyond the degree and order selected for the gravity model.
 
 
-
 Import detail
 -------------
 

@@ -37,7 +37,6 @@ Overview
               - Opt whether the hiding of graphics for a given interval affects that interval alone or causes the entire path display for that vehicle to disappear when you animate through the selected interval.
 
 
-
 Examples
 --------
 
@@ -98,7 +97,6 @@ Property detail
 
     Opt whether the hiding of graphics for a given interval affects that interval alone or causes the entire path display for that vehicle to disappear when you animate through the selected interval.
 
-
 Method detail
 -------------
 
@@ -110,8 +108,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 

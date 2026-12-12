@@ -7,12 +7,12 @@ IAnalysisWorkbenchInterpolator
 
 .. py:currentmodule:: IAnalysisWorkbenchInterpolator
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.analysis_workbench import IAnalysisWorkbenchInterpolator
-
 
 

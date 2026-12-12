@@ -5,7 +5,6 @@ ExecuteMultipleCommandsMode
 
    IntFlag
 
-
 .. py:currentmodule:: ExecuteMultipleCommandsMode
 
 Overview

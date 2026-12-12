@@ -28,7 +28,6 @@ Overview
               - Get the radar's antenna volume graphics interface.
 
 
-
 Import detail
 -------------
 

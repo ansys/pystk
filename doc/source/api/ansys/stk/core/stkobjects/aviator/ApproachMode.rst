@@ -5,7 +5,6 @@ ApproachMode
 
    IntEnum
 
-
 .. py:currentmodule:: ApproachMode
 
 Overview

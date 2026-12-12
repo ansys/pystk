@@ -5,7 +5,6 @@ AntennaContourType
 
    IntEnum
 
-
 .. py:currentmodule:: AntennaContourType
 
 Overview

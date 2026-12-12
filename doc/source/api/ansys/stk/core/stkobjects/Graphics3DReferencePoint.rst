@@ -42,7 +42,6 @@ Overview
               - Specify the arrow type used to represent the geometric element.
 
 
-
 Import detail
 -------------
 

@@ -18,4 +18,3 @@ Import detail
     from ansys.stk.core.stkobjects.aviator.matlab import BasicManeuverMATLABFactory
 
 
-

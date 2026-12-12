@@ -24,7 +24,6 @@ Overview
               - Get or set the coordinate system within which the element is defined.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ GravParameterSource
 
    IntEnum
 
-
 .. py:currentmodule:: GravParameterSource
 
 Overview

@@ -24,7 +24,6 @@ Overview
               - Get the time components collection.
 
 
-
 Import detail
 -------------
 

@@ -32,7 +32,6 @@ Overview
               - The sampling time step.
 
 
-
 Import detail
 -------------
 

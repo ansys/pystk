@@ -24,7 +24,6 @@ Overview
               - The processing delay time used for this object when computing optimal strands.
 
 
-
 Import detail
 -------------
 

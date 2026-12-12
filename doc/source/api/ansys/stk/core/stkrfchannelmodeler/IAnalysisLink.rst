@@ -104,10 +104,8 @@ Property detail
 
     Get the transmit transceiver name.
 
-
 Method detail
 -------------
-
 
 .. py:method:: compute(self, time: float) -> IResponse
     :canonical: ansys.stk.core.stkrfchannelmodeler.IAnalysisLink.compute
@@ -122,11 +120,5 @@ Method detail
     :Returns:
 
         :obj:`~IResponse`
-
-
-
-
-
-
 
 

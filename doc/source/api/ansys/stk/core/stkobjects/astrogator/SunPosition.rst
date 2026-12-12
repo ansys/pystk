@@ -5,7 +5,6 @@ SunPosition
 
    IntEnum
 
-
 .. py:currentmodule:: SunPosition
 
 Overview

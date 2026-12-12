@@ -64,12 +64,8 @@ Property detail
 
     Get the list of supported component names.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: set_component(self, component_name: str) -> None
     :canonical: ansys.stk.core.stkobjects.IComponentLinkEmbedControl.set_component

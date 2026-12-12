@@ -65,7 +65,6 @@ Overview
               - User Calc Object - a User Calculation Object for the highlighted stopping condition. For user-defined stopping conditions, use this field to specify what kind of value you want to stop on.
 
 
-
 Import detail
 -------------
 
@@ -173,15 +172,8 @@ Property detail
 
     User Calc Object - a User Calculation Object for the highlighted stopping condition. For user-defined stopping conditions, use this field to specify what kind of value you want to stop on.
 
-
 Method detail
 -------------
-
-
-
-
-
-
 
 .. py:method:: copy_user_calculation_object_to_clipboard(self) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.StoppingCondition.copy_user_calculation_object_to_clipboard
@@ -192,13 +184,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
-
-
-
 .. py:method:: paste_user_calculation_object_from_clipboard(self) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.StoppingCondition.paste_user_calculation_object_from_clipboard
 
@@ -207,19 +192,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 

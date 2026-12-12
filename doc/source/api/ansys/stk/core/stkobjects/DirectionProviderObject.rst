@@ -44,7 +44,6 @@ Overview
               - Get or set the option to use default direction when there are zero objects in the field of view.
 
 
-
 Import detail
 -------------
 
@@ -112,7 +111,7 @@ Property detail
 
 .. py:property:: target_selection_method_type
     :canonical: ansys.stk.core.stkobjects.DirectionProviderObject.target_selection_method_type
-    :type: TargetSelectionMethod
+    :type: TargetSelectionMethodType
 
     Get or set the method type used to determine which targets are selected for steering.
 

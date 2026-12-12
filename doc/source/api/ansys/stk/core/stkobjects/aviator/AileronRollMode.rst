@@ -5,7 +5,6 @@ AileronRollMode
 
    IntEnum
 
-
 .. py:currentmodule:: AileronRollMode
 
 Overview

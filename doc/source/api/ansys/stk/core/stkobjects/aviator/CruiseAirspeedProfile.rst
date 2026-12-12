@@ -22,7 +22,6 @@ Overview
               - Opt whether the aircraft immediately adopts the selected cruise airspeed or gradually begins accelerating/decelerating in the previous procedure.
 
 
-
 Import detail
 -------------
 

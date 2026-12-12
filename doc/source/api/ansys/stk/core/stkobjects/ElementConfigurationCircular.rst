@@ -26,7 +26,6 @@ Overview
               - Get or set the spacing between adjacent elements in wavelengths.
 
 
-
 Import detail
 -------------
 

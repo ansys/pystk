@@ -41,7 +41,6 @@ Overview
               - Flag determines whether constellation constraints are considered.
 
 
-
 Import detail
 -------------
 
@@ -89,11 +88,8 @@ Property detail
 
     Flag determines whether constellation constraints are considered.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: contains_sub_assets(self) -> bool
     :canonical: ansys.stk.core.stkobjects.CoverageAssetListElement.contains_sub_assets
@@ -103,12 +99,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
-
-
-
-
 
 

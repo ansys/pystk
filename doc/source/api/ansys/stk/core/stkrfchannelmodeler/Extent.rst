@@ -37,7 +37,6 @@ Overview
               - Get or set the west longitude.
 
 
-
 Import detail
 -------------
 
@@ -73,13 +72,8 @@ Property detail
 
     Get or set the west longitude.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: set_extent_values(self, north: float, south: float, east: float, west: float) -> None
     :canonical: ansys.stk.core.stkrfchannelmodeler.Extent.set_extent_values
@@ -100,8 +94,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 

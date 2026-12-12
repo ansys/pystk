@@ -28,7 +28,6 @@ Overview
               - Get the static graphics.
 
 
-
 Import detail
 -------------
 

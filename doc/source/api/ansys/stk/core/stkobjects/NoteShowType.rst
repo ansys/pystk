@@ -5,7 +5,6 @@ NoteShowType
 
    IntEnum
 
-
 .. py:currentmodule:: NoteShowType
 
 Overview

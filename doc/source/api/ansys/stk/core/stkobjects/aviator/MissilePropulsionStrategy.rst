@@ -5,7 +5,6 @@ MissilePropulsionStrategy
 
    IntEnum
 
-
 .. py:currentmodule:: MissilePropulsionStrategy
 
 Overview

@@ -5,7 +5,6 @@ ConstraintLighting
 
    IntEnum
 
-
 .. py:currentmodule:: ConstraintLighting
 
 Overview

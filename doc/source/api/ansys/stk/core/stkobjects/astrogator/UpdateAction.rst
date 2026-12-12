@@ -5,7 +5,6 @@ UpdateAction
 
    IntEnum
 
-
 .. py:currentmodule:: UpdateAction
 
 Overview

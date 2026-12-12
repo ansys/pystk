@@ -5,7 +5,6 @@ BasicFixedWingPropulsionMode
 
    IntEnum
 
-
 .. py:currentmodule:: BasicFixedWingPropulsionMode
 
 Overview

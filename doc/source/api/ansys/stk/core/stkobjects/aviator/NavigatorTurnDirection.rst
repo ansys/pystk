@@ -5,7 +5,6 @@ NavigatorTurnDirection
 
    IntEnum
 
-
 .. py:currentmodule:: NavigatorTurnDirection
 
 Overview

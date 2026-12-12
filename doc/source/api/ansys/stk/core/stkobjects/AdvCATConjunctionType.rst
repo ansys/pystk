@@ -5,7 +5,6 @@ AdvCATConjunctionType
 
    IntEnum
 
-
 .. py:currentmodule:: AdvCATConjunctionType
 
 Overview

@@ -5,7 +5,6 @@ IntersectionSurfaceType
 
    IntEnum
 
-
 .. py:currentmodule:: IntersectionSurfaceType
 
 Overview

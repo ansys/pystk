@@ -5,7 +5,6 @@ JetEngineTurbineType
 
    IntEnum
 
-
 .. py:currentmodule:: JetEngineTurbineType
 
 Overview

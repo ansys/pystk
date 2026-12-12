@@ -57,7 +57,6 @@ Overview
               - Get or set whether the primitive is rendered in wireframe. This is useful for debugging.
 
 
-
 Import detail
 -------------
 
@@ -135,17 +134,8 @@ Property detail
 
     Get or set whether the primitive is rendered in wireframe. This is useful for debugging.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
 
 .. py:method:: set(self, positions: list, normals: list, indices: list) -> None
     :canonical: ansys.stk.core.graphics.TriangleMeshPrimitive.set
@@ -164,7 +154,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: set_triangulator(self, triangulator: ITriangulatorResult) -> None
     :canonical: ansys.stk.core.graphics.TriangleMeshPrimitive.set_triangulator
@@ -199,16 +188,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
-
-
 
 

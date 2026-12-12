@@ -28,7 +28,6 @@ Overview
               - Whether or not to compute the normal using local terrain sources.
 
 
-
 Import detail
 -------------
 

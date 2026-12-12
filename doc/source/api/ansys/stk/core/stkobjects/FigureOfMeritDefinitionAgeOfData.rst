@@ -24,7 +24,6 @@ Overview
               - Minimum number of assets for computing time between the end of a coverage interval and the current time Figure of Merit.
 
 
-
 Import detail
 -------------
 

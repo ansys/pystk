@@ -24,7 +24,6 @@ Overview
               - Fixed apogee altitude: the vehicle's maximum altitude. Uses Distance Dimension.
 
 
-
 Import detail
 -------------
 

@@ -24,7 +24,6 @@ Overview
               - Get or set the specified percent level for the Navigation Accuracy compute option that is stated in terms of the percent of the time that the uncertainty is less than the computed value.
 
 
-
 Import detail
 -------------
 

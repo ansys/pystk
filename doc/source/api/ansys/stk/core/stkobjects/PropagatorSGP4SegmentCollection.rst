@@ -51,7 +51,6 @@ Overview
               - Catalog number of the spacecraft. Note that any changes to the SSCNumber will reset the element set collection. Importing elements from file or online storage will also reset the SSCNumber.
 
 
-
 Import detail
 -------------
 
@@ -111,7 +110,6 @@ Property detail
 
     Catalog number of the spacecraft. Note that any changes to the SSCNumber will reset the element set collection. Importing elements from file or online storage will also reset the SSCNumber.
 
-
 Method detail
 -------------
 
@@ -123,8 +121,6 @@ Method detail
     :Returns:
 
         :obj:`~PropagatorSGP4Segment`
-
-
 
 .. py:method:: item(self, index: int) -> PropagatorSGP4Segment
     :canonical: ansys.stk.core.stkobjects.PropagatorSGP4SegmentCollection.item
@@ -139,11 +135,6 @@ Method detail
     :Returns:
 
         :obj:`~PropagatorSGP4Segment`
-
-
-
-
-
 
 .. py:method:: remove_all_segments(self) -> None
     :canonical: ansys.stk.core.stkobjects.PropagatorSGP4SegmentCollection.remove_all_segments
@@ -167,9 +158,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
 
 

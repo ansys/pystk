@@ -18,7 +18,6 @@ Summary
             :header-rows: 0
             :widths: auto
 
-
             * - :py:class:`~ansys.stk.core.stkobjects.aviator.matlab.BasicManeuverMATLABFactory`
               - Class defining the factory to create the basic maneuver PropNav strategies.
 

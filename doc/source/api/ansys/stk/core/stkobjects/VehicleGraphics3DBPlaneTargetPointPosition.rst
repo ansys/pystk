@@ -5,7 +5,6 @@ VehicleGraphics3DBPlaneTargetPointPosition
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleGraphics3DBPlaneTargetPointPosition
 
 Overview

@@ -5,7 +5,6 @@ AccelerationAdvancedAccelerationMode
 
    IntEnum
 
-
 .. py:currentmodule:: AccelerationAdvancedAccelerationMode
 
 Overview

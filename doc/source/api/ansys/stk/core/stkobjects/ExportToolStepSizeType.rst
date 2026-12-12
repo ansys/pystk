@@ -5,7 +5,6 @@ ExportToolStepSizeType
 
    IntEnum
 
-
 .. py:currentmodule:: ExportToolStepSizeType
 
 Overview

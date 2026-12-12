@@ -28,7 +28,6 @@ Overview
               - URI of the 3DTileset asset.
 
 
-
 Import detail
 -------------
 

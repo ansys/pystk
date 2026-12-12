@@ -5,7 +5,6 @@ IntegrationWindowType
 
    IntEnum
 
-
 .. py:currentmodule:: IntegrationWindowType
 
 Overview

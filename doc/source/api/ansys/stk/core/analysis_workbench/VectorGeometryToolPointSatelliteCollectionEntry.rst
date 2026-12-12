@@ -24,7 +24,6 @@ Overview
               - Specify a satellite collection entry name.
 
 
-
 Import detail
 -------------
 

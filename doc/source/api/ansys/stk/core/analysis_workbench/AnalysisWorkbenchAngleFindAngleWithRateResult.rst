@@ -28,7 +28,6 @@ Overview
               - Indicate whether the result object is valid.
 
 
-
 Import detail
 -------------
 

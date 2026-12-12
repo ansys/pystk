@@ -54,7 +54,6 @@ Overview
               - Get the missile's 3D velocity covariance properties.
 
 
-
 Import detail
 -------------
 

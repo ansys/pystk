@@ -41,7 +41,6 @@ Overview
               - Get or set the selected third body model.
 
 
-
 Import detail
 -------------
 
@@ -83,14 +82,8 @@ Property detail
 
     Get or set the selected third body model.
 
-
 Method detail
 -------------
-
-
-
-
-
 
 .. py:method:: set_mode_type(self, mode: ThirdBodyMode) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.ThirdBodyFunction.set_mode_type
@@ -105,6 +98,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

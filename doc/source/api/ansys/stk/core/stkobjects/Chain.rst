@@ -87,7 +87,6 @@ Overview
               - Get the option used to specify the time period for the chain.
 
 
-
 Examples
 --------
 
@@ -337,14 +336,8 @@ Property detail
 
     Get the option used to specify the time period for the chain.
 
-
 Method detail
 -------------
-
-
-
-
-
 
 .. py:method:: clear_access(self) -> None
     :canonical: ansys.stk.core.stkobjects.Chain.clear_access
@@ -364,29 +357,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 .. py:method:: reset_access_intervals_file(self) -> None
     :canonical: ansys.stk.core.stkobjects.Chain.reset_access_intervals_file
 
@@ -395,7 +365,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: set_access_intervals_file(self, filename: str) -> None
     :canonical: ansys.stk.core.stkobjects.Chain.set_access_intervals_file
@@ -424,12 +393,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
 
 

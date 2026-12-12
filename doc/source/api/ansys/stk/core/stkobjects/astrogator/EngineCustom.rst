@@ -49,7 +49,6 @@ Overview
               - Get or set the UpdateFunction - custom function to call at the beginning of each integration step.
 
 
-
 Import detail
 -------------
 
@@ -103,10 +102,8 @@ Property detail
 
     Get or set the UpdateFunction - custom function to call at the beginning of each integration step.
 
-
 Method detail
 -------------
-
 
 .. py:method:: disable_control_parameter(self, param: ControlEngineCustom) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.EngineCustom.disable_control_parameter
@@ -136,8 +133,6 @@ Method detail
 
         :obj:`~None`
 
-
-
 .. py:method:: is_control_parameter_enabled(self, param: ControlEngineCustom) -> bool
     :canonical: ansys.stk.core.stkobjects.astrogator.EngineCustom.is_control_parameter_enabled
 
@@ -151,14 +146,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
-
-
-
-
-
-
 
 

@@ -35,7 +35,6 @@ Overview
               - Stop time of the EOP data. Uses DateFormat Dimension.
 
 
-
 Import detail
 -------------
 
@@ -65,13 +64,8 @@ Property detail
 
     Stop time of the EOP data. Uses DateFormat Dimension.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: reload_eop(self) -> None
     :canonical: ansys.stk.core.stkobjects.ScenarioEarthData.reload_eop
@@ -81,4 +75,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

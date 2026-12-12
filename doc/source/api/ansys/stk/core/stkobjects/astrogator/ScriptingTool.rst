@@ -47,7 +47,6 @@ Overview
               - Return the collection of the segment properties.
 
 
-
 Import detail
 -------------
 
@@ -95,10 +94,8 @@ Property detail
 
     Return the collection of the segment properties.
 
-
 Method detail
 -------------
-
 
 .. py:method:: copy_to_clipboard(self) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.ScriptingTool.copy_to_clipboard
@@ -109,11 +106,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
-
 .. py:method:: paste_from_clipboard(self) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.ScriptingTool.paste_from_clipboard
 
@@ -122,8 +114,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 .. py:method:: script_text(self, script: str) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.ScriptingTool.script_text

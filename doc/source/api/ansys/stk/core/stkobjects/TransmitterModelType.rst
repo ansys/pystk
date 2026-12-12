@@ -5,7 +5,6 @@ TransmitterModelType
 
    IntEnum
 
-
 .. py:currentmodule:: TransmitterModelType
 
 Overview

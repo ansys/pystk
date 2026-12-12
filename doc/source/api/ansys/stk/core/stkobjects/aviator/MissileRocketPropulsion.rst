@@ -38,7 +38,6 @@ Overview
               - Opt for the engine to use a boost phase to achieve a target velocity and then transition to a sustenance phase.
 
 
-
 Import detail
 -------------
 

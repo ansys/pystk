@@ -24,7 +24,6 @@ Overview
               - Specify a Y axis label.
 
 
-
 Import detail
 -------------
 

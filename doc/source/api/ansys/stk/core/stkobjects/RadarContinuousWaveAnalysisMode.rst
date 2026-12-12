@@ -5,7 +5,6 @@ RadarContinuousWaveAnalysisMode
 
    IntEnum
 
-
 .. py:currentmodule:: RadarContinuousWaveAnalysisMode
 
 Overview

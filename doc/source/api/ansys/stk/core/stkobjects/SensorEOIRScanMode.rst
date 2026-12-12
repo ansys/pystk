@@ -5,7 +5,6 @@ SensorEOIRScanMode
 
    IntEnum
 
-
 .. py:currentmodule:: SensorEOIRScanMode
 
 Overview

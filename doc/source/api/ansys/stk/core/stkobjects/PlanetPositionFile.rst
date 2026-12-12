@@ -26,7 +26,6 @@ Overview
               - Path and filename of the planetary ephemeris file.
 
 
-
 Import detail
 -------------
 

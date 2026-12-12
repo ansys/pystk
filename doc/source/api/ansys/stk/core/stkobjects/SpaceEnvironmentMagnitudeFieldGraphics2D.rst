@@ -18,10 +18,10 @@ Overview
             :header-rows: 0
             :widths: auto
 
-            * - :py:attr:`~ansys.stk.core.stkobjects.SpaceEnvironmentMagnitudeFieldGraphics2D.compute_b_over_beq`
-              - Compute B/Beq (i.e., the ratio of the magnetic field at the specified Earth location to the minimum field intensity along the field line thru the location). Uses Date, Angle, Longitude, and Distance Dimensions.
             * - :py:attr:`~ansys.stk.core.stkobjects.SpaceEnvironmentMagnitudeFieldGraphics2D.compute_b_field_as_array`
               - Compute geomagnetic field in Earth Fixed components, returned as the array (Bx, By, Bz), at the specified Earth location. Uses Date, Angle, Longitude, Distance, and MagneticField Dimensions.
+            * - :py:attr:`~ansys.stk.core.stkobjects.SpaceEnvironmentMagnitudeFieldGraphics2D.compute_b_over_beq`
+              - Compute B/Beq (i.e., the ratio of the magnetic field at the specified Earth location to the minimum field intensity along the field line thru the location). Uses Date, Angle, Longitude, and Distance Dimensions.
             * - :py:attr:`~ansys.stk.core.stkobjects.SpaceEnvironmentMagnitudeFieldGraphics2D.compute_dipole__shell`
               - Compute dipole L-shell parameter at the specified Earth location. Uses Date, Angle, Longitude, and Distance Dimensions.
             * - :py:attr:`~ansys.stk.core.stkobjects.SpaceEnvironmentMagnitudeFieldGraphics2D.compute_mcilwain_l_shell`
@@ -67,7 +67,6 @@ Overview
               - Get or set the starting magnetic latitude field line to show. Uses Latitude Dimension.
             * - :py:attr:`~ansys.stk.core.stkobjects.SpaceEnvironmentMagnitudeFieldGraphics2D.stop_latitude`
               - Get or set the ending magnetic latitude field line to show. Uses Latitude Dimension.
-
 
 
 Import detail
@@ -183,37 +182,8 @@ Property detail
 
     Get or set the ending magnetic latitude field line to show. Uses Latitude Dimension.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-.. py:method:: compute_b_over_beq(self, time: typing.Any, lat: float, lon: float, alt: float) -> float
-    :canonical: ansys.stk.core.stkobjects.SpaceEnvironmentMagnitudeFieldGraphics2D.compute_b_over_beq
-
-    Compute B/Beq (i.e., the ratio of the magnetic field at the specified Earth location to the minimum field intensity along the field line thru the location). Uses Date, Angle, Longitude, and Distance Dimensions.
-
-    :Parameters:
-
-        **time** : :obj:`~typing.Any`
-
-        **lat** : :obj:`~float`
-
-        **lon** : :obj:`~float`
-
-        **alt** : :obj:`~float`
-
-
-    :Returns:
-
-        :obj:`~float`
 
 .. py:method:: compute_b_field_as_array(self, time: typing.Any, lat: float, lon: float, alt: float) -> list
     :canonical: ansys.stk.core.stkobjects.SpaceEnvironmentMagnitudeFieldGraphics2D.compute_b_field_as_array
@@ -234,6 +204,26 @@ Method detail
     :Returns:
 
         :obj:`~list`
+
+.. py:method:: compute_b_over_beq(self, time: typing.Any, lat: float, lon: float, alt: float) -> float
+    :canonical: ansys.stk.core.stkobjects.SpaceEnvironmentMagnitudeFieldGraphics2D.compute_b_over_beq
+
+    Compute B/Beq (i.e., the ratio of the magnetic field at the specified Earth location to the minimum field intensity along the field line thru the location). Uses Date, Angle, Longitude, and Distance Dimensions.
+
+    :Parameters:
+
+        **time** : :obj:`~typing.Any`
+
+        **lat** : :obj:`~float`
+
+        **lon** : :obj:`~float`
+
+        **alt** : :obj:`~float`
+
+
+    :Returns:
+
+        :obj:`~float`
 
 .. py:method:: compute_dipole__shell(self, time: typing.Any, lat: float, lon: float, alt: float) -> float
     :canonical: ansys.stk.core.stkobjects.SpaceEnvironmentMagnitudeFieldGraphics2D.compute_dipole__shell
@@ -274,30 +264,5 @@ Method detail
     :Returns:
 
         :obj:`~float`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 

@@ -5,7 +5,6 @@ CoverageResolution
 
    IntEnum
 
-
 .. py:currentmodule:: CoverageResolution
 
 Overview

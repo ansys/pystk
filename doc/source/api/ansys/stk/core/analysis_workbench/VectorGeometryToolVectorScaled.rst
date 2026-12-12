@@ -28,7 +28,6 @@ Overview
               - A scaling multiple.
 
 
-
 Import detail
 -------------
 

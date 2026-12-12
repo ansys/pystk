@@ -26,7 +26,6 @@ Overview
               - Get or set the Ansys HFSS exported primary polarization RCS data CSV formatted filename.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ SamplingMethod
 
    IntEnum
 
-
 .. py:currentmodule:: SamplingMethod
 
 Overview

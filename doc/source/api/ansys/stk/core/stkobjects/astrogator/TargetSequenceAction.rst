@@ -5,7 +5,6 @@ TargetSequenceAction
 
    IntEnum
 
-
 .. py:currentmodule:: TargetSequenceAction
 
 Overview

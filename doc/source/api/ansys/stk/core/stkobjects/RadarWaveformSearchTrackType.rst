@@ -5,7 +5,6 @@ RadarWaveformSearchTrackType
 
    IntEnum
 
-
 .. py:currentmodule:: RadarWaveformSearchTrackType
 
 Overview

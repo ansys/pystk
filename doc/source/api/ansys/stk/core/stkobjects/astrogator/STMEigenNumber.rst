@@ -5,7 +5,6 @@ STMEigenNumber
 
    IntEnum
 
-
 .. py:currentmodule:: STMEigenNumber
 
 Overview

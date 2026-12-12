@@ -5,7 +5,6 @@ AsymptoteDirectionType
 
    IntEnum
 
-
 .. py:currentmodule:: AsymptoteDirectionType
 
 Overview

@@ -5,7 +5,6 @@ DerivativeCalculationMethod
 
    IntEnum
 
-
 .. py:currentmodule:: DerivativeCalculationMethod
 
 Overview

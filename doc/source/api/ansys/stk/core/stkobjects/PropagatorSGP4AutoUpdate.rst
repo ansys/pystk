@@ -28,7 +28,6 @@ Overview
               - Get or set the source type for element updates.
 
 
-
 Import detail
 -------------
 

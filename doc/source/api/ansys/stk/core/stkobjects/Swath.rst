@@ -63,7 +63,6 @@ Overview
               - Whether to perform swath computations based on the maximum cone that encompasses the sensor pattern instead of actual pattern. Setting this option may result in a more informative swath with a superior appearance.
 
 
-
 Import detail
 -------------
 
@@ -141,7 +140,6 @@ Property detail
 
     Whether to perform swath computations based on the maximum cone that encompasses the sensor pattern instead of actual pattern. Setting this option may result in a more informative swath with a superior appearance.
 
-
 Method detail
 -------------
 
@@ -161,14 +159,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
-
-
-
-
 .. py:method:: get_time_interval_index(self, start: typing.Any, stop: typing.Any) -> int
     :canonical: ansys.stk.core.stkobjects.Swath.get_time_interval_index
 
@@ -184,14 +174,6 @@ Method detail
     :Returns:
 
         :obj:`~int`
-
-
-
-
-
-
-
-
 
 .. py:method:: modify_time_interval(self, index: int, start: typing.Any, stop: typing.Any) -> None
     :canonical: ansys.stk.core.stkobjects.Swath.modify_time_interval
@@ -250,9 +232,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
 .. py:method:: to_array(self, index: int, length: int) -> list
     :canonical: ansys.stk.core.stkobjects.Swath.to_array
 
@@ -268,6 +247,5 @@ Method detail
     :Returns:
 
         :obj:`~list`
-
 
 

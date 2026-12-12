@@ -37,7 +37,6 @@ Overview
               - Select an attitude slew mode.
 
 
-
 Import detail
 -------------
 
@@ -66,7 +65,6 @@ Property detail
     :type: VehicleSlewMode
 
     Select an attitude slew mode.
-
 
 Method detail
 -------------
@@ -98,7 +96,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 

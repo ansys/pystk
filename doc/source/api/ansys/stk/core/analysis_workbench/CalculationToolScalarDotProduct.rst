@@ -32,7 +32,6 @@ Overview
               - Second vector.
 
 
-
 Import detail
 -------------
 

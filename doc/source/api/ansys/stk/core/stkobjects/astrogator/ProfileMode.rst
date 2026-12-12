@@ -5,7 +5,6 @@ ProfileMode
 
    IntEnum
 
-
 .. py:currentmodule:: ProfileMode
 
 Overview

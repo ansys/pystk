@@ -40,7 +40,6 @@ Overview
               - Return an array of supported coordinate system types.
 
 
-
 Examples
 --------
 

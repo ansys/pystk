@@ -5,7 +5,6 @@ VolumeSatisfactionAccumulationType
 
    IntEnum
 
-
 .. py:currentmodule:: VolumeSatisfactionAccumulationType
 
 Overview

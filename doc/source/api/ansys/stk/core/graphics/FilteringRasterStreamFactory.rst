@@ -29,8 +29,6 @@ Import detail
 
     from ansys.stk.core.graphics import FilteringRasterStreamFactory
 
-
-
 Method detail
 -------------
 
@@ -49,4 +47,5 @@ Method detail
     :Returns:
 
         :obj:`~FilteringRasterStream`
+
 

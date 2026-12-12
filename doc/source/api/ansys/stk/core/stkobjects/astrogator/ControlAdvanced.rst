@@ -5,7 +5,6 @@ ControlAdvanced
 
    IntEnum
 
-
 .. py:currentmodule:: ControlAdvanced
 
 Overview

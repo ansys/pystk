@@ -28,7 +28,6 @@ Overview
               - Opt whether to display the track before the time of its first point. Otherwise, the track will always be displayed when the current animation time is before the first point's time.
 
 
-
 Import detail
 -------------
 

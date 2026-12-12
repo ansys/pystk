@@ -5,7 +5,6 @@ SpeedType
 
    IntEnum
 
-
 .. py:currentmodule:: SpeedType
 
 Overview

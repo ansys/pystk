@@ -47,7 +47,6 @@ Overview
               - Whether or not to use a variation of parameters(VOP) in universal variables formulation of the equations of motion; related to numerical integrator.
 
 
-
 Import detail
 -------------
 
@@ -107,18 +106,8 @@ Property detail
 
     Whether or not to use a variation of parameters(VOP) in universal variables formulation of the equations of motion; related to numerical integrator.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_numerical_integrator(self, integrator: NumericalIntegrator) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.NumericalPropagatorWrapper.set_numerical_integrator
@@ -133,8 +122,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 

@@ -56,7 +56,6 @@ Property detail
 
     Return a type of the data provider.
 
-
 Method detail
 -------------
 
@@ -68,6 +67,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
 
 

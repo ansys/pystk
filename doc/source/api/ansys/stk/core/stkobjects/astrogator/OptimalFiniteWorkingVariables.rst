@@ -5,7 +5,6 @@ OptimalFiniteWorkingVariables
 
    IntEnum
 
-
 .. py:currentmodule:: OptimalFiniteWorkingVariables
 
 Overview

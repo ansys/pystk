@@ -45,7 +45,6 @@ Overview
               - Return the number of elements in a collection.
 
 
-
 Import detail
 -------------
 
@@ -74,7 +73,6 @@ Property detail
     :type: int
 
     Return the number of elements in a collection.
-
 
 Method detail
 -------------
@@ -108,8 +106,6 @@ Method detail
     :Returns:
 
         :obj:`~Graphics3DDataDisplayElement`
-
-
 
 .. py:method:: is_pre_data_required(self, data_display_name: str) -> bool
     :canonical: ansys.stk.core.stkobjects.Graphics3DDataDisplayCollection.is_pre_data_required

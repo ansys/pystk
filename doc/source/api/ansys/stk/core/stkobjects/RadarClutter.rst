@@ -24,7 +24,6 @@ Overview
               - Get the link/embed controller for managing the scattering point provider list component.
 
 
-
 Import detail
 -------------
 

@@ -30,7 +30,6 @@ Overview
               - Define the thrust vector in the reference axes.
 
 
-
 Import detail
 -------------
 

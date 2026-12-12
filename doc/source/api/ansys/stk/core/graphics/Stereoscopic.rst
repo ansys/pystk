@@ -28,7 +28,6 @@ Overview
               - Get or set whether the type of stereo projection that will be used.
 
 
-
 Import detail
 -------------
 

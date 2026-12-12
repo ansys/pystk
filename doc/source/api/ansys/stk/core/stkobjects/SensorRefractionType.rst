@@ -5,7 +5,6 @@ SensorRefractionType
 
    IntEnum
 
-
 .. py:currentmodule:: SensorRefractionType
 
 Overview

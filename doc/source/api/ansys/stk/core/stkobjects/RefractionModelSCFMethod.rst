@@ -36,7 +36,6 @@ Overview
               - Flag controls whether a constant refraction index is used or the refraction polynomial fit.
 
 
-
 Import detail
 -------------
 

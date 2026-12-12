@@ -39,7 +39,6 @@ Overview
               - Return an element in the collection.
 
 
-
 Import detail
 -------------
 
@@ -63,7 +62,6 @@ Property detail
 
     Return an element in the collection.
 
-
 Method detail
 -------------
 
@@ -80,7 +78,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
 
 .. py:method:: get_item_by_index(self, index: int) -> IDataProviderInfo
     :canonical: ansys.stk.core.stkobjects.DataProviders.get_item_by_index

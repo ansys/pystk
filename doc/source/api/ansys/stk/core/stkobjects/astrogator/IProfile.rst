@@ -80,7 +80,6 @@ Property detail
 
     A user comment.
 
-
 Method detail
 -------------
 
@@ -92,12 +91,5 @@ Method detail
     :Returns:
 
         :obj:`~IProfile`
-
-
-
-
-
-
-
 
 

@@ -26,7 +26,6 @@ Overview
               - Get or set the minimum step size that is allowed to be taken.
 
 
-
 Import detail
 -------------
 

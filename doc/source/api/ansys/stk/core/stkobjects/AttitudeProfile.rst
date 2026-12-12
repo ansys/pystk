@@ -5,7 +5,6 @@ AttitudeProfile
 
    IntEnum
 
-
 .. py:currentmodule:: AttitudeProfile
 
 Overview

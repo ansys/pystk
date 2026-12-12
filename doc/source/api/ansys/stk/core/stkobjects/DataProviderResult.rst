@@ -32,7 +32,6 @@ Overview
               - Return the reference to the object containing the actual results returned by the data provider. The type of the object returned depends on the category. The categories currently defined are: Interval, SubSection and TextMessage.
 
 
-
 Import detail
 -------------
 

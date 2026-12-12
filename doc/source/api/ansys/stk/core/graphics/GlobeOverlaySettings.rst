@@ -26,7 +26,6 @@ Overview
               - Get or set the size of the terrain cache in megabytes. It is not recommended to go above 128 megabytes. Large cache sizes can slow down rendering since so much imagery will be rendered.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ CalculationObjectReference
 
    IntEnum
 
-
 .. py:currentmodule:: CalculationObjectReference
 
 Overview

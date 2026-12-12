@@ -52,7 +52,6 @@ Overview
               - Opt to define the aerodynamic parameters for takeoff and landing with respect to supersonic flight conditions.
 
 
-
 Import detail
 -------------
 

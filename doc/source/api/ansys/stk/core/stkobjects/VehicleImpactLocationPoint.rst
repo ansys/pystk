@@ -49,7 +49,6 @@ Overview
               - Get the flight parameter type.
 
 
-
 Import detail
 -------------
 
@@ -97,12 +96,8 @@ Property detail
 
     Get the flight parameter type.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: is_impact_type_supported(self, impact: VehicleImpact) -> bool
     :canonical: ansys.stk.core.stkobjects.VehicleImpactLocationPoint.is_impact_type_supported
@@ -132,9 +127,6 @@ Method detail
 
         :obj:`~bool`
 
-
-
-
 .. py:method:: set_impact_type(self, impact: VehicleImpact) -> None
     :canonical: ansys.stk.core.stkobjects.VehicleImpactLocationPoint.set_impact_type
 
@@ -162,4 +154,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

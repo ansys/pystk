@@ -28,7 +28,6 @@ Overview
               - Get or set the maximum static thrust of the engine at sea level.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ AnalysisResultsFileMode
 
    IntEnum
 
-
 .. py:currentmodule:: AnalysisResultsFileMode
 
 Overview

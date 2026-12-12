@@ -5,7 +5,6 @@ ClassicalSizeShape
 
    IntEnum
 
-
 .. py:currentmodule:: ClassicalSizeShape
 
 Overview

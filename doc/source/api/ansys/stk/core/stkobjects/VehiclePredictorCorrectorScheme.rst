@@ -5,7 +5,6 @@ VehiclePredictorCorrectorScheme
 
    IntEnum
 
-
 .. py:currentmodule:: VehiclePredictorCorrectorScheme
 
 Overview

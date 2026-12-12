@@ -74,7 +74,6 @@ Property detail
 
     Get the type of parameter set.
 
-
 Method detail
 -------------
 
@@ -105,8 +104,5 @@ Method detail
     :Returns:
 
         :obj:`~list`
-
-
-
 
 

@@ -31,8 +31,6 @@ Import detail
 
     from ansys.stk.core.graphics import DistanceToPrimitiveDisplayConditionFactory
 
-
-
 Method detail
 -------------
 
@@ -62,4 +60,5 @@ Method detail
     :Returns:
 
         :obj:`~DistanceToPrimitiveDisplayCondition`
+
 

@@ -32,7 +32,6 @@ Overview
               - Get or set the pull G mode for a pull basic maneuver strategy.
 
 
-
 Import detail
 -------------
 

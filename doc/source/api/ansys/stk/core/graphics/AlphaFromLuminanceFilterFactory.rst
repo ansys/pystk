@@ -29,8 +29,6 @@ Import detail
 
     from ansys.stk.core.graphics import AlphaFromLuminanceFilterFactory
 
-
-
 Method detail
 -------------
 
@@ -42,4 +40,5 @@ Method detail
     :Returns:
 
         :obj:`~AlphaFromLuminanceFilter`
+
 

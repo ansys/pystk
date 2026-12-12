@@ -32,7 +32,6 @@ Overview
               - Choice of osculating or mean elements for describing the orbit plane.
 
 
-
 Import detail
 -------------
 

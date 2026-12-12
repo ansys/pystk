@@ -5,7 +5,6 @@ GravityCoefficientNormalizationType
 
    IntEnum
 
-
 .. py:currentmodule:: GravityCoefficientNormalizationType
 
 Overview

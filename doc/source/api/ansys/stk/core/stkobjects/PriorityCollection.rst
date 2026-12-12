@@ -33,7 +33,6 @@ Overview
               - Return the number of priorities in the collection.
 
 
-
 Import detail
 -------------
 
@@ -57,10 +56,8 @@ Property detail
 
     Return the number of priorities in the collection.
 
-
 Method detail
 -------------
-
 
 .. py:method:: item(self, index: int) -> Priority
     :canonical: ansys.stk.core.stkobjects.PriorityCollection.item

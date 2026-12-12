@@ -262,7 +262,7 @@ class CAgAccessConstraintPlugin(object):
             )
         return self.scope
 
-    def VerifyPluginConfig(self, pPluginCfgResult: "IUtPluginConfigVerifyResult") -> None:
+    def VerifyPluginConfig(self, pPluginCfgResult: "IUtPluginConfigurationVerifyResult") -> None:
         """
         Verify the Plugin Config
         """

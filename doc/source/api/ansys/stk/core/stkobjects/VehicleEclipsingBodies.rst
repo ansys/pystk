@@ -39,7 +39,6 @@ Overview
               - Get the available eclipsing bodies.
 
 
-
 Import detail
 -------------
 
@@ -63,7 +62,6 @@ Property detail
 
     Get the available eclipsing bodies.
 
-
 Method detail
 -------------
 
@@ -80,8 +78,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 .. py:method:: is_eclipsing_body_assigned(self, eclipsing_body: str) -> bool
     :canonical: ansys.stk.core.stkobjects.VehicleEclipsingBodies.is_eclipsing_body_assigned
@@ -119,4 +115,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

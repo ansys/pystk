@@ -5,7 +5,6 @@ PrimitivesSortOrder
 
    IntEnum
 
-
 .. py:currentmodule:: PrimitivesSortOrder
 
 Overview

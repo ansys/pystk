@@ -26,7 +26,6 @@ Overview
               - The transformed vector.
 
 
-
 Import detail
 -------------
 

@@ -47,7 +47,6 @@ Overview
               - Return number of elements in the collection.
 
 
-
 Examples
 --------
 
@@ -203,10 +202,8 @@ Property detail
 
     Return number of elements in the collection.
 
-
 Method detail
 -------------
-
 
 .. py:method:: get_data_provider_fixed_from_path(self, data_provider_path: str) -> DataProviderFixed
     :canonical: ansys.stk.core.stkobjects.DataProviderCollection.get_data_provider_fixed_from_path

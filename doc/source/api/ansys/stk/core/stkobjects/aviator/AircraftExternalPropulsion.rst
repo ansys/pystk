@@ -47,7 +47,6 @@ Overview
               - Opt whether to scale the accel/decel performance by the density ratio.
 
 
-
 Import detail
 -------------
 
@@ -101,17 +100,8 @@ Property detail
 
     Opt whether to scale the accel/decel performance by the density ratio.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
 
 .. py:method:: reload_propulsion_file(self) -> str
     :canonical: ansys.stk.core.stkobjects.aviator.AircraftExternalPropulsion.reload_propulsion_file

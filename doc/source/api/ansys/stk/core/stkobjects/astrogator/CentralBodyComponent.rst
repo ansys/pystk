@@ -107,7 +107,6 @@ Overview
               - Get or set the parent of this central body.
 
 
-
 Import detail
 -------------
 
@@ -184,7 +183,6 @@ Property detail
     :type: str
 
     Get or set the parent of this central body.
-
 
 Method detail
 -------------
@@ -309,7 +307,6 @@ Method detail
 
         :obj:`~ICentralBodyComponentShape`
 
-
 .. py:method:: copy_attitude_by_name(self, attitude_name: str) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.CentralBodyComponent.copy_attitude_by_name
 
@@ -421,18 +418,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: paste_attitude(self) -> ICentralBodyComponentAttitude
     :canonical: ansys.stk.core.stkobjects.astrogator.CentralBodyComponent.paste_attitude
@@ -581,4 +566,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

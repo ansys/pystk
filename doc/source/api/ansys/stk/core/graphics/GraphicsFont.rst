@@ -38,7 +38,6 @@ Overview
               - Get a value that indicates whether this font is underlined.
 
 
-
 Import detail
 -------------
 

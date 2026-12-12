@@ -30,7 +30,6 @@ Overview
               - Get the ADDS message type.
 
 
-
 Import detail
 -------------
 

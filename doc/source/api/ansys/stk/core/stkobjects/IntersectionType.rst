@@ -5,7 +5,6 @@ IntersectionType
 
    IntEnum
 
-
 .. py:currentmodule:: IntersectionType
 
 Overview

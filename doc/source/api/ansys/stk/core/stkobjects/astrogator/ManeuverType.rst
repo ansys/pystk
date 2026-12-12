@@ -5,7 +5,6 @@ ManeuverType
 
    IntEnum
 
-
 .. py:currentmodule:: ManeuverType
 
 Overview

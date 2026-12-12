@@ -51,7 +51,6 @@ Overview
               - Get or set the area of the lifting surface of the aircraft.
 
 
-
 Import detail
 -------------
 
@@ -111,16 +110,8 @@ Property detail
 
     Get or set the area of the lifting surface of the aircraft.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
 
 .. py:method:: reload_forward_flight_file(self) -> str
     :canonical: ansys.stk.core.stkobjects.aviator.AircraftExternalAerodynamic.reload_forward_flight_file
@@ -167,7 +158,5 @@ Method detail
     :Returns:
 
         :obj:`~str`
-
-
 
 

@@ -63,7 +63,6 @@ Overview
               - Get the total weight of the aircraft with all fuel tanks full.
 
 
-
 Examples
 --------
 
@@ -197,16 +196,8 @@ Property detail
 
     Get the total weight of the aircraft with all fuel tanks full.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
 
 .. py:method:: get_stations(self) -> StationCollection
     :canonical: ansys.stk.core.stkobjects.aviator.Configuration.get_stations
@@ -216,9 +207,6 @@ Method detail
     :Returns:
 
         :obj:`~StationCollection`
-
-
-
 
 .. py:method:: paste_configuration(self, other_configuration: Configuration) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.Configuration.paste_configuration
@@ -260,11 +248,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
 
 

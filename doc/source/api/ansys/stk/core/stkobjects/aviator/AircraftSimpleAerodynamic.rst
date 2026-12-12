@@ -28,7 +28,6 @@ Overview
               - Get or set the reference surface area of the aircraft.
 
 
-
 Examples
 --------
 

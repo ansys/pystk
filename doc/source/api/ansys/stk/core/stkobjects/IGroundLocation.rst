@@ -44,7 +44,7 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkobjects.IGroundLocation.ground_location_graphics_3d`
               - Get the 3D Graphics properties of the ground location.
             * - :py:attr:`~ansys.stk.core.stkobjects.IGroundLocation.height_above_ground`
-              - Height of ground location above its model of the ground. Height is measured along the normal to surface defined by reference ellipsoid of the central body. Models the ground as an ellipsoid passing through the ground position. Uses Distance Dimension.
+              - Height of ground above its model of the ground. Height is measured along the normal to surface defined by reference ellipsoid of the central body. Models the ground as an ellipsoid passing through the ground position. Uses Distance Dimension.
             * - :py:attr:`~ansys.stk.core.stkobjects.IGroundLocation.laser_environment`
               - Get the laser environment.
             * - :py:attr:`~ansys.stk.core.stkobjects.IGroundLocation.lighting_maximum_step`
@@ -64,7 +64,7 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkobjects.IGroundLocation.save_terrain_mask_data_in_binary`
               - Save terrain az-el mask data in binary.
             * - :py:attr:`~ansys.stk.core.stkobjects.IGroundLocation.terrain_norm`
-              - Set the normal to the local terrain.
+              - Get the normal to the local terrain.
             * - :py:attr:`~ansys.stk.core.stkobjects.IGroundLocation.terrain_norm_data`
               - Data used in specifying terrain slope.
             * - :py:attr:`~ansys.stk.core.stkobjects.IGroundLocation.use_local_time_offset`
@@ -92,7 +92,7 @@ Property detail
 
 .. py:property:: altitude_reference
     :canonical: ansys.stk.core.stkobjects.IGroundLocation.altitude_reference
-    :type: None
+    :type: AltitudeReferenceType
 
     Get or set the altitude reference of the object.
 
@@ -116,9 +116,9 @@ Property detail
 
 .. py:property:: height_above_ground
     :canonical: ansys.stk.core.stkobjects.IGroundLocation.height_above_ground
-    :type: None
+    :type: float
 
-    Height of ground location above its model of the ground. Height is measured along the normal to surface defined by reference ellipsoid of the central body. Models the ground as an ellipsoid passing through the ground position. Uses Distance Dimension.
+    Height of ground above its model of the ground. Height is measured along the normal to surface defined by reference ellipsoid of the central body. Models the ground as an ellipsoid passing through the ground position. Uses Distance Dimension.
 
 .. py:property:: laser_environment
     :canonical: ansys.stk.core.stkobjects.IGroundLocation.laser_environment
@@ -176,9 +176,9 @@ Property detail
 
 .. py:property:: terrain_norm
     :canonical: ansys.stk.core.stkobjects.IGroundLocation.terrain_norm
-    :type: None
+    :type: TerrainNormalType
 
-    Set the normal to the local terrain.
+    Get the normal to the local terrain.
 
 .. py:property:: terrain_norm_data
     :canonical: ansys.stk.core.stkobjects.IGroundLocation.terrain_norm_data
@@ -198,13 +198,8 @@ Property detail
 
     Opt whether to set altitude automatically by using terrain data.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: get_az_el_mask(self) -> AzElMaskType
     :canonical: ansys.stk.core.stkobjects.IGroundLocation.get_az_el_mask
@@ -224,22 +219,6 @@ Method detail
 
         :obj:`~typing.Any`
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 .. py:method:: reset_az_el_mask(self) -> None
     :canonical: ansys.stk.core.stkobjects.IGroundLocation.reset_az_el_mask
 
@@ -248,8 +227,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 .. py:method:: set_az_el_mask(self, type: AzElMaskType, data: typing.Any) -> None
     :canonical: ansys.stk.core.stkobjects.IGroundLocation.set_az_el_mask
@@ -266,11 +243,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
 
 

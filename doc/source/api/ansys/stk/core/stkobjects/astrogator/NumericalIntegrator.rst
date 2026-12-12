@@ -5,7 +5,6 @@ NumericalIntegrator
 
    IntEnum
 
-
 .. py:currentmodule:: NumericalIntegrator
 
 Overview

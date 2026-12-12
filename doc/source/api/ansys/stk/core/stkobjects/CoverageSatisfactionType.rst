@@ -5,7 +5,6 @@ CoverageSatisfactionType
 
    IntEnum
 
-
 .. py:currentmodule:: CoverageSatisfactionType
 
 Overview

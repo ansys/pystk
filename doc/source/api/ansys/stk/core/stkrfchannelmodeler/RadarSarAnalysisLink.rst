@@ -24,7 +24,6 @@ Overview
               - Get the analysis link image location name.
 
 
-
 Import detail
 -------------
 

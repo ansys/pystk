@@ -30,7 +30,6 @@ Overview
               - Get the spline between the last point received and the new point.
 
 
-
 Import detail
 -------------
 

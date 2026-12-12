@@ -83,7 +83,6 @@ Overview
               - Get or set the rate of change of the yaw rate.
 
 
-
 Import detail
 -------------
 
@@ -239,19 +238,8 @@ Property detail
 
     Get or set the rate of change of the yaw rate.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: get_as_catalog_item(self) -> ICatalogItem
     :canonical: ansys.stk.core.stkobjects.aviator.RotorcraftModel.get_as_catalog_item
@@ -261,29 +249,6 @@ Method detail
     :Returns:
 
         :obj:`~ICatalogItem`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_max_safe_airspeed(self, airspeed_type: AirspeedType, airspeed: float) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.RotorcraftModel.set_max_safe_airspeed
@@ -316,12 +281,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
 
 

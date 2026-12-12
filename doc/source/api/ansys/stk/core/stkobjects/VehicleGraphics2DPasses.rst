@@ -43,7 +43,6 @@ Overview
               - Get or set the visible sides option for the pass: ascending, descending, both or none.
 
 
-
 Import detail
 -------------
 
@@ -91,11 +90,8 @@ Property detail
 
     Get or set the visible sides option for the pass: ascending, descending, both or none.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: is_pass_type_supported(self, pass_type: VehicleGraphics2DPass) -> bool
     :canonical: ansys.stk.core.stkobjects.VehicleGraphics2DPasses.is_pass_type_supported
@@ -111,11 +107,6 @@ Method detail
 
         :obj:`~bool`
 
-
-
-
-
-
 .. py:method:: set_pass_type(self, pass_type: VehicleGraphics2DPass) -> None
     :canonical: ansys.stk.core.stkobjects.VehicleGraphics2DPasses.set_pass_type
 
@@ -129,6 +120,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

@@ -43,7 +43,6 @@ Overview
               - Get the stopping integrator type.
 
 
-
 Import detail
 -------------
 
@@ -91,17 +90,8 @@ Property detail
 
     Get the stopping integrator type.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
 
 .. py:method:: set_single_step_integrator(self, integrator: NumericalIntegrator) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.GaussJacksonIntegrator.set_single_step_integrator
@@ -116,6 +106,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

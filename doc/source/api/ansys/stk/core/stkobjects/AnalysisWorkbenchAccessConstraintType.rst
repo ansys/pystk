@@ -5,7 +5,6 @@ AnalysisWorkbenchAccessConstraintType
 
    IntEnum
 
-
 .. py:currentmodule:: AnalysisWorkbenchAccessConstraintType
 
 Overview

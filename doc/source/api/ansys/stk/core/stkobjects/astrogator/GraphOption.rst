@@ -5,7 +5,6 @@ GraphOption
 
    IntEnum
 
-
 .. py:currentmodule:: GraphOption
 
 Overview

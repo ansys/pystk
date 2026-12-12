@@ -37,7 +37,6 @@ Overview
               - Get or set the range from the previous procedure.
 
 
-
 Import detail
 -------------
 
@@ -67,13 +66,8 @@ Property detail
 
     Get or set the range from the previous procedure.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: get_as_site(self) -> ISite
     :canonical: ansys.stk.core.stkobjects.aviator.SiteRelativeToPrevProcedure.get_as_site
@@ -83,6 +77,5 @@ Method detail
     :Returns:
 
         :obj:`~ISite`
-
 
 

@@ -26,7 +26,6 @@ Overview
               - Specify the second of the two planes which intersection defines the vector.
 
 
-
 Import detail
 -------------
 

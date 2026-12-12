@@ -24,7 +24,6 @@ Overview
               - Get the collection of transceiver configurations.
 
 
-
 Import detail
 -------------
 

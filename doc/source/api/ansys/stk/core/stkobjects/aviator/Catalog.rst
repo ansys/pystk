@@ -32,7 +32,6 @@ Overview
               - Get the waypoint category.
 
 
-
 Examples
 --------
 

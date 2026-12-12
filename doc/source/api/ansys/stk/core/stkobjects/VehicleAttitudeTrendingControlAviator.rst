@@ -34,7 +34,6 @@ Overview
               - Flag controlling whether yaw is considered when computing trends in attitude angles.
 
 
-
 Import detail
 -------------
 

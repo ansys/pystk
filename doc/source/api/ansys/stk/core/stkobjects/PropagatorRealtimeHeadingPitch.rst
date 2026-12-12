@@ -29,8 +29,6 @@ Import detail
 
     from ansys.stk.core.stkobjects import PropagatorRealtimeHeadingPitch
 
-
-
 Method detail
 -------------
 
@@ -59,4 +57,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

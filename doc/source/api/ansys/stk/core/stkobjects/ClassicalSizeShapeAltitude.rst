@@ -26,7 +26,6 @@ Overview
               - Measured from the 'surface' of the Earth to the point of minimum radius in the orbit. For this value, the surface of the Earth is modeled as a sphere whose radius equals the equatorial radius of the Earth. Uses Distance Dimension.
 
 
-
 Import detail
 -------------
 

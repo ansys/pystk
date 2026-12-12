@@ -5,7 +5,6 @@ ComplexNumber
 
    IntEnum
 
-
 .. py:currentmodule:: ComplexNumber
 
 Overview

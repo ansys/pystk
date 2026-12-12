@@ -18,7 +18,6 @@ Summary
             :header-rows: 0
             :widths: auto
 
-
             * - :py:class:`~ansys.stk.core.stkrfchannelmodeler.IAnalysisConfigurationModel`
               - Base interface for all analysis configuration models.
 
@@ -49,7 +48,6 @@ Summary
         .. list-table::
             :header-rows: 0
             :widths: auto
-
 
             * - :py:class:`~ansys.stk.core.stkrfchannelmodeler.Analysis`
               - An RF Channel Modeler analysis.
@@ -177,7 +175,6 @@ Summary
         .. list-table::
             :header-rows: 0
             :widths: auto
-
 
             * - :py:class:`~ansys.stk.core.stkrfchannelmodeler.AnalysisConfigurationComputeStepMode`
               - Analysis configuration compute step mode.
