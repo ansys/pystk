@@ -24,7 +24,6 @@ Overview
               - Get the radar transceiver's waveform settings.
 
 
-
 Import detail
 -------------
 

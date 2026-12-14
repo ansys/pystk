@@ -30,7 +30,6 @@ Overview
               - Get an array of available central bodies.
 
 
-
 Import detail
 -------------
 

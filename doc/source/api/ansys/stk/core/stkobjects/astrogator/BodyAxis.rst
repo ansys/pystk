@@ -5,7 +5,6 @@ BodyAxis
 
    IntEnum
 
-
 .. py:currentmodule:: BodyAxis
 
 Overview

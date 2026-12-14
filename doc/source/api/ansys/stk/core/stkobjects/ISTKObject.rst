@@ -223,17 +223,8 @@ Property detail
 
     Whether the object is visible.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
 
 .. py:method:: copy_object(self, new_object_name: str) -> ISTKObject
     :canonical: ansys.stk.core.stkobjects.ISTKObject.copy_object
@@ -262,7 +253,6 @@ Method detail
     :Returns:
 
         :obj:`~OnePointAccess`
-
 
 .. py:method:: export(self, filename: str) -> None
     :canonical: ansys.stk.core.stkobjects.ISTKObject.export
@@ -306,9 +296,6 @@ Method detail
 
         :obj:`~Access`
 
-
-
-
 .. py:method:: is_access_supported(self) -> bool
     :canonical: ansys.stk.core.stkobjects.ISTKObject.is_access_supported
 
@@ -345,18 +332,6 @@ Method detail
 
         :obj:`~bool`
 
-
-
-
-
-
-
-
-
-
-
-
-
 .. py:method:: supports_analysis_workbench(self) -> bool
     :canonical: ansys.stk.core.stkobjects.ISTKObject.supports_analysis_workbench
 
@@ -374,4 +349,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

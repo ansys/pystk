@@ -22,7 +22,6 @@ Overview
               - Return a collection of filenames.
 
 
-
 Import detail
 -------------
 

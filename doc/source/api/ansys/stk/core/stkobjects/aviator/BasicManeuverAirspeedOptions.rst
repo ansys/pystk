@@ -56,7 +56,6 @@ Overview
               - Get the thrust options for the Specify Thrust mode.
 
 
-
 Examples
 --------
 

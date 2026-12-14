@@ -5,7 +5,6 @@ OptimalFiniteExportNodesFormat
 
    IntEnum
 
-
 .. py:currentmodule:: OptimalFiniteExportNodesFormat
 
 Overview

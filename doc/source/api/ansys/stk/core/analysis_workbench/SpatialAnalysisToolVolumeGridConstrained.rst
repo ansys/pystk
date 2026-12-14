@@ -26,7 +26,6 @@ Overview
               - Get the reference system in which spherical parameters are computed.
 
 
-
 Import detail
 -------------
 

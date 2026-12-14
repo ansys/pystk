@@ -33,8 +33,6 @@ Import detail
 
     from ansys.stk.core.graphics import LevelsFilter
 
-
-
 Method detail
 -------------
 
@@ -62,4 +60,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

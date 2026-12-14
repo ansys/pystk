@@ -5,7 +5,6 @@ OptimalFiniteSeedMethod
 
    IntEnum
 
-
 .. py:currentmodule:: OptimalFiniteSeedMethod
 
 Overview

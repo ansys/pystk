@@ -105,7 +105,6 @@ doc = [
   "toml==0.10.2",
 ]
 docstyle = [
-  "rst2html==2020.7.4",
   "vale==3.29.0.0",
 ]
 tests = [

@@ -5,7 +5,6 @@ PlanetOrbitDisplayType
 
    IntEnum
 
-
 .. py:currentmodule:: PlanetOrbitDisplayType
 
 Overview

@@ -5,7 +5,6 @@ MagnificationFilter
 
    IntEnum
 
-
 .. py:currentmodule:: MagnificationFilter
 
 Overview

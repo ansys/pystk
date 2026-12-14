@@ -43,7 +43,6 @@ Overview
               - Return the size of the collection.
 
 
-
 Import detail
 -------------
 
@@ -67,7 +66,6 @@ Property detail
 
     Return the size of the collection.
 
-
 Method detail
 -------------
 
@@ -84,7 +82,6 @@ Method detail
     :Returns:
 
         :obj:`~UserVariableDefinition`
-
 
 .. py:method:: get_item_by_index(self, index: int) -> UserVariableDefinition
     :canonical: ansys.stk.core.stkobjects.astrogator.UserVariableDefinitionCollection.get_item_by_index

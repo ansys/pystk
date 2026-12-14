@@ -5,7 +5,6 @@ DelaunayHType
 
    IntEnum
 
-
 .. py:currentmodule:: DelaunayHType
 
 Overview

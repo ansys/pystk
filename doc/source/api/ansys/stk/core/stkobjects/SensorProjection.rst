@@ -59,7 +59,6 @@ Overview
               - Opt whether the sensor's field-of-view crossings at specified distances are to be computed and displayed in the 2D Graphics window.
 
 
-
 Examples
 --------
 
@@ -153,7 +152,6 @@ Property detail
 
     Opt whether the sensor's field-of-view crossings at specified distances are to be computed and displayed in the 2D Graphics window.
 
-
 Method detail
 -------------
 
@@ -189,11 +187,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
-
 .. py:method:: enable_constraint(self, constraint_name: str) -> None
     :canonical: ansys.stk.core.stkobjects.SensorProjection.enable_constraint
 
@@ -216,20 +209,5 @@ Method detail
     :Returns:
 
         :obj:`~list`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 

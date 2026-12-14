@@ -34,7 +34,6 @@ Overview
               - A constant scale applied to the input vector.
 
 
-
 Import detail
 -------------
 

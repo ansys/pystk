@@ -30,7 +30,6 @@ Overview
               - Return theta Coordinates parameters for the Theta system.
 
 
-
 Import detail
 -------------
 

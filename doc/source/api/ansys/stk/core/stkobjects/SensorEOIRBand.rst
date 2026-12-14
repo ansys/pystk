@@ -130,7 +130,6 @@ Overview
               - Get or set the relative position within the sensors spectral band to use as the reference wavelength for diffraction modeling calculations.
 
 
-
 Import detail
 -------------
 

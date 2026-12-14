@@ -30,7 +30,6 @@ Overview
               - Use the specified ReferenceAxes, after flipping it 180 deg about its x-axis, as the sensor's body axes. Setting is only available for Facility, Target, Place objects and defaults to true for such objects.
 
 
-
 Examples
 --------
 

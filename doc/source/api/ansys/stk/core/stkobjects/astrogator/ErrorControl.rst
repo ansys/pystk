@@ -5,7 +5,6 @@ ErrorControl
 
    IntEnum
 
-
 .. py:currentmodule:: ErrorControl
 
 Overview

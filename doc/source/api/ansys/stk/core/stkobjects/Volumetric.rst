@@ -49,7 +49,6 @@ Overview
               - Get Volume Grid definition type. A member of the VolumetricDefinitionType enumeration.
 
 
-
 Import detail
 -------------
 
@@ -91,10 +90,8 @@ Property detail
 
     Get Volume Grid definition type. A member of the VolumetricDefinitionType enumeration.
 
-
 Method detail
 -------------
-
 
 .. py:method:: clear(self) -> None
     :canonical: ansys.stk.core.stkobjects.Volumetric.clear
@@ -145,8 +142,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 

@@ -26,7 +26,6 @@ Overview
               - Get or set the plugin name.
 
 
-
 Import detail
 -------------
 

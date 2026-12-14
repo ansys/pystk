@@ -5,7 +5,6 @@ ScreenOverlayOrigin
 
    IntEnum
 
-
 .. py:currentmodule:: ScreenOverlayOrigin
 
 Overview

@@ -5,7 +5,6 @@ TargetPositionVelocityType
 
    IntEnum
 
-
 .. py:currentmodule:: TargetPositionVelocityType
 
 Overview

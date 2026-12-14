@@ -41,7 +41,6 @@ Overview
               - Property used to specify whether or not to use the customized list of central bodies.
 
 
-
 Import detail
 -------------
 
@@ -71,7 +70,6 @@ Property detail
 
     Property used to specify whether or not to use the customized list of central bodies.
 
-
 Method detail
 -------------
 
@@ -88,8 +86,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 .. py:method:: is_central_body_assigned(self, central_body: str) -> bool
     :canonical: ansys.stk.core.stkobjects.VehicleEclipseBodies.is_central_body_assigned
@@ -127,6 +123,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

@@ -5,7 +5,6 @@ NoiseTemperatureComputeType
 
    IntEnum
 
-
 .. py:currentmodule:: NoiseTemperatureComputeType
 
 Overview

@@ -57,7 +57,6 @@ Overview
               - When Profiles Converge - the action to be carried out if targeting has converged.
 
 
-
 Import detail
 -------------
 
@@ -111,11 +110,8 @@ Property detail
 
     When Profiles Converge - the action to be carried out if targeting has converged.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: apply_profile(self, profile: IProfile) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSTargetSequence.apply_profile
@@ -154,11 +150,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
-
 .. py:method:: reset_profile(self, profile: IProfile) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSTargetSequence.reset_profile
 
@@ -196,7 +187,6 @@ Method detail
 
         :obj:`~None`
 
-
 .. py:method:: set_all_profile_modes(self) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSTargetSequence.set_all_profile_modes
 
@@ -205,8 +195,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 

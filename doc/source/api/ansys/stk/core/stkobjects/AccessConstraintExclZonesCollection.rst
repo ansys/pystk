@@ -61,7 +61,6 @@ Overview
               - Maximum time step used in adaptive sampling.
 
 
-
 Import detail
 -------------
 
@@ -127,7 +126,6 @@ Property detail
 
     Maximum time step used in adaptive sampling.
 
-
 Method detail
 -------------
 
@@ -153,13 +151,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
-
-
-
 .. py:method:: get_exclusion_zone(self, index: int) -> typing.Tuple[typing.Any, typing.Any, typing.Any, typing.Any]
     :canonical: ansys.stk.core.stkobjects.AccessConstraintExclZonesCollection.get_exclusion_zone
 
@@ -174,7 +165,6 @@ Method detail
 
         :obj:`~typing.Tuple[typing.Any, typing.Any, typing.Any, typing.Any]`
 
-
 .. py:method:: item(self, index: int) -> AccessConstraintLatitudeLongitudeZone
     :canonical: ansys.stk.core.stkobjects.AccessConstraintExclZonesCollection.item
 
@@ -188,10 +178,6 @@ Method detail
     :Returns:
 
         :obj:`~AccessConstraintLatitudeLongitudeZone`
-
-
-
-
 
 .. py:method:: remove_all(self) -> None
     :canonical: ansys.stk.core.stkobjects.AccessConstraintExclZonesCollection.remove_all

@@ -26,7 +26,6 @@ Overview
               - Get or set the reference frame the aircraft will use to fly straight ahead.
 
 
-
 Examples
 --------
 

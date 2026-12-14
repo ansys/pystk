@@ -79,7 +79,6 @@ Overview
               - Working Variables.
 
 
-
 Import detail
 -------------
 
@@ -229,15 +228,8 @@ Property detail
 
     Working Variables.
 
-
 Method detail
 -------------
-
-
-
-
-
-
 
 .. py:method:: export_nodes(self, file_name: str) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFinite.export_nodes
@@ -253,23 +245,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 .. py:method:: run_seed(self) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFinite.run_seed
 
@@ -278,19 +253,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 

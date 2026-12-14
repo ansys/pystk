@@ -26,7 +26,6 @@ Overview
               - Get or set the yaw rate when transitioning between attitude modes.
 
 
-
 Examples
 --------
 

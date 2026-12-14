@@ -43,7 +43,6 @@ Overview
               - Get or set the name of the wind model.
 
 
-
 Import detail
 -------------
 
@@ -97,7 +96,6 @@ Property detail
 
     Get or set the name of the wind model.
 
-
 Method detail
 -------------
 
@@ -109,17 +107,5 @@ Method detail
     :Returns:
 
         :obj:`~str`
-
-
-
-
-
-
-
-
-
-
-
-
 
 

@@ -5,7 +5,6 @@ PositionType
 
    IntEnum
 
-
 .. py:currentmodule:: PositionType
 
 Overview

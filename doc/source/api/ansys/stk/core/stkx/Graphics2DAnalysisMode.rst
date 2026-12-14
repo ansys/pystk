@@ -5,7 +5,6 @@ Graphics2DAnalysisMode
 
    IntEnum
 
-
 .. py:currentmodule:: Graphics2DAnalysisMode
 
 Overview

@@ -28,7 +28,6 @@ Overview
               - Return STK object type.
 
 
-
 Import detail
 -------------
 

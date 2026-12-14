@@ -56,7 +56,6 @@ Overview
               - Get the satellite's 3D velocity covariance properties.
 
 
-
 Import detail
 -------------
 

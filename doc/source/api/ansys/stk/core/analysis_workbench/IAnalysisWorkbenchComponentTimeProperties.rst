@@ -21,14 +21,13 @@ Overview
             * - :py:attr:`~ansys.stk.core.analysis_workbench.IAnalysisWorkbenchComponentTimeProperties.get_availability`
               - Return a collection of availability intervals.
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.analysis_workbench import IAnalysisWorkbenchComponentTimeProperties
-
-
 
 Method detail
 -------------
@@ -41,4 +40,5 @@ Method detail
     :Returns:
 
         :obj:`~TimeToolIntervalCollection`
+
 

@@ -46,7 +46,6 @@ Overview
               - The scalar argument Y.
 
 
-
 Import detail
 -------------
 

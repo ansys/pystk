@@ -45,7 +45,6 @@ Overview
               - Return a factory object used to create custom event interval lists.
 
 
-
 Import detail
 -------------
 
@@ -81,7 +80,6 @@ Property detail
 
     Return a factory object used to create custom event interval lists.
 
-
 Method detail
 -------------
 
@@ -98,9 +96,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
 
 .. py:method:: get_item_by_index(self, index: int) -> ITimeToolTimeIntervalList
     :canonical: ansys.stk.core.analysis_workbench.TimeToolTimeIntervalListGroup.get_item_by_index

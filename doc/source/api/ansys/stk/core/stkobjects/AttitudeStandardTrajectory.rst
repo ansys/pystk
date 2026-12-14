@@ -28,7 +28,6 @@ Overview
               - Get the target pointing attitude properties.
 
 
-
 Import detail
 -------------
 

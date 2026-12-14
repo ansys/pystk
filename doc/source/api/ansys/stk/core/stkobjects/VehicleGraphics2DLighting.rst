@@ -32,7 +32,6 @@ Overview
               - Get the display options for regions of umbra.
 
 
-
 Import detail
 -------------
 

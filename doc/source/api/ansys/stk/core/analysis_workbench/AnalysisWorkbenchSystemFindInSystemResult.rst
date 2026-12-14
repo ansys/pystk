@@ -32,7 +32,6 @@ Overview
               - A velocity vector.
 
 
-
 Import detail
 -------------
 

@@ -24,7 +24,6 @@ Overview
               - Get or set the height of the top of the layer.
 
 
-
 Import detail
 -------------
 

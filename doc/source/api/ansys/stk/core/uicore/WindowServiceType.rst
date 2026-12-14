@@ -5,7 +5,6 @@ WindowServiceType
 
    IntEnum
 
-
 .. py:currentmodule:: WindowServiceType
 
 Overview

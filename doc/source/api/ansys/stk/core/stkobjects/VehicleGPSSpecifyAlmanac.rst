@@ -24,7 +24,6 @@ Overview
               - Get the almanac properties.
 
 
-
 Import detail
 -------------
 

@@ -24,7 +24,6 @@ Overview
               - The Volume calc scalar to location Type.
 
 
-
 Import detail
 -------------
 

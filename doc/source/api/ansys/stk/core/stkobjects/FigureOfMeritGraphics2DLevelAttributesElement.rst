@@ -24,7 +24,6 @@ Overview
               - Get or set the contour level for which graphics properties are being defined.
 
 
-
 Import detail
 -------------
 

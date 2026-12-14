@@ -5,7 +5,6 @@ LambertSolutionOptionType
 
    IntEnum
 
-
 .. py:currentmodule:: LambertSolutionOptionType
 
 Overview

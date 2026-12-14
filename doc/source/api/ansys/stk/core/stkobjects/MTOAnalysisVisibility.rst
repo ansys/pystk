@@ -49,7 +49,6 @@ Overview
               - Indicate whether to use terrain instead of line of sight. Default is Terrain Off.
 
 
-
 Import detail
 -------------
 
@@ -90,7 +89,6 @@ Property detail
     :type: bool
 
     Indicate whether to use terrain instead of line of sight. Default is Terrain Off.
-
 
 Method detail
 -------------
@@ -161,8 +159,6 @@ Method detail
 
         :obj:`~list`
 
-
-
 .. py:method:: show_any_track(self, time: typing.Any) -> bool
     :canonical: ansys.stk.core.stkobjects.MTOAnalysisVisibility.show_any_track
 
@@ -192,12 +188,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
-
-
-
-
 
 

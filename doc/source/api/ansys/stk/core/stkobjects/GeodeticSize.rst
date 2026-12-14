@@ -5,7 +5,6 @@ GeodeticSize
 
    IntEnum
 
-
 .. py:currentmodule:: GeodeticSize
 
 Overview

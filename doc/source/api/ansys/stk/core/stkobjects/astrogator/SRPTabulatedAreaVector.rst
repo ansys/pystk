@@ -50,7 +50,6 @@ Overview
               - True if solar values should come from the Sun.cb file.
 
 
-
 Import detail
 -------------
 

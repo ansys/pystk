@@ -5,7 +5,6 @@ BasicManeuverAirspeedMode
 
    IntEnum
 
-
 .. py:currentmodule:: BasicManeuverAirspeedMode
 
 Overview

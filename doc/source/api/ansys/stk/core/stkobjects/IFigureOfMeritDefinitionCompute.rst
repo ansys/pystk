@@ -68,12 +68,8 @@ Property detail
 
     Type of compute option to be used for navigation accuracy.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: is_compute_type_supported(self, compute_type: FigureOfMeritCompute) -> bool
     :canonical: ansys.stk.core.stkobjects.IFigureOfMeritDefinitionCompute.is_compute_type_supported
@@ -102,4 +98,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

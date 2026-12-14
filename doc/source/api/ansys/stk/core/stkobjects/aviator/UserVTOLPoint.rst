@@ -43,7 +43,6 @@ Overview
               - Get or set the VTOL Point longitude.
 
 
-
 Import detail
 -------------
 
@@ -73,11 +72,8 @@ Property detail
 
     Get or set the VTOL Point longitude.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: copy_site(self) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.UserVTOLPoint.copy_site
@@ -106,10 +102,6 @@ Method detail
 
         :obj:`~float`
 
-
-
-
-
 .. py:method:: paste_site(self) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.UserVTOLPoint.paste_site
 
@@ -118,4 +110,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

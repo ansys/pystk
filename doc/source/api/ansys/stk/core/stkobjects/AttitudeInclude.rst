@@ -5,7 +5,6 @@ AttitudeInclude
 
    IntEnum
 
-
 .. py:currentmodule:: AttitudeInclude
 
 Overview

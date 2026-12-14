@@ -28,7 +28,6 @@ Overview
               - Opt whether to use the default cruise altitude.
 
 
-
 Examples
 --------
 

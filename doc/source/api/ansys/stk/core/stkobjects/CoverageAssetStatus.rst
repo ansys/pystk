@@ -5,7 +5,6 @@ CoverageAssetStatus
 
    IntEnum
 
-
 .. py:currentmodule:: CoverageAssetStatus
 
 Overview

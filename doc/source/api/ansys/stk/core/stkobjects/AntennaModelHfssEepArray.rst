@@ -42,7 +42,6 @@ Overview
               - Get the array width.
 
 
-
 Import detail
 -------------
 

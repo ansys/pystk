@@ -28,7 +28,6 @@ Overview
               - Get or set the gravitational parameter. Uses Gravity Param Dimension.
 
 
-
 Import detail
 -------------
 

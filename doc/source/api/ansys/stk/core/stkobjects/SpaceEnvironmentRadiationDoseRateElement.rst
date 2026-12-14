@@ -45,7 +45,6 @@ Overview
               - Shielding thickness at which the dose rate information was computed. Uses RadiationShieldThickness Dimension.
 
 
-
 Import detail
 -------------
 
@@ -87,7 +86,6 @@ Property detail
 
     Shielding thickness at which the dose rate information was computed. Uses RadiationShieldThickness Dimension.
 
-
 Method detail
 -------------
 
@@ -109,10 +107,6 @@ Method detail
 
         :obj:`~float`
 
-
-
-
-
 .. py:method:: proton_dose_rate(self) -> float
     :canonical: ansys.stk.core.stkobjects.SpaceEnvironmentRadiationDoseRateElement.proton_dose_rate
 
@@ -122,7 +116,6 @@ Method detail
 
         :obj:`~float`
 
-
 .. py:method:: total_dose_rate(self) -> float
     :canonical: ansys.stk.core.stkobjects.SpaceEnvironmentRadiationDoseRateElement.total_dose_rate
 
@@ -131,4 +124,5 @@ Method detail
     :Returns:
 
         :obj:`~float`
+
 

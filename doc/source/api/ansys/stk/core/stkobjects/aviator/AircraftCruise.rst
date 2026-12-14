@@ -79,8 +79,6 @@ Import detail
 
     from ansys.stk.core.stkobjects.aviator import AircraftCruise
 
-
-
 Method detail
 -------------
 
@@ -129,4 +127,5 @@ Method detail
     :Returns:
 
         :obj:`~AircraftBasicCruiseModel`
+
 

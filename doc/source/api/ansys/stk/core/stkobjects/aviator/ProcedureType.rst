@@ -5,7 +5,6 @@ ProcedureType
 
    IntEnum
 
-
 .. py:currentmodule:: ProcedureType
 
 Overview

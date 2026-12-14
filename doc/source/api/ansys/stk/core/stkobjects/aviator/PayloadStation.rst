@@ -45,7 +45,6 @@ Overview
               - Get the Z value of the payload station's parent relative position.
 
 
-
 Examples
 --------
 
@@ -119,7 +118,6 @@ Property detail
 
     Get the Z value of the payload station's parent relative position.
 
-
 Method detail
 -------------
 
@@ -140,11 +138,6 @@ Method detail
     :Returns:
 
         :obj:`~FuelTankExternal`
-
-
-
-
-
 
 .. py:method:: remove_sub_item(self) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.PayloadStation.remove_sub_item
@@ -172,4 +165,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

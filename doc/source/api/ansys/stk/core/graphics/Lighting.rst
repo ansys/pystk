@@ -28,7 +28,6 @@ Overview
               - Get or set the overall brightness for the night light's image overlay, night overlay.
 
 
-
 Examples
 --------
 

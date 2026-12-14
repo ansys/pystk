@@ -26,7 +26,6 @@ Overview
               - Get or set the minimum pixel size of the inclusive distance interval.
 
 
-
 Import detail
 -------------
 

@@ -41,7 +41,6 @@ Overview
               - Get or set the main magnetic field.
 
 
-
 Import detail
 -------------
 
@@ -70,7 +69,6 @@ Property detail
     :type: SpaceEnvironmentMagneticMainField
 
     Get or set the main magnetic field.
-
 
 Method detail
 -------------
@@ -130,10 +128,5 @@ Method detail
     :Returns:
 
         :obj:`~float`
-
-
-
-
-
 
 

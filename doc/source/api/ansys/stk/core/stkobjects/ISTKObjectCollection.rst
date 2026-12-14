@@ -82,7 +82,6 @@ Property detail
 
     Return the available objects that can be added to this object.
 
-
 Method detail
 -------------
 
@@ -117,7 +116,6 @@ Method detail
     :Returns:
 
         :obj:`~ISTKObject`
-
 
 .. py:method:: get_elements(self, class_type: STKObjectType) -> ISTKObjectElementCollection
     :canonical: ansys.stk.core.stkobjects.ISTKObjectCollection.get_elements
@@ -222,7 +220,6 @@ Method detail
     :Returns:
 
         :obj:`~ISTKObject`
-
 
 .. py:method:: unload(self, class_type: STKObjectType, inst_name: str) -> None
     :canonical: ansys.stk.core.stkobjects.ISTKObjectCollection.unload

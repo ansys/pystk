@@ -44,7 +44,6 @@ Overview
               - Thrust direction elevation upper bound along the path.
 
 
-
 Import detail
 -------------
 

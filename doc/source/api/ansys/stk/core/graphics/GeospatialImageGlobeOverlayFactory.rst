@@ -29,8 +29,6 @@ Import detail
 
     from ansys.stk.core.graphics import GeospatialImageGlobeOverlayFactory
 
-
-
 Method detail
 -------------
 
@@ -47,4 +45,5 @@ Method detail
     :Returns:
 
         :obj:`~GeospatialImageGlobeOverlay`
+
 

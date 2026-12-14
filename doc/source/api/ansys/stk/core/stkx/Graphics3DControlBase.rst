@@ -91,7 +91,6 @@ Overview
               - Window identifier (for Connect commands).
 
 
-
 Import detail
 -------------
 
@@ -223,12 +222,8 @@ Property detail
 
     Window identifier (for Connect commands).
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: apply_object_editing(self) -> None
     :canonical: ansys.stk.core.stkx.Graphics3DControlBase.apply_object_editing
@@ -238,8 +233,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 .. py:method:: copy_from_window_id(self, win_id: int) -> None
     :canonical: ansys.stk.core.stkx.Graphics3DControlBase.copy_from_window_id
@@ -254,15 +247,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
 
 .. py:method:: pick_info(self, x: int, y: int) -> PickInfoData
     :canonical: ansys.stk.core.stkx.Graphics3DControlBase.pick_info
@@ -280,10 +264,6 @@ Method detail
 
         :obj:`~PickInfoData`
 
-
-
-
-
 .. py:method:: picture_put_reference(self, picture: IPictureDisp) -> None
     :canonical: ansys.stk.core.stkx.Graphics3DControlBase.picture_put_reference
 
@@ -297,19 +277,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: restore_mouse_cursor(self) -> None
     :canonical: ansys.stk.core.stkx.Graphics3DControlBase.restore_mouse_cursor
@@ -368,8 +335,6 @@ Method detail
 
         :obj:`~None`
 
-
-
 .. py:method:: start_object_editing(self, obj_edit_path: str) -> None
     :canonical: ansys.stk.core.stkx.Graphics3DControlBase.start_object_editing
 
@@ -398,8 +363,6 @@ Method detail
 
         :obj:`~None`
 
-
-
 .. py:method:: zoom_in(self) -> None
     :canonical: ansys.stk.core.stkx.Graphics3DControlBase.zoom_in
 
@@ -408,4 +371,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

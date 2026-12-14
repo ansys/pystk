@@ -53,7 +53,6 @@ Overview
               - Get the VTOL interface.
 
 
-
 Examples
 --------
 
@@ -297,15 +296,8 @@ Property detail
 
     Get the VTOL interface.
 
-
 Method detail
 -------------
-
-
-
-
-
-
 
 .. py:method:: get_as_catalog_item(self) -> ICatalogItem
     :canonical: ansys.stk.core.stkobjects.aviator.AircraftModel.get_as_catalog_item
@@ -315,9 +307,5 @@ Method detail
     :Returns:
 
         :obj:`~ICatalogItem`
-
-
-
-
 
 

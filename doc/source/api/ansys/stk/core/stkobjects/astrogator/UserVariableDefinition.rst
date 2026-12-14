@@ -24,7 +24,6 @@ Overview
               - Get or set the name of the user variable.
 
 
-
 Import detail
 -------------
 

@@ -39,7 +39,6 @@ Overview
               - Get or set the name of the targeted stopping condition.
 
 
-
 Import detail
 -------------
 
@@ -69,11 +68,8 @@ Property detail
 
     Get or set the name of the targeted stopping condition.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: set_segment(self, mcs_segment: IMCSSegment) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.ProfileChangeStoppingConditionState.set_segment
@@ -102,8 +98,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 

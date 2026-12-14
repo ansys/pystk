@@ -26,7 +26,6 @@ Overview
               - Used to compute the distance to the knee bend point of the refracted path. Dimensionless.
 
 
-
 Import detail
 -------------
 

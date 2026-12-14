@@ -7,12 +7,12 @@ IPositionSourceData
 
 .. py:currentmodule:: IPositionSourceData
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects import IPositionSourceData
-
 
 

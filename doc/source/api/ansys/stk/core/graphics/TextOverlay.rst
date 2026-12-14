@@ -28,7 +28,6 @@ Overview
               - Get or set the text to be rendered to an overlay. Newline characters ('\n') will mark the start of the next line in the text.
 
 
-
 Import detail
 -------------
 

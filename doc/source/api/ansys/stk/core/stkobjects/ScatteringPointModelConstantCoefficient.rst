@@ -24,7 +24,6 @@ Overview
               - Get the constant coefficient value.
 
 
-
 Import detail
 -------------
 

@@ -24,7 +24,6 @@ Overview
               - Fixed Delta V: the instantaneous thrust to be applied to the vehicle being launched. Uses Rate Dimension.
 
 
-
 Import detail
 -------------
 

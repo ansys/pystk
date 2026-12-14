@@ -50,7 +50,6 @@ Overview
               - Get or set the vector's width in pixels. As the camera distances changes from this primitive, the geometry will autoscale to maintain this thickness.
 
 
-
 Import detail
 -------------
 

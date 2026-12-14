@@ -5,7 +5,6 @@ VolumetricDefinitionType
 
    IntEnum
 
-
 .. py:currentmodule:: VolumetricDefinitionType
 
 Overview

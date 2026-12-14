@@ -26,7 +26,6 @@ Overview
               - Computed scalar value.
 
 
-
 Import detail
 -------------
 

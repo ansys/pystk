@@ -49,7 +49,6 @@ Overview
               - Get or set the torsion angle for the barrel roll. The angle of the turn from the aircraft's velocity vector.
 
 
-
 Import detail
 -------------
 
@@ -115,19 +114,8 @@ Property detail
 
     Get or set the torsion angle for the barrel roll. The angle of the turn from the aircraft's velocity vector.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_airspeeds(self, airspeed_type: AirspeedType, top_airspeed: float, bottom_airspeed: float) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.BasicManeuverStrategyBarrelRoll.set_airspeeds
@@ -146,9 +134,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
 
 

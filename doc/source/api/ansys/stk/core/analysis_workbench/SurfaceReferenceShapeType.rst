@@ -5,7 +5,6 @@ SurfaceReferenceShapeType
 
    IntEnum
 
-
 .. py:currentmodule:: SurfaceReferenceShapeType
 
 Overview

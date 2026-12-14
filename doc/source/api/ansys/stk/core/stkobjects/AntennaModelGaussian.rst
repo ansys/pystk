@@ -36,7 +36,6 @@ Overview
               - Get or set the use back-lobe gain as main-lobe attenuation flag.
 
 
-
 Import detail
 -------------
 

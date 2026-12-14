@@ -5,7 +5,6 @@ CentralBodyGravityModel
 
    IntEnum
 
-
 .. py:currentmodule:: CentralBodyGravityModel
 
 Overview

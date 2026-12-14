@@ -5,7 +5,6 @@ ShadowModel
 
    IntEnum
 
-
 .. py:currentmodule:: ShadowModel
 
 Overview

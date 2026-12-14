@@ -56,7 +56,6 @@ Overview
               - If the Scale Relative to Model is selected, the scale of the model is multiplied by the scale of the vector. If the Scale Relative to Model is not selected, you can set the size of the geometric elements independent of the model scale.
 
 
-
 Import detail
 -------------
 

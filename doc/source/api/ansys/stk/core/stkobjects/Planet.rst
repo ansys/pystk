@@ -36,7 +36,6 @@ Overview
               - Get definitional data for the planet.
 
 
-
 Examples
 --------
 

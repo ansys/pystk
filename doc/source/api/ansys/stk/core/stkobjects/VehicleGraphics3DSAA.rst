@@ -22,7 +22,6 @@ Overview
               - Opt whether to display South Atlantic Anomaly contours.
 
 
-
 Import detail
 -------------
 

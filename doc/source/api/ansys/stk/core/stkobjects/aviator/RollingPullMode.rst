@@ -5,7 +5,6 @@ RollingPullMode
 
    IntEnum
 
-
 .. py:currentmodule:: RollingPullMode
 
 Overview

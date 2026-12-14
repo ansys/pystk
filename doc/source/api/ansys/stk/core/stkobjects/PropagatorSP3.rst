@@ -53,7 +53,6 @@ Overview
               - Get the stop time of ephemeris interval. Uses DateFormat Dimension.
 
 
-
 Import detail
 -------------
 
@@ -131,22 +130,8 @@ Property detail
 
     Get the stop time of ephemeris interval. Uses DateFormat Dimension.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: propagate(self) -> None
     :canonical: ansys.stk.core.stkobjects.PropagatorSP3.propagate
@@ -156,8 +141,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 

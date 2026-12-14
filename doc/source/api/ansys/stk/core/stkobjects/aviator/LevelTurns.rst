@@ -45,7 +45,6 @@ Overview
               - Get the turn rate.
 
 
-
 Examples
 --------
 
@@ -155,13 +154,8 @@ Property detail
 
     Get the turn rate.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: set_level_turn(self, turn_mode: TurnMode, turn_value: typing.Any) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.LevelTurns.set_level_turn
@@ -178,9 +172,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
 
 

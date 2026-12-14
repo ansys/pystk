@@ -48,7 +48,6 @@ Overview
               - Opt whether to use terrain data for altitude updates.
 
 
-
 Examples
 --------
 

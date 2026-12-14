@@ -41,7 +41,6 @@ Overview
               - Return the number of elements in a collection.
 
 
-
 Examples
 --------
 
@@ -82,7 +81,6 @@ Property detail
 
     Return the number of elements in a collection.
 
-
 Method detail
 -------------
 
@@ -108,7 +106,6 @@ Method detail
     :Returns:
 
         :obj:`~Phase`
-
 
 .. py:method:: item(self, index: int) -> Phase
     :canonical: ansys.stk.core.stkobjects.aviator.PhaseCollection.item

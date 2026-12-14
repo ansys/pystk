@@ -65,7 +65,6 @@ Overview
               - The action setting that will be applied to all target sequences in the MCS when the SetAllSequenceActions method is invoked.
 
 
-
 Examples
 --------
 
@@ -141,7 +140,6 @@ Property detail
 
     The action setting that will be applied to all target sequences in the MCS when the SetAllSequenceActions method is invoked.
 
-
 Method detail
 -------------
 
@@ -195,7 +193,6 @@ Method detail
 
         :obj:`~None`
 
-
 .. py:method:: begin_run(self) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSDriver.begin_run
 
@@ -204,7 +201,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: clear_draw_while_calculating_graphics(self) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSDriver.clear_draw_while_calculating_graphics
@@ -224,9 +220,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
 .. py:method:: reset_all_profiles(self) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSDriver.reset_all_profiles
 
@@ -235,7 +228,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: run_mcs(self) -> RunCode
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSDriver.run_mcs
@@ -255,8 +247,6 @@ Method detail
 
         :obj:`~None`
 
-
-
 .. py:method:: set_all_sequence_actions(self) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSDriver.set_all_sequence_actions
 
@@ -265,6 +255,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

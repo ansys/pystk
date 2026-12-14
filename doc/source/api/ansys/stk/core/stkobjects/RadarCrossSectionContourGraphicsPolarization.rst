@@ -5,7 +5,6 @@ RadarCrossSectionContourGraphicsPolarization
 
    IntEnum
 
-
 .. py:currentmodule:: RadarCrossSectionContourGraphicsPolarization
 
 Overview

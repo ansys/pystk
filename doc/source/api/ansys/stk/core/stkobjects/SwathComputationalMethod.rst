@@ -5,7 +5,6 @@ SwathComputationalMethod
 
    IntEnum
 
-
 .. py:currentmodule:: SwathComputationalMethod
 
 Overview

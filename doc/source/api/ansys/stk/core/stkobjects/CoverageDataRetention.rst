@@ -5,7 +5,6 @@ CoverageDataRetention
 
    IntEnum
 
-
 .. py:currentmodule:: CoverageDataRetention
 
 Overview

@@ -5,7 +5,6 @@ TargetSelectionMethodType
 
    IntEnum
 
-
 .. py:currentmodule:: TargetSelectionMethodType
 
 Overview

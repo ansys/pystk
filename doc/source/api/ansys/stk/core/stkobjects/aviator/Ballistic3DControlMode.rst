@@ -5,7 +5,6 @@ Ballistic3DControlMode
 
    IntEnum
 
-
 .. py:currentmodule:: Ballistic3DControlMode
 
 Overview

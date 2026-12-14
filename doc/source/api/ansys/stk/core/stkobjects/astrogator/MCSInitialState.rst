@@ -61,7 +61,6 @@ Overview
               - Interface used to modify user variables for the initial state segment.
 
 
-
 Import detail
 -------------
 
@@ -139,12 +138,8 @@ Property detail
 
     Interface used to modify user variables for the initial state segment.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: disable_control_parameter(self, param: ControlInitState) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSInitialState.disable_control_parameter
@@ -160,8 +155,6 @@ Method detail
 
         :obj:`~None`
 
-
-
 .. py:method:: enable_control_parameter(self, param: ControlInitState) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSInitialState.enable_control_parameter
 
@@ -175,8 +168,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 .. py:method:: is_control_parameter_enabled(self, param: ControlInitState) -> bool
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSInitialState.is_control_parameter_enabled
@@ -192,9 +183,6 @@ Method detail
 
         :obj:`~bool`
 
-
-
-
 .. py:method:: set_element_type(self, element_type: ElementSetType) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSInitialState.set_element_type
 
@@ -208,8 +196,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 .. py:method:: unlock_initial_state_segment(self) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSInitialState.unlock_initial_state_segment

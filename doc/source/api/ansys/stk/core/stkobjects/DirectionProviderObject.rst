@@ -44,7 +44,6 @@ Overview
               - Get or set the option to use default direction when there are zero objects in the field of view.
 
 
-
 Import detail
 -------------
 

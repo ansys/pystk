@@ -47,7 +47,6 @@ Overview
               - Get the ratio of the airspeed to the stall speed at wheels down.
 
 
-
 Import detail
 -------------
 
@@ -95,14 +94,8 @@ Property detail
 
     Get the ratio of the airspeed to the stall speed at wheels down.
 
-
 Method detail
 -------------
-
-
-
-
-
 
 .. py:method:: get_as_catalog_item(self) -> ICatalogItem
     :canonical: ansys.stk.core.stkobjects.aviator.AircraftAdvancedLandingModel.get_as_catalog_item
@@ -112,8 +105,6 @@ Method detail
     :Returns:
 
         :obj:`~ICatalogItem`
-
-
 
 .. py:method:: set_angle_of_attack(self, angle_of_attack: typing.Any) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.AircraftAdvancedLandingModel.set_angle_of_attack
@@ -142,7 +133,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 

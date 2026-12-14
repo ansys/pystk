@@ -57,7 +57,6 @@ Overview
               - Get or set the router used to provide available airways.
 
 
-
 Import detail
 -------------
 
@@ -123,12 +122,8 @@ Property detail
 
     Get or set the router used to provide available airways.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: copy_procedures(self) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureAirwayRouter.copy_procedures
@@ -138,10 +133,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
 
 .. py:method:: get_as_procedure(self) -> IProcedure
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureAirwayRouter.get_as_procedure
@@ -170,13 +161,6 @@ Method detail
 
         :obj:`~list`
 
-
-
-
-
-
-
-
 .. py:method:: update_route(self) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureAirwayRouter.update_route
 
@@ -185,4 +169,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

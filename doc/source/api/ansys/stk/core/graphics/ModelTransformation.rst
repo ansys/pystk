@@ -34,7 +34,6 @@ Overview
               - Get the model transformation type associated with the transformation.
 
 
-
 Import detail
 -------------
 

@@ -39,7 +39,6 @@ Overview
               - Stop time to look for segments. Uses DateFormat Dimension.
 
 
-
 Import detail
 -------------
 
@@ -68,7 +67,6 @@ Property detail
     :type: typing.Any
 
     Stop time to look for segments. Uses DateFormat Dimension.
-
 
 Method detail
 -------------
@@ -100,10 +98,5 @@ Method detail
     :Returns:
 
         :obj:`~list`
-
-
-
-
-
 
 

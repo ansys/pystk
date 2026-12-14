@@ -63,7 +63,6 @@ Overview
               - Get or set the binary logic operation applied to all display conditions in the composite when the composite is evaluated. To combine logical and and or operations in the same expression, create composites containing composites.
 
 
-
 Examples
 --------
 
@@ -118,7 +117,6 @@ Property detail
 
     Get or set the binary logic operation applied to all display conditions in the composite when the composite is evaluated. To combine logical and and or operations in the same expression, create composites containing composites.
 
-
 Method detail
 -------------
 
@@ -152,7 +150,6 @@ Method detail
 
         :obj:`~None`
 
-
 .. py:method:: clear(self) -> None
     :canonical: ansys.stk.core.graphics.CompositeDisplayCondition.clear
 
@@ -161,7 +158,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: get_negate(self, display_condition: IDisplayCondition) -> bool
     :canonical: ansys.stk.core.graphics.CompositeDisplayCondition.get_negate
@@ -238,8 +234,6 @@ Method detail
     :Returns:
 
         :obj:`~IDisplayCondition`
-
-
 
 .. py:method:: remove(self, display_condition: IDisplayCondition) -> None
     :canonical: ansys.stk.core.graphics.CompositeDisplayCondition.remove

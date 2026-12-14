@@ -5,7 +5,6 @@ Visibility
 
    IntEnum
 
-
 .. py:currentmodule:: Visibility
 
 Overview

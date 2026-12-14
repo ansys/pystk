@@ -24,7 +24,6 @@ Overview
               - Get or set the power source.
 
 
-
 Import detail
 -------------
 

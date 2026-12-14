@@ -5,7 +5,6 @@ SensorAltitudeCrossingDirection
 
    IntEnum
 
-
 .. py:currentmodule:: SensorAltitudeCrossingDirection
 
 Overview

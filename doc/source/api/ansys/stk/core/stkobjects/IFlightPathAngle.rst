@@ -7,12 +7,12 @@ IFlightPathAngle
 
 .. py:currentmodule:: IFlightPathAngle
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects import IFlightPathAngle
-
 
 

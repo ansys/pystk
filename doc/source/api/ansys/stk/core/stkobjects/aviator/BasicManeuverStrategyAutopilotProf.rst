@@ -52,7 +52,6 @@ Overview
               - Stop when conditions are met.
 
 
-
 Examples
 --------
 

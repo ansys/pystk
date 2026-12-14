@@ -5,7 +5,6 @@ MethodToComputeSunPosition
 
    IntEnum
 
-
 .. py:currentmodule:: MethodToComputeSunPosition
 
 Overview

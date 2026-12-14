@@ -28,7 +28,6 @@ Overview
               - Get or set the radius of the spacecraft at burnout. Uses Distance Dimension.
 
 
-
 Import detail
 -------------
 

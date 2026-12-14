@@ -5,7 +5,6 @@ PressureMode
 
    IntEnum
 
-
 .. py:currentmodule:: PressureMode
 
 Overview

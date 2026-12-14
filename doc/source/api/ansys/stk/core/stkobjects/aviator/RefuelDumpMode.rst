@@ -5,7 +5,6 @@ RefuelDumpMode
 
    IntEnum
 
-
 .. py:currentmodule:: RefuelDumpMode
 
 Overview

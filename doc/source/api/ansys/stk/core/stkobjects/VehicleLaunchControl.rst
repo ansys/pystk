@@ -5,7 +5,6 @@ VehicleLaunchControl
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleLaunchControl
 
 Overview

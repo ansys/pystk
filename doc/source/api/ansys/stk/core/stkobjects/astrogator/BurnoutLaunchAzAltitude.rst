@@ -28,7 +28,6 @@ Overview
               - Get or set the downrange distance of the spacecraft from launch at burnout. Uses Distance Dimension.
 
 
-
 Import detail
 -------------
 

@@ -39,7 +39,6 @@ Overview
               - Get the type of tick marks to display.
 
 
-
 Import detail
 -------------
 
@@ -75,7 +74,6 @@ Property detail
 
     Get the type of tick marks to display.
 
-
 Method detail
 -------------
 
@@ -93,8 +91,6 @@ Method detail
 
         :obj:`~bool`
 
-
-
 .. py:method:: set_tick_data_type(self, tick_data: TickData) -> None
     :canonical: ansys.stk.core.stkobjects.VehicleGraphics3DPathTickMarks.set_tick_data_type
 
@@ -108,7 +104,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 

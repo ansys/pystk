@@ -5,7 +5,6 @@ VehicleSpaceEnvironmentF10P7SourceType
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleSpaceEnvironmentF10P7SourceType
 
 Overview

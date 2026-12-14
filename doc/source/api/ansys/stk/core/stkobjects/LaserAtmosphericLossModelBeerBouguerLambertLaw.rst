@@ -39,7 +39,6 @@ Overview
               - Get the maximum altitude of the atmosphere.
 
 
-
 Import detail
 -------------
 
@@ -69,10 +68,8 @@ Property detail
 
     Get the maximum altitude of the atmosphere.
 
-
 Method detail
 -------------
-
 
 .. py:method:: create_evenly_spaced_layers(self, layer_count: int, max_altitude: float) -> BeerBouguerLambertLawLayerCollection
     :canonical: ansys.stk.core.stkobjects.LaserAtmosphericLossModelBeerBouguerLambertLaw.create_evenly_spaced_layers
@@ -103,6 +100,5 @@ Method detail
     :Returns:
 
         :obj:`~BeerBouguerLambertLawLayerCollection`
-
 
 

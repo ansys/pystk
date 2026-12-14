@@ -5,7 +5,6 @@ AndOr
 
    IntEnum
 
-
 .. py:currentmodule:: AndOr
 
 Overview

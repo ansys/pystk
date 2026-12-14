@@ -36,7 +36,6 @@ Overview
               - Get or set the type of the Sun location.
 
 
-
 Import detail
 -------------
 

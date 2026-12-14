@@ -5,7 +5,6 @@ GeoMagneticFluxSource
 
    IntEnum
 
-
 .. py:currentmodule:: GeoMagneticFluxSource
 
 Overview

@@ -49,7 +49,6 @@ Overview
               - Get the waveform selection strategy settings.
 
 
-
 Import detail
 -------------
 
@@ -115,16 +114,8 @@ Property detail
 
     Get the waveform selection strategy settings.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
 
 .. py:method:: set_pointing_strategy_type(self, value: PointingStrategyType) -> None
     :canonical: ansys.stk.core.stkobjects.RadarModelMultifunction.set_pointing_strategy_type
@@ -139,6 +130,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

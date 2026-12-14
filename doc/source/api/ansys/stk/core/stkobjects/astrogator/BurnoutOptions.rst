@@ -5,7 +5,6 @@ BurnoutOptions
 
    IntEnum
 
-
 .. py:currentmodule:: BurnoutOptions
 
 Overview

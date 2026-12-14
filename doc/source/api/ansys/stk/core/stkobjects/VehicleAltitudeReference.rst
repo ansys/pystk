@@ -5,7 +5,6 @@ VehicleAltitudeReference
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleAltitudeReference
 
 Overview

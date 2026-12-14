@@ -5,7 +5,6 @@ STKXConnectAuthenticationMode
 
    IntEnum
 
-
 .. py:currentmodule:: STKXConnectAuthenticationMode
 
 Overview

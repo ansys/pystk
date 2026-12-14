@@ -30,7 +30,6 @@ Overview
               - Specify whether the element label is visible.
 
 
-
 Import detail
 -------------
 

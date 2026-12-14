@@ -33,7 +33,6 @@ Overview
               - Get the radiation environment settings.
 
 
-
 Import detail
 -------------
 
@@ -57,7 +56,6 @@ Property detail
 
     Get the radiation environment settings.
 
-
 Method detail
 -------------
 
@@ -80,6 +78,5 @@ Method detail
     :Returns:
 
         :obj:`~float`
-
 
 

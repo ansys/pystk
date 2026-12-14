@@ -26,7 +26,6 @@ Overview
               - Get the trajectory point from the condition.
 
 
-
 Import detail
 -------------
 

@@ -144,8 +144,6 @@ Import detail
 
     from ansys.stk.core.stkobjects import SensorCommonTasks
 
-
-
 Method detail
 -------------
 
@@ -626,4 +624,5 @@ Method detail
     :Returns:
 
         :obj:`~SensorPointingTargeted`
+
 

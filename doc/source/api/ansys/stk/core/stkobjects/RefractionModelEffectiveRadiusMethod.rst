@@ -28,7 +28,6 @@ Overview
               - Flag controls whether extrapolation is used past the maximum target altitude.
 
 
-
 Import detail
 -------------
 

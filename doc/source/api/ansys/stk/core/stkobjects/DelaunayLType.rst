@@ -5,7 +5,6 @@ DelaunayLType
 
    IntEnum
 
-
 .. py:currentmodule:: DelaunayLType
 
 Overview

@@ -21,14 +21,13 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkobjects.IProvideSpatialInfo.get_spatial_information`
               - Return the spatial information for an object.
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects import IProvideSpatialInfo
-
-
 
 Method detail
 -------------
@@ -46,4 +45,5 @@ Method detail
     :Returns:
 
         :obj:`~VehicleSpatialInformation`
+
 

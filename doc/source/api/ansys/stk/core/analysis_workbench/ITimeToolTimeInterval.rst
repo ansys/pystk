@@ -82,7 +82,6 @@ Property detail
 
     Return the type of interval.
 
-
 Method detail
 -------------
 
@@ -94,10 +93,6 @@ Method detail
     :Returns:
 
         :obj:`~TimeToolTimeIntervalResult`
-
-
-
-
 
 .. py:method:: occurred(self, epoch: typing.Any) -> bool
     :canonical: ansys.stk.core.analysis_workbench.ITimeToolTimeInterval.occurred

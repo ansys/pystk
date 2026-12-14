@@ -39,7 +39,6 @@ Overview
               - Options for swath display.
 
 
-
 Examples
 --------
 
@@ -90,12 +89,8 @@ Property detail
 
     Options for swath display.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: is_elevation_type_supported(self, elevation: VehicleGraphics2DElevation) -> bool
     :canonical: ansys.stk.core.stkobjects.VehicleGraphics2DSwath.is_elevation_type_supported
@@ -111,8 +106,6 @@ Method detail
 
         :obj:`~bool`
 
-
-
 .. py:method:: set_elevation_type(self, elevation: VehicleGraphics2DElevation) -> None
     :canonical: ansys.stk.core.stkobjects.VehicleGraphics2DSwath.set_elevation_type
 
@@ -126,4 +119,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

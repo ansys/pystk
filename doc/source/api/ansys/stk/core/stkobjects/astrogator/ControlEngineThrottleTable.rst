@@ -5,7 +5,6 @@ ControlEngineThrottleTable
 
    IntEnum
 
-
 .. py:currentmodule:: ControlEngineThrottleTable
 
 Overview

@@ -5,7 +5,6 @@ AntennaHFSSDesignHelixTurnDirection
 
    IntEnum
 
-
 .. py:currentmodule:: AntennaHFSSDesignHelixTurnDirection
 
 Overview

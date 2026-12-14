@@ -44,7 +44,6 @@ Overview
               - If selected, earlier occurrences of a geometric element display fade over time so that it is drawn as completely filled at the most recent animation time and fades as the animation moves forward.
 
 
-
 Import detail
 -------------
 

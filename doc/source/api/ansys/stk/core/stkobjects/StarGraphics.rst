@@ -30,7 +30,6 @@ Overview
               - Specify whether the star's label is displayed.
 
 
-
 Import detail
 -------------
 

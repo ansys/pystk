@@ -33,7 +33,6 @@ Overview
               - A path to vector data file.
 
 
-
 Import detail
 -------------
 
@@ -51,11 +50,8 @@ Property detail
 
     A path to vector data file.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: reload(self) -> None
     :canonical: ansys.stk.core.analysis_workbench.VectorGeometryToolVectorFile.reload
@@ -65,4 +61,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

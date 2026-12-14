@@ -5,7 +5,6 @@ ReTransmitterOpMode
 
    IntEnum
 
-
 .. py:currentmodule:: ReTransmitterOpMode
 
 Overview

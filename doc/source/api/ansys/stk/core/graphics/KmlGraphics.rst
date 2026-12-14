@@ -47,7 +47,6 @@ Overview
               - The collection of kml documents that are currently loaded.
 
 
-
 Import detail
 -------------
 
@@ -65,10 +64,8 @@ Property detail
 
     The collection of kml documents that are currently loaded.
 
-
 Method detail
 -------------
-
 
 .. py:method:: load(self, kml_document: str) -> KmlDocument
     :canonical: ansys.stk.core.graphics.KmlGraphics.load
@@ -176,4 +173,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

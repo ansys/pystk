@@ -28,7 +28,6 @@ Overview
               - Get the collection of MTO 2D graphics properties.
 
 
-
 Import detail
 -------------
 

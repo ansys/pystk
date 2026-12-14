@@ -34,7 +34,6 @@ Overview
               - Get or set the LNA to receiver line temperature.
 
 
-
 Import detail
 -------------
 

@@ -36,7 +36,6 @@ Overview
               - Opt to constrain a chain so that accesses of shorter duration than the specified minimum value are excluded from chain access results.
 
 
-
 Import detail
 -------------
 

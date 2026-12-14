@@ -30,7 +30,6 @@ Overview
               - Translucency of elevation contour cone. Dimensionless.
 
 
-
 Import detail
 -------------
 

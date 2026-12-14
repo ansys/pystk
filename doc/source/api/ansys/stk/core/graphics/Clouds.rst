@@ -30,7 +30,6 @@ Overview
               - Get or set whether clouds are rendered.
 
 
-
 Import detail
 -------------
 

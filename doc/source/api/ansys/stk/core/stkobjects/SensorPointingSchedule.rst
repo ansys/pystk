@@ -24,7 +24,6 @@ Overview
               - Whether scheduled sensor pointing is enabled.
 
 
-
 Import detail
 -------------
 

@@ -35,7 +35,6 @@ Overview
               - Get the selected plugin's name.
 
 
-
 Import detail
 -------------
 
@@ -59,11 +58,8 @@ Property detail
 
     Get the selected plugin's name.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: select_plugin_by_name(self, name: str) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.AttitudeControlFinitePlugin.select_plugin_by_name
@@ -78,4 +74,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

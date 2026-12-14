@@ -41,7 +41,6 @@ Overview
               - Get or set the initial value of the user variable.
 
 
-
 Import detail
 -------------
 
@@ -77,10 +76,8 @@ Property detail
 
     Get or set the initial value of the user variable.
 
-
 Method detail
 -------------
-
 
 .. py:method:: disable_control_parameter(self) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.UserVariable.disable_control_parameter
@@ -108,8 +105,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
 
 

@@ -39,7 +39,6 @@ Overview
               - Get the status of the HFSS design antenna.
 
 
-
 Import detail
 -------------
 
@@ -69,11 +68,8 @@ Property detail
 
     Get the status of the HFSS design antenna.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: generate(self) -> None
     :canonical: ansys.stk.core.stkobjects.AntennaModelHFSSDesign.generate

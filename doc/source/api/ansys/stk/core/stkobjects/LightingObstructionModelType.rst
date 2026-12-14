@@ -5,7 +5,6 @@ LightingObstructionModelType
 
    IntEnum
 
-
 .. py:currentmodule:: LightingObstructionModelType
 
 Overview

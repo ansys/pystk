@@ -33,7 +33,6 @@ Overview
               - Number of elements in the collection.
 
 
-
 Import detail
 -------------
 
@@ -57,10 +56,8 @@ Property detail
 
     Number of elements in the collection.
 
-
 Method detail
 -------------
-
 
 .. py:method:: item(self, index: int) -> TimeToolAxesSamplingInterval
     :canonical: ansys.stk.core.analysis_workbench.TimeToolAxesSamplingIntervalCollection.item

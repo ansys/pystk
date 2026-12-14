@@ -11,6 +11,7 @@ Summary
 
 .. tab-set::
 
+
     .. tab-item:: Subpackages
 
         .. list-table::
@@ -27,13 +28,11 @@ Summary
 
             * - :py:mod:`~ansys.stk.core.stkobjects.astrogator`
 
-
     .. tab-item:: Interfaces
 
         .. list-table::
             :header-rows: 0
             :widths: auto
-
 
             * - :py:class:`~ansys.stk.core.stkobjects.IAccessAdvanced`
               - Interface for configuring advanced targeting access computation properties.
@@ -518,7 +517,6 @@ Summary
         .. list-table::
             :header-rows: 0
             :widths: auto
-
 
             * - :py:class:`~ansys.stk.core.stkobjects.Access`
               - Class defining Access.
@@ -4108,7 +4106,6 @@ Summary
         .. list-table::
             :header-rows: 0
             :widths: auto
-
 
             * - :py:class:`~ansys.stk.core.stkobjects.AberrationType`
               - The model of aberration to be used in access computations.

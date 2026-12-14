@@ -5,7 +5,6 @@ SolarRadiationPressureShadowModelType
 
    IntEnum
 
-
 .. py:currentmodule:: SolarRadiationPressureShadowModelType
 
 Overview

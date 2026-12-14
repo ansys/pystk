@@ -77,7 +77,6 @@ Overview
               - Get or set the filter used to filter the texture-based font.
 
 
-
 Examples
 --------
 
@@ -166,24 +165,8 @@ Property detail
 
     Get or set the filter used to filter the texture-based font.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set(self, positions: list, text: list) -> None
     :canonical: ansys.stk.core.graphics.TextBatchPrimitive.set
@@ -260,7 +243,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: set_partial(self, positions: list, text: list, indices: list) -> None
     :canonical: ansys.stk.core.graphics.TextBatchPrimitive.set_partial
@@ -471,6 +453,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

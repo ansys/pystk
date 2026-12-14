@@ -66,7 +66,6 @@ Overview
               - Get or set the independent variable for the power efficiency equation.
 
 
-
 Import detail
 -------------
 

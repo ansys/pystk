@@ -33,7 +33,6 @@ Overview
               - Path and file name of volume external file.
 
 
-
 Import detail
 -------------
 
@@ -51,11 +50,8 @@ Property detail
 
     Path and file name of volume external file.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: reload(self) -> None
     :canonical: ansys.stk.core.stkobjects.VolumetricExternalFile.reload
@@ -65,4 +61,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

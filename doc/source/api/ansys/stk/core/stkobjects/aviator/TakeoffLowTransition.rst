@@ -26,7 +26,6 @@ Overview
               - Opt whether to use terrain data to define the runway's ground level attitude.
 
 
-
 Import detail
 -------------
 

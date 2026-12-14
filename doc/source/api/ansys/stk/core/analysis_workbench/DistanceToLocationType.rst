@@ -5,7 +5,6 @@ DistanceToLocationType
 
    IntEnum
 
-
 .. py:currentmodule:: DistanceToLocationType
 
 Overview

@@ -55,7 +55,6 @@ Overview
               - Step size. Uses Time Dimension.
 
 
-
 Import detail
 -------------
 
@@ -115,13 +114,8 @@ Property detail
 
     Step size. Uses Time Dimension.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: is_impact_location_type_supported(self, impact_location: VehicleImpactLocation) -> bool
     :canonical: ansys.stk.core.stkobjects.PropagatorBallistic.is_impact_location_type_supported
@@ -150,9 +144,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
 
 .. py:method:: propagate(self) -> None
     :canonical: ansys.stk.core.stkobjects.PropagatorBallistic.propagate
@@ -190,6 +181,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

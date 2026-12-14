@@ -26,7 +26,6 @@ Overview
               - Get or set the secondary central body of the three-body system.
 
 
-
 Import detail
 -------------
 

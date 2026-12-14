@@ -54,8 +54,6 @@ Import detail
 
     from ansys.stk.core.stkobjects.aviator import UserRunwaySource
 
-
-
 Method detail
 -------------
 
@@ -95,4 +93,5 @@ Method detail
     :Returns:
 
         :obj:`~UserRunway`
+
 

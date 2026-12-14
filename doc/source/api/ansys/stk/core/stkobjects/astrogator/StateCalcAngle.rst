@@ -26,7 +26,6 @@ Overview
               - Get or set the second vector of the angle.
 
 
-
 Import detail
 -------------
 

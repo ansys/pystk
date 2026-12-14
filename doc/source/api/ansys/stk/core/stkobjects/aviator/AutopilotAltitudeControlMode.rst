@@ -5,7 +5,6 @@ AutopilotAltitudeControlMode
 
    IntEnum
 
-
 .. py:currentmodule:: AutopilotAltitudeControlMode
 
 Overview

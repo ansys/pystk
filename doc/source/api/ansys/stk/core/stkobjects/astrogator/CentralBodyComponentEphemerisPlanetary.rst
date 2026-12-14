@@ -24,7 +24,6 @@ Overview
               - Get or set the planetary ephemeris file name.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ AerodynamicPropulsionSimpleMode
 
    IntEnum
 
-
 .. py:currentmodule:: AerodynamicPropulsionSimpleMode
 
 Overview

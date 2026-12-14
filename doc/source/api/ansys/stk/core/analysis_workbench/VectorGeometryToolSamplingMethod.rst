@@ -5,7 +5,6 @@ VectorGeometryToolSamplingMethod
 
    IntEnum
 
-
 .. py:currentmodule:: VectorGeometryToolSamplingMethod
 
 Overview

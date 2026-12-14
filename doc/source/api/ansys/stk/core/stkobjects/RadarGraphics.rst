@@ -34,7 +34,6 @@ Overview
               - Opt whether to display boresight graphics for the radar's antenna.
 
 
-
 Import detail
 -------------
 

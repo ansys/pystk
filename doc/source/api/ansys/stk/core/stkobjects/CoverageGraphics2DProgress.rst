@@ -24,7 +24,6 @@ Overview
               - Show Access Progress: specify whether to highlight the grid regions and points as accesses are being computed.
 
 
-
 Import detail
 -------------
 

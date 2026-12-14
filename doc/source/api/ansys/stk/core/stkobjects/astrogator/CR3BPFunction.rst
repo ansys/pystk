@@ -38,7 +38,6 @@ Overview
               - Get or set the secondary body  which should be consistently defined with CR3BP model definitions.
 
 
-
 Import detail
 -------------
 

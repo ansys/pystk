@@ -5,7 +5,6 @@ VTOLHeadingMode
 
    IntEnum
 
-
 .. py:currentmodule:: VTOLHeadingMode
 
 Overview

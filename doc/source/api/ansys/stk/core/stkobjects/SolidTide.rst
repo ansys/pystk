@@ -5,7 +5,6 @@ SolidTide
 
    IntEnum
 
-
 .. py:currentmodule:: SolidTide
 
 Overview

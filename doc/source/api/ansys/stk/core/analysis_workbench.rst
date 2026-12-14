@@ -18,7 +18,6 @@ Summary
             :header-rows: 0
             :widths: auto
 
-
             * - :py:class:`~ansys.stk.core.analysis_workbench.IAnalysisWorkbenchComponent`
               - A base interface implemented by all VGT components. The methods and properties of the interface provide type information about the VGT component.
 
@@ -121,7 +120,6 @@ Summary
         .. list-table::
             :header-rows: 0
             :widths: auto
-
 
             * - :py:class:`~ansys.stk.core.analysis_workbench.AnalysisWorkbenchAngleFindAngleResult`
               - Contains the results returned with IVectorGeometryToolAngle.FindAngle method.
@@ -1062,7 +1060,6 @@ Summary
         .. list-table::
             :header-rows: 0
             :widths: auto
-
 
             * - :py:class:`~ansys.stk.core.analysis_workbench.AberrationModelType`
               - Define the model of aberration to use.

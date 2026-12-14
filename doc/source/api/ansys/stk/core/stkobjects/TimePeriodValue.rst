@@ -24,7 +24,6 @@ Overview
               - A time value. The value can be a string or a double.
 
 
-
 Import detail
 -------------
 

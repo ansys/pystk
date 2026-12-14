@@ -45,7 +45,6 @@ Overview
               - Return the number of elements in a collection.
 
 
-
 Examples
 --------
 
@@ -228,7 +227,6 @@ Property detail
 
     Return the number of elements in a collection.
 
-
 Method detail
 -------------
 
@@ -265,7 +263,6 @@ Method detail
     :Returns:
 
         :obj:`~IProcedure`
-
 
 .. py:method:: disable_auto_propagate(self) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureCollection.disable_auto_propagate

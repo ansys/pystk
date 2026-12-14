@@ -34,7 +34,6 @@ Overview
               - Get or set the ray density.
 
 
-
 Import detail
 -------------
 

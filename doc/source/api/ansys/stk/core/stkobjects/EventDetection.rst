@@ -5,7 +5,6 @@ EventDetection
 
    IntEnum
 
-
 .. py:currentmodule:: EventDetection
 
 Overview

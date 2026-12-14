@@ -5,7 +5,6 @@ UpdateParameter
 
    IntEnum
 
-
 .. py:currentmodule:: UpdateParameter
 
 Overview

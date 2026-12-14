@@ -5,7 +5,6 @@ ModulatorModelType
 
    IntEnum
 
-
 .. py:currentmodule:: ModulatorModelType
 
 Overview

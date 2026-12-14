@@ -30,7 +30,6 @@ Overview
               - Get or set the theta angle.
 
 
-
 Import detail
 -------------
 

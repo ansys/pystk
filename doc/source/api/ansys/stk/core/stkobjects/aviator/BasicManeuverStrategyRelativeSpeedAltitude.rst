@@ -79,7 +79,6 @@ Overview
               - Return the valid target names.
 
 
-
 Import detail
 -------------
 
@@ -217,13 +216,8 @@ Property detail
 
     Return the valid target names.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: cancel_target_position_velocity(self) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.BasicManeuverStrategyRelativeSpeedAltitude.cancel_target_position_velocity
@@ -233,25 +227,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_airspeed_offset(self, airspeed_type: AirspeedType, airspeed: float) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.BasicManeuverStrategyRelativeSpeedAltitude.set_airspeed_offset
@@ -300,15 +275,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
-
 
 

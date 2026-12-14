@@ -42,7 +42,6 @@ Overview
               - Get or set the option for using the back lobe gain as a main lobe gain attenuation.
 
 
-
 Import detail
 -------------
 

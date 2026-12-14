@@ -5,7 +5,6 @@ SensorEOIRBandOpticalTransmissionMode
 
    IntEnum
 
-
 .. py:currentmodule:: SensorEOIRBandOpticalTransmissionMode
 
 Overview

@@ -5,7 +5,6 @@ Graphics3DACAPCoefficientDataType
 
    IntEnum
 
-
 .. py:currentmodule:: Graphics3DACAPCoefficientDataType
 
 Overview

@@ -43,7 +43,6 @@ Overview
               - Return the number of items in the collection.
 
 
-
 Import detail
 -------------
 
@@ -67,7 +66,6 @@ Property detail
 
     Return the number of items in the collection.
 
-
 Method detail
 -------------
 
@@ -84,7 +82,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: item(self, index: int) -> float
     :canonical: ansys.stk.core.stkutil.DoublesCollection.item

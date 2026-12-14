@@ -5,7 +5,6 @@ AngleType
 
    IntEnum
 
-
 .. py:currentmodule:: AngleType
 
 Overview

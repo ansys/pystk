@@ -28,7 +28,6 @@ Overview
               - Get the interface for configuring the SAR waveform pulse integration.
 
 
-
 Import detail
 -------------
 

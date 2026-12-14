@@ -43,7 +43,6 @@ Overview
               - Get or set the velocity time step property.
 
 
-
 Import detail
 -------------
 
@@ -79,11 +78,8 @@ Property detail
 
     Get or set the velocity time step property.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: apply_position_velocity(self) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.BasicManeuverTargetPositionVelocityNoisyBearingRange.apply_position_velocity
@@ -112,8 +108,6 @@ Method detail
 
         :obj:`~None`
 
-
-
 .. py:method:: set_base_dynamic_state_link_name(self, value: str) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.BasicManeuverTargetPositionVelocityNoisyBearingRange.set_base_dynamic_state_link_name
 
@@ -127,8 +121,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 

@@ -5,7 +5,6 @@ VolumetricSpatialCalculationEvaluationType
 
    IntEnum
 
-
 .. py:currentmodule:: VolumetricSpatialCalculationEvaluationType
 
 Overview

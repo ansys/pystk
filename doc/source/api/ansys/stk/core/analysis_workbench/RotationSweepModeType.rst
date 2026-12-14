@@ -5,7 +5,6 @@ RotationSweepModeType
 
    IntEnum
 
-
 .. py:currentmodule:: RotationSweepModeType
 
 Overview

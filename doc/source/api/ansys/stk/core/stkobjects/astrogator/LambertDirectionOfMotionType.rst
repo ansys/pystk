@@ -5,7 +5,6 @@ LambertDirectionOfMotionType
 
    IntEnum
 
-
 .. py:currentmodule:: LambertDirectionOfMotionType
 
 Overview

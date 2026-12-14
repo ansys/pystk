@@ -24,7 +24,6 @@ Overview
               - Rate of precession or spin. Uses AngleRate Dimension.
 
 
-
 Import detail
 -------------
 

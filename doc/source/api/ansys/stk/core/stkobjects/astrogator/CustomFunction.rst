@@ -5,7 +5,6 @@ CustomFunction
 
    IntEnum
 
-
 .. py:currentmodule:: CustomFunction
 
 Overview

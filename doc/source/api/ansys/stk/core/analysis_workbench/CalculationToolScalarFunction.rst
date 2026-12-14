@@ -54,7 +54,6 @@ Overview
               - Specify whether to use the input scalar calculation or the time elapsed from the input time instant. Set to true to use the scalar.
 
 
-
 Import detail
 -------------
 

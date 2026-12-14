@@ -24,7 +24,6 @@ Overview
               - Specify a pointable element of the 3D model associated with the object.
 
 
-
 Import detail
 -------------
 

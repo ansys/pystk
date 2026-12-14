@@ -51,7 +51,6 @@ Overview
               - Opt whether to set a stop  time for the procedure.
 
 
-
 Examples
 --------
 
@@ -135,11 +134,8 @@ Property detail
 
     Opt whether to set a stop  time for the procedure.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: set_interrupt_time(self, time: typing.Any) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureTimeOptions.set_interrupt_time
@@ -182,14 +178,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
 
 

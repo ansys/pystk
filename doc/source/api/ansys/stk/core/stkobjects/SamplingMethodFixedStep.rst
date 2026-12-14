@@ -26,7 +26,6 @@ Overview
               - Duration used to align sample times with UTC. Uses Time Dimension.
 
 
-
 Import detail
 -------------
 

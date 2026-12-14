@@ -24,7 +24,6 @@ Overview
               - Get a list of droplines from the MTO's current positions.
 
 
-
 Import detail
 -------------
 

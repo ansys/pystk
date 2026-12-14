@@ -5,7 +5,6 @@ Scenario3dPointSize
 
    IntEnum
 
-
 .. py:currentmodule:: Scenario3dPointSize
 
 Overview

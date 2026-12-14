@@ -104,11 +104,8 @@ Property detail
 
     DOP type data.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: is_method_supported(self, method: FigureOfMeritMethod) -> bool
     :canonical: ansys.stk.core.stkobjects.IFigureOfMeritDefinitionDilutionOfPrecision.is_method_supported
@@ -138,7 +135,6 @@ Method detail
 
         :obj:`~bool`
 
-
 .. py:method:: set_method(self, method: FigureOfMeritMethod) -> None
     :canonical: ansys.stk.core.stkobjects.IFigureOfMeritDefinitionDilutionOfPrecision.set_method
 
@@ -166,10 +162,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
 
 

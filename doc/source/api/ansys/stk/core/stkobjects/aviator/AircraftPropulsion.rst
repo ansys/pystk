@@ -38,7 +38,6 @@ Overview
               - Get or set the propulsion strategy type.
 
 
-
 Examples
 --------
 

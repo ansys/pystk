@@ -5,7 +5,6 @@ VehicleConsiderAnalysisType
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleConsiderAnalysisType
 
 Overview

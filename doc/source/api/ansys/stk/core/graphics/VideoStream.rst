@@ -73,7 +73,6 @@ Overview
               - Get the uri of the video.
 
 
-
 Import detail
 -------------
 
@@ -181,12 +180,8 @@ Property detail
 
     Get the uri of the video.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: close(self) -> None
     :canonical: ansys.stk.core.graphics.VideoStream.close
@@ -196,25 +191,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: pause(self) -> None
     :canonical: ansys.stk.core.graphics.VideoStream.pause
@@ -233,8 +209,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 .. py:method:: reinitialize_with_string_uri(self, uri: str) -> None
     :canonical: ansys.stk.core.graphics.VideoStream.reinitialize_with_string_uri
@@ -258,10 +232,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
 
 .. py:method:: stop(self) -> None
     :canonical: ansys.stk.core.graphics.VideoStream.stop

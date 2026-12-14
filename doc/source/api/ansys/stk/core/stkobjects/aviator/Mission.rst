@@ -41,7 +41,6 @@ Overview
               - Get the mission wind model.
 
 
-
 Examples
 --------
 
@@ -207,11 +206,8 @@ Property detail
 
     Get the mission wind model.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: get_first_invalid_procedure(self) -> IProcedure
     :canonical: ansys.stk.core.stkobjects.aviator.Mission.get_first_invalid_procedure
@@ -221,9 +217,5 @@ Method detail
     :Returns:
 
         :obj:`~IProcedure`
-
-
-
-
 
 

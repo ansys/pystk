@@ -33,7 +33,6 @@ Overview
               - Return a number of elements in collection.
 
 
-
 Import detail
 -------------
 
@@ -57,10 +56,8 @@ Property detail
 
     Return a number of elements in collection.
 
-
 Method detail
 -------------
-
 
 .. py:method:: item(self, index: int) -> DataProviderResultInterval
     :canonical: ansys.stk.core.stkobjects.DataProviderResultIntervalCollection.item

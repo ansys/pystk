@@ -5,7 +5,6 @@ TurnDirection
 
    IntEnum
 
-
 .. py:currentmodule:: TurnDirection
 
 Overview

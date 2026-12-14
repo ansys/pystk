@@ -28,7 +28,6 @@ Overview
               - Control whether the angle is measured as either Positive or Negative when the reference Vector is directed toward the plane's normal, or always positive.
 
 
-
 Import detail
 -------------
 

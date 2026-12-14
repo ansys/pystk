@@ -22,7 +22,6 @@ Overview
               - Get or set the runway heading that the aircraft will use.
 
 
-
 Examples
 --------
 

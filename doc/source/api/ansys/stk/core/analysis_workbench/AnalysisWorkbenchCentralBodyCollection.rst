@@ -37,7 +37,6 @@ Overview
               - Return a number of elements in the collection.
 
 
-
 Import detail
 -------------
 
@@ -61,7 +60,6 @@ Property detail
 
     Return a number of elements in the collection.
 
-
 Method detail
 -------------
 
@@ -78,7 +76,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
 
 .. py:method:: item(self, index: int) -> str
     :canonical: ansys.stk.core.analysis_workbench.AnalysisWorkbenchCentralBodyCollection.item

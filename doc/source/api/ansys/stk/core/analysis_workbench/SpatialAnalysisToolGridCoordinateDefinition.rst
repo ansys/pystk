@@ -37,7 +37,6 @@ Overview
               - Grid values method type.
 
 
-
 Import detail
 -------------
 
@@ -61,11 +60,8 @@ Property detail
 
     Grid values method type.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: set_custom(self, values: list) -> SpatialAnalysisToolGridValuesCustom
     :canonical: ansys.stk.core.analysis_workbench.SpatialAnalysisToolGridCoordinateDefinition.set_custom
@@ -120,4 +116,5 @@ Method detail
     :Returns:
 
         :obj:`~SpatialAnalysisToolGridValuesFixedNumberOfSteps`
+
 

@@ -34,7 +34,6 @@ Overview
               - Get or set the User Gain Factor.
 
 
-
 Import detail
 -------------
 

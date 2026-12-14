@@ -26,7 +26,6 @@ Overview
               - State config. property value
 
 
-
 Import detail
 -------------
 

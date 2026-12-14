@@ -44,7 +44,6 @@ Overview
               - Specify whether graphics attributes of the sensor are visible.
 
 
-
 Import detail
 -------------
 

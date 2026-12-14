@@ -5,7 +5,6 @@ SnapshotFileFormat
 
    IntEnum
 
-
 .. py:currentmodule:: SnapshotFileFormat
 
 Overview

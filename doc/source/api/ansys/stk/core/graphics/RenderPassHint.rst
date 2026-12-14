@@ -5,7 +5,6 @@ RenderPassHint
 
    IntEnum
 
-
 .. py:currentmodule:: RenderPassHint
 
 Overview

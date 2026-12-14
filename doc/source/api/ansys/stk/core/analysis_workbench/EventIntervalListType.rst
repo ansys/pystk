@@ -5,7 +5,6 @@ EventIntervalListType
 
    IntEnum
 
-
 .. py:currentmodule:: EventIntervalListType
 
 Overview

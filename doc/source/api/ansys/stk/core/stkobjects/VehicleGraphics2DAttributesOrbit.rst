@@ -32,7 +32,6 @@ Overview
               - Opt whether to show the satellite's orbit marker.
 
 
-
 Import detail
 -------------
 

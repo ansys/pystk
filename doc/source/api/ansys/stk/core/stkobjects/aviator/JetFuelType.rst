@@ -5,7 +5,6 @@ JetFuelType
 
    IntEnum
 
-
 .. py:currentmodule:: JetFuelType
 
 Overview

@@ -39,7 +39,6 @@ Overview
               - Return the number of elements in a collection.
 
 
-
 Import detail
 -------------
 
@@ -63,7 +62,6 @@ Property detail
 
     Return the number of elements in a collection.
 
-
 Method detail
 -------------
 
@@ -75,7 +73,6 @@ Method detail
     :Returns:
 
         :obj:`~VehicleGraphics3DBPlaneTemplate`
-
 
 .. py:method:: item(self, index: int) -> VehicleGraphics3DBPlaneTemplate
     :canonical: ansys.stk.core.stkobjects.VehicleGraphics3DBPlaneTemplatesCollection.item

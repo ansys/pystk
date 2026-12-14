@@ -45,7 +45,6 @@ Overview
               - Get or set whether to use Aero/Propulsion fuel flow.
 
 
-
 Import detail
 -------------
 
@@ -93,11 +92,8 @@ Property detail
 
     Get or set whether to use Aero/Propulsion fuel flow.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: get_as_catalog_item(self) -> ICatalogItem
     :canonical: ansys.stk.core.stkobjects.aviator.AircraftBasicLandingModel.get_as_catalog_item
@@ -107,12 +103,6 @@ Method detail
     :Returns:
 
         :obj:`~ICatalogItem`
-
-
-
-
-
-
 
 .. py:method:: set_landing_speed(self, airspeed_type: AirspeedType, airspeed: float) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.AircraftBasicLandingModel.set_landing_speed
@@ -129,6 +119,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

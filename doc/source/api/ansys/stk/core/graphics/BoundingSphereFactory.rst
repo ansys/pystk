@@ -31,7 +31,6 @@ Overview
               - Get the bounding sphere of maximum possible radius.
 
 
-
 Import detail
 -------------
 
@@ -48,7 +47,6 @@ Property detail
     :type: BoundingSphere
 
     Get the bounding sphere of maximum possible radius.
-
 
 Method detail
 -------------

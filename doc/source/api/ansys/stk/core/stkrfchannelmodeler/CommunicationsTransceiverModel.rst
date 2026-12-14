@@ -24,7 +24,6 @@ Overview
               - Get the transceiver's waveform settings.
 
 
-
 Import detail
 -------------
 

@@ -45,7 +45,6 @@ Overview
               - Return the number of lat lons.
 
 
-
 Examples
 --------
 
@@ -91,7 +90,6 @@ Property detail
 
     Return the number of lat lons.
 
-
 Method detail
 -------------
 
@@ -110,7 +108,6 @@ Method detail
     :Returns:
 
         :obj:`~AreaTypePattern`
-
 
 .. py:method:: insert(self, lat: typing.Any, lon: typing.Any, index: int) -> AreaTypePattern
     :canonical: ansys.stk.core.stkobjects.AreaTypePatternCollection.insert

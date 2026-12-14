@@ -5,7 +5,6 @@ FigureOfMeritGraphics2DFloatingPointFormat
 
    IntEnum
 
-
 .. py:currentmodule:: FigureOfMeritGraphics2DFloatingPointFormat
 
 Overview

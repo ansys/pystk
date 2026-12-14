@@ -24,7 +24,6 @@ Overview
               - Get or set the HFSS far field data pattern file.
 
 
-
 Import detail
 -------------
 

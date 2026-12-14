@@ -35,7 +35,6 @@ Overview
               - Get the interface for configuring the search/track waveform.
 
 
-
 Import detail
 -------------
 
@@ -59,10 +58,8 @@ Property detail
 
     Get the interface for configuring the search/track waveform.
 
-
 Method detail
 -------------
-
 
 .. py:method:: set_waveform_type(self, value: RadarWaveformSearchTrackType) -> None
     :canonical: ansys.stk.core.stkobjects.RadarModeBistaticReceiverSearchTrack.set_waveform_type

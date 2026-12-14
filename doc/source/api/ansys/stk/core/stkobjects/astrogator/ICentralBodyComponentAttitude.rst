@@ -7,12 +7,12 @@ ICentralBodyComponentAttitude
 
 .. py:currentmodule:: ICentralBodyComponentAttitude
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects.astrogator import ICentralBodyComponentAttitude
-
 
 

@@ -34,7 +34,6 @@ Overview
               - Curvature of the arc between the current waypoint and the next waypoint. A smaller turn radius produces a sharper curve in the arc. Uses Distance Dimension.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ FuelFlowType
 
    IntEnum
 
-
 .. py:currentmodule:: FuelFlowType
 
 Overview

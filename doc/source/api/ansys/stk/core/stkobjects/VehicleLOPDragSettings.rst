@@ -30,7 +30,6 @@ Overview
               - Opt whether to use osculating altitude, which uses a short period variation due to J2 perturbations when calculating altitude.
 
 
-
 Import detail
 -------------
 

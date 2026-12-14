@@ -26,7 +26,6 @@ Overview
               - Get or set the propeller diameter.
 
 
-
 Import detail
 -------------
 

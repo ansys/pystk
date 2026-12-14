@@ -5,7 +5,6 @@ DataProviderType
 
    IntEnum
 
-
 .. py:currentmodule:: DataProviderType
 
 Overview

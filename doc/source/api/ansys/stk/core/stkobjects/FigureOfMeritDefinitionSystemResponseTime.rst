@@ -42,7 +42,6 @@ Overview
               - Get or set the value in seconds to be used during the computation of satisfaction intervals.
 
 
-
 Import detail
 -------------
 

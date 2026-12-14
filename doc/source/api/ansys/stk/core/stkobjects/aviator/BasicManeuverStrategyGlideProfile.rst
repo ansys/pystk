@@ -57,7 +57,6 @@ Overview
               - Get the powered cruise thrust model.
 
 
-
 Import detail
 -------------
 
@@ -141,28 +140,8 @@ Property detail
 
     Get the powered cruise thrust model.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_airspeed(self, airspeed_type: AirspeedType, airspeed: float) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.BasicManeuverStrategyGlideProfile.set_airspeed
@@ -195,4 +174,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

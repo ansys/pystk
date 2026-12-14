@@ -53,7 +53,6 @@ Overview
               - Opt whether to use the afterburner if it is possible.
 
 
-
 Import detail
 -------------
 
@@ -113,16 +112,8 @@ Property detail
 
     Opt whether to use the afterburner if it is possible.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
 
 .. py:method:: get_as_catalog_item(self) -> ICatalogItem
     :canonical: ansys.stk.core.stkobjects.aviator.AircraftAdvancedTakeoffModel.get_as_catalog_item
@@ -176,9 +167,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
 
 

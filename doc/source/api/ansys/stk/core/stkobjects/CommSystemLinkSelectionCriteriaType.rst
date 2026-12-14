@@ -5,7 +5,6 @@ CommSystemLinkSelectionCriteriaType
 
    IntEnum
 
-
 .. py:currentmodule:: CommSystemLinkSelectionCriteriaType
 
 Overview

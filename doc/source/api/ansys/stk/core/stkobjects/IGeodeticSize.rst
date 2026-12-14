@@ -7,12 +7,12 @@ IGeodeticSize
 
 .. py:currentmodule:: IGeodeticSize
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects import IGeodeticSize
-
 
 

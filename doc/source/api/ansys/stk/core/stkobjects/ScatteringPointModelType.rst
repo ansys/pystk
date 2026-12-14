@@ -5,7 +5,6 @@ ScatteringPointModelType
 
    IntEnum
 
-
 .. py:currentmodule:: ScatteringPointModelType
 
 Overview

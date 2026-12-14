@@ -5,7 +5,6 @@ WaveformSelectionStrategyType
 
    IntEnum
 
-
 .. py:currentmodule:: WaveformSelectionStrategyType
 
 Overview

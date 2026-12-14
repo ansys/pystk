@@ -32,7 +32,6 @@ Overview
               - Get or set the range broadening factor.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ SetHint
 
    IntEnum
 
-
 .. py:currentmodule:: SetHint
 
 Overview

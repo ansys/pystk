@@ -28,7 +28,6 @@ Overview
               - Get the link/embed controller for managing the tropospheric scintillation loss model component.
 
 
-
 Import detail
 -------------
 

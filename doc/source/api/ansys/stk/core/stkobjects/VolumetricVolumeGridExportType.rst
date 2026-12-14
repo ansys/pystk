@@ -5,7 +5,6 @@ VolumetricVolumeGridExportType
 
    IntEnum
 
-
 .. py:currentmodule:: VolumetricVolumeGridExportType
 
 Overview

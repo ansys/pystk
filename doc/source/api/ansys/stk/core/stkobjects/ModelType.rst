@@ -5,7 +5,6 @@ ModelType
 
    IntEnum
 
-
 .. py:currentmodule:: ModelType
 
 Overview

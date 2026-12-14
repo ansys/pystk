@@ -5,7 +5,6 @@ BeamformerType
 
    IntEnum
 
-
 .. py:currentmodule:: BeamformerType
 
 Overview

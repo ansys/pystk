@@ -5,7 +5,6 @@ SpaceEnvironmentCrresProtonActivity
 
    IntEnum
 
-
 .. py:currentmodule:: SpaceEnvironmentCrresProtonActivity
 
 Overview

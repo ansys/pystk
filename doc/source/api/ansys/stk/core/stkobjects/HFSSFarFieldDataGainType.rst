@@ -5,7 +5,6 @@ HFSSFarFieldDataGainType
 
    IntEnum
 
-
 .. py:currentmodule:: HFSSFarFieldDataGainType
 
 Overview

@@ -26,7 +26,6 @@ Overview
               - Get or set the central body of the component.
 
 
-
 Import detail
 -------------
 

@@ -24,7 +24,6 @@ Overview
               - Get or set the method used to detect gradients in the source raster.
 
 
-
 Import detail
 -------------
 

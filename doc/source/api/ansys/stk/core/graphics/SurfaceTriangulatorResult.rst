@@ -32,7 +32,6 @@ Overview
               - Get the granularity used when the triangulation was computed. Lower granularities are more precise but create more triangles.
 
 
-
 Import detail
 -------------
 

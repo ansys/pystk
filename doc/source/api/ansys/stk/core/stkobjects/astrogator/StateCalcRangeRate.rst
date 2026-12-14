@@ -24,7 +24,6 @@ Overview
               - The coordinate system within which the element is defined.
 
 
-
 Import detail
 -------------
 

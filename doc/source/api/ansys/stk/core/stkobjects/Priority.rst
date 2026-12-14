@@ -24,7 +24,6 @@ Overview
               - Get or set the target's priority value.
 
 
-
 Import detail
 -------------
 

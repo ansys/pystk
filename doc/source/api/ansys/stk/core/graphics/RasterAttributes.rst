@@ -49,7 +49,6 @@ Overview
               - Get the width of the raster in pixels.
 
 
-
 Import detail
 -------------
 
@@ -121,11 +120,8 @@ Property detail
 
     Get the width of the raster in pixels.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: has_band(self, band: RasterBand) -> bool
     :canonical: ansys.stk.core.graphics.RasterAttributes.has_band
@@ -140,12 +136,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
-
-
-
-
 
 

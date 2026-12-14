@@ -52,7 +52,6 @@ Overview
               - Get or set the roll turn direction for a Smooth Accel basic maneuver strategy.
 
 
-
 Import detail
 -------------
 

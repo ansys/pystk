@@ -28,7 +28,6 @@ Overview
               - Geodetic impact longitude. Uses Longitude Dimension.
 
 
-
 Import detail
 -------------
 

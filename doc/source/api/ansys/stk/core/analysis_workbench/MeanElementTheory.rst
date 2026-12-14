@@ -5,7 +5,6 @@ MeanElementTheory
 
    IntEnum
 
-
 .. py:currentmodule:: MeanElementTheory
 
 Overview

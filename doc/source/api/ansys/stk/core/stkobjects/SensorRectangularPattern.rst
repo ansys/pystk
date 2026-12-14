@@ -28,7 +28,6 @@ Overview
               - The angle from the boresight (Z) direction to the edge of the sensor in the YZ plane of the sensor's coordinate system. Uses Angle Dimension.
 
 
-
 Import detail
 -------------
 

@@ -31,8 +31,6 @@ Import detail
 
     from ansys.stk.core.stkobjects import AreaTargetCommonTasks
 
-
-
 Method detail
 -------------
 
@@ -67,4 +65,5 @@ Method detail
     :Returns:
 
         :obj:`~AreaTypePatternCollection`
+
 

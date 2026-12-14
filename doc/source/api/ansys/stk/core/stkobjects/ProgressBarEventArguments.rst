@@ -37,7 +37,6 @@ Overview
               - Return the current progress status. The value returned is greater or equal to 0 and less or equal to 100.
 
 
-
 Import detail
 -------------
 
@@ -73,10 +72,8 @@ Property detail
 
     Return the current progress status. The value returned is greater or equal to 0 and less or equal to 100.
 
-
 Method detail
 -------------
-
 
 .. py:method:: cancel(self) -> None
     :canonical: ansys.stk.core.stkobjects.ProgressBarEventArguments.cancel
@@ -86,7 +83,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 

@@ -5,7 +5,6 @@ DemodulatorModelType
 
    IntEnum
 
-
 .. py:currentmodule:: DemodulatorModelType
 
 Overview

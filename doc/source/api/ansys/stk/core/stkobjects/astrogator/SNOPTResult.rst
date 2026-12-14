@@ -42,7 +42,6 @@ Overview
               - Get or set the factor by which the constraint error is to be multiplied.
 
 
-
 Import detail
 -------------
 

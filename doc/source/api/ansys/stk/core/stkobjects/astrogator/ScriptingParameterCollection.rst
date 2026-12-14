@@ -53,7 +53,6 @@ Overview
               - Return the RuntimeTypeInfo interface to access properties at runtime.
 
 
-
 Import detail
 -------------
 
@@ -83,7 +82,6 @@ Property detail
 
     Return the RuntimeTypeInfo interface to access properties at runtime.
 
-
 Method detail
 -------------
 
@@ -100,7 +98,6 @@ Method detail
     :Returns:
 
         :obj:`~ScriptingParameter`
-
 
 .. py:method:: cut(self, index_or_name: typing.Any) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.ScriptingParameterCollection.cut
@@ -180,7 +177,6 @@ Method detail
     :Returns:
 
         :obj:`~ScriptingParameter`
-
 
 .. py:method:: remove(self, index_or_name: typing.Any) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.ScriptingParameterCollection.remove

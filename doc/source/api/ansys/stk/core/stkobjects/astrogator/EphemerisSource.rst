@@ -5,7 +5,6 @@ EphemerisSource
 
    IntEnum
 
-
 .. py:currentmodule:: EphemerisSource
 
 Overview

@@ -37,7 +37,6 @@ Overview
               - Return the number of elements in the collection.
 
 
-
 Import detail
 -------------
 
@@ -61,7 +60,6 @@ Property detail
 
     Return the number of elements in the collection.
 
-
 Method detail
 -------------
 
@@ -80,7 +78,6 @@ Method detail
     :Returns:
 
         :obj:`~RadarCrossSectionFrequencyBand`
-
 
 .. py:method:: item(self, index: int) -> RadarCrossSectionFrequencyBand
     :canonical: ansys.stk.core.stkobjects.RadarCrossSectionFrequencyBandCollection.item

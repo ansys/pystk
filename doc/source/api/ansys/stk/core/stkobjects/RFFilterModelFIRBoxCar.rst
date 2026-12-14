@@ -26,7 +26,6 @@ Overview
               - Get or set the sampling frequency.
 
 
-
 Import detail
 -------------
 

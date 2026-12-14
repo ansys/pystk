@@ -43,7 +43,6 @@ Overview
               - True if using approximate altitude formula (enforced on embedded models).
 
 
-
 Import detail
 -------------
 
@@ -85,7 +84,6 @@ Property detail
 
     True if using approximate altitude formula (enforced on embedded models).
 
-
 Method detail
 -------------
 
@@ -103,9 +101,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
 .. py:method:: low_altitude_atmosphere_density_model(self, value: IComponentInfo) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.BlendedDensity.low_altitude_atmosphere_density_model
 
@@ -119,8 +114,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 

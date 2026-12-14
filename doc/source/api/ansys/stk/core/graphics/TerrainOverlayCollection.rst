@@ -69,7 +69,6 @@ Overview
               - Get whether or not the collection is read only.
 
 
-
 Import detail
 -------------
 
@@ -98,7 +97,6 @@ Property detail
     :type: bool
 
     Get whether or not the collection is read only.
-
 
 Method detail
 -------------
@@ -210,7 +208,6 @@ Method detail
 
         :obj:`~bool`
 
-
 .. py:method:: index_of(self, terrain_overlay: ITerrainOverlay) -> int
     :canonical: ansys.stk.core.graphics.TerrainOverlayCollection.index_of
 
@@ -238,7 +235,6 @@ Method detail
     :Returns:
 
         :obj:`~int`
-
 
 .. py:method:: item(self, index: int) -> ITerrainOverlay
     :canonical: ansys.stk.core.graphics.TerrainOverlayCollection.item

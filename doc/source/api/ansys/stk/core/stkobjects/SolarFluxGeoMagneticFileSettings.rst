@@ -28,7 +28,6 @@ Overview
               - Select a  method for updating the geomagnetic flux update rate.
 
 
-
 Import detail
 -------------
 

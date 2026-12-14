@@ -71,7 +71,6 @@ Overview
               - Return well-known systems.
 
 
-
 Examples
 --------
 
@@ -491,19 +490,8 @@ Property detail
 
     Return well-known systems.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: import_components(self, filename: str) -> AnalysisWorkbenchComponentCollection
     :canonical: ansys.stk.core.analysis_workbench.AnalysisWorkbenchComponentProvider.import_components
@@ -519,9 +507,6 @@ Method detail
 
         :obj:`~AnalysisWorkbenchComponentCollection`
 
-
-
-
 .. py:method:: supports(self, feature: VectorGeometryToolComponentType) -> bool
     :canonical: ansys.stk.core.analysis_workbench.AnalysisWorkbenchComponentProvider.supports
 
@@ -535,11 +520,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
-
-
-
 
 

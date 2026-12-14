@@ -5,7 +5,6 @@ TextOutlineStyle
 
    IntEnum
 
-
 .. py:currentmodule:: TextOutlineStyle
 
 Overview

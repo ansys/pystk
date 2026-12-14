@@ -5,7 +5,6 @@ CircularApertureInputType
 
    IntEnum
 
-
 .. py:currentmodule:: CircularApertureInputType
 
 Overview

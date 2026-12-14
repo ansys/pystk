@@ -7,12 +7,12 @@ IPropagator
 
 .. py:currentmodule:: IPropagator
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects import IPropagator
-
 
 

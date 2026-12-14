@@ -5,7 +5,6 @@ IPOPTGoal
 
    IntEnum
 
-
 .. py:currentmodule:: IPOPTGoal
 
 Overview

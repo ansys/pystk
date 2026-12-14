@@ -5,7 +5,6 @@ RadarActivityType
 
    IntEnum
 
-
 .. py:currentmodule:: RadarActivityType
 
 Overview

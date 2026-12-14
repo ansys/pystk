@@ -53,7 +53,6 @@ Overview
               - Use the selected object as the grid seed.
 
 
-
 Import detail
 -------------
 
@@ -137,27 +136,8 @@ Property detail
 
     Use the selected object as the grid seed.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_points_detic(self, lla_points: list) -> None
     :canonical: ansys.stk.core.stkobjects.CoveragePointDefinition.set_points_detic
@@ -172,8 +152,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 

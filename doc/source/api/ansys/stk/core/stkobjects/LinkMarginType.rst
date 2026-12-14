@@ -5,7 +5,6 @@ LinkMarginType
 
    IntEnum
 
-
 .. py:currentmodule:: LinkMarginType
 
 Overview

@@ -35,8 +35,6 @@ Import detail
 
     from ansys.stk.core.analysis_workbench import AnalysisWorkbenchCentralBodyReference
 
-
-
 Method detail
 -------------
 
@@ -76,4 +74,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

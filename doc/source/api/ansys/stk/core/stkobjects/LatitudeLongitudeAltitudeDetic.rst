@@ -28,7 +28,6 @@ Overview
               - Longitude: angle in x-y plane from x towards y. Uses Longitude Dimension.
 
 
-
 Import detail
 -------------
 

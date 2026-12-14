@@ -5,7 +5,6 @@ ChainParentPlatformRestriction
 
    IntEnum
 
-
 .. py:currentmodule:: ChainParentPlatformRestriction
 
 Overview

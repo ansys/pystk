@@ -47,7 +47,6 @@ Overview
               - Get or set the border wall's translucency percentage, where 100% = invisible.
 
 
-
 Import detail
 -------------
 
@@ -113,7 +112,6 @@ Property detail
 
     Get or set the border wall's translucency percentage, where 100% = invisible.
 
-
 Method detail
 -------------
 
@@ -130,22 +128,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 

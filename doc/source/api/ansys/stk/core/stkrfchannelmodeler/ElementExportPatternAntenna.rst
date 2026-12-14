@@ -24,7 +24,6 @@ Overview
               - Get or set the HFSS element export pattern file.
 
 
-
 Import detail
 -------------
 

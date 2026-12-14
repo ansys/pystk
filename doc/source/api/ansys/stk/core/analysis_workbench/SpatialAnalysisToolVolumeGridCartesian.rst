@@ -30,7 +30,6 @@ Overview
               - Return Z Coordinates parameters for the Cartesian system.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ AccessConstraintType
 
    IntEnum
 
-
 .. py:currentmodule:: AccessConstraintType
 
 Overview

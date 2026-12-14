@@ -41,7 +41,6 @@ Overview
               - The time array when Evaluation of spatial calculation at times from time array is used.
 
 
-
 Import detail
 -------------
 
@@ -89,14 +88,8 @@ Property detail
 
     The time array when Evaluation of spatial calculation at times from time array is used.
 
-
 Method detail
 -------------
-
-
-
-
-
 
 .. py:method:: set_spatial_calcuation_evaluation_type(self, spatial_calc_eval_type: VolumetricSpatialCalculationEvaluationType) -> None
     :canonical: ansys.stk.core.stkobjects.VolumetricAnalysisInterval.set_spatial_calcuation_evaluation_type
@@ -111,8 +104,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 

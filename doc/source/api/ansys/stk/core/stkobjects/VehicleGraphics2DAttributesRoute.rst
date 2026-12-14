@@ -28,7 +28,6 @@ Overview
               - Opt whether to show the vehicle's route marker.
 
 
-
 Import detail
 -------------
 

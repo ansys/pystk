@@ -33,7 +33,6 @@ Overview
               - Get the interface for configuring the search/track waveform.
 
 
-
 Import detail
 -------------
 
@@ -50,7 +49,6 @@ Property detail
     :type: IRadarWaveformSearchTrack
 
     Get the interface for configuring the search/track waveform.
-
 
 Method detail
 -------------

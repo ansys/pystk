@@ -5,7 +5,6 @@ SensorPattern
 
    IntEnum
 
-
 .. py:currentmodule:: SensorPattern
 
 Overview

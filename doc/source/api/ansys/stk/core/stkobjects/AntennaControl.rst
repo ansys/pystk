@@ -30,7 +30,6 @@ Overview
               - Get an array of available antenna objects that this object can link to and use.
 
 
-
 Import detail
 -------------
 
