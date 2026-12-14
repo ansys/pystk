@@ -39,18 +39,18 @@ __all__ = ["AccessCriterion", "AccessStoppingCondition", "AsTriggerCondition", "
 "CalculationObjectRelativePosition", "CalculationObjectSunPosition", "CentralBodyAttitude", "CentralBodyComponent",
 "CentralBodyComponentAttitudeIAU1994", "CentralBodyComponentAttitudeRotationCoefficientsFile",
 "CentralBodyComponentCollection", "CentralBodyComponentEphemerisAnalyticOrbit", "CentralBodyComponentEphemerisFile",
-"CentralBodyComponentEphemerisJPLDesignExplorerOptimizer", "CentralBodyComponentEphemerisJPLSpice",
-"CentralBodyComponentEphemerisPlanetary", "CentralBodyComponentGravityModel", "CentralBodyComponentShapeOblateSpheroid",
-"CentralBodyComponentShapeSphere", "CentralBodyComponentShapeTriaxialEllipsoid", "CentralBodyEphemeris",
-"CentralBodyGravityModel", "CentralBodyShape", "Cira72Function", "ClearEphemerisDirection",
-"CoefficientRungeKuttaV8th9th", "ComplexNumber", "ConstraintCollection", "ConstraintSign", "ControlAdvanced",
-"ControlEngineConstant", "ControlEngineConstantAcceleration", "ControlEngineCustom", "ControlEngineIon",
-"ControlEngineModelPolynomial", "ControlEngineThrottleTable", "ControlFollow", "ControlInitState", "ControlLaunch",
-"ControlManeuver", "ControlOrbitStateValue", "ControlPowerInternal", "ControlPowerProcessed", "ControlPowerSolarArray",
-"ControlRepeatingGroundTrackErr", "ControlStoppingCondition", "ControlThrusters", "ControlUpdate",
-"ConvergenceCriteria", "Criteria", "Criterion", "CustomFunction", "CustomFunctionScriptEngine", "DTM2012", "DTM2020",
-"DensityModelPlugin", "DerivativeCalculationMethod", "DesignCR3BPObject", "DesignCR3BPObjectCollection",
-"DesignCR3BPSetup", "DesignER3BPObject", "DesignER3BPObjectCollection", "DesignER3BPSetup", "DifferenceOrder",
+"CentralBodyComponentEphemerisJPLDE", "CentralBodyComponentEphemerisJPLSpice", "CentralBodyComponentEphemerisPlanetary",
+"CentralBodyComponentGravityModel", "CentralBodyComponentShapeOblateSpheroid", "CentralBodyComponentShapeSphere",
+"CentralBodyComponentShapeTriaxialEllipsoid", "CentralBodyEphemeris", "CentralBodyGravityModel", "CentralBodyShape",
+"Cira72Function", "ClearEphemerisDirection", "CoefficientRungeKuttaV8th9th", "ComplexNumber", "ConstraintCollection",
+"ConstraintSign", "ControlAdvanced", "ControlEngineConstant", "ControlEngineConstantAcceleration",
+"ControlEngineCustom", "ControlEngineIon", "ControlEngineModelPolynomial", "ControlEngineThrottleTable",
+"ControlFollow", "ControlInitState", "ControlLaunch", "ControlManeuver", "ControlOrbitStateValue",
+"ControlPowerInternal", "ControlPowerProcessed", "ControlPowerSolarArray", "ControlRepeatingGroundTrackErr",
+"ControlStoppingCondition", "ControlThrusters", "ControlUpdate", "ConvergenceCriteria", "Criteria", "Criterion",
+"CustomFunction", "CustomFunctionScriptEngine", "DTM2012", "DTM2020", "DensityModelPlugin",
+"DerivativeCalculationMethod", "DesignCR3BPObject", "DesignCR3BPObjectCollection", "DesignCR3BPSetup",
+"DesignER3BPObject", "DesignER3BPObjectCollection", "DesignER3BPSetup", "DifferenceOrder",
 "DifferentialCorrectorControl", "DifferentialCorrectorControlCollection", "DifferentialCorrectorResult",
 "DifferentialCorrectorResultCollection", "DifferentialCorrectorScalingMethod", "DisplaySystemGeocentric",
 "DisplaySystemGeodetic", "DragCorrectionType", "DragModelPlugin", "DragModelType", "DrawPerturbation",
@@ -70,15 +70,15 @@ __all__ = ["AccessCriterion", "AccessStoppingCondition", "AsTriggerCondition", "
 "GridSearchControlCollection", "GridSearchDesiredOperation", "GridSearchResult", "GridSearchResultCollection",
 "HPOPPluginFunction", "HarrisPriester", "IAttitudeControl", "IAttitudeControlFinite", "IAttitudeControlImpulsive",
 "IAttitudeControlOptimalFinite", "IBurnout", "ICentralBodyComponentAttitude", "ICentralBodyComponentEphemeris",
-"ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides", "ICentralBodyComponentShape", "IDisplaySystem", "IElement",
-"IMCSSegment", "IMCSSequence", "IManeuver", "INumericalIntegrator", "IPOPTControl", "IPOPTControlCollection",
-"IPOPTGoal", "IPOPTResult", "IPOPTResultCollection", "IProfile", "IStoppingConditionComponent", "IdealOrbitRadius",
-"ImpulsiveDeltaVRepresentation", "Jacchia1960", "Jacchia1970", "Jacchia1971", "JacchiaBowman2008", "JacchiaRoberts",
-"LambertDirectionOfMotionType", "LambertOrbitalEnergyType", "LambertSolutionOptionType", "LambertTargetCoordinateType",
-"Language", "LaunchDisplaySystem", "LightingCondition", "LightingStoppingCondition", "MCSBackwardSequence", "MCSDriver",
-"MCSEnd", "MCSFollow", "MCSHold", "MCSInitialState", "MCSLaunch", "MCSManeuver", "MCSOptions", "MCSPropagate",
-"MCSReturn", "MCSSegmentCollection", "MCSSegmentProperties", "MCSSequence", "MCSStop", "MCSTargetSequence", "MCSUpdate",
-"MSIS1986", "MSISE1990", "ManeuverFinite", "ManeuverFinitePropagator", "ManeuverImpulsive", "ManeuverOptimalFinite",
+"ICentralBodyComponentShape", "IDisplaySystem", "IElement", "IMCSSegment", "IMCSSequence", "IManeuver",
+"INumericalIntegrator", "IPOPTControl", "IPOPTControlCollection", "IPOPTGoal", "IPOPTResult", "IPOPTResultCollection",
+"IProfile", "IStoppingConditionComponent", "IdealOrbitRadius", "ImpulsiveDeltaVRepresentation", "Jacchia1960",
+"Jacchia1970", "Jacchia1971", "JacchiaBowman2008", "JacchiaRoberts", "LambertDirectionOfMotionType",
+"LambertOrbitalEnergyType", "LambertSolutionOptionType", "LambertTargetCoordinateType", "Language",
+"LaunchDisplaySystem", "LightingCondition", "LightingStoppingCondition", "MCSBackwardSequence", "MCSDriver", "MCSEnd",
+"MCSFollow", "MCSHold", "MCSInitialState", "MCSLaunch", "MCSManeuver", "MCSOptions", "MCSPropagate", "MCSReturn",
+"MCSSegmentCollection", "MCSSegmentProperties", "MCSSequence", "MCSStop", "MCSTargetSequence", "MCSUpdate", "MSIS1986",
+"MSISE1990", "ManeuverFinite", "ManeuverFinitePropagator", "ManeuverImpulsive", "ManeuverOptimalFinite",
 "ManeuverOptimalFiniteBounds", "ManeuverOptimalFiniteFinalBoundaryConditions",
 "ManeuverOptimalFiniteInitialBoundaryConditions", "ManeuverOptimalFinitePathBoundaryConditions",
 "ManeuverOptimalFiniteSNOPTOptimizer", "ManeuverOptimalFiniteSteeringNodeCollection",
@@ -2245,14 +2245,14 @@ class GravitationalParameterSource(IntEnum):
     """Cb File."""
     CENTRAL_BODY_FILE_SYSTEM = 1
     """Cb File -  System."""
-    DESIGN_EXPLORER_OPTIMIZER_FILE = 2
+    DE_FILE = 2
     """DE File."""
     GRAVITY_FILE = 3
     """Gravity File."""
 
 GravitationalParameterSource.CENTRAL_BODY_FILE.__doc__ = "Cb File."
 GravitationalParameterSource.CENTRAL_BODY_FILE_SYSTEM.__doc__ = "Cb File -  System."
-GravitationalParameterSource.DESIGN_EXPLORER_OPTIMIZER_FILE.__doc__ = "DE File."
+GravitationalParameterSource.DE_FILE.__doc__ = "DE File."
 GravitationalParameterSource.GRAVITY_FILE.__doc__ = "Gravity File."
 
 agcls.AgTypeNameMap["GravitationalParameterSource"] = GravitationalParameterSource
@@ -2651,7 +2651,7 @@ class GravParameterSource(IntEnum):
 
     CENTRAL_BODY_FILE = 0
     """The Cb file provided with STK; uses the default, body centered gravity source for the central body."""
-    DESIGN_EXPLORER_OPTIMIZER_FILE = 1
+    DE_FILE = 1
     """A DE file; body centered for the inner planets and barycentered for the outer planets."""
     USER = 2
     """User defined; requires you to specify the mu value of the Gravitational Parameter."""
@@ -2659,7 +2659,7 @@ class GravParameterSource(IntEnum):
     """The Cb file provided with STK; uses the default, barycentered gravity source for the central body."""
 
 GravParameterSource.CENTRAL_BODY_FILE.__doc__ = "The Cb file provided with STK; uses the default, body centered gravity source for the central body."
-GravParameterSource.DESIGN_EXPLORER_OPTIMIZER_FILE.__doc__ = "A DE file; body centered for the inner planets and barycentered for the outer planets."
+GravParameterSource.DE_FILE.__doc__ = "A DE file; body centered for the inner planets and barycentered for the outer planets."
 GravParameterSource.USER.__doc__ = "User defined; requires you to specify the mu value of the Gravitational Parameter."
 GravParameterSource.CENTRAL_BODY_FILE_SYSTEM.__doc__ = "The Cb file provided with STK; uses the default, barycentered gravity source for the central body."
 
@@ -2670,7 +2670,7 @@ class EphemerisSource(IntEnum):
 
     CENTRAL_BODY_FILE = 0
     """The Cb file provided with STK; uses the default ephemeris source for that central body."""
-    DESIGN_EXPLORER_OPTIMIZER_FILE = 1
+    DE_FILE = 1
     """A DE file; body centered for the inner planets and barycentered for the outer planets."""
     SPICE_BARY = 2
     """A SPICE file, barycentered; uses the entire planetary system as a single effect, with the system center as the point mass."""
@@ -2678,7 +2678,7 @@ class EphemerisSource(IntEnum):
     """A SPICE file, body centered; uses only the planet as the effect, with the planet's center as the point mass."""
 
 EphemerisSource.CENTRAL_BODY_FILE.__doc__ = "The Cb file provided with STK; uses the default ephemeris source for that central body."
-EphemerisSource.DESIGN_EXPLORER_OPTIMIZER_FILE.__doc__ = "A DE file; body centered for the inner planets and barycentered for the outer planets."
+EphemerisSource.DE_FILE.__doc__ = "A DE file; body centered for the inner planets and barycentered for the outer planets."
 EphemerisSource.SPICE_BARY.__doc__ = "A SPICE file, barycentered; uses the entire planetary system as a single effect, with the system center as the point mass."
 EphemerisSource.SPICE_BODY.__doc__ = "A SPICE file, body centered; uses only the planet as the effect, with the planet's center as the point mass."
 
@@ -4199,54 +4199,6 @@ class ICentralBodyComponentAttitude(object):
 
 agcls.AgClassCatalog.add_catalog_entry((4865912021769373822, 14691633511075142555), ICentralBodyComponentAttitude)
 agcls.AgTypeNameMap["ICentralBodyComponentAttitude"] = ICentralBodyComponentAttitude
-
-class ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides(ICentralBodyComponentEphemeris):
-    """Properties for the JPL DE ephemeris source."""
-
-    _num_methods = 2
-    _vtable_offset = ICentralBodyComponentEphemeris._vtable_offset + ICentralBodyComponentEphemeris._num_methods
-    _get_jplde_filename_method_offset = 1
-    _set_jplde_filename_method_offset = 2
-    _metadata = {
-        "iid_data" : (4675848925889480937, 7499602249794597506),
-        "vtable_reference" : ICentralBodyComponentEphemeris._vtable_offset + ICentralBodyComponentEphemeris._num_methods - 1,
-    }
-    _property_names = {}
-    def __init__(self, source_object=None):
-        """Construct an object of type ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides."""
-        initialize_from_source_object(self, source_object, ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides)
-    def _private_init(self, intf:InterfaceProxy):
-        self.__dict__["_intf"] = intf
-        ICentralBodyComponentEphemeris._private_init(self, intf)
-    def __eq__(self, other):
-        """Check equality of the underlying STK references."""
-        return agcls.compare_com_objects(self, other)
-    def _get_property(self, attrname):
-        return get_interface_property(attrname, ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides)
-    def __setattr__(self, attrname, value):
-        """Attempt to assign an attribute."""
-        set_interface_attribute(self, attrname, value, ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides, ICentralBodyComponentEphemeris)
-
-    _get_jplde_filename_metadata = { "offset" : _get_jplde_filename_method_offset,
-            "arg_types" : (POINTER(agcom.BSTR),),
-            "marshallers" : (agmarshall.BStrArg,) }
-    @property
-    def jplde_filename(self) -> str:
-        """Get or set the DE file name."""
-        return self._intf.get_property(ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides._metadata, ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides._get_jplde_filename_metadata)
-
-    _set_jplde_filename_metadata = { "offset" : _set_jplde_filename_method_offset,
-            "arg_types" : (agcom.BSTR,),
-            "marshallers" : (agmarshall.BStrArg,) }
-    @jplde_filename.setter
-    def jplde_filename(self, value:str) -> None:
-        return self._intf.set_property(ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides._metadata, ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides._set_jplde_filename_metadata, value)
-
-    _property_names[jplde_filename] = "jplde_filename"
-
-
-agcls.AgClassCatalog.add_catalog_entry((4675848925889480937, 7499602249794597506), ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides)
-agcls.AgTypeNameMap["ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides"] = ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides
 
 class INumericalIntegrator(object):
     """The type of numerical integrator to be used by the propagator."""
@@ -30017,26 +29969,55 @@ class CentralBodyComponentEphemerisFile(ICentralBodyComponentEphemeris, Supports
 agcls.AgClassCatalog.add_catalog_entry((4673733037759683581, 3003111933080893320), CentralBodyComponentEphemerisFile)
 agcls.AgTypeNameMap["CentralBodyComponentEphemerisFile"] = CentralBodyComponentEphemerisFile
 
-class CentralBodyComponentEphemerisJPLDesignExplorerOptimizer(ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides, ICentralBodyComponentEphemeris, SupportsDeleteCallback):
-    """Central Body Ephemeris - JPL DE."""
+class CentralBodyComponentEphemerisJPLDE(ICentralBodyComponentEphemeris, SupportsDeleteCallback):
+    """Properties for the JPL DE ephemeris source."""
+
+    _num_methods = 2
+    _vtable_offset = ICentralBodyComponentEphemeris._vtable_offset + ICentralBodyComponentEphemeris._num_methods
+    _get_jplde_filename_method_offset = 1
+    _set_jplde_filename_method_offset = 2
+    _metadata = {
+        "iid_data" : (4675848925889480937, 7499602249794597506),
+        "vtable_reference" : ICentralBodyComponentEphemeris._vtable_offset + ICentralBodyComponentEphemeris._num_methods - 1,
+    }
+    _property_names = {}
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, CentralBodyComponentEphemerisJPLDE)
+
+    _get_jplde_filename_metadata = { "offset" : _get_jplde_filename_method_offset,
+            "arg_types" : (POINTER(agcom.BSTR),),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @property
+    def jplde_filename(self) -> str:
+        """Get or set the DE file name."""
+        return self._intf.get_property(CentralBodyComponentEphemerisJPLDE._metadata, CentralBodyComponentEphemerisJPLDE._get_jplde_filename_metadata)
+
+    _set_jplde_filename_metadata = { "offset" : _set_jplde_filename_method_offset,
+            "arg_types" : (agcom.BSTR,),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @jplde_filename.setter
+    def jplde_filename(self, value:str) -> None:
+        return self._intf.set_property(CentralBodyComponentEphemerisJPLDE._metadata, CentralBodyComponentEphemerisJPLDE._set_jplde_filename_metadata, value)
+
+    _property_names[jplde_filename] = "jplde_filename"
+
     def __init__(self, source_object=None):
-        """Construct an object of type CentralBodyComponentEphemerisJPLDesignExplorerOptimizer."""
+        """Construct an object of type CentralBodyComponentEphemerisJPLDE."""
         SupportsDeleteCallback.__init__(self)
-        ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides.__init__(self, source_object)
+        initialize_from_source_object(self, source_object, CentralBodyComponentEphemerisJPLDE)
         ICentralBodyComponentEphemeris.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
-        ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides._private_init(self, intf)
         ICentralBodyComponentEphemeris._private_init(self, intf)
     def __eq__(self, other):
         """Check equality of the underlying STK references."""
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, CentralBodyComponentEphemerisJPLDesignExplorerOptimizer, [ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides, ICentralBodyComponentEphemeris])
+        set_class_attribute(self, attrname, value, CentralBodyComponentEphemerisJPLDE, [CentralBodyComponentEphemerisJPLDE, ICentralBodyComponentEphemeris])
 
-agcls.AgClassCatalog.add_catalog_entry((5242555844992367940, 899264810017828265), CentralBodyComponentEphemerisJPLDesignExplorerOptimizer)
-agcls.AgTypeNameMap["CentralBodyComponentEphemerisJPLDesignExplorerOptimizer"] = CentralBodyComponentEphemerisJPLDesignExplorerOptimizer
+agcls.AgClassCatalog.add_catalog_entry((5242555844992367940, 899264810017828265), CentralBodyComponentEphemerisJPLDE)
+agcls.AgTypeNameMap["CentralBodyComponentEphemerisJPLDE"] = CentralBodyComponentEphemerisJPLDE
 
 class CentralBodyComponentEphemerisPlanetary(ICentralBodyComponentEphemeris, SupportsDeleteCallback):
     """Properties for the Planetary Ephemeris file ephemeris source."""
