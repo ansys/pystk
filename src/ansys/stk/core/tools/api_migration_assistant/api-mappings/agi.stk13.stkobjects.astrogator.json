@@ -14247,7 +14247,7 @@
         },
         {
             "OldName": "IAgVACbEphemerisJPLDE",
-            "NewName": "ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides"
+            "NewName": "CentralBodyComponentEphemerisJPLDE"
         },
         {
             "OldName": "IAgVACbEphemerisPlanetary",
@@ -15693,7 +15693,7 @@
         },
         {
             "OldName": "AgVACbEphemerisJPLDE",
-            "NewName": "CentralBodyComponentEphemerisJPLDesignExplorerOptimizer"
+            "NewName": "CentralBodyComponentEphemerisJPLDE"
         },
         {
             "OldName": "AgVACbEphemerisPlanetary",
@@ -19234,7 +19234,7 @@
         {
             "ParentScope": "AgEVAGravitationalParameterSource",
             "OldName": "eVAGravitationalParameterSourceDEFile",
-            "NewName": "DESIGN_EXPLORER_OPTIMIZER_FILE"
+            "NewName": "DE_FILE"
         },
         {
             "ParentScope": "AgEVAGravitationalParameterSource",
@@ -19709,7 +19709,7 @@
         {
             "ParentScope": "AgEVAGravParamSource",
             "OldName": "eVAGravParamSourceDEFile",
-            "NewName": "DESIGN_EXPLORER_OPTIMIZER_FILE"
+            "NewName": "DE_FILE"
         },
         {
             "ParentScope": "AgEVAGravParamSource",
@@ -19729,7 +19729,7 @@
         {
             "ParentScope": "AgEVAEphemSource",
             "OldName": "eVAEphemSourceDEFile",
-            "NewName": "DESIGN_EXPLORER_OPTIMIZER_FILE"
+            "NewName": "DE_FILE"
         },
         {
             "ParentScope": "AgEVAEphemSource",
