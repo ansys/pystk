@@ -5367,7 +5367,7 @@ class Definition(TestBase):
 
         Definition.AG_PL.position_source = PlanetPositionSourceType.CENTRAL_BODY
         body.central_body = "Mercury"
-        ephemSource: "EphemSourceType" = EphemSourceType.JPL_DEVELOPMENTAL_EPHEMERIS
+        ephemSource: "EphemSourceType" = EphemSourceType.JPLDE
         body.ephemeris_source = ephemSource
 
         CompareUtility.TakeOMSnapshot(TestBase.Application)

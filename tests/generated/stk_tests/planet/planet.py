@@ -141,8 +141,8 @@ class EarlyBoundTests(TestBase):
         Assert.assertEqual(EphemSourceType.DEFAULT, oBody.ephemeris_source)
         oBody.ephemeris_source = EphemSourceType.SPICE
         Assert.assertEqual(EphemSourceType.SPICE, oBody.ephemeris_source)
-        oBody.ephemeris_source = EphemSourceType.JPL_DEVELOPMENTAL_EPHEMERIS
-        Assert.assertEqual(EphemSourceType.JPL_DEVELOPMENTAL_EPHEMERIS, oBody.ephemeris_source)
+        oBody.ephemeris_source = EphemSourceType.JPLDE
+        Assert.assertEqual(EphemSourceType.JPLDE, oBody.ephemeris_source)
 
         TestBase.logger.WriteLine("----- THE BASIC TEST ----- END -----")
 

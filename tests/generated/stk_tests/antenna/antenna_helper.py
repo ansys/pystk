@@ -465,10 +465,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             acb.beamwidth = 45.0
 
-        acb.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(acb.use_backlobe_as_mainlobe_atten)
-        acb.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(acb.use_backlobe_as_mainlobe_atten)
+        acb.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(acb.use_backlobe_as_mainlobe_attenuation)
+        acb.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(acb.use_backlobe_as_mainlobe_attenuation)
 
         acb.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, acb.backlobe_gain)
@@ -563,10 +563,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             acbe.beamwidth = 45.0
 
-        acbe.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(acbe.use_backlobe_as_mainlobe_atten)
-        acbe.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(acbe.use_backlobe_as_mainlobe_atten)
+        acbe.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(acbe.use_backlobe_as_mainlobe_attenuation)
+        acbe.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(acbe.use_backlobe_as_mainlobe_attenuation)
 
         acbe.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, acbe.backlobe_gain)
@@ -696,10 +696,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             acc.beamwidth = 45.0
 
-        acc.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(acc.use_backlobe_as_mainlobe_atten)
-        acc.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(acc.use_backlobe_as_mainlobe_atten)
+        acc.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(acc.use_backlobe_as_mainlobe_attenuation)
+        acc.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(acc.use_backlobe_as_mainlobe_attenuation)
 
         acc.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, acc.backlobe_gain)
@@ -802,10 +802,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             arc.y_dimension = 50.0
 
-        arc.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(arc.use_backlobe_as_mainlobe_atten)
-        arc.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(arc.use_backlobe_as_mainlobe_atten)
+        arc.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(arc.use_backlobe_as_mainlobe_attenuation)
+        arc.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(arc.use_backlobe_as_mainlobe_attenuation)
 
         arc.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, arc.backlobe_gain)
@@ -891,10 +891,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             accp.beamwidth = 45.0
 
-        accp.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(accp.use_backlobe_as_mainlobe_atten)
-        accp.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(accp.use_backlobe_as_mainlobe_atten)
+        accp.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(accp.use_backlobe_as_mainlobe_attenuation)
+        accp.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(accp.use_backlobe_as_mainlobe_attenuation)
 
         accp.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, accp.backlobe_gain)
@@ -1008,10 +1008,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             arcp.y_dimension = 50.0
 
-        arcp.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(arcp.use_backlobe_as_mainlobe_atten)
-        arcp.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(arcp.use_backlobe_as_mainlobe_atten)
+        arcp.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(arcp.use_backlobe_as_mainlobe_attenuation)
+        arcp.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(arcp.use_backlobe_as_mainlobe_attenuation)
 
         arcp.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, arcp.backlobe_gain)
@@ -1088,10 +1088,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             accs.beamwidth = 45.0
 
-        accs.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(accs.use_backlobe_as_mainlobe_atten)
-        accs.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(accs.use_backlobe_as_mainlobe_atten)
+        accs.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(accs.use_backlobe_as_mainlobe_attenuation)
+        accs.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(accs.use_backlobe_as_mainlobe_attenuation)
 
         accs.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, accs.backlobe_gain)
@@ -1196,10 +1196,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             arcs.y_dimension = 50.0
 
-        arcs.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(arcs.use_backlobe_as_mainlobe_atten)
-        arcs.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(arcs.use_backlobe_as_mainlobe_atten)
+        arcs.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(arcs.use_backlobe_as_mainlobe_attenuation)
+        arcs.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(arcs.use_backlobe_as_mainlobe_attenuation)
 
         arcs.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, arcs.backlobe_gain)
@@ -1287,10 +1287,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             ccsp.beamwidth = 45.0
 
-        ccsp.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(ccsp.use_backlobe_as_mainlobe_atten)
-        ccsp.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(ccsp.use_backlobe_as_mainlobe_atten)
+        ccsp.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(ccsp.use_backlobe_as_mainlobe_attenuation)
+        ccsp.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(ccsp.use_backlobe_as_mainlobe_attenuation)
 
         ccsp.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, ccsp.backlobe_gain)
@@ -1404,10 +1404,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             rcsp.y_dimension = 50.0
 
-        rcsp.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(rcsp.use_backlobe_as_mainlobe_atten)
-        rcsp.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(rcsp.use_backlobe_as_mainlobe_atten)
+        rcsp.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(rcsp.use_backlobe_as_mainlobe_attenuation)
+        rcsp.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(rcsp.use_backlobe_as_mainlobe_attenuation)
 
         rcsp.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, rcsp.backlobe_gain)
@@ -1575,10 +1575,10 @@ class AntennaHelper(object):
                 Assert.fail(("Unknown BlockType: " + gpsGlobal.block_type))
 
     def Test_IAgAntennaModelHelix(self, helix: "AntennaModelHelix"):
-        helix.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(helix.use_backlobe_as_mainlobe_atten)
-        helix.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(helix.use_backlobe_as_mainlobe_atten)
+        helix.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(helix.use_backlobe_as_mainlobe_attenuation)
+        helix.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(helix.use_backlobe_as_mainlobe_attenuation)
 
         helix.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, helix.backlobe_gain)
@@ -1725,10 +1725,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("is invalid")):
             gaussian.backlobe_gain = 1001.0
 
-        gaussian.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(gaussian.use_backlobe_as_mainlobe_atten)
-        gaussian.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(gaussian.use_backlobe_as_mainlobe_atten)
+        gaussian.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(gaussian.use_backlobe_as_mainlobe_attenuation)
+        gaussian.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(gaussian.use_backlobe_as_mainlobe_attenuation)
 
     def Test_IAgAntennaModelOpticalSimple(self, opticalSimple: "IAntennaModelOpticalSimple"):
         opticalSimple.compute_gain = True
@@ -2603,10 +2603,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("is invalid")):
             parabolic.backlobe_gain = 1001.0
 
-        parabolic.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(parabolic.use_backlobe_as_mainlobe_atten)
-        parabolic.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(parabolic.use_backlobe_as_mainlobe_atten)
+        parabolic.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(parabolic.use_backlobe_as_mainlobe_attenuation)
+        parabolic.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(parabolic.use_backlobe_as_mainlobe_attenuation)
 
     # /////////////////////////////////////////////////////////////////////////////////////
 
@@ -3669,10 +3669,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             acsip.beamwidth = 45.0
 
-        acsip.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(acsip.use_backlobe_as_mainlobe_atten)
-        acsip.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(acsip.use_backlobe_as_mainlobe_atten)
+        acsip.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(acsip.use_backlobe_as_mainlobe_attenuation)
+        acsip.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(acsip.use_backlobe_as_mainlobe_attenuation)
 
         acsip.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, acsip.backlobe_gain)
@@ -3786,10 +3786,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             arsip.y_dimension = 50.0
 
-        arsip.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(arsip.use_backlobe_as_mainlobe_atten)
-        arsip.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(arsip.use_backlobe_as_mainlobe_atten)
+        arsip.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(arsip.use_backlobe_as_mainlobe_attenuation)
+        arsip.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(arsip.use_backlobe_as_mainlobe_attenuation)
 
         arsip.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, arsip.backlobe_gain)
@@ -3875,10 +3875,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             acsrp.beamwidth = 45.0
 
-        acsrp.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(acsrp.use_backlobe_as_mainlobe_atten)
-        acsrp.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(acsrp.use_backlobe_as_mainlobe_atten)
+        acsrp.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(acsrp.use_backlobe_as_mainlobe_attenuation)
+        acsrp.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(acsrp.use_backlobe_as_mainlobe_attenuation)
 
         acsrp.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, acsrp.backlobe_gain)
@@ -3992,10 +3992,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             arsrp.y_dimension = 50.0
 
-        arsrp.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(arsrp.use_backlobe_as_mainlobe_atten)
-        arsrp.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(arsrp.use_backlobe_as_mainlobe_atten)
+        arsrp.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(arsrp.use_backlobe_as_mainlobe_attenuation)
+        arsrp.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(arsrp.use_backlobe_as_mainlobe_attenuation)
 
         arsrp.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, arsrp.backlobe_gain)
@@ -4126,10 +4126,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("is invalid")):
             squareHorn.backlobe_gain = 1001.0
 
-        squareHorn.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(squareHorn.use_backlobe_as_mainlobe_atten)
-        squareHorn.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(squareHorn.use_backlobe_as_mainlobe_atten)
+        squareHorn.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(squareHorn.use_backlobe_as_mainlobe_attenuation)
+        squareHorn.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(squareHorn.use_backlobe_as_mainlobe_attenuation)
 
     def Test_IAgAntennaModelApertureCircularUniform(self, acu: "AntennaModelApertureCircularUniform"):
         acu.input_type = CircularApertureInputType.BEAMWIDTH
@@ -4158,10 +4158,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             acu.beamwidth = 45.0
 
-        acu.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(acu.use_backlobe_as_mainlobe_atten)
-        acu.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(acu.use_backlobe_as_mainlobe_atten)
+        acu.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(acu.use_backlobe_as_mainlobe_attenuation)
+        acu.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(acu.use_backlobe_as_mainlobe_attenuation)
 
         acu.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, acu.backlobe_gain)
@@ -4264,10 +4264,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             aru.y_dimension = 50.0
 
-        aru.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(aru.use_backlobe_as_mainlobe_atten)
-        aru.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(aru.use_backlobe_as_mainlobe_atten)
+        aru.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(aru.use_backlobe_as_mainlobe_attenuation)
+        aru.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(aru.use_backlobe_as_mainlobe_attenuation)
 
         aru.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, aru.backlobe_gain)

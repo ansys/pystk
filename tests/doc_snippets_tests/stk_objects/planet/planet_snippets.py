@@ -62,7 +62,7 @@ class PlanetSnippets(CodeSnippetsTestBase):
     def CreatePlanetSnippet(self, scenario):
         # Scenario scenario: Scenario object
         planet = scenario.children.new(STKObjectType.PLANET, "Mars")
-        planet.common_tasks.set_position_source_central_body("Mars", EphemSourceType.JPL_DEVELOPMENTAL_EPHEMERIS)
+        planet.common_tasks.set_position_source_central_body("Mars", EphemSourceType.JPLDE)
 
     @category("Graphics Tests")
     def test_PlanetGraphicsSnippet(self):
