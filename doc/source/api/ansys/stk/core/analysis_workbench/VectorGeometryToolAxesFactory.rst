@@ -35,7 +35,6 @@ Overview
               - An array of display names associated with available axes plugins. The elements of the array are strings. Display names are used to create VGT axes based on COM plugins using CreateAxesPluginFromDisplayName method.
 
 
-
 Import detail
 -------------
 
@@ -53,10 +52,8 @@ Property detail
 
     An array of display names associated with available axes plugins. The elements of the array are strings. Display names are used to create VGT axes based on COM plugins using CreateAxesPluginFromDisplayName method.
 
-
 Method detail
 -------------
-
 
 .. py:method:: create(self, axes_name: str, description: str, axes_type: AxesType) -> IVectorGeometryToolAxes
     :canonical: ansys.stk.core.analysis_workbench.VectorGeometryToolAxesFactory.create
@@ -107,4 +104,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
+
 

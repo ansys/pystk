@@ -5,7 +5,6 @@ BasicManeuverStrategyNavigationControlLimit
 
    IntEnum
 
-
 .. py:currentmodule:: BasicManeuverStrategyNavigationControlLimit
 
 Overview

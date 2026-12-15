@@ -7,12 +7,12 @@ IGraphics3DModelData
 
 .. py:currentmodule:: IGraphics3DModelData
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects import IGraphics3DModelData
-
 
 

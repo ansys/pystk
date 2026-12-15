@@ -5,7 +5,6 @@ VolumetricDataExportFormatType
 
    IntEnum
 
-
 .. py:currentmodule:: VolumetricDataExportFormatType
 
 Overview

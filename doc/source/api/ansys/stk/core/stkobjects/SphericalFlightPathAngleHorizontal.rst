@@ -24,7 +24,6 @@ Overview
               - Horizontal Flight Path Angle: the complement of the angle between the inertial velocity vector and the radius vector. Uses Angle Dimension.
 
 
-
 Import detail
 -------------
 

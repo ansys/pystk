@@ -31,7 +31,6 @@ Overview
               - Get the analysis link collection.
 
 
-
 Import detail
 -------------
 
@@ -49,10 +48,8 @@ Property detail
 
     Get the analysis link collection.
 
-
 Method detail
 -------------
-
 
 .. py:method:: terminate(self) -> None
     :canonical: ansys.stk.core.stkrfchannelmodeler.Analysis.terminate
@@ -62,4 +59,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

@@ -5,7 +5,6 @@ AntennaModelCosecantSquaredSidelobeType
 
    IntEnum
 
-
 .. py:currentmodule:: AntennaModelCosecantSquaredSidelobeType
 
 Overview

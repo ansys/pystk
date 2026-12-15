@@ -5,7 +5,6 @@ AccelerationManeuverMode
 
    IntEnum
 
-
 .. py:currentmodule:: AccelerationManeuverMode
 
 Overview

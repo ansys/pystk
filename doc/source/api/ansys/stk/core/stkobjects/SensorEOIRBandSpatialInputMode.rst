@@ -5,7 +5,6 @@ SensorEOIRBandSpatialInputMode
 
    IntEnum
 
-
 .. py:currentmodule:: SensorEOIRBandSpatialInputMode
 
 Overview

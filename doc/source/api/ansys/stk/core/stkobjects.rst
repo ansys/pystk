@@ -11,6 +11,7 @@ Summary
 
 .. tab-set::
 
+
     .. tab-item:: Subpackages
 
         .. list-table::
@@ -27,13 +28,11 @@ Summary
 
             * - :py:mod:`~ansys.stk.core.stkobjects.astrogator`
 
-
     .. tab-item:: Interfaces
 
         .. list-table::
             :header-rows: 0
             :widths: auto
-
 
             * - :py:class:`~ansys.stk.core.stkobjects.IAccessAdvanced`
               - Interface for configuring advanced targeting access computation properties.
@@ -518,7 +517,6 @@ Summary
         .. list-table::
             :header-rows: 0
             :widths: auto
-
 
             * - :py:class:`~ansys.stk.core.stkobjects.Access`
               - Class defining Access.
@@ -4109,7 +4107,6 @@ Summary
             :header-rows: 0
             :widths: auto
 
-
             * - :py:class:`~ansys.stk.core.stkobjects.AberrationType`
               - The model of aberration to be used in access computations.
 
@@ -4968,7 +4965,7 @@ Summary
             * - :py:class:`~ansys.stk.core.stkobjects.SwathComputationalMethod`
               - Computationals methods for generating swaths.
 
-            * - :py:class:`~ansys.stk.core.stkobjects.TargetSelectionMethod`
+            * - :py:class:`~ansys.stk.core.stkobjects.TargetSelectionMethodType`
               - Target Selection Method types.
 
             * - :py:class:`~ansys.stk.core.stkobjects.TerrainFileType`
@@ -6897,7 +6894,7 @@ The following is an overview of the classes, interfaces and enumerations of the 
     ≔ SurfaceLinesTerrain<stkobjects/SurfaceLinesTerrain>
     ≔ SurfaceReference<stkobjects/SurfaceReference>
     ≔ SwathComputationalMethod<stkobjects/SwathComputationalMethod>
-    ≔ TargetSelectionMethod<stkobjects/TargetSelectionMethod>
+    ≔ TargetSelectionMethodType<stkobjects/TargetSelectionMethodType>
     ≔ TerrainFileType<stkobjects/TerrainFileType>
     ≔ TerrainNormalType<stkobjects/TerrainNormalType>
     ≔ TextOutlineStyle<stkobjects/TextOutlineStyle>

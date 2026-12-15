@@ -39,7 +39,6 @@ Overview
               - Opt whether to use a plugin.
 
 
-
 Import detail
 -------------
 
@@ -75,7 +74,6 @@ Property detail
 
     Opt whether to use a plugin.
 
-
 Method detail
 -------------
 
@@ -88,7 +86,6 @@ Method detail
 
         :obj:`~None`
 
-
 .. py:method:: get_raw_plugin_object(self) -> typing.Any
     :canonical: ansys.stk.core.stkobjects.VehiclePluginPropagator.get_raw_plugin_object
 
@@ -97,9 +94,5 @@ Method detail
     :Returns:
 
         :obj:`~typing.Any`
-
-
-
-
 
 

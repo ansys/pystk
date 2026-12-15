@@ -5,7 +5,6 @@ LeadTrailData
 
    IntEnum
 
-
 .. py:currentmodule:: LeadTrailData
 
 Overview

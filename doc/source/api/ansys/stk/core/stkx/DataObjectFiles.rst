@@ -33,7 +33,6 @@ Overview
               - Number of file names contained in the collection.
 
 
-
 Import detail
 -------------
 
@@ -57,10 +56,8 @@ Property detail
 
     Number of file names contained in the collection.
 
-
 Method detail
 -------------
-
 
 .. py:method:: item(self, index: int) -> str
     :canonical: ansys.stk.core.stkx.DataObjectFiles.item

@@ -55,7 +55,6 @@ Overview
               - Get or set the procedure methodology used to calculate the flight line.
 
 
-
 Import detail
 -------------
 
@@ -133,12 +132,8 @@ Property detail
 
     Get or set the procedure methodology used to calculate the flight line.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: copy_procedures(self) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureAreaTargetSearch.copy_procedures
@@ -149,14 +144,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
-
-
-
-
 .. py:method:: get_as_procedure(self) -> IProcedure
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureAreaTargetSearch.get_as_procedure
 
@@ -165,12 +152,5 @@ Method detail
     :Returns:
 
         :obj:`~IProcedure`
-
-
-
-
-
-
-
 
 

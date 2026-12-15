@@ -5,7 +5,6 @@ HoldingProfileMode
 
    IntEnum
 
-
 .. py:currentmodule:: HoldingProfileMode
 
 Overview

@@ -39,7 +39,6 @@ Overview
               - Get the Available Obstructions.
 
 
-
 Import detail
 -------------
 
@@ -63,7 +62,6 @@ Property detail
 
     Get the Available Obstructions.
 
-
 Method detail
 -------------
 
@@ -80,8 +78,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 .. py:method:: is_obstruction_assigned(self, obstruction: str) -> bool
     :canonical: ansys.stk.core.stkobjects.AccessConstraintCentralBodyObstruction.is_obstruction_assigned
@@ -110,4 +106,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

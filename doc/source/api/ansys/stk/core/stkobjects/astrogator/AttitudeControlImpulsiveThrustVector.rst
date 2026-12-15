@@ -57,7 +57,6 @@ Overview
               - Get or set the Cartesian Z component of the impulsive DeltaV (dimension: SmallDistance/Time).
 
 
-
 Import detail
 -------------
 
@@ -129,11 +128,8 @@ Property detail
 
     Get or set the Cartesian Z component of the impulsive DeltaV (dimension: SmallDistance/Time).
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: assign_cartesian(self, x_value: float, y_value: float, z_value: float) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.AttitudeControlImpulsiveThrustVector.assign_cartesian
@@ -171,15 +167,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
-
-
-
-
-
 .. py:method:: query_cartesian(self) -> list
     :canonical: ansys.stk.core.stkobjects.astrogator.AttitudeControlImpulsiveThrustVector.query_cartesian
 
@@ -197,12 +184,5 @@ Method detail
     :Returns:
 
         :obj:`~list`
-
-
-
-
-
-
-
 
 

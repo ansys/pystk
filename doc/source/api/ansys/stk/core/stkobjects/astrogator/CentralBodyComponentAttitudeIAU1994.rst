@@ -34,7 +34,6 @@ Overview
               - Get or set the rotation rate; the rate of the central body's rotation. Uses AngleRate Dimension.
 
 
-
 Import detail
 -------------
 

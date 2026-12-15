@@ -5,7 +5,6 @@ ITURP676AtmosphereDataType
 
    IntEnum
 
-
 .. py:currentmodule:: ITURP676AtmosphereDataType
 
 Overview

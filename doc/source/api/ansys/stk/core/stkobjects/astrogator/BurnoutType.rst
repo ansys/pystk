@@ -5,7 +5,6 @@ BurnoutType
 
    IntEnum
 
-
 .. py:currentmodule:: BurnoutType
 
 Overview

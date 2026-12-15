@@ -33,7 +33,6 @@ Overview
               - Return the number of elements in a collection.
 
 
-
 Examples
 --------
 
@@ -73,10 +72,8 @@ Property detail
 
     Return the number of elements in a collection.
 
-
 Method detail
 -------------
-
 
 .. py:method:: item(self, index: int) -> VehicleGraphics3DDropLinePathItem
     :canonical: ansys.stk.core.stkobjects.VehicleGraphics3DDropLinePathItemCollection.item

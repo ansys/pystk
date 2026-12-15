@@ -43,7 +43,6 @@ Overview
               - Return the number of elements in a collection.
 
 
-
 Import detail
 -------------
 
@@ -67,7 +66,6 @@ Property detail
 
     Return the number of elements in a collection.
 
-
 Method detail
 -------------
 
@@ -84,7 +82,6 @@ Method detail
     :Returns:
 
         :obj:`~VehicleGroundEllipseElement`
-
 
 .. py:method:: get_ellipse_set(self, ellipse_set_name: str) -> VehicleGroundEllipseElement
     :canonical: ansys.stk.core.stkobjects.VehicleGroundEllipsesCollection.get_ellipse_set

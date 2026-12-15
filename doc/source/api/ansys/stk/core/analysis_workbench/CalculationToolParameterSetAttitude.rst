@@ -26,7 +26,6 @@ Overview
               - Get the reference axes relative to which attitude representations are computed.
 
 
-
 Import detail
 -------------
 

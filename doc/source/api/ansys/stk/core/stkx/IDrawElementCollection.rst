@@ -70,7 +70,6 @@ Property detail
 
     Show or hide all the elements.
 
-
 Method detail
 -------------
 
@@ -96,7 +95,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: item(self, index: int) -> IDrawElement
     :canonical: ansys.stk.core.stkx.IDrawElementCollection.item
@@ -125,7 +123,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 

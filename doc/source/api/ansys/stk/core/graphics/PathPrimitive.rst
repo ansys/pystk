@@ -77,7 +77,6 @@ Overview
               - Get or set the line width, in pixels.
 
 
-
 Import detail
 -------------
 
@@ -161,7 +160,6 @@ Property detail
 
     Get or set the line width, in pixels.
 
-
 Method detail
 -------------
 
@@ -230,9 +228,6 @@ Method detail
 
         :obj:`~PathPoint`
 
-
-
-
 .. py:method:: clear(self) -> None
     :canonical: ansys.stk.core.graphics.PathPrimitive.clear
 
@@ -241,9 +236,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 .. py:method:: front(self) -> PathPoint
     :canonical: ansys.stk.core.graphics.PathPrimitive.front
@@ -267,14 +259,6 @@ Method detail
     :Returns:
 
         :obj:`~PathPoint`
-
-
-
-
-
-
-
-
 
 .. py:method:: remove_all_after(self, index: int) -> None
     :canonical: ansys.stk.core.graphics.PathPrimitive.remove_all_after
@@ -321,9 +305,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
 
 

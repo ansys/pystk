@@ -48,7 +48,6 @@ Overview
               - Full path of the variable area history file.
 
 
-
 Import detail
 -------------
 

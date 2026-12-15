@@ -36,9 +36,8 @@ Overview
               - Get or set the input type.
             * - :py:attr:`~ansys.stk.core.stkobjects.AntennaModelApertureCircularSincRealPower.mainlobe_gain`
               - Get or set the mainlobe gain.
-            * - :py:attr:`~ansys.stk.core.stkobjects.AntennaModelApertureCircularSincRealPower.use_backlobe_as_mainlobe_atten`
+            * - :py:attr:`~ansys.stk.core.stkobjects.AntennaModelApertureCircularSincRealPower.use_backlobe_as_mainlobe_attenuation`
               - Get or set the option for using the back lobe gain as a main lobe gain attenuation.
-
 
 
 Import detail
@@ -100,8 +99,8 @@ Property detail
 
     Get or set the mainlobe gain.
 
-.. py:property:: use_backlobe_as_mainlobe_atten
-    :canonical: ansys.stk.core.stkobjects.AntennaModelApertureCircularSincRealPower.use_backlobe_as_mainlobe_atten
+.. py:property:: use_backlobe_as_mainlobe_attenuation
+    :canonical: ansys.stk.core.stkobjects.AntennaModelApertureCircularSincRealPower.use_backlobe_as_mainlobe_attenuation
     :type: bool
 
     Get or set the option for using the back lobe gain as a main lobe gain attenuation.

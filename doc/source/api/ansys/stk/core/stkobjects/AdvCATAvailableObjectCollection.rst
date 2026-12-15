@@ -33,7 +33,6 @@ Overview
               - Number of items in the collection.
 
 
-
 Import detail
 -------------
 
@@ -51,10 +50,8 @@ Property detail
 
     Number of items in the collection.
 
-
 Method detail
 -------------
-
 
 .. py:method:: get_available_object(self, index: int) -> typing.Tuple[typing.Any, typing.Any, typing.Any]
     :canonical: ansys.stk.core.stkobjects.AdvCATAvailableObjectCollection.get_available_object
@@ -78,4 +75,5 @@ Method detail
     :Returns:
 
         :obj:`~list`
+
 

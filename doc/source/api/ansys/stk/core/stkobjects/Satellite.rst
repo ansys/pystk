@@ -81,7 +81,6 @@ Overview
               - Opt whether to compute lighting using terrain data.
 
 
-
 Examples
 --------
 
@@ -274,19 +273,8 @@ Property detail
 
     Opt whether to compute lighting using terrain data.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: is_attitude_type_supported(self, attitude: VehicleAttitude) -> bool
     :canonical: ansys.stk.core.stkobjects.Satellite.is_attitude_type_supported
@@ -316,17 +304,6 @@ Method detail
 
         :obj:`~bool`
 
-
-
-
-
-
-
-
-
-
-
-
 .. py:method:: set_attitude_type(self, attitude: VehicleAttitude) -> None
     :canonical: ansys.stk.core.stkobjects.Satellite.set_attitude_type
 
@@ -354,8 +331,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 

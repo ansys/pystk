@@ -26,7 +26,6 @@ Overview
               - Vapor trail attributes.
 
 
-
 Import detail
 -------------
 

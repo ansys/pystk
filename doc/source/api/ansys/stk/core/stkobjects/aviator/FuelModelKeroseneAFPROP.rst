@@ -24,7 +24,6 @@ Overview
               - Get or set the fuel subtype.
 
 
-
 Import detail
 -------------
 

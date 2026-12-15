@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -1563,8 +1563,8 @@ class STKXApplication(SupportsDeleteCallback):
     _set_connect_tls_server_key_file_method_offset = 32
     _get_connect_tls_ca_file_method_offset = 33
     _set_connect_tls_ca_file_method_offset = 34
-    _get_connect_auth_mode_method_offset = 35
-    _set_connect_auth_mode_method_offset = 36
+    _get_connect_authentication_mode_method_offset = 35
+    _set_connect_authentication_mode_method_offset = 36
     _get_connect_uds_directory_method_offset = 37
     _set_connect_uds_directory_method_offset = 38
     _get_connect_uds_identifier_method_offset = 39
@@ -1834,20 +1834,20 @@ class STKXApplication(SupportsDeleteCallback):
     def connect_tls_ca_file(self, value:str) -> None:
         return self._intf.set_property(STKXApplication._metadata, STKXApplication._set_connect_tls_ca_file_metadata, value)
 
-    _get_connect_auth_mode_metadata = { "offset" : _get_connect_auth_mode_method_offset,
+    _get_connect_authentication_mode_metadata = { "offset" : _get_connect_authentication_mode_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
             "marshallers" : (agmarshall.EnumArg(STKXConnectAuthenticationMode),) }
     @property
-    def connect_auth_mode(self) -> "STKXConnectAuthenticationMode":
+    def connect_authentication_mode(self) -> "STKXConnectAuthenticationMode":
         """Get or set the authentication mode for connect."""
-        return self._intf.get_property(STKXApplication._metadata, STKXApplication._get_connect_auth_mode_metadata)
+        return self._intf.get_property(STKXApplication._metadata, STKXApplication._get_connect_authentication_mode_metadata)
 
-    _set_connect_auth_mode_metadata = { "offset" : _set_connect_auth_mode_method_offset,
+    _set_connect_authentication_mode_metadata = { "offset" : _set_connect_authentication_mode_method_offset,
             "arg_types" : (agcom.LONG,),
             "marshallers" : (agmarshall.EnumArg(STKXConnectAuthenticationMode),) }
-    @connect_auth_mode.setter
-    def connect_auth_mode(self, value:"STKXConnectAuthenticationMode") -> None:
-        return self._intf.set_property(STKXApplication._metadata, STKXApplication._set_connect_auth_mode_metadata, value)
+    @connect_authentication_mode.setter
+    def connect_authentication_mode(self, value:"STKXConnectAuthenticationMode") -> None:
+        return self._intf.set_property(STKXApplication._metadata, STKXApplication._set_connect_authentication_mode_metadata, value)
 
     _get_connect_uds_directory_metadata = { "offset" : _get_connect_uds_directory_method_offset,
             "arg_types" : (POINTER(agcom.BSTR),),
@@ -1894,7 +1894,7 @@ class STKXApplication(SupportsDeleteCallback):
     _property_names[connect_tls_server_certificate_file] = "connect_tls_server_certificate_file"
     _property_names[connect_tls_server_key_file] = "connect_tls_server_key_file"
     _property_names[connect_tls_ca_file] = "connect_tls_ca_file"
-    _property_names[connect_auth_mode] = "connect_auth_mode"
+    _property_names[connect_authentication_mode] = "connect_authentication_mode"
     _property_names[connect_uds_directory] = "connect_uds_directory"
     _property_names[connect_uds_identifier] = "connect_uds_identifier"
 

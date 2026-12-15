@@ -24,7 +24,6 @@ Overview
               - A fully qualified path to a Star object.
 
 
-
 Import detail
 -------------
 

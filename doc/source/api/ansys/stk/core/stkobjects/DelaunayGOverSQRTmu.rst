@@ -24,7 +24,6 @@ Overview
               - Get or set the value of G/SQRT(mu). Dimensionless.
 
 
-
 Import detail
 -------------
 

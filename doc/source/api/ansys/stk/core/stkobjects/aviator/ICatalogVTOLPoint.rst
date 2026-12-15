@@ -7,12 +7,12 @@ ICatalogVTOLPoint
 
 .. py:currentmodule:: ICatalogVTOLPoint
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects.aviator import ICatalogVTOLPoint
-
 
 

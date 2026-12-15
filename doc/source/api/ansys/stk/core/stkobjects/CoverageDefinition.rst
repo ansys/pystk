@@ -53,7 +53,6 @@ Overview
               - Location of points on the coverage grid.
 
 
-
 Examples
 --------
 
@@ -168,11 +167,8 @@ Property detail
 
     Location of points on the coverage grid.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: clear_accesses(self) -> None
     :canonical: ansys.stk.core.stkobjects.CoverageDefinition.clear_accesses
@@ -205,11 +201,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
 
 .. py:method:: reload_accesses(self) -> None
     :canonical: ansys.stk.core.stkobjects.CoverageDefinition.reload_accesses

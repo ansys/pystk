@@ -53,7 +53,6 @@ Overview
               - Get or set the distance between the flight line and the previous flight line.
 
 
-
 Import detail
 -------------
 
@@ -131,13 +130,8 @@ Property detail
 
     Get or set the distance between the flight line and the previous flight line.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: get_as_procedure(self) -> IProcedure
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureParallelFlightLine.get_as_procedure
@@ -147,18 +141,5 @@ Method detail
     :Returns:
 
         :obj:`~IProcedure`
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 

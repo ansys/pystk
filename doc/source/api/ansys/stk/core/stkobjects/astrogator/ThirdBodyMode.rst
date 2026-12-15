@@ -5,7 +5,6 @@ ThirdBodyMode
 
    IntEnum
 
-
 .. py:currentmodule:: ThirdBodyMode
 
 Overview

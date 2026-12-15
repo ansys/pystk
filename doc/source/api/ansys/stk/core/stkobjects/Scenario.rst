@@ -93,9 +93,32 @@ Overview
               - Whether STK uses the Terrain Server for Line-of-sight terrain mask.
 
 
-
 Examples
 --------
+
+Save the current scenario
+
+.. code-block:: python
+
+    from pathlib import Path
+
+    # Create a directory for scenario files
+    scenario_directory = Path.cwd() / "MyScenario"
+    scenario_directory.mkdir(parents=True, exist_ok=True)
+
+    # Save the scenario
+    scenario_path = scenario_directory / "MyScenario.sc"
+    root.save_as(str(scenario_path))
+
+
+Save the current scenario as a VDF
+
+.. code-block:: python
+
+    # STKObjectRoot root: STK Object Model Root
+    scenario = root.current_scenario
+    root.preferences.vdf_preferences.save_scenario_as_vdf = True
+
 
 Set the current scenario's time period
 
@@ -285,19 +308,8 @@ Property detail
 
     Whether STK uses the Terrain Server for Line-of-sight terrain mask.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: get_access_between_objects_by_path(self, object_path1: str, object_path2: str) -> Access
     :canonical: ansys.stk.core.stkobjects.Scenario.get_access_between_objects_by_path
@@ -324,19 +336,6 @@ Method detail
 
         :obj:`~list`
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 .. py:method:: set_dirty(self) -> None
     :canonical: ansys.stk.core.stkobjects.Scenario.set_dirty
 
@@ -361,21 +360,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
     Examples
     --------

@@ -31,8 +31,6 @@ Import detail
 
     from ansys.stk.core.graphics import GraphicsFontFactory
 
-
-
 Method detail
 -------------
 
@@ -71,4 +69,5 @@ Method detail
     :Returns:
 
         :obj:`~GraphicsFont`
+
 

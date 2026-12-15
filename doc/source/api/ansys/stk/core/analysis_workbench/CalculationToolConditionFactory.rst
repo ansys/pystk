@@ -22,10 +22,10 @@ Overview
               - Create and registers a condition using specified name, description and type.
             * - :py:attr:`~ansys.stk.core.analysis_workbench.CalculationToolConditionFactory.create_combined`
               - Create a condition which combines multiple conditions.
-            * - :py:attr:`~ansys.stk.core.analysis_workbench.CalculationToolConditionFactory.create_trajectory_within_volume`
-              - Create a condition for point in volume.
             * - :py:attr:`~ansys.stk.core.analysis_workbench.CalculationToolConditionFactory.create_scalar_bounds`
               - Create a condition placing bounds on specified scalar.
+            * - :py:attr:`~ansys.stk.core.analysis_workbench.CalculationToolConditionFactory.create_trajectory_within_volume`
+              - Create a condition for point in volume.
             * - :py:attr:`~ansys.stk.core.analysis_workbench.CalculationToolConditionFactory.is_type_supported`
               - Return whether the specified type is supported.
 
@@ -36,8 +36,6 @@ Import detail
 .. code-block:: python
 
     from ansys.stk.core.analysis_workbench import CalculationToolConditionFactory
-
-
 
 Method detail
 -------------
@@ -76,10 +74,10 @@ Method detail
 
         :obj:`~ICalculationToolCondition`
 
-.. py:method:: create_trajectory_within_volume(self, name: str, description: str) -> ICalculationToolCondition
-    :canonical: ansys.stk.core.analysis_workbench.CalculationToolConditionFactory.create_trajectory_within_volume
+.. py:method:: create_scalar_bounds(self, name: str, description: str) -> ICalculationToolCondition
+    :canonical: ansys.stk.core.analysis_workbench.CalculationToolConditionFactory.create_scalar_bounds
 
-    Create a condition for point in volume.
+    Create a condition placing bounds on specified scalar.
 
     :Parameters:
 
@@ -92,10 +90,10 @@ Method detail
 
         :obj:`~ICalculationToolCondition`
 
-.. py:method:: create_scalar_bounds(self, name: str, description: str) -> ICalculationToolCondition
-    :canonical: ansys.stk.core.analysis_workbench.CalculationToolConditionFactory.create_scalar_bounds
+.. py:method:: create_trajectory_within_volume(self, name: str, description: str) -> ICalculationToolCondition
+    :canonical: ansys.stk.core.analysis_workbench.CalculationToolConditionFactory.create_trajectory_within_volume
 
-    Create a condition placing bounds on specified scalar.
+    Create a condition for point in volume.
 
     :Parameters:
 
@@ -121,4 +119,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
+
 

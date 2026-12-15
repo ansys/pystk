@@ -39,8 +39,6 @@ Import detail
 
     from ansys.stk.core.graphics import RasterAttributesFactory
 
-
-
 Method detail
 -------------
 
@@ -167,4 +165,5 @@ Method detail
     :Returns:
 
         :obj:`~RasterAttributes`
+
 

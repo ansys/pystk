@@ -5,7 +5,6 @@ AntennaGraphicsCoordinateSystem
 
    IntEnum
 
-
 .. py:currentmodule:: AntennaGraphicsCoordinateSystem
 
 Overview

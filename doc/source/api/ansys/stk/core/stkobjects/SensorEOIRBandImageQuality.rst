@@ -5,7 +5,6 @@ SensorEOIRBandImageQuality
 
    IntEnum
 
-
 .. py:currentmodule:: SensorEOIRBandImageQuality
 
 Overview

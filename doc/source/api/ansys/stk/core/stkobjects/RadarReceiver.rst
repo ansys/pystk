@@ -75,7 +75,6 @@ Overview
               - Get or set the option for computing rain loss.
 
 
-
 Import detail
 -------------
 
@@ -213,36 +212,8 @@ Property detail
 
     Get or set the option for computing rain loss.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_ifstc_type(self, type_name: str) -> None
     :canonical: ansys.stk.core.stkobjects.RadarReceiver.set_ifstc_type
@@ -285,10 +256,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
 
 

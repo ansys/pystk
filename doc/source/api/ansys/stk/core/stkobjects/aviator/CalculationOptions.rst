@@ -34,7 +34,6 @@ Overview
               - Get or set the tolerance for resolving time calculations.
 
 
-
 Import detail
 -------------
 

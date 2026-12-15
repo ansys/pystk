@@ -5,7 +5,6 @@ MTOTrackEvaluationType
 
    IntEnum
 
-
 .. py:currentmodule:: MTOTrackEvaluationType
 
 Overview

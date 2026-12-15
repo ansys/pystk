@@ -26,7 +26,6 @@ Overview
               - Opt whether light time delay is applied when computing accesses.
 
 
-
 Import detail
 -------------
 

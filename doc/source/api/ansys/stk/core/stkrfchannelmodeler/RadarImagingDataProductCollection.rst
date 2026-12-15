@@ -37,7 +37,6 @@ Overview
               - Return the number of elements in the collection.
 
 
-
 Import detail
 -------------
 
@@ -61,7 +60,6 @@ Property detail
 
     Return the number of elements in the collection.
 
-
 Method detail
 -------------
 
@@ -78,7 +76,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
 
 .. py:method:: find_by_identifier(self, identifier: str) -> RadarImagingDataProduct
     :canonical: ansys.stk.core.stkrfchannelmodeler.RadarImagingDataProductCollection.find_by_identifier

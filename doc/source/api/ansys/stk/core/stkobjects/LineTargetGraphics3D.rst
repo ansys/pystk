@@ -28,7 +28,6 @@ Overview
               - Get the vector.
 
 
-
 Import detail
 -------------
 

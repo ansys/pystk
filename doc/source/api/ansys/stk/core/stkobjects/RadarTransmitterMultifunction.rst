@@ -45,7 +45,6 @@ Overview
               - Get or set the power amplifier bandwidth.
 
 
-
 Import detail
 -------------
 
@@ -105,22 +104,8 @@ Property detail
 
     Get or set the power amplifier bandwidth.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_polarization_type(self, value: PolarizationType) -> None
     :canonical: ansys.stk.core.stkobjects.RadarTransmitterMultifunction.set_polarization_type
@@ -135,4 +120,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

@@ -35,7 +35,6 @@ Overview
               - Get or set the name of the profile.
 
 
-
 Import detail
 -------------
 
@@ -59,13 +58,8 @@ Property detail
 
     Get or set the name of the profile.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: set_segment(self, mcs_segment: IMCSSegment) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.ProfileChangePropagator.set_segment
@@ -80,4 +74,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

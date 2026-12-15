@@ -5,7 +5,6 @@ TakeoffLandingSpeedMode
 
    IntEnum
 
-
 .. py:currentmodule:: TakeoffLandingSpeedMode
 
 Overview

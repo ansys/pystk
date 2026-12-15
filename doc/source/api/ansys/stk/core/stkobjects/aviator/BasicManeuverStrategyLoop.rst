@@ -47,7 +47,6 @@ Overview
               - Get or set the load factor at the top of the loop.
 
 
-
 Import detail
 -------------
 
@@ -107,19 +106,8 @@ Property detail
 
     Get or set the load factor at the top of the loop.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_airspeeds(self, airspeed_type: AirspeedType, top_airspeed: float, bottom_airspeed: float) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.BasicManeuverStrategyLoop.set_airspeeds
@@ -138,7 +126,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 

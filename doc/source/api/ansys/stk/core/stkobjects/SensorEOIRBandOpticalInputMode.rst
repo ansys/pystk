@@ -5,7 +5,6 @@ SensorEOIRBandOpticalInputMode
 
    IntEnum
 
-
 .. py:currentmodule:: SensorEOIRBandOpticalInputMode
 
 Overview

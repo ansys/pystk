@@ -24,7 +24,6 @@ Overview
               - Get or set the size of the track point in pixels. Dimensionless.
 
 
-
 Import detail
 -------------
 

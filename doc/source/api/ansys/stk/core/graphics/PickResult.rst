@@ -26,7 +26,6 @@ Overview
               - Get the position of the picked location in the central body's fixed reference frame. The array contains the components of the position arranged in the order x, y, z.
 
 
-
 Import detail
 -------------
 

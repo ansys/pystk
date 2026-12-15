@@ -5,7 +5,6 @@ ShiftValues
 
    IntEnum
 
-
 .. py:currentmodule:: ShiftValues
 
 Overview

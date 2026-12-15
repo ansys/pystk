@@ -5,7 +5,6 @@ CoverageCustomRegionAlgorithm
 
    IntEnum
 
-
 .. py:currentmodule:: CoverageCustomRegionAlgorithm
 
 Overview

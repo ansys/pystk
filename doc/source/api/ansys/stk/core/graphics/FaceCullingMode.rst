@@ -5,7 +5,6 @@ FaceCullingMode
 
    IntEnum
 
-
 .. py:currentmodule:: FaceCullingMode
 
 Overview

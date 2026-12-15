@@ -5,7 +5,6 @@ BuildHeightReferenceMethod
 
    IntEnum
 
-
 .. py:currentmodule:: BuildHeightReferenceMethod
 
 Overview

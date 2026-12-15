@@ -5,7 +5,6 @@ RadarSwerlingCase
 
    IntEnum
 
-
 .. py:currentmodule:: RadarSwerlingCase
 
 Overview

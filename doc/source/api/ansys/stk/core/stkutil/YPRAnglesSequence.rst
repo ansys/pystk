@@ -5,7 +5,6 @@ YPRAnglesSequence
 
    IntEnum
 
-
 .. py:currentmodule:: YPRAnglesSequence
 
 Overview

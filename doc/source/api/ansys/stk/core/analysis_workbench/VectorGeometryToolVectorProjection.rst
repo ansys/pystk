@@ -26,7 +26,6 @@ Overview
               - Specify a source vector.
 
 
-
 Import detail
 -------------
 

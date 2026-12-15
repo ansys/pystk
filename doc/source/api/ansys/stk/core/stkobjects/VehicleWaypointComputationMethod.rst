@@ -5,7 +5,6 @@ VehicleWaypointComputationMethod
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleWaypointComputationMethod
 
 Overview

@@ -28,7 +28,6 @@ Overview
               - Range of the launch window. When available, uses Distance Dimension.
 
 
-
 Import detail
 -------------
 

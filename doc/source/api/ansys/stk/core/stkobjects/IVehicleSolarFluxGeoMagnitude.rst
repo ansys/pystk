@@ -7,12 +7,12 @@ IVehicleSolarFluxGeoMagnitude
 
 .. py:currentmodule:: IVehicleSolarFluxGeoMagnitude
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects import IVehicleSolarFluxGeoMagnitude
-
 
 

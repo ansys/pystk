@@ -29,8 +29,6 @@ Import detail
 
     from ansys.stk.core.analysis_workbench import TimeToolPruneFilterFactory
 
-
-
 Method detail
 -------------
 
@@ -47,4 +45,5 @@ Method detail
     :Returns:
 
         :obj:`~ITimeToolPruneFilter`
+
 

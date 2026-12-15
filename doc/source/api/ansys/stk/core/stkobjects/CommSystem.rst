@@ -63,7 +63,6 @@ Overview
               - Get the transmitter collection.
 
 
-
 Import detail
 -------------
 
@@ -159,12 +158,8 @@ Property detail
 
     Get the transmitter collection.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: clear(self) -> None
     :canonical: ansys.stk.core.stkobjects.CommSystem.clear
@@ -184,18 +179,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
-
-
-
-
-
-
-
-
 .. py:method:: set_link_selection_criteria_type(self, value: CommSystemLinkSelectionCriteriaType) -> None
     :canonical: ansys.stk.core.stkobjects.CommSystem.set_link_selection_criteria_type
 
@@ -209,9 +192,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
 
 

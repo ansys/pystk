@@ -5,7 +5,6 @@ InterpolationMethodType
 
    IntEnum
 
-
 .. py:currentmodule:: InterpolationMethodType
 
 Overview

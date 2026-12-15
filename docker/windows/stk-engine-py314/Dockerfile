@@ -1,0 +1,24 @@
+# By default, start from the base STK Engine Python image
+ARG basePythonImage=ansys/stk-13.1:dev-windowsservercore-ltsc2019-pybase
+FROM ${basePythonImage} AS builder
+
+USER ContainerAdministrator
+
+COPY scripts C:/dist/
+
+SHELL ["powershell", "-Command", "$ErrorActionPreference = 'Stop'; $ProgressPreference = 'SilentlyContinue';"]
+
+# Install Python
+ADD "https://www.python.org/ftp/python/3.14.10/python-3.14.10-amd64.exe" "C:\dist\python-3.14.10-amd64.exe"
+
+RUN C:\dist\install.ps1
+
+SHELL ["cmd", "/S", "/C"]
+
+USER STK
+
+# Update the pip environment variables
+ENV PIP_DEFAULT_TIMEOUT=600 \
+    PIP_RETRY=50
+
+ENTRYPOINT [ "python" ]

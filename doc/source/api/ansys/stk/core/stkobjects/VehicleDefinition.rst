@@ -35,7 +35,6 @@ Overview
               - Descending or ascending.
 
 
-
 Import detail
 -------------
 
@@ -65,13 +64,8 @@ Property detail
 
     Descending or ascending.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: set_break_angle_type(self, break_angle_type: VehicleBreakAngleType) -> None
     :canonical: ansys.stk.core.stkobjects.VehicleDefinition.set_break_angle_type
@@ -86,4 +80,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

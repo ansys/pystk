@@ -28,7 +28,6 @@ Overview
               - Get the boundary positions along the top of the extrusion. Three array elements (in the order x, y, z) constitute one position.
 
 
-
 Import detail
 -------------
 

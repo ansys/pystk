@@ -26,7 +26,6 @@ Overview
               - The second time array.
 
 
-
 Import detail
 -------------
 

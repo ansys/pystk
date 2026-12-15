@@ -28,7 +28,6 @@ Overview
               - Geocentric impact radius. Uses Distance Dimension.
 
 
-
 Import detail
 -------------
 

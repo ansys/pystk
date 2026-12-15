@@ -5,7 +5,6 @@ ClearEphemerisDirection
 
    IntEnum
 
-
 .. py:currentmodule:: ClearEphemerisDirection
 
 Overview

@@ -37,7 +37,6 @@ Overview
               - Return number of elements for this data provider.
 
 
-
 Import detail
 -------------
 
@@ -61,10 +60,8 @@ Property detail
 
     Return number of elements for this data provider.
 
-
 Method detail
 -------------
-
 
 .. py:method:: get_item_by_index(self, index: int) -> DataProviderElement
     :canonical: ansys.stk.core.stkobjects.DataProviderElements.get_item_by_index

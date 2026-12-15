@@ -9,12 +9,12 @@ IAttitudeControlOptimalFinite
 
 .. py:currentmodule:: IAttitudeControlOptimalFinite
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects.astrogator import IAttitudeControlOptimalFinite
-
 
 

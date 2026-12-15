@@ -7,12 +7,12 @@ IClassicalSizeShape
 
 .. py:currentmodule:: IClassicalSizeShape
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects import IClassicalSizeShape
-
 
 

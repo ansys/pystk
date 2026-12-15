@@ -24,7 +24,6 @@ Overview
               - Value of Delaunay L. Dimensionless.
 
 
-
 Import detail
 -------------
 

@@ -35,7 +35,6 @@ Overview
               - Get or set the targeted maneuver segment.
 
 
-
 Import detail
 -------------
 
@@ -59,13 +58,8 @@ Property detail
 
     Get or set the targeted maneuver segment.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: set_segment(self, mcs_maneuver: MCSManeuver) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.ProfileSeedFiniteManeuver.set_segment
@@ -80,4 +74,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

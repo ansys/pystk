@@ -28,7 +28,6 @@ Overview
               - A source point. Can be any VGT point.
 
 
-
 Import detail
 -------------
 

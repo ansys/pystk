@@ -5,7 +5,6 @@ GoldenSectionDesiredOperation
 
    IntEnum
 
-
 .. py:currentmodule:: GoldenSectionDesiredOperation
 
 Overview

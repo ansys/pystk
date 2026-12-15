@@ -5,7 +5,6 @@ DistanceOnSphere
 
    IntEnum
 
-
 .. py:currentmodule:: DistanceOnSphere
 
 Overview

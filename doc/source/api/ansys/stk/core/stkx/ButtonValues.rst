@@ -5,7 +5,6 @@ ButtonValues
 
    IntEnum
 
-
 .. py:currentmodule:: ButtonValues
 
 Overview

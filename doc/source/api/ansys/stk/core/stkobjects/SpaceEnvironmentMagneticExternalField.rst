@@ -5,7 +5,6 @@ SpaceEnvironmentMagneticExternalField
 
    IntEnum
 
-
 .. py:currentmodule:: SpaceEnvironmentMagneticExternalField
 
 Overview

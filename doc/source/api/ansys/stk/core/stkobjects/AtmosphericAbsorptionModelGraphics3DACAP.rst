@@ -36,7 +36,6 @@ Overview
               - Get or set the indicator to use day of month average.
 
 
-
 Import detail
 -------------
 

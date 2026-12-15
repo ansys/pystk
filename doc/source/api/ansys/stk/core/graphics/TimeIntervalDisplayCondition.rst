@@ -26,7 +26,6 @@ Overview
               - Get or set the minimum time of the inclusive time interval.
 
 
-
 Import detail
 -------------
 

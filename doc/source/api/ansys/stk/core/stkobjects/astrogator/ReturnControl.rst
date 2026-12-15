@@ -5,7 +5,6 @@ ReturnControl
 
    IntEnum
 
-
 .. py:currentmodule:: ReturnControl
 
 Overview

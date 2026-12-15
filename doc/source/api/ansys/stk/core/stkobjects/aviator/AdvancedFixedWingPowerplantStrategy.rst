@@ -5,7 +5,6 @@ AdvancedFixedWingPowerplantStrategy
 
    IntEnum
 
-
 .. py:currentmodule:: AdvancedFixedWingPowerplantStrategy
 
 Overview

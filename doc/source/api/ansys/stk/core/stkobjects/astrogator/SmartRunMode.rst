@@ -5,7 +5,6 @@ SmartRunMode
 
    IntEnum
 
-
 .. py:currentmodule:: SmartRunMode
 
 Overview

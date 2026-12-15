@@ -39,6 +39,7 @@ Examples
 
         examples/satellite-coverage-calculator
         examples/satellite-coverage-analysis
+        examples/solar-eclipse-path-of-totality
 
     Space mission
     =============
@@ -51,11 +52,15 @@ Examples
         examples/hohmann-transfer
         examples/bielliptic-transfer
         examples/lambert-transfer
+        examples/phasing-geo-orbits
+        examples/inclination-maneuver
+        examples/low-thrust-spiral-transfer
 
     .. nbgallery::
         :caption: Mission analysis
 
         examples/porkchop-plots
+        examples/sun-synchronous-orbit
 
     Communications and radar
     ========================
@@ -69,6 +74,8 @@ Examples
         examples/communication-link-calculator
         examples/multifunction-radar-parametric-study
         examples/multifunction-radar-design
+        examples/missile-interference-test
+        examples/radio-frequency-spectrum-filters
 
     Aviator mission planning
     ========================

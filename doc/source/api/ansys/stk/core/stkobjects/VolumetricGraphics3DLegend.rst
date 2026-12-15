@@ -44,7 +44,6 @@ Overview
               - Set the percent Translucency for the legend.
 
 
-
 Import detail
 -------------
 

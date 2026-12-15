@@ -152,7 +152,6 @@ Property detail
 
     Return the component type information.
 
-
 Method detail
 -------------
 
@@ -164,9 +163,6 @@ Method detail
     :Returns:
 
         :obj:`~IAnalysisWorkbenchComponent`
-
-
-
 
 .. py:method:: depends_on(self, component: IAnalysisWorkbenchComponent) -> bool
     :canonical: ansys.stk.core.analysis_workbench.IAnalysisWorkbenchComponent.depends_on
@@ -181,7 +177,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
 
 .. py:method:: duplicate(self, new_name: str, description: str) -> IAnalysisWorkbenchComponent
     :canonical: ansys.stk.core.analysis_workbench.IAnalysisWorkbenchComponent.duplicate
@@ -199,7 +194,6 @@ Method detail
 
         :obj:`~IAnalysisWorkbenchComponent`
 
-
 .. py:method:: export(self, filename: str, comments: str) -> None
     :canonical: ansys.stk.core.analysis_workbench.IAnalysisWorkbenchComponent.export
 
@@ -215,14 +209,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
 
 .. py:method:: rename(self, new_name: str) -> None
     :canonical: ansys.stk.core.analysis_workbench.IAnalysisWorkbenchComponent.rename

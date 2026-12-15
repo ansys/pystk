@@ -5,7 +5,6 @@ OrientationType
 
    IntEnum
 
-
 .. py:currentmodule:: OrientationType
 
 Overview

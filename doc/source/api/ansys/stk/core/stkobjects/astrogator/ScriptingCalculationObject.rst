@@ -39,7 +39,6 @@ Overview
               - Get or set the unit.
 
 
-
 Import detail
 -------------
 
@@ -75,15 +74,8 @@ Property detail
 
     Get or set the unit.
 
-
 Method detail
 -------------
-
-
-
-
-
-
 
 .. py:method:: copy_calculation_object_to_clipboard(self) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.ScriptingCalculationObject.copy_calculation_object_to_clipboard
@@ -102,6 +94,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

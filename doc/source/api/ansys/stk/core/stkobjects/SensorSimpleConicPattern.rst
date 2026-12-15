@@ -26,7 +26,6 @@ Overview
               - Simple cone angle defining the sensor pattern. Uses Angle Dimension.
 
 
-
 Import detail
 -------------
 

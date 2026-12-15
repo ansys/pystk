@@ -34,7 +34,6 @@ Overview
               - Get or set the factor applied to the aircraft's parasitic drag coefficient when it is flying faster than the Mach Divergence.
 
 
-
 Import detail
 -------------
 

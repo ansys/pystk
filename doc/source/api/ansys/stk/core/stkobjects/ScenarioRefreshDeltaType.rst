@@ -5,7 +5,6 @@ ScenarioRefreshDeltaType
 
    IntEnum
 
-
 .. py:currentmodule:: ScenarioRefreshDeltaType
 
 Overview

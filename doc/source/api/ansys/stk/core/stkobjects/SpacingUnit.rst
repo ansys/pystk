@@ -5,7 +5,6 @@ SpacingUnit
 
    IntEnum
 
-
 .. py:currentmodule:: SpacingUnit
 
 Overview

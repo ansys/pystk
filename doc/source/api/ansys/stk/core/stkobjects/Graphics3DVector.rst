@@ -28,7 +28,6 @@ Overview
               - The size scale of the geometric elements. Dimensionless.
 
 
-
 Examples
 --------
 

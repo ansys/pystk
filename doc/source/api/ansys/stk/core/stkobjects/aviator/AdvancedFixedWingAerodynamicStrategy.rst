@@ -5,7 +5,6 @@ AdvancedFixedWingAerodynamicStrategy
 
    IntEnum
 
-
 .. py:currentmodule:: AdvancedFixedWingAerodynamicStrategy
 
 Overview

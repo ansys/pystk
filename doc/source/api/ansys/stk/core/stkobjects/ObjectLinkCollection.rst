@@ -51,7 +51,6 @@ Overview
               - Return the number of elements in a collection.
 
 
-
 Import detail
 -------------
 
@@ -80,7 +79,6 @@ Property detail
     :type: int
 
     Return the number of elements in a collection.
-
 
 Method detail
 -------------
@@ -113,7 +111,6 @@ Method detail
 
         :obj:`~None`
 
-
 .. py:method:: contains(self, name: str) -> bool
     :canonical: ansys.stk.core.stkobjects.ObjectLinkCollection.contains
 
@@ -127,7 +124,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
 
 .. py:method:: index_of(self, name: str) -> int
     :canonical: ansys.stk.core.stkobjects.ObjectLinkCollection.index_of

@@ -62,7 +62,6 @@ Property detail
 
     Return a type of the plane object.
 
-
 Method detail
 -------------
 
@@ -129,6 +128,5 @@ Method detail
     :Returns:
 
         :obj:`~AnalysisWorkbenchPlaneFindInSystemWithRateResult`
-
 
 

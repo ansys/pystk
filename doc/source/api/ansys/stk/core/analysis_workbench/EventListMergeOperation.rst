@@ -5,7 +5,6 @@ EventListMergeOperation
 
    IntEnum
 
-
 .. py:currentmodule:: EventListMergeOperation
 
 Overview

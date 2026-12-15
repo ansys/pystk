@@ -24,7 +24,6 @@ Overview
               - Line width to use in displaying vehicle tracks.
 
 
-
 Import detail
 -------------
 

@@ -43,7 +43,6 @@ Overview
               - Return supported propagation frames.
 
 
-
 Examples
 --------
 
@@ -106,13 +105,8 @@ Property detail
 
     Return supported propagation frames.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: propagate(self) -> None
     :canonical: ansys.stk.core.stkobjects.PropagatorJ4Perturbation.propagate
@@ -122,9 +116,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
 
 

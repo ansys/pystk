@@ -5,7 +5,6 @@ DataSaveMode
 
    IntEnum
 
-
 .. py:currentmodule:: DataSaveMode
 
 Overview

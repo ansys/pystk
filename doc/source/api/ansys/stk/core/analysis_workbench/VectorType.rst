@@ -5,7 +5,6 @@ VectorType
 
    IntEnum
 
-
 .. py:currentmodule:: VectorType
 
 Overview

@@ -33,7 +33,6 @@ Overview
               - Get the total count of files in the collection.
 
 
-
 Import detail
 -------------
 
@@ -57,10 +56,8 @@ Property detail
 
     Get the total count of files in the collection.
 
-
 Method detail
 -------------
-
 
 .. py:method:: item(self, n_index: int) -> str
     :canonical: ansys.stk.core.uiapplication.UiFileOpenDialogExtensionCollection.item

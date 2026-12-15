@@ -5,7 +5,6 @@ AnimationEndTimeMode
 
    IntEnum
 
-
 .. py:currentmodule:: AnimationEndTimeMode
 
 Overview

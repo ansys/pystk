@@ -45,7 +45,6 @@ Overview
               - Window identifier (for Connect commands).
 
 
-
 Import detail
 -------------
 
@@ -105,20 +104,8 @@ Property detail
 
     Window identifier (for Connect commands).
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: picture_put_reference(self, picture: IPictureDisp) -> None
     :canonical: ansys.stk.core.stkx.GraphicsAnalysisControlBase.picture_put_reference
@@ -133,7 +120,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 

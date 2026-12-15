@@ -53,7 +53,6 @@ Overview
               - Get the scalar calculation from the condition.
 
 
-
 Import detail
 -------------
 
@@ -76,7 +75,6 @@ Property detail
     :type: ICalculationToolScalar
 
     Get the scalar calculation from the condition.
-
 
 Method detail
 -------------
@@ -116,10 +114,6 @@ Method detail
     :Returns:
 
         :obj:`~float`
-
-
-
-
 
 .. py:method:: set(self, min: Quantity, max: Quantity) -> None
     :canonical: ansys.stk.core.analysis_workbench.CalculationToolConditionScalarBounds.set
@@ -208,4 +202,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

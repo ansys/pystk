@@ -5,7 +5,6 @@ SensorGraphics3DPulseStyle
 
    IntEnum
 
-
 .. py:currentmodule:: SensorGraphics3DPulseStyle
 
 Overview

@@ -37,7 +37,6 @@ Overview
               - Get basic attitude profile type.
 
 
-
 Import detail
 -------------
 
@@ -67,7 +66,6 @@ Property detail
 
     Get basic attitude profile type.
 
-
 Method detail
 -------------
 
@@ -85,9 +83,6 @@ Method detail
 
         :obj:`~bool`
 
-
-
-
 .. py:method:: set_profile_type(self, profile: AttitudeProfile) -> None
     :canonical: ansys.stk.core.stkobjects.AttitudeStandardBasic.set_profile_type
 
@@ -101,4 +96,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

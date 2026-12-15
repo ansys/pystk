@@ -5,7 +5,6 @@ LambertTargetCoordinateType
 
    IntEnum
 
-
 .. py:currentmodule:: LambertTargetCoordinateType
 
 Overview

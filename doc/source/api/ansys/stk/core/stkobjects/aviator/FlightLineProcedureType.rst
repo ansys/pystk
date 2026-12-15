@@ -5,7 +5,6 @@ FlightLineProcedureType
 
    IntEnum
 
-
 .. py:currentmodule:: FlightLineProcedureType
 
 Overview

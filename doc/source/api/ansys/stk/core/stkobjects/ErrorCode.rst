@@ -5,7 +5,6 @@ ErrorCode
 
    IntEnum
 
-
 .. py:currentmodule:: ErrorCode
 
 Overview

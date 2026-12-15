@@ -37,7 +37,6 @@ Overview
               - Return the current Dimension's full name.
 
 
-
 Import detail
 -------------
 
@@ -73,13 +72,8 @@ Property detail
 
     Return the current Dimension's full name.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: set_current_unit(self, unit_abbrv: str) -> None
     :canonical: ansys.stk.core.stkutil.UnitPreferencesDimension.set_current_unit
@@ -94,4 +88,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

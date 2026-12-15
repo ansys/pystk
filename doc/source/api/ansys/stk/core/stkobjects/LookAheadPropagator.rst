@@ -5,7 +5,6 @@ LookAheadPropagator
 
    IntEnum
 
-
 .. py:currentmodule:: LookAheadPropagator
 
 Overview

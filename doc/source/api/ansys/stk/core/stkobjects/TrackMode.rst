@@ -5,7 +5,6 @@ TrackMode
 
    IntEnum
 
-
 .. py:currentmodule:: TrackMode
 
 Overview

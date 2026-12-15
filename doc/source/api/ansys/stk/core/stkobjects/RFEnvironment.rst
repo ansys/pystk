@@ -36,7 +36,6 @@ Overview
               - Get an array of supported contour rain outage percent values.
 
 
-
 Import detail
 -------------
 

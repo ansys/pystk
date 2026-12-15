@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -5367,7 +5367,7 @@ class Definition(TestBase):
 
         Definition.AG_PL.position_source = PlanetPositionSourceType.CENTRAL_BODY
         body.central_body = "Mercury"
-        ephemSource: "EphemSourceType" = EphemSourceType.JPL_DEVELOPMENTAL_EPHEMERIS
+        ephemSource: "EphemSourceType" = EphemSourceType.JPLDE
         body.ephemeris_source = ephemSource
 
         CompareUtility.TakeOMSnapshot(TestBase.Application)

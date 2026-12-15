@@ -43,7 +43,6 @@ Overview
               - Return an interface for computing statistics on the results.
 
 
-
 Import detail
 -------------
 
@@ -85,13 +84,8 @@ Property detail
 
     Return an interface for computing statistics on the results.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: get_internal_units_values(self) -> list
     :canonical: ansys.stk.core.stkobjects.DataProviderResultDataSet.get_internal_units_values

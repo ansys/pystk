@@ -36,7 +36,6 @@ Overview
               - A rate of change of the Y-axis vector in the specified reference system.
 
 
-
 Import detail
 -------------
 

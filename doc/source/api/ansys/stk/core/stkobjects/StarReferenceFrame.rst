@@ -5,7 +5,6 @@ StarReferenceFrame
 
    IntEnum
 
-
 .. py:currentmodule:: StarReferenceFrame
 
 Overview

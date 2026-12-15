@@ -26,7 +26,6 @@ Overview
               - The axes' orientation.
 
 
-
 Import detail
 -------------
 

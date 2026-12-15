@@ -5,7 +5,6 @@ SensorEOIRBandSpectralRelativeSystemResponseUnitsType
 
    IntEnum
 
-
 .. py:currentmodule:: SensorEOIRBandSpectralRelativeSystemResponseUnitsType
 
 Overview

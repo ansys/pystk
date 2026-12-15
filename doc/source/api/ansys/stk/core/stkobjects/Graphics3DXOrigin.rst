@@ -5,7 +5,6 @@ Graphics3DXOrigin
 
    IntEnum
 
-
 .. py:currentmodule:: Graphics3DXOrigin
 
 Overview

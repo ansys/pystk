@@ -35,7 +35,6 @@ Overview
               - Get if recording is occurring or not.
 
 
-
 Import detail
 -------------
 
@@ -53,10 +52,8 @@ Property detail
 
     Get if recording is occurring or not.
 
-
 Method detail
 -------------
-
 
 .. py:method:: start_recording_frame_stack(self, file_directory: str, file_prefix: str, camera_snapshot_file_format: SnapshotFileFormat, starting_frame_number: int, number_of_frame_digits: int) -> None
     :canonical: ansys.stk.core.graphics.CameraVideoRecording.start_recording_frame_stack
@@ -110,4 +107,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

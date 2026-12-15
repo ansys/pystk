@@ -5,7 +5,6 @@ SensorEOIRBandSaturationMode
 
    IntEnum
 
-
 .. py:currentmodule:: SensorEOIRBandSaturationMode
 
 Overview

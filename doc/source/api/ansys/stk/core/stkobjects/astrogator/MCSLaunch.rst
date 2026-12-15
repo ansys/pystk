@@ -75,7 +75,6 @@ Overview
               - Interface used to modify user variables for the launch segment.
 
 
-
 Import detail
 -------------
 
@@ -195,17 +194,8 @@ Property detail
 
     Interface used to modify user variables for the launch segment.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
 
 .. py:method:: disable_control_parameter(self, param: ControlLaunch) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSLaunch.disable_control_parameter
@@ -221,8 +211,6 @@ Method detail
 
         :obj:`~None`
 
-
-
 .. py:method:: enable_control_parameter(self, param: ControlLaunch) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSLaunch.enable_control_parameter
 
@@ -237,11 +225,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
-
 .. py:method:: is_control_parameter_enabled(self, param: ControlLaunch) -> bool
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSLaunch.is_control_parameter_enabled
 
@@ -255,8 +238,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
 
 .. py:method:: set_burnout_type(self, burnout_type: BurnoutType) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSLaunch.set_burnout_type
@@ -285,14 +266,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
 
 

@@ -5,7 +5,6 @@ SensorEOIRBandQuantizationMode
 
    IntEnum
 
-
 .. py:currentmodule:: SensorEOIRBandQuantizationMode
 
 Overview

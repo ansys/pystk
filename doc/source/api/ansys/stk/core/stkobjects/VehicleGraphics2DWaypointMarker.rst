@@ -26,7 +26,6 @@ Overview
               - Get the collection of waypoint markers.
 
 
-
 Import detail
 -------------
 

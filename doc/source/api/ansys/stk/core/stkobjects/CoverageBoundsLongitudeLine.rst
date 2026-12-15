@@ -28,7 +28,6 @@ Overview
               - Minimum latitude used to define the longitude line. Uses Latitude Dimension.
 
 
-
 Import detail
 -------------
 

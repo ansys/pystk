@@ -57,7 +57,6 @@ Overview
               - The merge operation.
 
 
-
 Import detail
 -------------
 
@@ -86,7 +85,6 @@ Property detail
     :type: EventListMergeOperation
 
     The merge operation.
-
 
 Method detail
 -------------
@@ -141,10 +139,6 @@ Method detail
     :Returns:
 
         :obj:`~int`
-
-
-
-
 
 .. py:method:: remove_time_component(self, pos: int) -> None
     :canonical: ansys.stk.core.analysis_workbench.TimeToolTimeIntervalListMerged.remove_time_component
@@ -247,4 +241,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

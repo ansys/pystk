@@ -45,7 +45,6 @@ Overview
               - Get the Z value of the fuel tank's parent relative position.
 
 
-
 Import detail
 -------------
 
@@ -99,20 +98,8 @@ Property detail
 
     Get the Z value of the fuel tank's parent relative position.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_position(self, x: float, y: float, z: float) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.FuelTankInternal.set_position
@@ -131,4 +118,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

@@ -26,7 +26,6 @@ Overview
               - Earth's Inertial coordinate system (as defined in STK).
 
 
-
 Import detail
 -------------
 

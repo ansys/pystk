@@ -5,7 +5,6 @@ VehicleGPSAutomaticUpdateSourceType
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleGPSAutomaticUpdateSourceType
 
 Overview

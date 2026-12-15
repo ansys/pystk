@@ -41,7 +41,6 @@ Overview
               - Get the DAFIF edition.
 
 
-
 Import detail
 -------------
 
@@ -77,13 +76,8 @@ Property detail
 
     Get the DAFIF edition.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: get_as_catalog_source(self) -> ICatalogSource
     :canonical: ansys.stk.core.stkobjects.aviator.DAFIFSource.get_as_catalog_source

@@ -62,7 +62,6 @@ Property detail
 
     A fully qualified path of a time component.
 
-
 Method detail
 -------------
 
@@ -84,8 +83,6 @@ Method detail
 
         :obj:`~None`
 
-
-
 .. py:method:: set_highest_priority(self) -> None
     :canonical: ansys.stk.core.stkobjects.IVehicleGraphics2DTimeComponentsElement.set_highest_priority
 
@@ -103,4 +100,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

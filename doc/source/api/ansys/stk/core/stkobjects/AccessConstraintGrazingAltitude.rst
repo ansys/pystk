@@ -24,7 +24,6 @@ Overview
               - Determine if positions beyond target object are considered in grazing altitude calculation.
 
 
-
 Import detail
 -------------
 

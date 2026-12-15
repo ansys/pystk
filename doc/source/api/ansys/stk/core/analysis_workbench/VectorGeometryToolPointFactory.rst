@@ -37,7 +37,6 @@ Overview
               - An array of display names associated with available point plugins. The elements of the array are strings. Display names are used to create VGT points based on COM plugins using CreatePointPluginFromDisplayName method.
 
 
-
 Import detail
 -------------
 
@@ -55,10 +54,8 @@ Property detail
 
     An array of display names associated with available point plugins. The elements of the array are strings. Display names are used to create VGT points based on COM plugins using CreatePointPluginFromDisplayName method.
 
-
 Method detail
 -------------
-
 
 .. py:method:: create(self, point_name: str, description: str, point_type: PointType) -> IVectorGeometryToolPoint
     :canonical: ansys.stk.core.analysis_workbench.VectorGeometryToolPointFactory.create
@@ -133,4 +130,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
+
 

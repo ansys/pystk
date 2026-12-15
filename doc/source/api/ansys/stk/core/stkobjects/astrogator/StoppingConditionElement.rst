@@ -41,7 +41,6 @@ Overview
               - Get the properties available to the stopping condition.
 
 
-
 Import detail
 -------------
 
@@ -71,12 +70,8 @@ Property detail
 
     Get the properties available to the stopping condition.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: disable_control_parameter(self, param: ControlStoppingCondition) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.StoppingConditionElement.disable_control_parameter

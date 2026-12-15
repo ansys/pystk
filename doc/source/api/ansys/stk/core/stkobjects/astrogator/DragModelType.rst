@@ -5,7 +5,6 @@ DragModelType
 
    IntEnum
 
-
 .. py:currentmodule:: DragModelType
 
 Overview

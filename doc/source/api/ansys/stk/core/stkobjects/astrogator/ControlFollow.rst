@@ -5,7 +5,6 @@ ControlFollow
 
    IntEnum
 
-
 .. py:currentmodule:: ControlFollow
 
 Overview

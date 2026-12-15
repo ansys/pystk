@@ -5,7 +5,6 @@ PolylineType
 
    IntEnum
 
-
 .. py:currentmodule:: PolylineType
 
 Overview

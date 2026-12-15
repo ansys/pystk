@@ -5,7 +5,6 @@ AdvancedFixedWingGeometry
 
    IntEnum
 
-
 .. py:currentmodule:: AdvancedFixedWingGeometry
 
 Overview

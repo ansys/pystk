@@ -5,7 +5,6 @@ RadarMode
 
    IntEnum
 
-
 .. py:currentmodule:: RadarMode
 
 Overview

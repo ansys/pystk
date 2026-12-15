@@ -26,7 +26,6 @@ Overview
               - Get the interpolation type, which can be Lagrange or Hermite interpolation. See STK help on interpolation for further details.
 
 
-
 Import detail
 -------------
 

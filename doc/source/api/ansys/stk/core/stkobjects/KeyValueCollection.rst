@@ -47,7 +47,6 @@ Overview
               - Return an array of keys of the collection.
 
 
-
 Import detail
 -------------
 
@@ -77,7 +76,6 @@ Property detail
 
     Return an array of keys of the collection.
 
-
 Method detail
 -------------
 
@@ -94,7 +92,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
 
 .. py:method:: get_read_only(self, key: str) -> bool
     :canonical: ansys.stk.core.stkobjects.KeyValueCollection.get_read_only
@@ -123,7 +120,6 @@ Method detail
     :Returns:
 
         :obj:`~str`
-
 
 .. py:method:: remove_all(self) -> None
     :canonical: ansys.stk.core.stkobjects.KeyValueCollection.remove_all

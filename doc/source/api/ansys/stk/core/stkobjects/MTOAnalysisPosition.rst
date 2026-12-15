@@ -35,7 +35,6 @@ Overview
               - Specify the altitude reference. Default is Ellipsoid.
 
 
-
 Import detail
 -------------
 
@@ -53,11 +52,8 @@ Property detail
 
     Specify the altitude reference. Default is Ellipsoid.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: compute_all_tracks(self, time: typing.Any) -> MTOTrackPointCollection
     :canonical: ansys.stk.core.stkobjects.MTOAnalysisPosition.compute_all_tracks
@@ -104,4 +100,5 @@ Method detail
     :Returns:
 
         :obj:`~MTOTrackPointCollection`
+
 

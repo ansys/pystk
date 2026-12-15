@@ -28,7 +28,6 @@ Overview
               - Get or set the probability of false alarm.
 
 
-
 Import detail
 -------------
 

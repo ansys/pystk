@@ -5,7 +5,6 @@ MTOEntirety
 
    IntEnum
 
-
 .. py:currentmodule:: MTOEntirety
 
 Overview

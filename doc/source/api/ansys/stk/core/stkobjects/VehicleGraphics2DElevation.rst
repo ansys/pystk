@@ -5,7 +5,6 @@ VehicleGraphics2DElevation
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleGraphics2DElevation
 
 Overview

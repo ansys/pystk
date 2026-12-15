@@ -21,14 +21,13 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkobjects.ICloneable.clone_object`
               - Make a clone of this component.
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects import ICloneable
-
-
 
 Method detail
 -------------
@@ -41,4 +40,5 @@ Method detail
     :Returns:
 
         :obj:`~typing.Any`
+
 

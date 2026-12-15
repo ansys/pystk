@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -389,8 +389,8 @@ __all__ = ["AberrationType", "Access", "AccessAdvancedSettings", "AccessAllowedT
 "StarGraphics", "StarGraphics3D", "StarInformation", "StarReferenceFrame", "StatisticType", "Subset",
 "SurfaceLinesTerrain", "SurfaceReference", "Swath", "SwathComputationalMethod", "SystemNoiseTemperature",
 "TIREMPolarizationType", "Target", "TargetGraphics", "TargetGraphics3D", "TargetSelectionMethod",
-"TargetSelectionMethod", "TargetSelectionMethodClosingVelocity", "TargetSelectionMethodPriority",
-"TargetSelectionMethodRange", "Terrain", "TerrainCollection", "TerrainFileType", "TerrainNormalSlopeAzimuth",
+"TargetSelectionMethodClosingVelocity", "TargetSelectionMethodPriority", "TargetSelectionMethodRange",
+"TargetSelectionMethodType", "Terrain", "TerrainCollection", "TerrainFileType", "TerrainNormalSlopeAzimuth",
 "TerrainNormalType", "TextOutlineStyle", "ThirdBodyGravitySourceType", "TickData", "Tileset3D", "Tileset3DCollection",
 "Tileset3DSourceType", "TimeIntervalCollection", "TimeIntervalCollectionReadOnly", "TimePeriod", "TimePeriodValue",
 "TimePeriodValueType", "TimeVaryingExtremum", "TrackMode", "TrajectoryType",
@@ -1246,13 +1246,13 @@ class EphemSourceType(IntEnum):
     """Default: use STK's internal definition of the Central Body to generate ephemeris. By default, STK's internal definition uses the DE file if available."""
     SPICE = 0x3
     """SPICE: use the SPICE toolkit to generate ephemeris. Available only if a SPICE ephemeris file (.bsp) has been loaded for the selected planet."""
-    JPL_DEVELOPMENTAL_EPHEMERIS = 0x4
+    JPLDE = 0x4
     """Default JPL DE file."""
 
 EphemSourceType.ANALYTIC.__doc__ = "Analytic ephemeris: use an analytic propagator. Available when orbital elements are known for the Central Body about its parent."
 EphemSourceType.DEFAULT.__doc__ = "Default: use STK's internal definition of the Central Body to generate ephemeris. By default, STK's internal definition uses the DE file if available."
 EphemSourceType.SPICE.__doc__ = "SPICE: use the SPICE toolkit to generate ephemeris. Available only if a SPICE ephemeris file (.bsp) has been loaded for the selected planet."
-EphemSourceType.JPL_DEVELOPMENTAL_EPHEMERIS.__doc__ = "Default JPL DE file."
+EphemSourceType.JPLDE.__doc__ = "Default JPL DE file."
 
 agcls.AgTypeNameMap["EphemSourceType"] = EphemSourceType
 
@@ -3056,13 +3056,13 @@ class ThirdBodyGravitySourceType(IntEnum):
 
     CENTRAL_BODY_FILE = 0
     """Central body file (all bodies): gravitational value from editable central body file shipped with STK."""
-    JPL_DEVELOPMENTAL_EPHEMERIS = 1
+    JPLDE = 1
     """JPL DE (Sun, Moon and planets): DE 405 ephemerides, covering a time span from 1960 to 2060."""
     USER_SPECIFIED = 2
     """User-specified: enter the value directly."""
 
 ThirdBodyGravitySourceType.CENTRAL_BODY_FILE.__doc__ = "Central body file (all bodies): gravitational value from editable central body file shipped with STK."
-ThirdBodyGravitySourceType.JPL_DEVELOPMENTAL_EPHEMERIS.__doc__ = "JPL DE (Sun, Moon and planets): DE 405 ephemerides, covering a time span from 1960 to 2060."
+ThirdBodyGravitySourceType.JPLDE.__doc__ = "JPL DE (Sun, Moon and planets): DE 405 ephemerides, covering a time span from 1960 to 2060."
 ThirdBodyGravitySourceType.USER_SPECIFIED.__doc__ = "User-specified: enter the value directly."
 
 agcls.AgTypeNameMap["ThirdBodyGravitySourceType"] = ThirdBodyGravitySourceType
@@ -7669,7 +7669,7 @@ LimitsExceededBehaviorType.IGNORE_OBJECT.__doc__ = "Ignore Object limits exceede
 
 agcls.AgTypeNameMap["LimitsExceededBehaviorType"] = LimitsExceededBehaviorType
 
-class TargetSelectionMethod(IntEnum):
+class TargetSelectionMethodType(IntEnum):
     """Target Selection Method types."""
 
     RANGE = 0
@@ -7679,11 +7679,11 @@ class TargetSelectionMethod(IntEnum):
     PRIORITY = 2
     """Select an target based a user defined priority."""
 
-TargetSelectionMethod.RANGE.__doc__ = "Select a target based on the minimum range."
-TargetSelectionMethod.CLOSING_VELOCITY.__doc__ = "Select a target based on the maximum closing velocity."
-TargetSelectionMethod.PRIORITY.__doc__ = "Select an target based a user defined priority."
+TargetSelectionMethodType.RANGE.__doc__ = "Select a target based on the minimum range."
+TargetSelectionMethodType.CLOSING_VELOCITY.__doc__ = "Select a target based on the maximum closing velocity."
+TargetSelectionMethodType.PRIORITY.__doc__ = "Select an target based a user defined priority."
 
-agcls.AgTypeNameMap["TargetSelectionMethod"] = TargetSelectionMethod
+agcls.AgTypeNameMap["TargetSelectionMethodType"] = TargetSelectionMethodType
 
 class AntennaGraphicsCoordinateSystem(IntEnum):
     """Coordinate system for defining antenna graphics resolution."""
@@ -11024,7 +11024,7 @@ class IAccessConstraint(object):
     >>>
     >>> access = scenario.get_access_between_objects_by_path(object1, object2)
 
-    Configure the access interval to the availability time span of the object where access is being computed to:
+    Configure the access interval to the availability time span of the object for which access is being computed:
     >>> # STKObjectRoot root: STK Object Model root
     >>>
     >>> satellite = root.get_object_from_path("Satellite/MySatellite")
@@ -11079,7 +11079,7 @@ class IAccessConstraint(object):
     >>> # AccessConstraintCollection accessConstraints: Access Constraint collection
     >>>
     >>> # To make this more efficient, wrap this method between calls to root.BeginUpdate() and root.EndUpdate()
-    >>> # Attitude constraint
+    >>> # Altitude constraint
     >>> altitude = accessConstraints.add_constraint(AccessConstraintType.ALTITUDE)
     >>> altitude.enable_minimum = True
     >>> altitude.minimum = 20.5  # km
@@ -14469,9 +14469,9 @@ class ITargetSelectionMethod(object):
 
     _get_type_metadata = { "offset" : _get_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
-            "marshallers" : (agmarshall.EnumArg(TargetSelectionMethod),) }
+            "marshallers" : (agmarshall.EnumArg(TargetSelectionMethodType),) }
     @property
-    def type(self) -> "TargetSelectionMethod":
+    def type(self) -> "TargetSelectionMethodType":
         """Get the target selection method type enumeration."""
         return self._intf.get_property(ITargetSelectionMethod._metadata, ITargetSelectionMethod._get_type_metadata)
 
@@ -20199,7 +20199,7 @@ class STKObjectRoot(ISTKObject, ILifetimeInformation, IAnimation, SupportsDelete
     >>> # Now switch control to the desktop application and create another facility.
     >>> # The user interface becomes unresponsive.
     >>>
-    >>> # Now open a tkinter window that processing Windows messages.
+    >>> # Now open a tkinter window that processes Windows messages.
     >>> from tkinter import Tk
     >>>
     >>> window = Tk()
@@ -20544,7 +20544,22 @@ class STKObjectRoot(ISTKObject, ILifetimeInformation, IAnimation, SupportsDelete
             "arg_types" : (agcom.BSTR,),
             "marshallers" : (agmarshall.BStrArg,) }
     def save_as(self, file_name:str) -> None:
-        """Save the changes made to the scenario/vdf to a specified path and file name."""
+        """
+        Save the changes made to the scenario/vdf to a specified path and file name.
+
+        Examples
+        --------
+        Save the current scenario:
+        >>> from pathlib import Path
+        >>>
+        >>> # Create a directory for scenario files
+        >>> scenario_directory = Path.cwd() / "MyScenario"
+        >>> scenario_directory.mkdir(parents=True, exist_ok=True)
+        >>>
+        >>> # Save the scenario
+        >>> scenario_path = scenario_directory / "MyScenario.sc"
+        >>> root.save_as(str(scenario_path))
+        """
         return self._intf.invoke(STKObjectRoot._metadata, STKObjectRoot._save_as_metadata, file_name)
 
     _get_rf_channel_modeler_metadata = { "offset" : _get_rf_channel_modeler_method_offset,
@@ -21798,7 +21813,7 @@ class AccessConstraintCollection(SupportsDeleteCallback):
 
     Examples
     --------
-    Get handle to the object access constraints:
+    Get a handle to the object access constraints:
     >>> # Satellite satellite: Satellite object
     >>> accessConstraints = satellite.access_constraints
     """
@@ -22908,7 +22923,7 @@ class Graphics3DDetailThreshold(SupportsDeleteCallback):
 
     Examples
     --------
-    Modify the Detail Thresholds Levels:
+    Modify the Detail Threshold Levels:
     >>> # Satellite satellite: Satellite object
     >>> details = satellite.graphics_3d.model.detail_threshold
     >>> details.enable_detail_threshold = True
@@ -26293,6 +26308,22 @@ class Scenario(ISTKObject, ILifetimeInformation, SupportsDeleteCallback):
 
     Examples
     --------
+    Save the current scenario:
+    >>> from pathlib import Path
+    >>>
+    >>> # Create a directory for scenario files
+    >>> scenario_directory = Path.cwd() / "MyScenario"
+    >>> scenario_directory.mkdir(parents=True, exist_ok=True)
+    >>>
+    >>> # Save the scenario
+    >>> scenario_path = scenario_directory / "MyScenario.sc"
+    >>> root.save_as(str(scenario_path))
+
+    Save the current scenario as a VDF:
+    >>> # STKObjectRoot root: STK Object Model Root
+    >>> scenario = root.current_scenario
+    >>> root.preferences.vdf_preferences.save_scenario_as_vdf = True
+
     Set the current scenario's time period:
     >>> # STKObjectRoot root: STK Object Model Root
     >>> scenario = root.current_scenario
@@ -34877,7 +34908,7 @@ class Facility(ISTKObject, IGroundLocation, ILifetimeInformation, IDisplayTime, 
 
     Get the cartesian position of a facility:
     >>> # Facility facility: Facility Object
-    >>> (x, y, z) = facility.position.query_cartesian()
+    >>> x, y, z = facility.position.query_cartesian()
 
     Set the geodetic position of a facility:
     >>> # Facility facility: Facility Object
@@ -35945,7 +35976,7 @@ class Planet(ISTKObject, ILifetimeInformation, SupportsDeleteCallback):
     Create a New Planet:
     >>> # Scenario scenario: Scenario object
     >>> planet = scenario.children.new(STKObjectType.PLANET, "Mars")
-    >>> planet.common_tasks.set_position_source_central_body("Mars", EphemSourceType.JPL_DEVELOPMENTAL_EPHEMERIS)
+    >>> planet.common_tasks.set_position_source_central_body("Mars", EphemSourceType.JPLDE)
     """
 
     _num_methods = 8
@@ -37405,7 +37436,7 @@ class DataProviderCollection(SupportsDeleteCallback):
     >>> satvy = satVelDP.data_sets.get_data_set_by_name("y").get_values()
     >>> satvz = satVelDP.data_sets.get_data_set_by_name("z").get_values()
 
-    Use a Time Dependent Data Provider and requesting only specified elements:
+    Use a time-dependent data provider and request only specified elements:
     >>> # STKObjectRoot root: STK Object Model root
     >>> # Satellite satellite: Satellite object
     >>> # Scenario scenario: Scenario object
@@ -38063,7 +38094,7 @@ class DataProviderResultDataSetCollection(SupportsDeleteCallback):
     >>> # convert dataset collection in a row format as a Pandas DataFrame with default numeric row index
     >>> coverage_df = coverage_data.data_sets.to_pandas_dataframe()
 
-    Load a Numpy array with flight profile data:
+    Load a NumPy array with flight profile data:
     >>> # Aircraft aircraft: Aircraft object
     >>> from scipy.spatial import ConvexHull
     >>> import matplotlib.pyplot as plt
@@ -38077,10 +38108,10 @@ class DataProviderResultDataSetCollection(SupportsDeleteCallback):
     >>>     self.get_scenario().start_time, self.get_scenario().stop_time, time_step_sec, field_names
     >>> )
     >>>
-    >>> # convert dataset collection in a row format as a Numpy array
+    >>> # convert dataset collection in a row format as a NumPy array
     >>> flight_profile_data_arr = flight_profile_data.data_sets.to_numpy_array()
     >>>
-    >>> # plot estimated fligth envelope as a convex hull
+    >>> # plot estimated flight envelope as a convex hull
     >>> hull = ConvexHull(flight_profile_data_arr)
     >>>
     >>> plt.figure(figsize=(15, 10))
@@ -42409,8 +42440,8 @@ class Graphics3DDataDisplayElement(SupportsDeleteCallback):
     _set_y_origin_method_offset = 12
     _get_y_method_offset = 13
     _set_y_method_offset = 14
-    _get_title_method_offset = 15
-    _set_title_method_offset = 16
+    _get_show_title_method_offset = 15
+    _set_show_title_method_offset = 16
     _get_font_size_method_offset = 17
     _set_font_size_method_offset = 18
     _get_font_color_method_offset = 19
@@ -42562,20 +42593,20 @@ class Graphics3DDataDisplayElement(SupportsDeleteCallback):
     def y(self, y:int) -> None:
         return self._intf.set_property(Graphics3DDataDisplayElement._metadata, Graphics3DDataDisplayElement._set_y_metadata, y)
 
-    _get_title_metadata = { "offset" : _get_title_method_offset,
+    _get_show_title_metadata = { "offset" : _get_show_title_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def title(self) -> bool:
+    def show_title(self) -> bool:
         """Opt whether to show the title of the data display."""
-        return self._intf.get_property(Graphics3DDataDisplayElement._metadata, Graphics3DDataDisplayElement._get_title_metadata)
+        return self._intf.get_property(Graphics3DDataDisplayElement._metadata, Graphics3DDataDisplayElement._get_show_title_metadata)
 
-    _set_title_metadata = { "offset" : _set_title_method_offset,
+    _set_show_title_metadata = { "offset" : _set_show_title_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @title.setter
-    def title(self, title:bool) -> None:
-        return self._intf.set_property(Graphics3DDataDisplayElement._metadata, Graphics3DDataDisplayElement._set_title_metadata, title)
+    @show_title.setter
+    def show_title(self, title:bool) -> None:
+        return self._intf.set_property(Graphics3DDataDisplayElement._metadata, Graphics3DDataDisplayElement._set_show_title_metadata, title)
 
     _get_font_size_metadata = { "offset" : _get_font_size_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -42868,7 +42899,7 @@ class Graphics3DDataDisplayElement(SupportsDeleteCallback):
     _property_names[x] = "x"
     _property_names[y_origin] = "y_origin"
     _property_names[y] = "y"
-    _property_names[title] = "title"
+    _property_names[show_title] = "show_title"
     _property_names[font_size] = "font_size"
     _property_names[font_color] = "font_color"
     _property_names[format] = "format"
@@ -59527,7 +59558,7 @@ class VehicleGraphics3DSystemsCollection(SupportsDeleteCallback):
 
     Examples
     --------
-    Add Fixed System Orbit System in 3D Display:
+    Add Fixed Orbit System in 3D Display:
     >>> # Satellite satellite: Satellite object
     >>> orbitsystems = satellite.graphics_3d.orbit_systems
     >>> orbitsystems.fixed_by_window.show_graphics = True
@@ -68968,7 +68999,7 @@ class MTO(ISTKObject, ILifetimeInformation, SupportsDeleteCallback):
     Examples
     --------
     Load multi-track object (MTO) track points from a file:
-    >>> # load_points expects the path an Ephemeris file path
+    >>> # load_points expects the path to an ephemeris file
     >>> # MTO mto: MTO Object
     >>> track2 = mto.tracks.add(2)
     >>> installPath = r"C:\Program Files\AGI\STK_ODTK 13" if os.name == "nt" else os.environ["STK_INSTALL_DIR"]
@@ -75270,7 +75301,7 @@ class Chain(ISTKObject, ILifetimeInformation, SupportsDeleteCallback):
 
     Examples
     --------
-    Print the strand intervals of chain object:
+    Print the strand intervals of the chain object:
     >>> # Chain chain: Chain Object
     >>> # Compute the chain access if not done already.
     >>> chain.compute_access()
@@ -78373,7 +78404,7 @@ class FigureOfMerit(ISTKObject, ILifetimeInformation, SupportsDeleteCallback):
     >>> contours.color_method = FigureOfMeritGraphics2DColorMethod.COLOR_RAMP
     >>> contours.level_attributes.remove_all()
     >>>
-    >>> contours.level_attributes.add_level_range(590, 660, 10)  # Start, Start, Step
+    >>> contours.level_attributes.add_level_range(590, 660, 10)  # Start, Stop, Step
     >>> contours.ramp_color.start_color = Colors.Red
     >>> contours.ramp_color.end_color = Colors.Blue
 
@@ -98014,8 +98045,8 @@ class AntennaModelGaussian(IAntennaModel, IComponentInfo, ICloneable, SupportsDe
     _set_mainlobe_gain_method_offset = 8
     _get_backlobe_gain_method_offset = 9
     _set_backlobe_gain_method_offset = 10
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 11
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 12
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 11
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 12
     _get_efficiency_method_offset = 13
     _set_efficiency_method_offset = 14
     _metadata = {
@@ -98101,20 +98132,20 @@ class AntennaModelGaussian(IAntennaModel, IComponentInfo, ICloneable, SupportsDe
     def backlobe_gain(self, backlobe_gain:float) -> None:
         return self._intf.set_property(AntennaModelGaussian._metadata, AntennaModelGaussian._set_backlobe_gain_metadata, backlobe_gain)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the use back-lobe gain as main-lobe attenuation flag."""
-        return self._intf.get_property(AntennaModelGaussian._metadata, AntennaModelGaussian._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelGaussian._metadata, AntennaModelGaussian._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, backlobe_as_mainlobe_atten:bool) -> None:
-        return self._intf.set_property(AntennaModelGaussian._metadata, AntennaModelGaussian._set_use_backlobe_as_mainlobe_atten_metadata, backlobe_as_mainlobe_atten)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, backlobe_as_mainlobe_atten:bool) -> None:
+        return self._intf.set_property(AntennaModelGaussian._metadata, AntennaModelGaussian._set_use_backlobe_as_mainlobe_attenuation_metadata, backlobe_as_mainlobe_atten)
 
     _get_efficiency_metadata = { "offset" : _get_efficiency_method_offset,
             "arg_types" : (POINTER(agcom.DOUBLE),),
@@ -98136,7 +98167,7 @@ class AntennaModelGaussian(IAntennaModel, IComponentInfo, ICloneable, SupportsDe
     _property_names[beamwidth] = "beamwidth"
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[efficiency] = "efficiency"
 
     def __init__(self, source_object=None):
@@ -98176,8 +98207,8 @@ class AntennaModelParabolic(IAntennaModel, IComponentInfo, ICloneable, SupportsD
     _set_mainlobe_gain_method_offset = 8
     _get_backlobe_gain_method_offset = 9
     _set_backlobe_gain_method_offset = 10
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 11
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 12
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 11
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 12
     _get_efficiency_method_offset = 13
     _set_efficiency_method_offset = 14
     _metadata = {
@@ -98263,20 +98294,20 @@ class AntennaModelParabolic(IAntennaModel, IComponentInfo, ICloneable, SupportsD
     def backlobe_gain(self, backlobe_gain:float) -> None:
         return self._intf.set_property(AntennaModelParabolic._metadata, AntennaModelParabolic._set_backlobe_gain_metadata, backlobe_gain)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the use back-lobe gain as main-lobe attenuation flag."""
-        return self._intf.get_property(AntennaModelParabolic._metadata, AntennaModelParabolic._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelParabolic._metadata, AntennaModelParabolic._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, backlobe_as_mainlobe_atten:bool) -> None:
-        return self._intf.set_property(AntennaModelParabolic._metadata, AntennaModelParabolic._set_use_backlobe_as_mainlobe_atten_metadata, backlobe_as_mainlobe_atten)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, backlobe_as_mainlobe_atten:bool) -> None:
+        return self._intf.set_property(AntennaModelParabolic._metadata, AntennaModelParabolic._set_use_backlobe_as_mainlobe_attenuation_metadata, backlobe_as_mainlobe_atten)
 
     _get_efficiency_metadata = { "offset" : _get_efficiency_method_offset,
             "arg_types" : (POINTER(agcom.DOUBLE),),
@@ -98298,7 +98329,7 @@ class AntennaModelParabolic(IAntennaModel, IComponentInfo, ICloneable, SupportsD
     _property_names[beamwidth] = "beamwidth"
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[efficiency] = "efficiency"
 
     def __init__(self, source_object=None):
@@ -98338,8 +98369,8 @@ class AntennaModelSquareHorn(IAntennaModel, IComponentInfo, ICloneable, Supports
     _set_mainlobe_gain_method_offset = 8
     _get_backlobe_gain_method_offset = 9
     _set_backlobe_gain_method_offset = 10
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 11
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 12
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 11
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 12
     _get_efficiency_method_offset = 13
     _set_efficiency_method_offset = 14
     _metadata = {
@@ -98425,20 +98456,20 @@ class AntennaModelSquareHorn(IAntennaModel, IComponentInfo, ICloneable, Supports
     def backlobe_gain(self, backlobe_gain:float) -> None:
         return self._intf.set_property(AntennaModelSquareHorn._metadata, AntennaModelSquareHorn._set_backlobe_gain_metadata, backlobe_gain)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the use back-lobe gain as main-lobe attenuation flag."""
-        return self._intf.get_property(AntennaModelSquareHorn._metadata, AntennaModelSquareHorn._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelSquareHorn._metadata, AntennaModelSquareHorn._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, backlobe_as_mainlobe_atten:bool) -> None:
-        return self._intf.set_property(AntennaModelSquareHorn._metadata, AntennaModelSquareHorn._set_use_backlobe_as_mainlobe_atten_metadata, backlobe_as_mainlobe_atten)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, backlobe_as_mainlobe_atten:bool) -> None:
+        return self._intf.set_property(AntennaModelSquareHorn._metadata, AntennaModelSquareHorn._set_use_backlobe_as_mainlobe_attenuation_metadata, backlobe_as_mainlobe_atten)
 
     _get_efficiency_metadata = { "offset" : _get_efficiency_method_offset,
             "arg_types" : (POINTER(agcom.DOUBLE),),
@@ -98460,7 +98491,7 @@ class AntennaModelSquareHorn(IAntennaModel, IComponentInfo, ICloneable, Supports
     _property_names[beamwidth] = "beamwidth"
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[efficiency] = "efficiency"
 
     def __init__(self, source_object=None):
@@ -99703,8 +99734,8 @@ class AntennaModelHelix(IAntennaModel, IComponentInfo, ICloneable, SupportsDelet
     _set_turn_spacing_method_offset = 8
     _get_number_of_turns_method_offset = 9
     _set_number_of_turns_method_offset = 10
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 11
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 12
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 11
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 12
     _metadata = {
         "iid_data" : (4655964828463147873, 15365324899463407748),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -99788,27 +99819,27 @@ class AntennaModelHelix(IAntennaModel, IComponentInfo, ICloneable, SupportsDelet
     def number_of_turns(self, value:float) -> None:
         return self._intf.set_property(AntennaModelHelix._metadata, AntennaModelHelix._set_number_of_turns_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelHelix._metadata, AntennaModelHelix._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelHelix._metadata, AntennaModelHelix._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelHelix._metadata, AntennaModelHelix._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelHelix._metadata, AntennaModelHelix._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _property_names[diameter] = "diameter"
     _property_names[efficiency] = "efficiency"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[turn_spacing] = "turn_spacing"
     _property_names[number_of_turns] = "number_of_turns"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
 
     def __init__(self, source_object=None):
         """Construct an object of type AntennaModelHelix."""
@@ -102534,8 +102565,8 @@ class AntennaModelApertureCircularCosine(IAntennaModel, IComponentInfo, ICloneab
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_diameter_method_offset = 13
@@ -102610,20 +102641,20 @@ class AntennaModelApertureCircularCosine(IAntennaModel, IComponentInfo, ICloneab
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureCircularCosine._metadata, AntennaModelApertureCircularCosine._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureCircularCosine._metadata, AntennaModelApertureCircularCosine._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureCircularCosine._metadata, AntennaModelApertureCircularCosine._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureCircularCosine._metadata, AntennaModelApertureCircularCosine._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureCircularCosine._metadata, AntennaModelApertureCircularCosine._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -102674,7 +102705,7 @@ class AntennaModelApertureCircularCosine(IAntennaModel, IComponentInfo, ICloneab
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[diameter] = "diameter"
     _property_names[beamwidth] = "beamwidth"
@@ -102714,8 +102745,8 @@ class AntennaModelApertureCircularUniform(IAntennaModel, IComponentInfo, IClonea
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_diameter_method_offset = 13
@@ -102790,20 +102821,20 @@ class AntennaModelApertureCircularUniform(IAntennaModel, IComponentInfo, IClonea
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureCircularUniform._metadata, AntennaModelApertureCircularUniform._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureCircularUniform._metadata, AntennaModelApertureCircularUniform._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureCircularUniform._metadata, AntennaModelApertureCircularUniform._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureCircularUniform._metadata, AntennaModelApertureCircularUniform._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureCircularUniform._metadata, AntennaModelApertureCircularUniform._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -102854,7 +102885,7 @@ class AntennaModelApertureCircularUniform(IAntennaModel, IComponentInfo, IClonea
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[diameter] = "diameter"
     _property_names[beamwidth] = "beamwidth"
@@ -102894,8 +102925,8 @@ class AntennaModelApertureCircularCosineSquared(IAntennaModel, IComponentInfo, I
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_diameter_method_offset = 13
@@ -102970,20 +103001,20 @@ class AntennaModelApertureCircularCosineSquared(IAntennaModel, IComponentInfo, I
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureCircularCosineSquared._metadata, AntennaModelApertureCircularCosineSquared._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureCircularCosineSquared._metadata, AntennaModelApertureCircularCosineSquared._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureCircularCosineSquared._metadata, AntennaModelApertureCircularCosineSquared._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureCircularCosineSquared._metadata, AntennaModelApertureCircularCosineSquared._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureCircularCosineSquared._metadata, AntennaModelApertureCircularCosineSquared._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -103034,7 +103065,7 @@ class AntennaModelApertureCircularCosineSquared(IAntennaModel, IComponentInfo, I
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[diameter] = "diameter"
     _property_names[beamwidth] = "beamwidth"
@@ -103074,8 +103105,8 @@ class AntennaModelApertureCircularBessel(IAntennaModel, IComponentInfo, ICloneab
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_diameter_method_offset = 13
@@ -103154,20 +103185,20 @@ class AntennaModelApertureCircularBessel(IAntennaModel, IComponentInfo, ICloneab
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureCircularBessel._metadata, AntennaModelApertureCircularBessel._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureCircularBessel._metadata, AntennaModelApertureCircularBessel._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureCircularBessel._metadata, AntennaModelApertureCircularBessel._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureCircularBessel._metadata, AntennaModelApertureCircularBessel._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureCircularBessel._metadata, AntennaModelApertureCircularBessel._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -103248,7 +103279,7 @@ class AntennaModelApertureCircularBessel(IAntennaModel, IComponentInfo, ICloneab
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[diameter] = "diameter"
     _property_names[beamwidth] = "beamwidth"
@@ -103290,8 +103321,8 @@ class AntennaModelApertureCircularBesselEnvelope(IAntennaModel, IComponentInfo, 
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_diameter_method_offset = 13
@@ -103370,20 +103401,20 @@ class AntennaModelApertureCircularBesselEnvelope(IAntennaModel, IComponentInfo, 
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureCircularBesselEnvelope._metadata, AntennaModelApertureCircularBesselEnvelope._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureCircularBesselEnvelope._metadata, AntennaModelApertureCircularBesselEnvelope._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureCircularBesselEnvelope._metadata, AntennaModelApertureCircularBesselEnvelope._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureCircularBesselEnvelope._metadata, AntennaModelApertureCircularBesselEnvelope._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureCircularBesselEnvelope._metadata, AntennaModelApertureCircularBesselEnvelope._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -103464,7 +103495,7 @@ class AntennaModelApertureCircularBesselEnvelope(IAntennaModel, IComponentInfo, 
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[diameter] = "diameter"
     _property_names[beamwidth] = "beamwidth"
@@ -103506,8 +103537,8 @@ class AntennaModelApertureCircularCosinePedestal(IAntennaModel, IComponentInfo, 
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_diameter_method_offset = 13
@@ -103584,20 +103615,20 @@ class AntennaModelApertureCircularCosinePedestal(IAntennaModel, IComponentInfo, 
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureCircularCosinePedestal._metadata, AntennaModelApertureCircularCosinePedestal._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureCircularCosinePedestal._metadata, AntennaModelApertureCircularCosinePedestal._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureCircularCosinePedestal._metadata, AntennaModelApertureCircularCosinePedestal._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureCircularCosinePedestal._metadata, AntennaModelApertureCircularCosinePedestal._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureCircularCosinePedestal._metadata, AntennaModelApertureCircularCosinePedestal._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -103663,7 +103694,7 @@ class AntennaModelApertureCircularCosinePedestal(IAntennaModel, IComponentInfo, 
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[diameter] = "diameter"
     _property_names[beamwidth] = "beamwidth"
@@ -103704,8 +103735,8 @@ class AntennaModelApertureCircularCosineSquaredPedestal(IAntennaModel, IComponen
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_diameter_method_offset = 13
@@ -103782,20 +103813,20 @@ class AntennaModelApertureCircularCosineSquaredPedestal(IAntennaModel, IComponen
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureCircularCosineSquaredPedestal._metadata, AntennaModelApertureCircularCosineSquaredPedestal._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureCircularCosineSquaredPedestal._metadata, AntennaModelApertureCircularCosineSquaredPedestal._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureCircularCosineSquaredPedestal._metadata, AntennaModelApertureCircularCosineSquaredPedestal._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureCircularCosineSquaredPedestal._metadata, AntennaModelApertureCircularCosineSquaredPedestal._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureCircularCosineSquaredPedestal._metadata, AntennaModelApertureCircularCosineSquaredPedestal._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -103861,7 +103892,7 @@ class AntennaModelApertureCircularCosineSquaredPedestal(IAntennaModel, IComponen
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[diameter] = "diameter"
     _property_names[beamwidth] = "beamwidth"
@@ -103902,8 +103933,8 @@ class AntennaModelApertureCircularSincIntegerPower(IAntennaModel, IComponentInfo
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_diameter_method_offset = 13
@@ -103980,20 +104011,20 @@ class AntennaModelApertureCircularSincIntegerPower(IAntennaModel, IComponentInfo
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureCircularSincIntegerPower._metadata, AntennaModelApertureCircularSincIntegerPower._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureCircularSincIntegerPower._metadata, AntennaModelApertureCircularSincIntegerPower._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureCircularSincIntegerPower._metadata, AntennaModelApertureCircularSincIntegerPower._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureCircularSincIntegerPower._metadata, AntennaModelApertureCircularSincIntegerPower._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureCircularSincIntegerPower._metadata, AntennaModelApertureCircularSincIntegerPower._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -104059,7 +104090,7 @@ class AntennaModelApertureCircularSincIntegerPower(IAntennaModel, IComponentInfo
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[diameter] = "diameter"
     _property_names[beamwidth] = "beamwidth"
@@ -104100,8 +104131,8 @@ class AntennaModelApertureCircularSincRealPower(IAntennaModel, IComponentInfo, I
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_diameter_method_offset = 13
@@ -104178,20 +104209,20 @@ class AntennaModelApertureCircularSincRealPower(IAntennaModel, IComponentInfo, I
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureCircularSincRealPower._metadata, AntennaModelApertureCircularSincRealPower._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureCircularSincRealPower._metadata, AntennaModelApertureCircularSincRealPower._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureCircularSincRealPower._metadata, AntennaModelApertureCircularSincRealPower._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureCircularSincRealPower._metadata, AntennaModelApertureCircularSincRealPower._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureCircularSincRealPower._metadata, AntennaModelApertureCircularSincRealPower._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -104257,7 +104288,7 @@ class AntennaModelApertureCircularSincRealPower(IAntennaModel, IComponentInfo, I
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[diameter] = "diameter"
     _property_names[beamwidth] = "beamwidth"
@@ -104298,8 +104329,8 @@ class AntennaModelApertureRectangularCosine(IAntennaModel, IComponentInfo, IClon
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_x_dimension_method_offset = 13
@@ -104378,20 +104409,20 @@ class AntennaModelApertureRectangularCosine(IAntennaModel, IComponentInfo, IClon
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureRectangularCosine._metadata, AntennaModelApertureRectangularCosine._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureRectangularCosine._metadata, AntennaModelApertureRectangularCosine._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureRectangularCosine._metadata, AntennaModelApertureRectangularCosine._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureRectangularCosine._metadata, AntennaModelApertureRectangularCosine._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureRectangularCosine._metadata, AntennaModelApertureRectangularCosine._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -104472,7 +104503,7 @@ class AntennaModelApertureRectangularCosine(IAntennaModel, IComponentInfo, IClon
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[x_dimension] = "x_dimension"
     _property_names[y_dimension] = "y_dimension"
@@ -104514,8 +104545,8 @@ class AntennaModelApertureRectangularCosinePedestal(IAntennaModel, IComponentInf
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_x_dimension_method_offset = 13
@@ -104596,20 +104627,20 @@ class AntennaModelApertureRectangularCosinePedestal(IAntennaModel, IComponentInf
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureRectangularCosinePedestal._metadata, AntennaModelApertureRectangularCosinePedestal._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureRectangularCosinePedestal._metadata, AntennaModelApertureRectangularCosinePedestal._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureRectangularCosinePedestal._metadata, AntennaModelApertureRectangularCosinePedestal._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureRectangularCosinePedestal._metadata, AntennaModelApertureRectangularCosinePedestal._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureRectangularCosinePedestal._metadata, AntennaModelApertureRectangularCosinePedestal._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -104705,7 +104736,7 @@ class AntennaModelApertureRectangularCosinePedestal(IAntennaModel, IComponentInf
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[x_dimension] = "x_dimension"
     _property_names[y_dimension] = "y_dimension"
@@ -104748,8 +104779,8 @@ class AntennaModelApertureRectangularCosineSquaredPedestal(IAntennaModel, ICompo
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_x_dimension_method_offset = 13
@@ -104830,20 +104861,20 @@ class AntennaModelApertureRectangularCosineSquaredPedestal(IAntennaModel, ICompo
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureRectangularCosineSquaredPedestal._metadata, AntennaModelApertureRectangularCosineSquaredPedestal._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureRectangularCosineSquaredPedestal._metadata, AntennaModelApertureRectangularCosineSquaredPedestal._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureRectangularCosineSquaredPedestal._metadata, AntennaModelApertureRectangularCosineSquaredPedestal._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureRectangularCosineSquaredPedestal._metadata, AntennaModelApertureRectangularCosineSquaredPedestal._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureRectangularCosineSquaredPedestal._metadata, AntennaModelApertureRectangularCosineSquaredPedestal._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -104939,7 +104970,7 @@ class AntennaModelApertureRectangularCosineSquaredPedestal(IAntennaModel, ICompo
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[x_dimension] = "x_dimension"
     _property_names[y_dimension] = "y_dimension"
@@ -104982,8 +105013,8 @@ class AntennaModelApertureRectangularSincIntegerPower(IAntennaModel, IComponentI
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_x_dimension_method_offset = 13
@@ -105064,20 +105095,20 @@ class AntennaModelApertureRectangularSincIntegerPower(IAntennaModel, IComponentI
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureRectangularSincIntegerPower._metadata, AntennaModelApertureRectangularSincIntegerPower._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureRectangularSincIntegerPower._metadata, AntennaModelApertureRectangularSincIntegerPower._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureRectangularSincIntegerPower._metadata, AntennaModelApertureRectangularSincIntegerPower._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureRectangularSincIntegerPower._metadata, AntennaModelApertureRectangularSincIntegerPower._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureRectangularSincIntegerPower._metadata, AntennaModelApertureRectangularSincIntegerPower._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -105173,7 +105204,7 @@ class AntennaModelApertureRectangularSincIntegerPower(IAntennaModel, IComponentI
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[x_dimension] = "x_dimension"
     _property_names[y_dimension] = "y_dimension"
@@ -105216,8 +105247,8 @@ class AntennaModelApertureRectangularSincRealPower(IAntennaModel, IComponentInfo
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_x_dimension_method_offset = 13
@@ -105298,20 +105329,20 @@ class AntennaModelApertureRectangularSincRealPower(IAntennaModel, IComponentInfo
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureRectangularSincRealPower._metadata, AntennaModelApertureRectangularSincRealPower._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureRectangularSincRealPower._metadata, AntennaModelApertureRectangularSincRealPower._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureRectangularSincRealPower._metadata, AntennaModelApertureRectangularSincRealPower._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureRectangularSincRealPower._metadata, AntennaModelApertureRectangularSincRealPower._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureRectangularSincRealPower._metadata, AntennaModelApertureRectangularSincRealPower._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -105407,7 +105438,7 @@ class AntennaModelApertureRectangularSincRealPower(IAntennaModel, IComponentInfo
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[x_dimension] = "x_dimension"
     _property_names[y_dimension] = "y_dimension"
@@ -105450,8 +105481,8 @@ class AntennaModelApertureRectangularCosineSquared(IAntennaModel, IComponentInfo
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_x_dimension_method_offset = 13
@@ -105530,20 +105561,20 @@ class AntennaModelApertureRectangularCosineSquared(IAntennaModel, IComponentInfo
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureRectangularCosineSquared._metadata, AntennaModelApertureRectangularCosineSquared._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureRectangularCosineSquared._metadata, AntennaModelApertureRectangularCosineSquared._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureRectangularCosineSquared._metadata, AntennaModelApertureRectangularCosineSquared._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureRectangularCosineSquared._metadata, AntennaModelApertureRectangularCosineSquared._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureRectangularCosineSquared._metadata, AntennaModelApertureRectangularCosineSquared._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -105624,7 +105655,7 @@ class AntennaModelApertureRectangularCosineSquared(IAntennaModel, IComponentInfo
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[x_dimension] = "x_dimension"
     _property_names[y_dimension] = "y_dimension"
@@ -105666,8 +105697,8 @@ class AntennaModelApertureRectangularUniform(IAntennaModel, IComponentInfo, IClo
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_x_dimension_method_offset = 13
@@ -105746,20 +105777,20 @@ class AntennaModelApertureRectangularUniform(IAntennaModel, IComponentInfo, IClo
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureRectangularUniform._metadata, AntennaModelApertureRectangularUniform._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureRectangularUniform._metadata, AntennaModelApertureRectangularUniform._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureRectangularUniform._metadata, AntennaModelApertureRectangularUniform._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureRectangularUniform._metadata, AntennaModelApertureRectangularUniform._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureRectangularUniform._metadata, AntennaModelApertureRectangularUniform._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -105840,7 +105871,7 @@ class AntennaModelApertureRectangularUniform(IAntennaModel, IComponentInfo, IClo
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[x_dimension] = "x_dimension"
     _property_names[y_dimension] = "y_dimension"
@@ -134398,17 +134429,17 @@ class DirectionProviderObject(IDirectionProvider, SupportsDeleteCallback):
 
     _get_target_selection_method_type_metadata = { "offset" : _get_target_selection_method_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
-            "marshallers" : (agmarshall.EnumArg(TargetSelectionMethod),) }
+            "marshallers" : (agmarshall.EnumArg(TargetSelectionMethodType),) }
     @property
-    def target_selection_method_type(self) -> "TargetSelectionMethod":
+    def target_selection_method_type(self) -> "TargetSelectionMethodType":
         """Get or set the method type used to determine which targets are selected for steering."""
         return self._intf.get_property(DirectionProviderObject._metadata, DirectionProviderObject._get_target_selection_method_type_metadata)
 
     _set_target_selection_method_type_metadata = { "offset" : _set_target_selection_method_type_method_offset,
             "arg_types" : (agcom.LONG,),
-            "marshallers" : (agmarshall.EnumArg(TargetSelectionMethod),) }
+            "marshallers" : (agmarshall.EnumArg(TargetSelectionMethodType),) }
     @target_selection_method_type.setter
-    def target_selection_method_type(self, value:"TargetSelectionMethod") -> None:
+    def target_selection_method_type(self, value:"TargetSelectionMethodType") -> None:
         return self._intf.set_property(DirectionProviderObject._metadata, DirectionProviderObject._set_target_selection_method_type_metadata, value)
 
     _get_target_selection_method_metadata = { "offset" : _get_target_selection_method_method_offset,

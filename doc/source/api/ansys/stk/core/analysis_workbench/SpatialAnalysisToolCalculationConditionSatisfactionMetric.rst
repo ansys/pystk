@@ -42,7 +42,6 @@ Overview
               - Spatial condition satisfaction enable minimum duration.
 
 
-
 Import detail
 -------------
 

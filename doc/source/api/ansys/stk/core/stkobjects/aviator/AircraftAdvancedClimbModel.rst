@@ -59,7 +59,6 @@ Overview
               - Opt to limit the flight path angle.
 
 
-
 Import detail
 -------------
 
@@ -137,20 +136,8 @@ Property detail
 
     Opt to limit the flight path angle.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: get_as_catalog_item(self) -> ICatalogItem
     :canonical: ansys.stk.core.stkobjects.aviator.AircraftAdvancedClimbModel.get_as_catalog_item
@@ -206,10 +193,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
 
 

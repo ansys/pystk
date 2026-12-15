@@ -24,7 +24,6 @@ Overview
               - Get or set the flip axis along which the source raster will be flipped.
 
 
-
 Import detail
 -------------
 

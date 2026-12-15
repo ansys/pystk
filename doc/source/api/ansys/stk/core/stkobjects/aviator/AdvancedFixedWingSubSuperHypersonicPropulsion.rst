@@ -52,7 +52,6 @@ Overview
               - Get the reference area used for the turbine operating mode.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ AFPROPFuelType
 
    IntEnum
 
-
 .. py:currentmodule:: AFPROPFuelType
 
 Overview

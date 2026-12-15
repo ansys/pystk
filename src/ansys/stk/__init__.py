@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -27,7 +27,7 @@ The next generation Python API for Systems Tool Kit (STK).
 """
 
 
-__version__ = "0.3.0"
+__version__ = "0.3.1"
 """Current version of PySTK."""
 
 __all__ = ["__version__"]

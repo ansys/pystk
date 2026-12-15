@@ -44,7 +44,6 @@ Overview
               - The status flag for determining if the sensor should apply coarse motion blur to the simulated images or not.
 
 
-
 Import detail
 -------------
 

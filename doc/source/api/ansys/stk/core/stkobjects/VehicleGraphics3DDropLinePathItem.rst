@@ -34,7 +34,6 @@ Overview
               - Opt whether to use the color in the vehicle's 2D attributes for the drop lines.
 
 
-
 Import detail
 -------------
 

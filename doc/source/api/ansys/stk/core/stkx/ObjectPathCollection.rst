@@ -35,7 +35,6 @@ Overview
               - Number of elements contained in the collection.
 
 
-
 Import detail
 -------------
 
@@ -59,10 +58,8 @@ Property detail
 
     Number of elements contained in the collection.
 
-
 Method detail
 -------------
-
 
 .. py:method:: item(self, index: int) -> str
     :canonical: ansys.stk.core.stkx.ObjectPathCollection.item

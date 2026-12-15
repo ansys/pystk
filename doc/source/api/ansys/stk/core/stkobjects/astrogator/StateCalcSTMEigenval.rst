@@ -28,7 +28,6 @@ Overview
               - Get or set the number identifying one of the six Eigenvalues.
 
 
-
 Import detail
 -------------
 

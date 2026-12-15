@@ -5,7 +5,6 @@ AutopilotHorizontalPlaneMode
 
    IntEnum
 
-
 .. py:currentmodule:: AutopilotHorizontalPlaneMode
 
 Overview

@@ -43,7 +43,6 @@ Overview
               - Get or set the number of orbits before the ground track repeats over the same longitude. Dimensionless.
 
 
-
 Import detail
 -------------
 
@@ -79,12 +78,8 @@ Property detail
 
     Get or set the number of orbits before the ground track repeats over the same longitude. Dimensionless.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: disable_control_parameter(self, param: ControlRepeatingGroundTrackErr) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.StateCalcRepeatingGroundTrackErr.disable_control_parameter
@@ -127,8 +122,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
 
 

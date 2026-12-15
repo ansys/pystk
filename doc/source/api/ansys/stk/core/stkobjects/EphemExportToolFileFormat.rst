@@ -5,7 +5,6 @@ EphemExportToolFileFormat
 
    IntEnum
 
-
 .. py:currentmodule:: EphemExportToolFileFormat
 
 Overview

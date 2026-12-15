@@ -83,7 +83,7 @@ html_css_files = [
     "css/search.css",
     "css/datatable.css",
 ]
-html_js_files = []
+html_js_files = ["js/download.js"]
 
 # disable including and linking the reST sources in HTML builds
 html_copy_source = False
@@ -99,10 +99,8 @@ extensions = [
     "sphinx_design",
     "sphinx_jinja",
     "numpydoc",
-    "nbsphinx",
-    "myst_parser",
     "sphinxcontrib.jquery",
-    "sphinxcontrib.mermaid"
+    "sphinxcontrib.mermaid",
 ]
 
 # Intersphinx mapping
@@ -171,7 +169,7 @@ source_suffix = {
 # The master toctree document.
 master_doc = "index"
 
-# Common content for every RST file such us links
+# Common content for every RST file such as links
 rst_epilog = ""
 links_filepath = pathlib.Path(__file__).parent.absolute() / "links.rst"
 rst_epilog += links_filepath.read_text(encoding="utf-8")
@@ -182,22 +180,18 @@ autosectionlabel_maxdepth = 6
 
 # -- Linkcheck configuration -------------------------------------------------
 user_repo = f"{html_context['github_user']}/{html_context['github_repo']}"
+linkcheck_exclude_documents = ["artifacts", "changelog"]
 linkcheck_ignore = [
     r"https://www.ansys.com/*",
     # Requires sign-in
+    r"https://register.agi.com/training/*",
     r"https://support.agi.com/3d-models",
     r"https://support.agi.com/downloads",
     # Spurious failures
     r"https://www.khronos.org/collada/",
     r"https://www.khronos.org/gltf/",
-    # TODO: Determine a way to link to examples without breaking the linkcheck
-    # https://github.com/ansys/pystk/issues/657
-    r"../examples/",
-    # Ignore links to the examples pdf/ipynb/py files as they are not
-    # available until documentation is not published
-    rf"https://{cname}/version/{release}/examples/.*\.pdf",
-    rf"https://{cname}/version/{release}/examples/.*\.ipynb",
-    rf"https://{cname}/version/{release}/examples/.*\.py",
+    # New example not yet published. Remove after the next documentation deploy.
+    rf"https://{cname}/version/.*/examples/(inclination-maneuver|low-thrust-spiral-transfer)\.(py|ipynb|pdf)",
 ]
 
 # -- Declare the Jinja context -----------------------------------------------
@@ -208,6 +202,17 @@ if not BUILD_API:
 BUILD_EXAMPLES = True if os.environ.get("BUILD_EXAMPLES", "true") == "true" else False
 if not BUILD_EXAMPLES:
     exclude_patterns.extend(["examples/**"])
+    linkcheck_ignore.extend(
+        [
+            # Ignore links to the examples pdf/ipynb/py files as they are not
+            # available until documentation is published
+            rf"https://{cname}/version/{release}/examples/.*\.pdf",
+            rf"https://{cname}/version/{release}/examples/.*\.ipynb",
+            rf"https://{cname}/version/{release}/examples/.*\.py",
+            r"https://github\.com/ansys/pystk/blob/main/examples/create-load-scenarios\.py",
+            r"https://github\.com/ansys/pystk/blob/main/examples/results-graphs\.py",
+        ]
+    )
 else:
     extensions.extend(["myst_parser", "nbsphinx"])
     nbsphinx_execute = "always"
@@ -265,6 +270,9 @@ if not PYPROJECT_FILE.exists():
 
 PYPROJECT_CONTENT = toml.loads(PYPROJECT_FILE.read_text(encoding="utf-8"))
 OPTIONAL_DEPENDENCIES = PYPROJECT_CONTENT["project"]["optional-dependencies"]
+PROJECT_ROOT = pathlib.Path(__file__).resolve().parents[2]
+EXAMPLES_ROOT_DIRECTORY = PROJECT_ROOT / "examples"
+
 
 def zip_directory(directory_path: pathlib.Path, zip_filename: pathlib.Path, ignore_patterns=None):
     """Compress a directory using ZIP.
@@ -371,7 +379,7 @@ if not WHEELHOUSE_PATH.exists():
 
 
 jinja_globals = {
-    "SUPPORTED_PYTHON_VERSIONS": ["3.10", "3.11", "3.12", "3.13"],
+    "SUPPORTED_PYTHON_VERSIONS": ["3.11", "3.12", "3.13", "3.14"],
     "SUPPORTED_PLATFORMS": ["windows", "ubuntu"],
     "PYSTK_VERSION": version,
     "STK_VERSION": "13.1.0",
@@ -424,6 +432,13 @@ autodoc_mock_imports = ["tkinter"]
 # -- MyST Sphinx configuration -----------------------------------------------
 myst_heading_anchors = 3
 
+# -- Mermaid configuration ---------------------------------------------------
+# Load mermaid's d3 dependency before nbsphinx's RequireJS (priority 500) so
+# d3's UMD bundle exports a global instead of registering an anonymous AMD
+# module. Otherwise d3's anonymous define() corrupts RequireJS and breaks the
+# theme's Fuse.js static search (search.html).
+mermaid_js_priority = 100
+
 # -- LaTeX configuration
 latex_elements = {
     "extraclassoptions": "openany,oneside",
@@ -434,12 +449,12 @@ latex_elements = {
 
 def copy_docker_files_to_static_dir(app: sphinx.application.Sphinx):
     """
-    Copy the examples directory to the source directory of the documentation.
+    Copy the docker images to the source directory of the documentation.
 
     Parameters
     ----------
     app : sphinx.application.Sphinx
-        Sphinx application instance containing the all the doc build configuration.
+        Sphinx application instance containing all the doc build configuration.
 
     """
     SOURCE_DIR = pathlib.Path(app.srcdir)
@@ -481,13 +496,14 @@ def copy_examples_to_output_dir(app: sphinx.application.Sphinx, exception: Excep
     Parameters
     ----------
     app : sphinx.application.Sphinx
-        Sphinx application instance containing the all the doc build configuration.
+        Sphinx application instance containing all the doc build configuration.
     exception : Exception
         Exception encountered during the building of the documentation.
 
     """
-    # TODO: investigate issues when using OUTPUT_EXAMPLES instead of SOURCE_EXAMPLES
-    # https://github.com/ansys/pystk/issues/415
+    if app.builder.name == "linkcheck":
+        return
+
     OUTPUT_EXAMPLES = pathlib.Path(app.outdir) / "examples"
     OUTPUT_DATA = OUTPUT_EXAMPLES / "data"
     OUTPUT_IMAGES = OUTPUT_EXAMPLES / "img"
@@ -495,8 +511,7 @@ def copy_examples_to_output_dir(app: sphinx.application.Sphinx, exception: Excep
         if not directory.exists():
             directory.mkdir(parents=True, exist_ok=True)
 
-    SOURCE_EXAMPLES = pathlib.Path(app.srcdir) / "examples"
-    EXAMPLES_DIRECTORY = SOURCE_EXAMPLES.parent.parent.parent / "examples"
+    EXAMPLES_DIRECTORY = EXAMPLES_ROOT_DIRECTORY
     EXAMPLES_DATA_DIRECTORY = EXAMPLES_DIRECTORY / "data"
     IMAGES_DIRECTORY = EXAMPLES_DIRECTORY / "img"
 
@@ -549,9 +564,13 @@ def copy_examples_files_to_source_dir(app: sphinx.application.Sphinx):
     Parameters
     ----------
     app : sphinx.application.Sphinx
-        Sphinx application instance containing the all the doc build configuration.
+        Sphinx application instance containing all the doc build configuration.
 
     """
+    if app.builder.name == "linkcheck":
+        app.config.nbsphinx_execute = "never"
+        app.config.suppress_warnings.append("nbsphinx.thumbnail")
+
     SOURCE_EXAMPLES = pathlib.Path(app.srcdir) / "examples"
     SOURCE_DATA = SOURCE_EXAMPLES / "data"
     SOURCE_IMAGES = SOURCE_EXAMPLES / "img"
@@ -559,7 +578,7 @@ def copy_examples_files_to_source_dir(app: sphinx.application.Sphinx):
         if not directory.exists():
             directory.mkdir(parents=True, exist_ok=True)
 
-    EXAMPLES_DIRECTORY = SOURCE_EXAMPLES.parent.parent.parent / "examples"
+    EXAMPLES_DIRECTORY = EXAMPLES_ROOT_DIRECTORY
     EXAMPLES_DATA_DIRECTORY = EXAMPLES_DIRECTORY / "data"
     IMAGES_DIRECTORY = EXAMPLES_DIRECTORY / "img"
 
@@ -612,7 +631,7 @@ def remove_examples_from_source_dir(app: sphinx.application.Sphinx, exception: E
     Parameters
     ----------
     app : sphinx.application.Sphinx
-        Sphinx application instance containing the all the doc build configuration.
+        Sphinx application instance containing all the doc build configuration.
     exception : Exception
         Exception encountered during the building of the documentation.
 
@@ -629,19 +648,20 @@ def render_examples_as_pdf(app: sphinx.application.Sphinx, exception: Exception)
 
     Quarto needs to be installed in the system to render the PDF files. See
     https://quarto.org/docs/get-started/.
-    Artifact
 
     Parameters
     ----------
     app : sphinx.application.Sphinx
-        Sphinx application instance containing the all the doc build configuration.
+        Sphinx application instance containing all the doc build configuration.
     exception : Exception
         Exception encountered during the building of the documentation.
 
     """
+    if app.builder.name == "linkcheck":
+        return
+
     try:
-        SOURCE_EXAMPLES = pathlib.Path(app.srcdir) / "examples"
-        RENDERED_EXAMPLES_DIRECTORY = SOURCE_EXAMPLES.parent.parent / "_build" / "html" / "examples"
+        RENDERED_EXAMPLES_DIRECTORY = pathlib.Path(app.outdir) / "examples"
         notebooks = list(RENDERED_EXAMPLES_DIRECTORY.glob("*.ipynb"))
 
         for notebook in status_iterator(
@@ -680,7 +700,7 @@ def copy_graph_images_to_source_dir(app: sphinx.application.Sphinx):
     Parameters
     ----------
     app : sphinx.application.Sphinx
-        Sphinx application instance containing the all the doc build configuration.
+        Sphinx application instance containing all the doc build configuration.
 
     """
     SOURCE_GRAPHS = pathlib.Path(app.srcdir) / "graph_images_temp"
@@ -712,7 +732,7 @@ def remove_graph_images_from_source_dir(app: sphinx.application.Sphinx, exceptio
     Parameters
     ----------
     app : sphinx.application.Sphinx
-        Sphinx application instance containing the all the doc build configuration.
+        Sphinx application instance containing all the doc build configuration.
     exception : Exception
         Exception encountered during the building of the documentation.
 
@@ -743,7 +763,7 @@ def read_migration_tables(app: sphinx.application.Sphinx):
     Parameters
     ----------
     app : sphinx.application.Sphinx
-        Sphinx application instance containing the all the doc build configuration.
+        Sphinx application instance containing all the doc build configuration.
 
     """
     ROOT_DIR = pathlib.Path(app.srcdir).parent.parent
@@ -796,14 +816,14 @@ def run_autoapi(app: sphinx.application.Sphinx):
     Parameters
     ----------
     app : sphinx.application.Sphinx
-        Sphinx application instance containing the all the doc build configuration.
+        Sphinx application instance containing all the doc build configuration.
 
     """
     logger = logging.getLogger(__name__)
     logger.info("\nWriting reST files for API documentation...", color="green")
 
-    scritps_dir = pathlib.Path(app.srcdir).parent.parent / "scripts"
-    sys.path.append(str(scritps_dir.resolve()))
+    scripts_dir = pathlib.Path(app.srcdir).parent.parent / "scripts"
+    sys.path.append(str(scripts_dir.resolve()))
 
     from autoapi import autodoc_extensions
     autodoc_extensions()
@@ -817,7 +837,7 @@ def setup(app: sphinx.application.Sphinx):
     Parameters
     ----------
     app : sphinx.application.Sphinx
-        Sphinx application instance containing the all the doc build configuration.
+        Sphinx application instance containing all the doc build configuration.
 
     """
     # HACK: rST files are copied to the doc/source directory before the build.

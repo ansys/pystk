@@ -26,7 +26,6 @@ Overview
               - Get or set where the positions on the path are removed from.
 
 
-
 Import detail
 -------------
 

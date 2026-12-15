@@ -77,7 +77,6 @@ Overview
               - Get or set the flag for using the APD detector model.
 
 
-
 Import detail
 -------------
 
@@ -221,42 +220,8 @@ Property detail
 
     Get or set the flag for using the APD detector model.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_demodulator(self, name: str) -> None
     :canonical: ansys.stk.core.stkobjects.ReceiverModelLaser.set_demodulator
@@ -285,7 +250,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 

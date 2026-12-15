@@ -5,7 +5,6 @@ VectorComponentType
 
    IntEnum
 
-
 .. py:currentmodule:: VectorComponentType
 
 Overview

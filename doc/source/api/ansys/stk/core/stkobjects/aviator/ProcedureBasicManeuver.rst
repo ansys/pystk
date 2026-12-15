@@ -69,7 +69,6 @@ Overview
               - Get whether to use stop fuel state.
 
 
-
 Examples
 --------
 
@@ -88,7 +87,7 @@ Add and configure a basic maneuver procedure
     # Opt to maintain course (as opposed to maintain heading)
     straightAhead.reference_frame = StraightAheadReferenceFrame.MAINTAIN_COURSE
 
-    # Set the profile to use a Autopilot - Vertical Plane strategy
+    # Set the profile to use an Autopilot - Vertical Plane strategy
     basicManeuver.profile_strategy_type = "Autopilot - Vertical Plane"
     # Get the options for the profile strategy
     autopilot = basicManeuver.profile
@@ -238,19 +237,8 @@ Property detail
 
     Get whether to use stop fuel state.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: get_as_procedure(self) -> IProcedure
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureBasicManeuver.get_as_procedure
@@ -260,30 +248,5 @@ Method detail
     :Returns:
 
         :obj:`~IProcedure`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 

@@ -38,7 +38,6 @@ Overview
               - Get the track's 3D swap distance properties.
 
 
-
 Import detail
 -------------
 

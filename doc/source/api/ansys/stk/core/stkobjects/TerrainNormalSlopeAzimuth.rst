@@ -26,7 +26,6 @@ Overview
               - Specify the Slope of the local terrain, defined as the angle between the normal to the local terrain and local surface normal, where the local surface normal is defined by the reference shape of the globe. Uses Angle Dimension.
 
 
-
 Import detail
 -------------
 

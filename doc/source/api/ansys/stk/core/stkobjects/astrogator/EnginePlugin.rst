@@ -22,11 +22,10 @@ Overview
 
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.EnginePlugin.g`
               - Get or set the gravitational acceleration constant at sea level on the Earth. Uses Acceleration Dimension.
-            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.EnginePlugin.plugin_config`
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.EnginePlugin.plugin_configuration`
               - Get the properties of the plugin.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.EnginePlugin.plugin_identifier`
               - Get or set the PluginIdentifier - the ProgID of the COM component you are using for this model.
-
 
 
 Import detail
@@ -46,8 +45,8 @@ Property detail
 
     Get or set the gravitational acceleration constant at sea level on the Earth. Uses Acceleration Dimension.
 
-.. py:property:: plugin_config
-    :canonical: ansys.stk.core.stkobjects.astrogator.EnginePlugin.plugin_config
+.. py:property:: plugin_configuration
+    :canonical: ansys.stk.core.stkobjects.astrogator.EnginePlugin.plugin_configuration
     :type: PluginProperties
 
     Get the properties of the plugin.

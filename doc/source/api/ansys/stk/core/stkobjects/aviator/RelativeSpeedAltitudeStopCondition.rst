@@ -5,7 +5,6 @@ RelativeSpeedAltitudeStopCondition
 
    IntEnum
 
-
 .. py:currentmodule:: RelativeSpeedAltitudeStopCondition
 
 Overview

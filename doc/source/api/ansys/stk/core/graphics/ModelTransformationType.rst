@@ -5,7 +5,6 @@ ModelTransformationType
 
    IntEnum
 
-
 .. py:currentmodule:: ModelTransformationType
 
 Overview

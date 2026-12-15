@@ -5,7 +5,6 @@ VehicleDirection
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleDirection
 
 Overview

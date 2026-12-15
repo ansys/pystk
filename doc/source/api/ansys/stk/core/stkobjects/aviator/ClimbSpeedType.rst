@@ -5,7 +5,6 @@ ClimbSpeedType
 
    IntEnum
 
-
 .. py:currentmodule:: ClimbSpeedType
 
 Overview

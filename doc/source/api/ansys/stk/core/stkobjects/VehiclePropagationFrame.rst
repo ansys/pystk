@@ -5,7 +5,6 @@ VehiclePropagationFrame
 
    IntEnum
 
-
 .. py:currentmodule:: VehiclePropagationFrame
 
 Overview

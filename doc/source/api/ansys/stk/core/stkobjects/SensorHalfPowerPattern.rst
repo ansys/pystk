@@ -30,7 +30,6 @@ Overview
               - Get the half angle of the cone for, calculated on the basis of the Frequency and AntennaDiameter properties. Uses Angle Dimension.
 
 
-
 Import detail
 -------------
 

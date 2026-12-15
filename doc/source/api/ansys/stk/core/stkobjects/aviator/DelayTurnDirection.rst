@@ -5,7 +5,6 @@ DelayTurnDirection
 
    IntEnum
 
-
 .. py:currentmodule:: DelayTurnDirection
 
 Overview

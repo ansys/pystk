@@ -5,7 +5,6 @@ LaunchAttitudeMode
 
    IntEnum
 
-
 .. py:currentmodule:: LaunchAttitudeMode
 
 Overview

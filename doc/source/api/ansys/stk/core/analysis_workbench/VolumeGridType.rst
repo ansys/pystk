@@ -5,7 +5,6 @@ VolumeGridType
 
    IntEnum
 
-
 .. py:currentmodule:: VolumeGridType
 
 Overview

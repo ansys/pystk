@@ -43,7 +43,6 @@ Overview
               - Get the thrust Coefficients.
 
 
-
 Import detail
 -------------
 
@@ -79,10 +78,8 @@ Property detail
 
     Get the thrust Coefficients.
 
-
 Method detail
 -------------
-
 
 .. py:method:: disable_control_parameter(self, param: ControlEngineModelPolynomial) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.EngineModelPolynomial.disable_control_parameter
@@ -125,8 +122,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
 
 

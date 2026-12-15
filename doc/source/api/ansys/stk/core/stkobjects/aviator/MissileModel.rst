@@ -91,7 +91,6 @@ Overview
               - Opt whether to limit the speed of the missile so the specified temperature is not exceeded.
 
 
-
 Import detail
 -------------
 
@@ -265,34 +264,8 @@ Property detail
 
     Opt whether to limit the speed of the missile so the specified temperature is not exceeded.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: get_as_catalog_item(self) -> ICatalogItem
     :canonical: ansys.stk.core.stkobjects.aviator.MissileModel.get_as_catalog_item
@@ -302,16 +275,6 @@ Method detail
     :Returns:
 
         :obj:`~ICatalogItem`
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_climb_airspeed(self, airspeed_type: AirspeedType, airspeed: float) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.MissileModel.set_climb_airspeed
@@ -360,12 +323,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
 
 

@@ -30,7 +30,6 @@ Overview
               - Make the contour cone translucent at the specified percentage.
 
 
-
 Import detail
 -------------
 

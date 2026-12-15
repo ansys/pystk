@@ -72,7 +72,6 @@ Overview
               - Use the maximum number of animation strand lines to show. If there are more than the specified number of valid strands, the animation lines are not displayed.
 
 
-
 Import detail
 -------------
 

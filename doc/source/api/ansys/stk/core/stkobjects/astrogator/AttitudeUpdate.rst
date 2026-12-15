@@ -5,7 +5,6 @@ AttitudeUpdate
 
    IntEnum
 
-
 .. py:currentmodule:: AttitudeUpdate
 
 Overview

@@ -69,7 +69,6 @@ Overview
               - Return the valid target names.
 
 
-
 Import detail
 -------------
 
@@ -177,10 +176,8 @@ Property detail
 
     Return the valid target names.
 
-
 Method detail
 -------------
-
 
 .. py:method:: cancel_target_position_velocity(self) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.matlab.StrategyMATLAB3DGuidance.cancel_target_position_velocity
@@ -191,20 +188,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 .. py:method:: is_function_path_valid(self) -> bool
     :canonical: ansys.stk.core.stkobjects.aviator.matlab.StrategyMATLAB3DGuidance.is_function_path_valid
 
@@ -213,7 +196,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
 
 .. py:method:: set_stop_slant_range(self, enable: bool, range: float) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.matlab.StrategyMATLAB3DGuidance.set_stop_slant_range
@@ -246,13 +228,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
 
 

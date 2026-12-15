@@ -5,7 +5,6 @@ Tileset3DSourceType
 
    IntEnum
 
-
 .. py:currentmodule:: Tileset3DSourceType
 
 Overview

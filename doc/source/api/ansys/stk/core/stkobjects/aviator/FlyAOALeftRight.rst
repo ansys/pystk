@@ -5,7 +5,6 @@ FlyAOALeftRight
 
    IntEnum
 
-
 .. py:currentmodule:: FlyAOALeftRight
 
 Overview

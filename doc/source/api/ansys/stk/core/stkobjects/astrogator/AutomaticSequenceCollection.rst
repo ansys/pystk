@@ -41,7 +41,6 @@ Overview
               - Get the size of the collection.
 
 
-
 Import detail
 -------------
 
@@ -65,7 +64,6 @@ Property detail
 
     Get the size of the collection.
 
-
 Method detail
 -------------
 
@@ -82,7 +80,6 @@ Method detail
     :Returns:
 
         :obj:`~AutomaticSequence`
-
 
 .. py:method:: get_item_by_index(self, index: int) -> AutomaticSequence
     :canonical: ansys.stk.core.stkobjects.astrogator.AutomaticSequenceCollection.get_item_by_index

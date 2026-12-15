@@ -5,7 +5,6 @@ ApplicationConstants
 
    IntEnum
 
-
 .. py:currentmodule:: ApplicationConstants
 
 Overview

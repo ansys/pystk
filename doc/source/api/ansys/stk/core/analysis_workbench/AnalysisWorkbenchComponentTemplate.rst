@@ -24,7 +24,6 @@ Overview
               - Return a class name (i.e. 'Satellite', 'Facility', etc.).
 
 
-
 Import detail
 -------------
 

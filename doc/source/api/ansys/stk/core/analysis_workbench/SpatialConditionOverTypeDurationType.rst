@@ -5,7 +5,6 @@ SpatialConditionOverTypeDurationType
 
    IntEnum
 
-
 .. py:currentmodule:: SpatialConditionOverTypeDurationType
 
 Overview

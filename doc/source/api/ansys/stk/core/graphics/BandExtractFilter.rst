@@ -24,7 +24,6 @@ Overview
               - Get or set the raster format containing the bands and the order of the bands that will be extracted.
 
 
-
 Import detail
 -------------
 

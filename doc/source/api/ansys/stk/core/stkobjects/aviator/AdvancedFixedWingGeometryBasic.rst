@@ -35,7 +35,6 @@ Overview
               - Get or set the wing sweep of the aircraft.
 
 
-
 Import detail
 -------------
 
@@ -59,10 +58,8 @@ Property detail
 
     Get or set the wing sweep of the aircraft.
 
-
 Method detail
 -------------
-
 
 .. py:method:: set_aspect_ratio(self, aspect_ratio: float) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.AdvancedFixedWingGeometryBasic.set_aspect_ratio
@@ -77,6 +74,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

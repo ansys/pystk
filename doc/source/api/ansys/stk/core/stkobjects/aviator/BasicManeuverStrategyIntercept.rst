@@ -77,7 +77,6 @@ Overview
               - Return the valid target names.
 
 
-
 Import detail
 -------------
 
@@ -209,7 +208,6 @@ Property detail
 
     Return the valid target names.
 
-
 Method detail
 -------------
 
@@ -221,25 +219,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_control_limit(self, control_limit_mode: BasicManeuverStrategyNavigationControlLimit, control_limit_value: float) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.BasicManeuverStrategyIntercept.set_control_limit
@@ -288,15 +267,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
-
 
 

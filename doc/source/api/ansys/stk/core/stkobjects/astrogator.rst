@@ -18,7 +18,6 @@ Summary
             :header-rows: 0
             :widths: auto
 
-
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.IAttitudeControl`
               - Properties for attitude options for a maneuver segment.
 
@@ -39,9 +38,6 @@ Summary
 
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.ICentralBodyComponentEphemeris`
               - The central body ephemeris source.
-
-            * - :py:class:`~ansys.stk.core.stkobjects.astrogator.ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides`
-              - Properties for the JPL DE ephemeris source.
 
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.ICentralBodyComponentShape`
               - The central body shape.
@@ -76,7 +72,6 @@ Summary
         .. list-table::
             :header-rows: 0
             :widths: auto
-
 
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.AccessStoppingCondition`
               - The Access stopping condition.
@@ -207,7 +202,7 @@ Summary
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.CentralBodyComponentEphemerisFile`
               - Central Body Ephemeris - File.
 
-            * - :py:class:`~ansys.stk.core.stkobjects.astrogator.CentralBodyComponentEphemerisJPLDesignExplorerOptimizer`
+            * - :py:class:`~ansys.stk.core.stkobjects.astrogator.CentralBodyComponentEphemerisJPLDE`
               - Central Body Ephemeris - JPL DE.
 
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.CentralBodyComponentEphemerisJPLSpice`
@@ -1239,10 +1234,10 @@ Summary
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.StateCalcVMagnitude`
               - VMag Calc objects.
 
-            * - :py:class:`~ansys.stk.core.stkobjects.astrogator.StateConfig`
+            * - :py:class:`~ansys.stk.core.stkobjects.astrogator.StateConfiguration`
               - State config. property.
 
-            * - :py:class:`~ansys.stk.core.stkobjects.astrogator.StateConfigCollection`
+            * - :py:class:`~ansys.stk.core.stkobjects.astrogator.StateConfigurationCollection`
               - State config. properties Collection.
 
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.StateTransformationFunction`
@@ -1332,7 +1327,6 @@ Summary
         .. list-table::
             :header-rows: 0
             :widths: auto
-
 
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.AccessCriterion`
               - The criteria of an Access stopping condition.
@@ -1776,7 +1770,6 @@ Object Model components specifically designed to support STK Astrogator.
      IBurnout<astrogator/IBurnout>
      ICentralBodyComponentAttitude<astrogator/ICentralBodyComponentAttitude>
      ICentralBodyComponentEphemeris<astrogator/ICentralBodyComponentEphemeris>
-     ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides<astrogator/ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides>
      ICentralBodyComponentShape<astrogator/ICentralBodyComponentShape>
      IDisplaySystem<astrogator/IDisplaySystem>
      IElement<astrogator/IElement>
@@ -1835,7 +1828,7 @@ Object Model components specifically designed to support STK Astrogator.
      CentralBodyComponentCollection<astrogator/CentralBodyComponentCollection>
      CentralBodyComponentEphemerisAnalyticOrbit<astrogator/CentralBodyComponentEphemerisAnalyticOrbit>
      CentralBodyComponentEphemerisFile<astrogator/CentralBodyComponentEphemerisFile>
-     CentralBodyComponentEphemerisJPLDesignExplorerOptimizer<astrogator/CentralBodyComponentEphemerisJPLDesignExplorerOptimizer>
+     CentralBodyComponentEphemerisJPLDE<astrogator/CentralBodyComponentEphemerisJPLDE>
      CentralBodyComponentEphemerisJPLSpice<astrogator/CentralBodyComponentEphemerisJPLSpice>
      CentralBodyComponentEphemerisPlanetary<astrogator/CentralBodyComponentEphemerisPlanetary>
      CentralBodyComponentGravityModel<astrogator/CentralBodyComponentGravityModel>
@@ -2179,8 +2172,8 @@ Object Model components specifically designed to support STK Astrogator.
      StateCalcVelocityAz<astrogator/StateCalcVelocityAz>
      StateCalcVelocityDifferenceOtherSegment<astrogator/StateCalcVelocityDifferenceOtherSegment>
      StateCalcVMagnitude<astrogator/StateCalcVMagnitude>
-     StateConfig<astrogator/StateConfig>
-     StateConfigCollection<astrogator/StateConfigCollection>
+     StateConfiguration<astrogator/StateConfiguration>
+     StateConfigurationCollection<astrogator/StateConfigurationCollection>
      StateTransformationFunction<astrogator/StateTransformationFunction>
      StochasticDensityCorrection<astrogator/StochasticDensityCorrection>
      StochasticModelParameters<astrogator/StochasticModelParameters>

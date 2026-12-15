@@ -5,7 +5,6 @@ AnalysisSolverBoundingBoxMode
 
    IntEnum
 
-
 .. py:currentmodule:: AnalysisSolverBoundingBoxMode
 
 Overview

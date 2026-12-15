@@ -28,7 +28,6 @@ Overview
               - Get or set the scene contributor path.
 
 
-
 Import detail
 -------------
 

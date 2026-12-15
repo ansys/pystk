@@ -7,12 +7,12 @@ IVehicleGraphics2DAttributes
 
 .. py:currentmodule:: IVehicleGraphics2DAttributes
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects import IVehicleGraphics2DAttributes
-
 
 

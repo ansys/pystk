@@ -28,7 +28,6 @@ Overview
               - Launch elevation. Uses Angle Dimension. If this property is set, please set the other properties of this interface explicitly.
 
 
-
 Import detail
 -------------
 

@@ -38,7 +38,6 @@ Overview
               - Get or set the rate of change of the radius. Uses Rate Dimension.
 
 
-
 Import detail
 -------------
 

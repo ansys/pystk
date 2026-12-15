@@ -47,7 +47,6 @@ Overview
               - The MissionElapsedTime.
 
 
-
 Import detail
 -------------
 
@@ -83,10 +82,8 @@ Property detail
 
     The MissionElapsedTime.
 
-
 Method detail
 -------------
-
 
 .. py:method:: get_current_unit_abbrv(self, index_or_dim_name: typing.Any) -> str
     :canonical: ansys.stk.core.stkutil.UnitPreferencesDimensionCollection.get_current_unit_abbrv
@@ -143,10 +140,6 @@ Method detail
     :Returns:
 
         :obj:`~UnitPreferencesDimension`
-
-
-
-
 
 .. py:method:: reset_units(self) -> None
     :canonical: ansys.stk.core.stkutil.UnitPreferencesDimensionCollection.reset_units

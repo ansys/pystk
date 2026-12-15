@@ -16,4 +16,3 @@ Import detail
     from ansys.stk.core.stkobjects.aviator import AdvancedFixedWingTurbofanBasicABPowerplant
 
 
-

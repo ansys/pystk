@@ -35,7 +35,6 @@ Overview
               - The stop time of the interval.
 
 
-
 Import detail
 -------------
 
@@ -59,7 +58,6 @@ Property detail
 
     The stop time of the interval.
 
-
 Method detail
 -------------
 
@@ -78,6 +76,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

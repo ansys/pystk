@@ -5,7 +5,6 @@ CommSystemConstrainingRole
 
    IntEnum
 
-
 .. py:currentmodule:: CommSystemConstrainingRole
 
 Overview

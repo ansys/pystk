@@ -5,7 +5,6 @@ AnimationDirectionType
 
    IntEnum
 
-
 .. py:currentmodule:: AnimationDirectionType
 
 Overview

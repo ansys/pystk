@@ -39,7 +39,6 @@ Overview
               - Get the level turns interface.
 
 
-
 Import detail
 -------------
 
@@ -75,12 +74,8 @@ Property detail
 
     Get the level turns interface.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: get_as_catalog_item(self) -> ICatalogItem
     :canonical: ansys.stk.core.stkobjects.aviator.AircraftAdvancedAccelerationModel.get_as_catalog_item

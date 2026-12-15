@@ -5,7 +5,6 @@ AircraftAerodynamicStrategy
 
    IntEnum
 
-
 .. py:currentmodule:: AircraftAerodynamicStrategy
 
 Overview

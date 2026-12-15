@@ -26,23 +26,12 @@ Overview
 
             * - :py:attr:`~ansys.stk.core.stkruntime.STKRuntimeApplication.new_grpc_call_batcher`
               - Construct a GrpcCallBatcher linked to this gRPC client that may be used to improve API performance.
-
-                max_batch is the maximum number of calls to batch together.
-                Set disable_batching=True to disable batching operations for this batcher.
-                See grpcutilities module for more information.
             * - :py:attr:`~ansys.stk.core.stkruntime.STKRuntimeApplication.new_object_model_context`
               - May be used to obtain an Object Model Context from a running STK Engine application.
             * - :py:attr:`~ansys.stk.core.stkruntime.STKRuntimeApplication.new_object_root`
               - May be used to obtain an Object Model Root from a running STK Engine application.
             * - :py:attr:`~ansys.stk.core.stkruntime.STKRuntimeApplication.set_grpc_options`
               - Set advanced-usage options for the gRPC client.
-
-                Available options include:
-                { "collection iteration batch size" : int }. Number of items to preload while iterating
-                through a collection object. Default is 100. Use 0 to indicate no limit (load entire collection).
-                { "disable batching" : bool }. Disable all batching operations.
-                { "release batch size" : int }. Number of interfaces to be garbage collected before
-                sending the entire batch to STK to be released. Default value is 12.
             * - :py:attr:`~ansys.stk.core.stkruntime.STKRuntimeApplication.shutdown`
               - Shut down the STKRuntime application.
 

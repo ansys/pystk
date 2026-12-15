@@ -24,7 +24,6 @@ Overview
               - Get or set the counterclockwise rotation angle.
 
 
-
 Import detail
 -------------
 

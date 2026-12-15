@@ -24,7 +24,6 @@ Overview
               - Start color for color ramp method.
 
 
-
 Import detail
 -------------
 

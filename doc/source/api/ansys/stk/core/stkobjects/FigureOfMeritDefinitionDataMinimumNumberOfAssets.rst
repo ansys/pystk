@@ -24,7 +24,6 @@ Overview
               - Minimum number of assets used in calculating navigation accuracy.
 
 
-
 Import detail
 -------------
 

@@ -47,7 +47,6 @@ Overview
               - Tue if light time delay is applied.
 
 
-
 Import detail
 -------------
 
@@ -107,15 +106,8 @@ Property detail
 
     Tue if light time delay is applied.
 
-
 Method detail
 -------------
-
-
-
-
-
-
 
 .. py:method:: set_base_selection(self, selection: BaseSelection) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.StateCalcOnePointAccess.set_base_selection
@@ -130,11 +122,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
 
 

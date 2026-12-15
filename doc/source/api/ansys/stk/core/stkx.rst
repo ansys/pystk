@@ -18,7 +18,6 @@ Summary
             :header-rows: 0
             :widths: auto
 
-
             * - :py:class:`~ansys.stk.core.stkx.IDrawElement`
               - Draw element.
 
@@ -34,7 +33,6 @@ Summary
         .. list-table::
             :header-rows: 0
             :widths: auto
-
 
             * - :py:class:`~ansys.stk.core.stkx.DataObject`
               - Data Object for OLE drag & drop operations.
@@ -96,7 +94,6 @@ Summary
         .. list-table::
             :header-rows: 0
             :widths: auto
-
 
             * - :py:class:`~ansys.stk.core.stkx.ButtonValues`
               - Numeric value of the mouse button pressed.

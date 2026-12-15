@@ -5,7 +5,6 @@ PathPrimitiveRemoveLocation
 
    IntEnum
 
-
 .. py:currentmodule:: PathPrimitiveRemoveLocation
 
 Overview

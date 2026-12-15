@@ -11,6 +11,7 @@ Summary
 
 .. tab-set::
 
+
     .. tab-item:: Submodules
 
         .. list-table::
@@ -19,13 +20,11 @@ Summary
 
             * - :py:mod:`~ansys.stk.core.stkobjects.aviator.matlab`
 
-
     .. tab-item:: Interfaces
 
         .. list-table::
             :header-rows: 0
             :widths: auto
-
 
             * - :py:class:`~ansys.stk.core.stkobjects.aviator.IAdvancedFixedWingGeometry`
               - Interface used to access the options for the wing geometry in the advanced fixed wing tool.
@@ -108,7 +107,6 @@ Summary
         .. list-table::
             :header-rows: 0
             :widths: auto
-
 
             * - :py:class:`~ansys.stk.core.stkobjects.aviator.ADDSMessage`
               - Class defining a message from the NOAA ADDS service.
@@ -839,7 +837,6 @@ Summary
         .. list-table::
             :header-rows: 0
             :widths: auto
-
 
             * - :py:class:`~ansys.stk.core.stkobjects.aviator.AccelerationAdvancedAccelerationMode`
               - Acceleration mode for aircraft advanced acceleration models.

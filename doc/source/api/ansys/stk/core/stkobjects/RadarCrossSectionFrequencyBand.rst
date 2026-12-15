@@ -39,7 +39,6 @@ Overview
               - Get or set the band Swerling case.
 
 
-
 Import detail
 -------------
 
@@ -81,13 +80,8 @@ Property detail
 
     Get or set the band Swerling case.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: set_compute_strategy(self, compute_strategy_name: str) -> None
     :canonical: ansys.stk.core.stkobjects.RadarCrossSectionFrequencyBand.set_compute_strategy
@@ -102,7 +96,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 

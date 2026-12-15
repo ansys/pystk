@@ -47,7 +47,6 @@ Overview
               - Return the number of elements in the collection.
 
 
-
 Import detail
 -------------
 
@@ -70,7 +69,6 @@ Property detail
     :type: int
 
     Return the number of elements in the collection.
-
 
 Method detail
 -------------
@@ -118,7 +116,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
 
 .. py:method:: find(self, configuration_name: str) -> AnalysisConfiguration
     :canonical: ansys.stk.core.stkrfchannelmodeler.AnalysisConfigurationCollection.find

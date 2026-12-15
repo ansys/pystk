@@ -5,7 +5,6 @@ OverlayRole
 
    IntEnum
 
-
 .. py:currentmodule:: OverlayRole
 
 Overview

@@ -44,7 +44,6 @@ Overview
               - Get or set the magnitude of the velocity vector. Uses Rate Dimension.
 
 
-
 Import detail
 -------------
 

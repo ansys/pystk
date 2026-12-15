@@ -188,7 +188,6 @@ Overview
               - Access global methods and properties of VideoStream (what's known as static properties, static methods and constructors in languages such as C++, C#, etc.).
 
 
-
 Import detail
 -------------
 

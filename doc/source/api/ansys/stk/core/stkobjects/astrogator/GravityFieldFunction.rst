@@ -62,7 +62,6 @@ Overview
               - Opt whether to include or ignore secular variations defined by the gravity field model.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ EngineModelFunction
 
    IntEnum
 
-
 .. py:currentmodule:: EngineModelFunction
 
 Overview

@@ -62,7 +62,6 @@ Property detail
 
     Return the number of elements in a collection.
 
-
 Method detail
 -------------
 
@@ -79,7 +78,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
 
 .. py:method:: get_item_by_index(self, index: int) -> ISTKObject
     :canonical: ansys.stk.core.stkobjects.ISTKObjectElementCollection.get_item_by_index

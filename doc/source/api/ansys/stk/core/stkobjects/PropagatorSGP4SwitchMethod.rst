@@ -5,7 +5,6 @@ PropagatorSGP4SwitchMethod
 
    IntEnum
 
-
 .. py:currentmodule:: PropagatorSGP4SwitchMethod
 
 Overview

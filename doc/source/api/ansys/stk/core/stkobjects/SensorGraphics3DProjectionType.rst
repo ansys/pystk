@@ -5,7 +5,6 @@ SensorGraphics3DProjectionType
 
    IntEnum
 
-
 .. py:currentmodule:: SensorGraphics3DProjectionType
 
 Overview

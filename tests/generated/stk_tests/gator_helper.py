@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -2942,7 +2942,7 @@ class GatorHelper(object):
 
         Assert.assertEqual("myProp", searchPluginControl.parent_segment_name)
 
-        pluginPropertiesX: "PluginProperties" = searchPluginControl.plugin_config
+        pluginPropertiesX: "PluginProperties" = searchPluginControl.plugin_configuration
         # TODO See TST95871
 
         Assert.assertEqual(pluginID, searchPluginControl.plugin_identifier)
@@ -2995,7 +2995,7 @@ class GatorHelper(object):
         profileSearchPlugin.name = "MyCSharpBisection"
         Assert.assertEqual("MyCSharpBisection", profileSearchPlugin.name)
 
-        pluginProperties: "PluginProperties" = profileSearchPlugin.plugin_config
+        pluginProperties: "PluginProperties" = profileSearchPlugin.plugin_configuration
         availableProperties = pluginProperties.available_properties
         Assert.assertEqual("PluginName", availableProperties[0])
         Assert.assertEqual("MaxIterations", availableProperties[1])
@@ -3043,7 +3043,7 @@ class GatorHelper(object):
             Assert.assertEqual("DateFormat", result.dimension)
             parentSegmentName: str = result.parent_segment_name
             Assert.assertEqual("myProp", result.parent_segment_name)
-            pluginPropertiesX: "PluginProperties" = result.plugin_config
+            pluginPropertiesX: "PluginProperties" = result.plugin_configuration
             pluginIdentifierX: str = result.plugin_identifier
             Assert.assertEqual("AGI.SearchResult.Plugin.Examples.CSharp.BisectionResult", result.plugin_identifier)
             Assert.assertEqual(0, Array.Length(result.values))
@@ -4809,7 +4809,7 @@ class GatorHelper(object):
         GatorHelper.TestAttitudeControl(plugin)
         GatorHelper.TestRuntimeTypeInfo(plugin)
 
-        pluginProperties: "PluginProperties" = plugin.plugin_config
+        pluginProperties: "PluginProperties" = plugin.plugin_configuration
         Assert.assertIsNotNone(pluginProperties)
 
         plugin.select_plugin_by_name("Plugin Attitude Controller")  # Built in

@@ -5,7 +5,6 @@ LaunchDisplaySystem
 
    IntEnum
 
-
 .. py:currentmodule:: LaunchDisplaySystem
 
 Overview

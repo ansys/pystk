@@ -26,7 +26,6 @@ Overview
               - File containing user-defined points defining a specific grid region.
 
 
-
 Import detail
 -------------
 

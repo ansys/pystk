@@ -43,7 +43,6 @@ Overview
               - Outer half angle to define the angular radius of the cone measured from the boresight. Uses Angle Dimension.
 
 
-
 Import detail
 -------------
 
@@ -85,19 +84,8 @@ Property detail
 
     Outer half angle to define the angular radius of the cone measured from the boresight. Uses Angle Dimension.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_clock_angles(self, min: typing.Any, max: typing.Any) -> None
     :canonical: ansys.stk.core.stkobjects.SensorComplexConicPattern.set_clock_angles
@@ -130,4 +118,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

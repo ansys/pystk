@@ -5,7 +5,6 @@ CCSDSDateFormat
 
    IntEnum
 
-
 .. py:currentmodule:: CCSDSDateFormat
 
 Overview

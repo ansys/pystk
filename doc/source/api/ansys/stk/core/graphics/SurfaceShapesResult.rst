@@ -26,7 +26,6 @@ Overview
               - Get the winding order of positions.
 
 
-
 Import detail
 -------------
 

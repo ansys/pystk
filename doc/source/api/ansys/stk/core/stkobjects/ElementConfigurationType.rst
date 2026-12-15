@@ -5,7 +5,6 @@ ElementConfigurationType
 
    IntEnum
 
-
 .. py:currentmodule:: ElementConfigurationType
 
 Overview

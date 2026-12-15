@@ -24,7 +24,6 @@ Overview
               - Get or set the GPS attitude model type.
 
 
-
 Import detail
 -------------
 

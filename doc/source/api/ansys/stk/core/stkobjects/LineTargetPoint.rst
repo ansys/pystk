@@ -24,7 +24,6 @@ Overview
               - Longitude of a point used in defining a line target. Uses Longitude Dimension.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ ExternalFileMessageLevelType
 
    IntEnum
 
-
 .. py:currentmodule:: ExternalFileMessageLevelType
 
 Overview

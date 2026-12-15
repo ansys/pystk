@@ -30,7 +30,6 @@ Overview
               - Maximum number of color squares per row.
 
 
-
 Import detail
 -------------
 

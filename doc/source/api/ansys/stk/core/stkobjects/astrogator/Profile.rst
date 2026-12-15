@@ -5,7 +5,6 @@ Profile
 
    IntEnum
 
-
 .. py:currentmodule:: Profile
 
 Overview

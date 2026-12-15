@@ -47,7 +47,6 @@ Overview
               - Get or set the UTC Day Number of the date of interest.
 
 
-
 Import detail
 -------------
 
@@ -89,7 +88,6 @@ Property detail
 
     Get or set the UTC Day Number of the date of interest.
 
-
 Method detail
 -------------
 
@@ -122,12 +120,6 @@ Method detail
     :Returns:
 
         :obj:`~str`
-
-
-
-
-
-
 
 .. py:method:: set_date(self, unit: str, value: str) -> None
     :canonical: ansys.stk.core.stkutil.Date.set_date
@@ -174,8 +166,5 @@ Method detail
     :Returns:
 
         :obj:`~Date`
-
-
-
 
 

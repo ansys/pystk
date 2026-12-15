@@ -5,7 +5,6 @@ VolumeType
 
    IntEnum
 
-
 .. py:currentmodule:: VolumeType
 
 Overview

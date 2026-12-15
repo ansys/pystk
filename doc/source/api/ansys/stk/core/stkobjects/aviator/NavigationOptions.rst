@@ -30,7 +30,6 @@ Overview
               - Opt whether to use a magnetic heading to arrive on course. The nav mode must be set to Arrive on Course to set this value.
 
 
-
 Examples
 --------
 

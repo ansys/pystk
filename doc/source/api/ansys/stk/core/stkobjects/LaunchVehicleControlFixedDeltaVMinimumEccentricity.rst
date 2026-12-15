@@ -24,7 +24,6 @@ Overview
               - Fixed Delta V minimum eccentricity. Uses Rate Dimension.
 
 
-
 Import detail
 -------------
 

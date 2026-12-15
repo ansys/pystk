@@ -39,7 +39,6 @@ Overview
               - Return the number of elements in a collection.
 
 
-
 Import detail
 -------------
 
@@ -63,7 +62,6 @@ Property detail
 
     Return the number of elements in a collection.
 
-
 Method detail
 -------------
 
@@ -80,7 +78,6 @@ Method detail
     :Returns:
 
         :obj:`~PropagatorSP3File`
-
 
 .. py:method:: item(self, index: int) -> PropagatorSP3File
     :canonical: ansys.stk.core.stkobjects.PropagatorSP3FileCollection.item

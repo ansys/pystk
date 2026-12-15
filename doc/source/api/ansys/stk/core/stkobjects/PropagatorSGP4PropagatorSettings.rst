@@ -26,7 +26,6 @@ Overview
               - Whether to generate SGP4 1Point warnings.
 
 
-
 Import detail
 -------------
 

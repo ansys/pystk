@@ -24,7 +24,6 @@ Overview
               - A radius of the bounding sphere.
 
 
-
 Examples
 --------
 

@@ -32,9 +32,8 @@ Overview
               - Get or set the input type.
             * - :py:attr:`~ansys.stk.core.stkobjects.AntennaModelSquareHorn.mainlobe_gain`
               - Get or set the main-lobe gain.
-            * - :py:attr:`~ansys.stk.core.stkobjects.AntennaModelSquareHorn.use_backlobe_as_mainlobe_atten`
+            * - :py:attr:`~ansys.stk.core.stkobjects.AntennaModelSquareHorn.use_backlobe_as_mainlobe_attenuation`
               - Get or set the use back-lobe gain as main-lobe attenuation flag.
-
 
 
 Import detail
@@ -84,8 +83,8 @@ Property detail
 
     Get or set the main-lobe gain.
 
-.. py:property:: use_backlobe_as_mainlobe_atten
-    :canonical: ansys.stk.core.stkobjects.AntennaModelSquareHorn.use_backlobe_as_mainlobe_atten
+.. py:property:: use_backlobe_as_mainlobe_attenuation
+    :canonical: ansys.stk.core.stkobjects.AntennaModelSquareHorn.use_backlobe_as_mainlobe_attenuation
     :type: bool
 
     Get or set the use back-lobe gain as main-lobe attenuation flag.

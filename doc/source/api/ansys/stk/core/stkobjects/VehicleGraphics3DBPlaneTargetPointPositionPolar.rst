@@ -24,7 +24,6 @@ Overview
               - Get or set the angle of B vector measured in the B-plane from T vector toward R vector. Uses Angle Dimension.
 
 
-
 Import detail
 -------------
 

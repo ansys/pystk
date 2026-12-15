@@ -5,7 +5,6 @@ OptimalFiniteScalingOptions
 
    IntEnum
 
-
 .. py:currentmodule:: OptimalFiniteScalingOptions
 
 Overview

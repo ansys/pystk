@@ -5,7 +5,6 @@ VehicleGeomagneticFluxUpdateRateType
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleGeomagneticFluxUpdateRateType
 
 Overview

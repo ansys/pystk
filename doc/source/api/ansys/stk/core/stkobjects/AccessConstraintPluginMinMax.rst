@@ -37,7 +37,6 @@ Overview
               - Available properties.
 
 
-
 Import detail
 -------------
 
@@ -55,10 +54,8 @@ Property detail
 
     Available properties.
 
-
 Method detail
 -------------
-
 
 .. py:method:: get_property(self, path: str) -> typing.Any
     :canonical: ansys.stk.core.stkobjects.AccessConstraintPluginMinMax.get_property
@@ -98,4 +95,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

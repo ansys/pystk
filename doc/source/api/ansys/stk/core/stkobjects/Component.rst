@@ -5,7 +5,6 @@ Component
 
    IntEnum
 
-
 .. py:currentmodule:: Component
 
 Overview

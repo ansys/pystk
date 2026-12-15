@@ -39,7 +39,6 @@ Overview
               - The number of items in the collection.
 
 
-
 Import detail
 -------------
 
@@ -63,7 +62,6 @@ Property detail
 
     The number of items in the collection.
 
-
 Method detail
 -------------
 
@@ -75,7 +73,6 @@ Method detail
     :Returns:
 
         :obj:`~SensorEOIRBand`
-
 
 .. py:method:: get_item_by_name(self, name: str) -> SensorEOIRBand
     :canonical: ansys.stk.core.stkobjects.SensorEOIRBandCollection.get_item_by_name

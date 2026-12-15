@@ -5,7 +5,6 @@ SensorEOIRBandRadiometricParameterLevelType
 
    IntEnum
 
-
 .. py:currentmodule:: SensorEOIRBandRadiometricParameterLevelType
 
 Overview

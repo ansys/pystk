@@ -49,7 +49,6 @@ Overview
               - Return the stop time.
 
 
-
 Import detail
 -------------
 
@@ -115,16 +114,8 @@ Property detail
 
     Return the stop time.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
 
 .. py:method:: query_velocity_fixed(self) -> typing.Tuple[float, float, float]
     :canonical: ansys.stk.core.stkobjects.SpatialState.query_velocity_fixed
@@ -143,6 +134,5 @@ Method detail
     :Returns:
 
         :obj:`~typing.Tuple[float, float, float]`
-
 
 

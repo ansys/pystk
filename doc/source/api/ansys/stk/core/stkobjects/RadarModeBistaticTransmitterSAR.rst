@@ -26,7 +26,6 @@ Overview
               - Get the interface for configuring the SAR waveform pulse definition.
 
 
-
 Import detail
 -------------
 

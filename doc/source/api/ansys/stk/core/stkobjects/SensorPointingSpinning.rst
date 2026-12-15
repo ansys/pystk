@@ -47,7 +47,6 @@ Overview
               - Rate at which the boresight spins about the spin axis, measured in revolutions per minute. The spin is positive in a right-handed sense about the spin axis. Negative rate can be used to create a spin in the opposite direction. Uses AngleRate Dimension.
 
 
-
 Import detail
 -------------
 
@@ -107,17 +106,8 @@ Property detail
 
     Rate at which the boresight spins about the spin axis, measured in revolutions per minute. The spin is positive in a right-handed sense about the spin axis. Negative rate can be used to create a spin in the opposite direction. Uses AngleRate Dimension.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
 
 .. py:method:: set_clock_angles(self, start: typing.Any, stop: typing.Any) -> None
     :canonical: ansys.stk.core.stkobjects.SensorPointingSpinning.set_clock_angles
@@ -134,12 +124,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
 
 

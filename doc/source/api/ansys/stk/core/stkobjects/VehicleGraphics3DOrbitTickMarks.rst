@@ -26,7 +26,6 @@ Overview
               - Time between tick marks: the time elapsed between each milestone indicated by a tick mark along the satellite's path. Uses Time Dimension.
 
 
-
 Import detail
 -------------
 

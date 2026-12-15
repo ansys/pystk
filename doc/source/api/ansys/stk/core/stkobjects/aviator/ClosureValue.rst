@@ -5,7 +5,6 @@ ClosureValue
 
    IntEnum
 
-
 .. py:currentmodule:: ClosureValue
 
 Overview

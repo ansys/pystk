@@ -52,7 +52,6 @@ Overview
               - Get the link/embed controller for managing the urban terrestrial loss model component.
 
 
-
 Import detail
 -------------
 

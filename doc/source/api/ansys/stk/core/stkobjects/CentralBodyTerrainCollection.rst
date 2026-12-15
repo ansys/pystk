@@ -39,7 +39,6 @@ Overview
               - Total cache size (not individual terrain sources) for the analytical terrain in the scenario. Dimensionless.
 
 
-
 Import detail
 -------------
 
@@ -69,10 +68,8 @@ Property detail
 
     Total cache size (not individual terrain sources) for the analytical terrain in the scenario. Dimensionless.
 
-
 Method detail
 -------------
-
 
 .. py:method:: get_item_by_index(self, index: int) -> CentralBodyTerrainCollectionElement
     :canonical: ansys.stk.core.stkobjects.CentralBodyTerrainCollection.get_item_by_index
@@ -115,7 +112,5 @@ Method detail
     :Returns:
 
         :obj:`~CentralBodyTerrainCollectionElement`
-
-
 
 

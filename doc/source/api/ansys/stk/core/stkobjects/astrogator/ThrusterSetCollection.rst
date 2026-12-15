@@ -49,7 +49,6 @@ Overview
               - Get the number of thrusters in the set.
 
 
-
 Import detail
 -------------
 
@@ -73,7 +72,6 @@ Property detail
 
     Get the number of thrusters in the set.
 
-
 Method detail
 -------------
 
@@ -90,7 +88,6 @@ Method detail
     :Returns:
 
         :obj:`~Thruster`
-
 
 .. py:method:: cut(self, index_or_name: typing.Any) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.ThrusterSetCollection.cut

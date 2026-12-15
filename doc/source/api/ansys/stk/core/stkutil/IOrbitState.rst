@@ -80,7 +80,6 @@ Property detail
 
     Return the coordinate type currently being used.
 
-
 Method detail
 -------------
 
@@ -280,7 +279,6 @@ Method detail
 
         :obj:`~None`
 
-
 .. py:method:: convert_to(self, type: OrbitStateType) -> IOrbitState
     :canonical: ansys.stk.core.stkutil.IOrbitState.convert_to
 
@@ -294,7 +292,5 @@ Method detail
     :Returns:
 
         :obj:`~IOrbitState`
-
-
 
 

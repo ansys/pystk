@@ -26,7 +26,6 @@ Overview
               - Get or set the duration of one orbit, based on assumed two-body motion. Uses Time Dimension.
 
 
-
 Import detail
 -------------
 

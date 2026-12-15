@@ -5,7 +5,6 @@ FlyToFlightPathAngleMode
 
    IntEnum
 
-
 .. py:currentmodule:: FlyToFlightPathAngleMode
 
 Overview

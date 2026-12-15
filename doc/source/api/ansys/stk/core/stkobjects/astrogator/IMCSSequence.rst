@@ -80,7 +80,6 @@ Property detail
 
     State To Pass To Next Segment - the state of the sequence to pass.
 
-
 Method detail
 -------------
 
@@ -92,12 +91,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
 
 

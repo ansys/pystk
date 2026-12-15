@@ -5,7 +5,6 @@ LineWidth
 
    IntEnum
 
-
 .. py:currentmodule:: LineWidth
 
 Overview

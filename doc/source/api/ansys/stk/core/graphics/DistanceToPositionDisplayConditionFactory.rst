@@ -33,8 +33,6 @@ Import detail
 
     from ansys.stk.core.graphics import DistanceToPositionDisplayConditionFactory
 
-
-
 Method detail
 -------------
 
@@ -84,4 +82,5 @@ Method detail
     :Returns:
 
         :obj:`~DistanceToPositionDisplayCondition`
+
 

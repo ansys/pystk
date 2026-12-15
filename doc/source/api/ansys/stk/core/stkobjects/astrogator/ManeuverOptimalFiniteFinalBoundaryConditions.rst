@@ -40,7 +40,6 @@ Overview
               - Upper delta for final time.
 
 
-
 Import detail
 -------------
 

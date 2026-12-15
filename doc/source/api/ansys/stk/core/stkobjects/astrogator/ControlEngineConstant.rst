@@ -5,7 +5,6 @@ ControlEngineConstant
 
    IntEnum
 
-
 .. py:currentmodule:: ControlEngineConstant
 
 Overview

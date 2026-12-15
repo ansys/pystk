@@ -5,7 +5,6 @@ ControlEngineConstantAcceleration
 
    IntEnum
 
-
 .. py:currentmodule:: ControlEngineConstantAcceleration
 
 Overview

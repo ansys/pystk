@@ -5,7 +5,6 @@ GradientDetectMethod
 
    IntEnum
 
-
 .. py:currentmodule:: GradientDetectMethod
 
 Overview

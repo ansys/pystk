@@ -58,7 +58,6 @@ Overview
               - Interface used to add/remove user variables.
 
 
-
 Import detail
 -------------
 

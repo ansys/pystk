@@ -32,7 +32,6 @@ Overview
               - Select the width of the line between track points.
 
 
-
 Import detail
 -------------
 

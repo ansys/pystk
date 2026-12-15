@@ -5,7 +5,6 @@ CoverageGridClass
 
    IntEnum
 
-
 .. py:currentmodule:: CoverageGridClass
 
 Overview

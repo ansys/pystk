@@ -34,7 +34,6 @@ Overview
               - Get the step taken at boundaries of discontinuity or availability.
 
 
-
 Import detail
 -------------
 

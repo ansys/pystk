@@ -7,12 +7,12 @@ IAnalysisWorkbenchSampling
 
 .. py:currentmodule:: IAnalysisWorkbenchSampling
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.analysis_workbench import IAnalysisWorkbenchSampling
-
 
 

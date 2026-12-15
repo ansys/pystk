@@ -5,7 +5,6 @@ IvClockHost
 
    IntEnum
 
-
 .. py:currentmodule:: IvClockHost
 
 Overview

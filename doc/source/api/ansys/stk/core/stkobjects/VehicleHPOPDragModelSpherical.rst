@@ -26,7 +26,6 @@ Overview
               - Drag coefficient. Dimensionless.
 
 
-
 Import detail
 -------------
 

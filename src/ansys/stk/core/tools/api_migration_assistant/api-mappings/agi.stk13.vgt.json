@@ -9582,10 +9582,6 @@
             "NewName": "GridValuesMethodType"
         },
         {
-            "OldName": "AgECrdnSignalSense",
-            "NewName": "SignalDirectionType"
-        },
-        {
             "OldName": "AgECrdnKind",
             "NewName": "VectorGeometryToolComponentType"
         },
@@ -9656,6 +9652,10 @@
         {
             "OldName": "AgECrdnSweepMode",
             "NewName": "RotationSweepModeType"
+        },
+        {
+            "OldName": "AgECrdnSignalSense",
+            "NewName": "SignalDirectionType"
         },
         {
             "OldName": "AgECrdnIntersectionSurface",

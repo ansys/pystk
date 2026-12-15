@@ -36,7 +36,6 @@ Overview
               - A flag controlling whether to use probability or scale factor.
 
 
-
 Import detail
 -------------
 

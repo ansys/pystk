@@ -24,7 +24,6 @@ Overview
               - Look behind duration: specifies how long the temporary data points are to be stored by subtracting the look behind duration from the time of the most current data point. Uses Time Dimension.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ Graphics2DDrawCoordinates
 
    IntEnum
 
-
 .. py:currentmodule:: Graphics2DDrawCoordinates
 
 Overview

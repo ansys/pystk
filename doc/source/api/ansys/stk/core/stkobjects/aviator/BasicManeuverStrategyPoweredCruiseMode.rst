@@ -5,7 +5,6 @@ BasicManeuverStrategyPoweredCruiseMode
 
    IntEnum
 
-
 .. py:currentmodule:: BasicManeuverStrategyPoweredCruiseMode
 
 Overview

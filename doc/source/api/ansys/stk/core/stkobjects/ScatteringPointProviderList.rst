@@ -28,7 +28,6 @@ Overview
               - Get the scattering point provider list type enumeration.
 
 
-
 Import detail
 -------------
 

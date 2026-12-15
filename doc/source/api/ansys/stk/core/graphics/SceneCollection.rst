@@ -33,7 +33,6 @@ Overview
               - Total number of scenes in the collection.
 
 
-
 Import detail
 -------------
 
@@ -57,10 +56,8 @@ Property detail
 
     Total number of scenes in the collection.
 
-
 Method detail
 -------------
-
 
 .. py:method:: item(self, index: int) -> Scene
     :canonical: ansys.stk.core.graphics.SceneCollection.item

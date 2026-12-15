@@ -5,7 +5,6 @@ ExternalEphemerisFormatType
 
    IntEnum
 
-
 .. py:currentmodule:: ExternalEphemerisFormatType
 
 Overview

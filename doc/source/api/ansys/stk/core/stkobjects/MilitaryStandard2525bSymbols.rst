@@ -33,7 +33,6 @@ Overview
               - Get or set the size for the symbol id. Dimensionless.
 
 
-
 Import detail
 -------------
 
@@ -57,7 +56,6 @@ Property detail
 
     Get or set the size for the symbol id. Dimensionless.
 
-
 Method detail
 -------------
 
@@ -76,8 +74,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 

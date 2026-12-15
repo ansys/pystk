@@ -5,7 +5,6 @@ OptimalFiniteRunMode
 
    IntEnum
 
-
 .. py:currentmodule:: OptimalFiniteRunMode
 
 Overview

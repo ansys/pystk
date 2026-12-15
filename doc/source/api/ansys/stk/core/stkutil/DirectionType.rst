@@ -5,7 +5,6 @@ DirectionType
 
    IntEnum
 
-
 .. py:currentmodule:: DirectionType
 
 Overview

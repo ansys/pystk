@@ -5,7 +5,6 @@ ReferenceStatePerformanceMode
 
    IntEnum
 
-
 .. py:currentmodule:: ReferenceStatePerformanceMode
 
 Overview

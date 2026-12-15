@@ -5,7 +5,6 @@ VehicleSpaceEnvironmentShapeModel
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleSpaceEnvironmentShapeModel
 
 Overview

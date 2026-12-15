@@ -5,7 +5,6 @@ RasterOrientation
 
    IntEnum
 
-
 .. py:currentmodule:: RasterOrientation
 
 Overview

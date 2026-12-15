@@ -5,7 +5,6 @@ RamjetMode
 
    IntEnum
 
-
 .. py:currentmodule:: RamjetMode
 
 Overview

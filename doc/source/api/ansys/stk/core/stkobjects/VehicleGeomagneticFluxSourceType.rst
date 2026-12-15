@@ -5,7 +5,6 @@ VehicleGeomagneticFluxSourceType
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleGeomagneticFluxSourceType
 
 Overview

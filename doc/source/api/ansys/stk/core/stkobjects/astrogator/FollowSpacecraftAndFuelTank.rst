@@ -5,7 +5,6 @@ FollowSpacecraftAndFuelTank
 
    IntEnum
 
-
 .. py:currentmodule:: FollowSpacecraftAndFuelTank
 
 Overview

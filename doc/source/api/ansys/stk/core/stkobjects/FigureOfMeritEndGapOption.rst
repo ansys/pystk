@@ -5,7 +5,6 @@ FigureOfMeritEndGapOption
 
    IntEnum
 
-
 .. py:currentmodule:: FigureOfMeritEndGapOption
 
 Overview

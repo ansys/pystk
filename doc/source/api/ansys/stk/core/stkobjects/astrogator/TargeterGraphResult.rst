@@ -38,7 +38,6 @@ Overview
               - Select whether to display the result's value range on the left or right side of the graph.
 
 
-
 Import detail
 -------------
 

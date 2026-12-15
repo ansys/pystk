@@ -5,7 +5,6 @@ RangeSpeedType
 
    IntEnum
 
-
 .. py:currentmodule:: RangeSpeedType
 
 Overview

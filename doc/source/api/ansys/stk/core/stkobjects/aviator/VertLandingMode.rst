@@ -5,7 +5,6 @@ VertLandingMode
 
    IntEnum
 
-
 .. py:currentmodule:: VertLandingMode
 
 Overview

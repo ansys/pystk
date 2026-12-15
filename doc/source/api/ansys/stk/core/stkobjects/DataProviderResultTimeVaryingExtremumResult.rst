@@ -24,7 +24,6 @@ Overview
               - Value of the time varying extremum computed. Uses the dimension of the data set used to compute the time varying extremum.
 
 
-
 Import detail
 -------------
 

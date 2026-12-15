@@ -34,7 +34,6 @@ Overview
               - Get or set the stop range.
 
 
-
 Import detail
 -------------
 

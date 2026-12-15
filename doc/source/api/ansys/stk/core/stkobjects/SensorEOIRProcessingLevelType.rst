@@ -5,7 +5,6 @@ SensorEOIRProcessingLevelType
 
    IntEnum
 
-
 .. py:currentmodule:: SensorEOIRProcessingLevelType
 
 Overview

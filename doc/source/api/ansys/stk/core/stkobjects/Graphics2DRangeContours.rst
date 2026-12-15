@@ -36,7 +36,6 @@ Overview
               - Display range contours representing the various regions of the surface that can see an object at the specified level.
 
 
-
 Examples
 --------
 

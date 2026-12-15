@@ -5,7 +5,6 @@ AxesType
 
    IntEnum
 
-
 .. py:currentmodule:: AxesType
 
 Overview

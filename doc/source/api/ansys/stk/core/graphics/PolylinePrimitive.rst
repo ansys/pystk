@@ -99,7 +99,6 @@ Overview
               - Get or set the line width, in pixels.
 
 
-
 Import detail
 -------------
 
@@ -183,25 +182,8 @@ Property detail
 
     Get or set the line width, in pixels.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set(self, positions: list) -> None
     :canonical: ansys.stk.core.graphics.PolylinePrimitive.set
@@ -290,7 +272,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: set_partial(self, positions: list, indices: list) -> None
     :canonical: ansys.stk.core.graphics.PolylinePrimitive.set_partial
@@ -621,6 +602,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

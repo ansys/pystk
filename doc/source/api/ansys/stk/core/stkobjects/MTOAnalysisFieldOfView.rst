@@ -43,7 +43,6 @@ Overview
               - Get or set the assigned sensor object.
 
 
-
 Import detail
 -------------
 
@@ -66,7 +65,6 @@ Property detail
     :type: str
 
     Get or set the assigned sensor object.
-
 
 Method detail
 -------------
@@ -137,8 +135,6 @@ Method detail
 
         :obj:`~list`
 
-
-
 .. py:method:: is_any_track_in_field_of_view(self, time: typing.Any) -> bool
     :canonical: ansys.stk.core.stkobjects.MTOAnalysisFieldOfView.is_any_track_in_field_of_view
 
@@ -168,6 +164,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
 
 

@@ -40,9 +40,9 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkobjects.aviator.ProcedureExtEphem.course_mode`
               - Get the course mode.
             * - :py:attr:`~ansys.stk.core.stkobjects.aviator.ProcedureExtEphem.duration`
-              - Set the duration.
+              - Get the duration.
             * - :py:attr:`~ansys.stk.core.stkobjects.aviator.ProcedureExtEphem.ephemeris_file`
-              - Set the ephemeris filename.
+              - Get the ephemeris filename.
             * - :py:attr:`~ansys.stk.core.stkobjects.aviator.ProcedureExtEphem.ephemeris_file_duration`
               - Get the ephemeris file duration.
             * - :py:attr:`~ansys.stk.core.stkobjects.aviator.ProcedureExtEphem.flight_mode`
@@ -54,12 +54,11 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkobjects.aviator.ProcedureExtEphem.shift_time`
               - Get the shift time.
             * - :py:attr:`~ansys.stk.core.stkobjects.aviator.ProcedureExtEphem.start_time`
-              - Set the start time.
+              - Get the start time.
             * - :py:attr:`~ansys.stk.core.stkobjects.aviator.ProcedureExtEphem.use_shift_rotate`
-              - Set whether to use Shift/Rotate.
+              - Get whether to use Shift/Rotate.
             * - :py:attr:`~ansys.stk.core.stkobjects.aviator.ProcedureExtEphem.use_start_duration`
-              - Set whether to use Start and Duration.
-
+              - Get whether to use Start and Duration.
 
 
 Import detail
@@ -99,15 +98,15 @@ Property detail
 
 .. py:property:: duration
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureExtEphem.duration
-    :type: None
+    :type: float
 
-    Set the duration.
+    Get the duration.
 
 .. py:property:: ephemeris_file
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureExtEphem.ephemeris_file
-    :type: None
+    :type: str
 
-    Set the ephemeris filename.
+    Get the ephemeris filename.
 
 .. py:property:: ephemeris_file_duration
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureExtEphem.ephemeris_file_duration
@@ -141,40 +140,24 @@ Property detail
 
 .. py:property:: start_time
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureExtEphem.start_time
-    :type: None
+    :type: float
 
-    Set the start time.
+    Get the start time.
 
 .. py:property:: use_shift_rotate
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureExtEphem.use_shift_rotate
-    :type: None
+    :type: bool
 
-    Set whether to use Shift/Rotate.
+    Get whether to use Shift/Rotate.
 
 .. py:property:: use_start_duration
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureExtEphem.use_start_duration
-    :type: None
+    :type: bool
 
-    Set whether to use Start and Duration.
-
+    Get whether to use Start and Duration.
 
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: get_as_procedure(self) -> IProcedure
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureExtEphem.get_as_procedure
@@ -185,10 +168,6 @@ Method detail
 
         :obj:`~IProcedure`
 
-
-
-
-
 .. py:method:: shift_rotate_set(self) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureExtEphem.shift_rotate_set
 
@@ -197,12 +176,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
 
 

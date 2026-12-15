@@ -5,7 +5,6 @@ AngleToLocationType
 
    IntEnum
 
-
 .. py:currentmodule:: AngleToLocationType
 
 Overview

@@ -60,7 +60,7 @@ Get and set a three-channel color for the graphics of an STK graphics primitive
 
     facility.graphics.color = Colors.Blue
     facility.graphics.color = Color.from_rgb(127, 255, 212)
-    (r, g, b) = facility.graphics.color.get_rgb()
+    r, g, b = facility.graphics.color.get_rgb()
 
 
 Import detail

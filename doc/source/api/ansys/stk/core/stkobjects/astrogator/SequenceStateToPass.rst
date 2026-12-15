@@ -5,7 +5,6 @@ SequenceStateToPass
 
    IntEnum
 
-
 .. py:currentmodule:: SequenceStateToPass
 
 Overview

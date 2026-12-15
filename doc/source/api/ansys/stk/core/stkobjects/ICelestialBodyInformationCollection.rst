@@ -64,10 +64,8 @@ Property detail
 
     Control whether to reuse the same celestial info object when accessing the elements of the collection.
 
-
 Method detail
 -------------
-
 
 .. py:method:: item(self, index: int) -> ICelestialBodyInformation
     :canonical: ansys.stk.core.stkobjects.ICelestialBodyInformationCollection.item
@@ -82,7 +80,5 @@ Method detail
     :Returns:
 
         :obj:`~ICelestialBodyInformation`
-
-
 
 

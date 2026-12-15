@@ -5,7 +5,6 @@ TroposphericScintillationFadingLossModelType
 
    IntEnum
 
-
 .. py:currentmodule:: TroposphericScintillationFadingLossModelType
 
 Overview

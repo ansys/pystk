@@ -35,8 +35,6 @@ Import detail
 
     from ansys.stk.core.stkobjects.aviator import MissileModels
 
-
-
 Method detail
 -------------
 
@@ -76,4 +74,5 @@ Method detail
     :Returns:
 
         :obj:`~MissileModel`
+
 

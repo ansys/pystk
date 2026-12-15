@@ -24,7 +24,6 @@ Overview
               - Get or set the method used to blur the source raster.
 
 
-
 Import detail
 -------------
 

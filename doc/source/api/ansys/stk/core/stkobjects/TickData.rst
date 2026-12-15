@@ -5,7 +5,6 @@ TickData
 
    IntEnum
 
-
 .. py:currentmodule:: TickData
 
 Overview
