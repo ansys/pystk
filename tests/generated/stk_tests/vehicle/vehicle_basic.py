@@ -5045,8 +5045,8 @@ class PropagatorHPOPHelper(object):
             oBody.gravity_value = 123.456
         # m_logger.WriteLine("\t\tUpdated: Name = {0}, Source = {1}, GravityValue = {2}",
         #    oBody.CentralBody, oBody.Source, oBody.GravityValue);
-        # Source (JPL_DEVELOPMENTAL_EPHEMERIS)
-        oBody.source = ThirdBodyGravitySourceType.JPL_DEVELOPMENTAL_EPHEMERIS
+        # Source (JPLDE)
+        oBody.source = ThirdBodyGravitySourceType.JPLDE
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             oBody.gravity_value = 123.456
         # m_logger.WriteLine("\t\tUpdated: Name = {0}, Source = {1}, GravityValue = {2}",
