@@ -190,8 +190,8 @@ linkcheck_ignore = [
     # Spurious failures
     r"https://www.khronos.org/collada/",
     r"https://www.khronos.org/gltf/",
-    # New example not yet published. Remove after the next documentation deploy.
-    rf"https://{cname}/version/.*/examples/(inclination-maneuver|low-thrust-spiral-transfer)\.(py|ipynb|pdf)",
+    # New examples not yet published. Remove after the next documentation deploy.
+    rf"https://{cname}/version/.*/examples/(inclination-maneuver|low-thrust-spiral-transfer|missile-interference-test|phasing-geo-orbits|radio-frequency-spectrum-filters|solar-eclipse-path-of-totality|sun-synchronous-orbit)\.(py|ipynb|pdf)",
 ]
 
 # -- Declare the Jinja context -----------------------------------------------
