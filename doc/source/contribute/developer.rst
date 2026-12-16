@@ -288,12 +288,12 @@ per supported Python version:
             ~$ docker images
 
             IMAGE                                       ID             DISK USAGE   CONTENT SIZE
-            ansys/stk-13.1:dev-ubuntu22.04              0dabdfe303b3       8.06GB         3.04GB
-            ansys/stk-13.1:dev-ubuntu22.04-pybase       c93dab83a65c       9.21GB         3.36GB
-            ansys/stk-13.1:dev-ubuntu22.04-python3.11   b7d2e0eb90eb       8.94GB         3.24GB
-            ansys/stk-13.1:dev-ubuntu22.04-python3.12   1b4bac1f7518       8.95GB         3.25GB
-            ansys/stk-13.1:dev-ubuntu22.04-python3.13   54f55efae5a3       8.99GB         3.26GB
-            ansys/stk-13.1:dev-ubuntu22.04-python3.14   7c1d8e7276c5       9.03GB         3.27GB
+            ansys/stk-13.2:dev-ubuntu22.04              0dabdfe303b3       8.06GB         3.04GB
+            ansys/stk-13.2:dev-ubuntu22.04-pybase       c93dab83a65c       9.21GB         3.36GB
+            ansys/stk-13.2:dev-ubuntu22.04-python3.11   b7d2e0eb90eb       8.94GB         3.24GB
+            ansys/stk-13.2:dev-ubuntu22.04-python3.12   1b4bac1f7518       8.95GB         3.25GB
+            ansys/stk-13.2:dev-ubuntu22.04-python3.13   54f55efae5a3       8.99GB         3.26GB
+            ansys/stk-13.2:dev-ubuntu22.04-python3.14   7c1d8e7276c5       9.03GB         3.27GB
 
     .. tab-item:: Windows
 
@@ -302,12 +302,12 @@ per supported Python version:
             ~$ docker images
 
             IMAGE                                                                   ID             DISK USAGE   CONTENT SIZE   EXTRA
-            ansys/stk-13.1:dev-windowsservercore-ltsc2019                           fba63d5cce9e       17.3GB             0B
-            ansys/stk-13.1:dev-windowsservercore-ltsc2019-pybase                    5c66b083ba7f       17.3GB             0B
-            ansys/stk-13.1:dev-windowsservercore-ltsc2019-python3.11                3ad836c75b7e       17.6GB             0B
-            ansys/stk-13.1:dev-windowsservercore-ltsc2019-python3.12                588c444c0f30       17.6GB             0B
-            ansys/stk-13.1:dev-windowsservercore-ltsc2019-python3.13                74fdf92ed167       17.6GB             0B
-            ansys/stk-13.1:dev-windowsservercore-ltsc2019-python3.14                164e4c09f2c8       17.6GB             0B
+            ansys/stk-13.2:dev-windowsservercore-ltsc2019                           fba63d5cce9e       17.3GB             0B
+            ansys/stk-13.2:dev-windowsservercore-ltsc2019-pybase                    5c66b083ba7f       17.3GB             0B
+            ansys/stk-13.2:dev-windowsservercore-ltsc2019-python3.11                3ad836c75b7e       17.6GB             0B
+            ansys/stk-13.2:dev-windowsservercore-ltsc2019-python3.12                588c444c0f30       17.6GB             0B
+            ansys/stk-13.2:dev-windowsservercore-ltsc2019-python3.13                74fdf92ed167       17.6GB             0B
+            ansys/stk-13.2:dev-windowsservercore-ltsc2019-python3.14                164e4c09f2c8       17.6GB             0B
             mcr.microsoft.com/dotnet/framework/runtime:4.8-windowsservercore-ltsc2019
                                                                                     8fbece662844       7.89GB             0B
 
