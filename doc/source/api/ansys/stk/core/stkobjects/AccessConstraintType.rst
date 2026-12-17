@@ -666,6 +666,12 @@ Overview
             * - :py:attr:`~ELEVATION_RISE_SET`
               - Elevation Rise-Set. Use interface AccessConstraintElevationRiseSet.
 
+            * - :py:attr:`~DETIC_ELEVATION_ANGLE`
+              - Detic elevation angle. Use interface IAccessConstraintMinMaxBase.
+
+            * - :py:attr:`~DETIC_ELEVATION_ANGLE_RATE`
+              - Detic elevation angle rate. Use interface IAccessConstraintMinMaxBase.
+
 
 Import detail
 -------------

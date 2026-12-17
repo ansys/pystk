@@ -3,7 +3,7 @@ AccessConstraintNoiseTemperature
 
 .. py:class:: ansys.stk.core.stkobjects.AccessConstraintNoiseTemperature
 
-   Bases: :py:class:`~ansys.stk.core.stkobjects.IAccessConstraintMinMaxBase`, :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`
+   Bases: :py:class:`~ansys.stk.core.stkobjects.IAccessConstraintMinMaxBase`, :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`, :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint2`
 
    Class defining the System Noise Temperature constraint.
 
@@ -42,6 +42,8 @@ Overview
               - Use Sun.
             * - :py:attr:`~ansys.stk.core.stkobjects.AccessConstraintNoiseTemperature.tropospheric_scintillation`
               - Troposhperic Scintillation.
+            * - :py:attr:`~ansys.stk.core.stkobjects.AccessConstraintNoiseTemperature.urban_terrestrial`
+              - Use Urban Terrestrial.
 
 
 Import detail
@@ -120,5 +122,11 @@ Property detail
     :type: bool
 
     Troposhperic Scintillation.
+
+.. py:property:: urban_terrestrial
+    :canonical: ansys.stk.core.stkobjects.AccessConstraintNoiseTemperature.urban_terrestrial
+    :type: bool
+
+    Use Urban Terrestrial.
 
 

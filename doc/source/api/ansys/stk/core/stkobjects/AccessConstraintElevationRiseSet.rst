@@ -3,7 +3,7 @@ AccessConstraintElevationRiseSet
 
 .. py:class:: ansys.stk.core.stkobjects.AccessConstraintElevationRiseSet
 
-   Bases: :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`
+   Bases: :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`, :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint2`
 
    Class defining the Elevation Rise-Set constraint.
 

@@ -24,6 +24,9 @@ Overview
             * - :py:attr:`~Y_ORIGIN_TOP`
               - Y position offset from the top.
 
+            * - :py:attr:`~Y_ORIGIN_CENTER`
+              - Center position offset.
+
 
 Import detail
 -------------

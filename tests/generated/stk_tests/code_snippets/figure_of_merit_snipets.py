@@ -86,7 +86,7 @@ class FigureOfMeritSnipets(CodeSnippetsTestBase):
         self.CreateFigureOfMeritOnCoverageDefinition(self.m_CovDefObject)
 
     def CreateFigureOfMeritOnCoverageDefinition(self, covdef: "CoverageDefinition"):
-        # Get the coverage definition as a ISTKObject interface
+        # Get the coverage definition as a IAgStkObject interface
         covdefObject: "ISTKObject" = clr.CastAs(covdef, ISTKObject)
 
         # Create the figure of merit

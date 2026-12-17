@@ -26,6 +26,7 @@ from access_constraints.access_constraint_helper import *
 from app_provider import *
 from antenna.antenna_helper import *
 from assertion_harness import *
+from boresight_graphics.boresight_graphics_helper import *
 from chain_analysis_options_helper import *
 from display_times_helper import *
 from interfaces.stk_objects import *
@@ -1363,6 +1364,26 @@ class EarlyBoundTests(TestBase):
         Assert.assertTrue(EarlyBoundTests.radarGraphics.show_boresight)
         EarlyBoundTests.radarGraphics.show_boresight = False
         Assert.assertFalse(EarlyBoundTests.radarGraphics.show_boresight)
+
+    # endregion
+
+    # region IAgRadar_BoresightGraphicsInterface
+    @category("Graphics Tests")
+    def test_IAgRadar_BoresightGraphicsInterface(self):
+        bsg: "BoresightGraphics" = clr.CastAs(EarlyBoundTests.radar.graphics.boresight_graphics, BoresightGraphics)
+        helper = BoresightGraphicsHelper()
+        helper.TestBoresightGraphicsInterface(bsg)
+
+        rg: "RadarGraphics" = clr.CastAs(EarlyBoundTests.radar.graphics, RadarGraphics)
+        rg.show_boresight = True
+        Assert.assertTrue(bsg.show)
+        rg.show_boresight = False
+        Assert.assertFalse(bsg.show)
+
+        bsg.show = True
+        Assert.assertTrue(rg.show_boresight)
+        bsg.show = False
+        Assert.assertFalse(rg.show_boresight)
 
     # endregion
 
@@ -4442,6 +4463,13 @@ class EarlyBoundTests(TestBase):
             EarlyBoundTests.radar.rf_environment.propagation_channel, TestBase.Application
         )
         helper.RunCustomModels()
+
+    # endregion
+
+    # region AntennaVolumeGenerator
+    def test_AntennaVolumeGenerator(self):
+        helper = AntennaVolumeGeneratorHelper(TestBase.Application)
+        helper.Run(clr.CastAs(EarlyBoundTests.radar, IAntennaVolumeGeneratorFactory))
 
     # endregion
 

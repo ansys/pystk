@@ -801,7 +801,7 @@ class InterfaceInArg(object):
         """
         Initialize an InterfaceInArg object.
 
-        val should be a python CoClass object (e.g. Facility)
+        val should be a python CoClass object (e.g. AgFacility)
         as_interface is the argument interface class
         """
         new_inst = InterfaceInArg(self.as_interface)

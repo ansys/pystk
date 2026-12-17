@@ -90,6 +90,9 @@ Overview
             * - :py:attr:`~ECLIPTIC_J2000ICRF`
               - EclipticJ2000ICRF: An ecliptic system that is a fixed offset of the ICRF system, found by rotating the ICRF system about its X-axis by the mean obliquity at the J2000 epoch (i.e., 84381.448 arcSecs). The ecliptic plane is the XY-plane of this system.
 
+            * - :py:attr:`~PRINCIPAL_AXES440`
+              - PrincipalAxes_440.
+
 
 Import detail
 -------------

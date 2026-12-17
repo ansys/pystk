@@ -1279,6 +1279,7 @@ class EarlyBoundTests(TestBase):
                 EarlyBoundTests.AG_VA.main_sequence.insert(SegmentType.MANEUVER, "Man2", "-")
             )
             self.TestSegment(clr.CastAs(maneuver, IMCSSegment))
+            GatorHelper.m_root = TestBase.Application
             GatorHelper.TestManeuver_OptimalFinite(maneuver, False, TestBase.Application)
             GatorHelper.TestRuntimeTypeInfo(maneuver)
             EarlyBoundTests.AG_VA.main_sequence.remove("Man2")
@@ -1429,6 +1430,7 @@ class EarlyBoundTests(TestBase):
             EarlyBoundTests.AG_VA.main_sequence.insert(SegmentType.TARGET_SEQUENCE, "ts1", "-")
         )
         GatorHelper.bIsStkX = (self.Target == TestTarget.eStkX) or (self.Target == TestTarget.eStkNoGfx)
+        GatorHelper.m_root = TestBase.Application
         GatorHelper.TestTargetSequence(ts, False, TestBase.Application)
         GatorHelper.TestRuntimeTypeInfo(ts)
         self.TestSegment(clr.CastAs(ts, IMCSSegment))
@@ -3206,9 +3208,15 @@ longitude = 121;"""
             driver.main_sequence.insert(SegmentType.TARGET_SEQUENCE, "TargetSequence", "-"), MCSTargetSequence
         )
         targSeq.action = TargetSequenceAction.RUN_ACTIVE_PROFILES
-        code: "RunCode" = driver.run_mcs()
+
         code0: "RunCode" = RunCode.ERROR
+
+        code: "RunCode" = driver.run_mcs()
         Assert.assertEqual(code0, code)
+
+        code = driver.run_and_check_mcs()
+        Assert.assertEqual(code0, code)
+
         driver.begin_run()
         try:
             (IMCSSegment(targSeq)).run()
@@ -3235,9 +3243,14 @@ longitude = 121;"""
         diffCorr.control_parameters[0].enable = True
         diffCorr.results[0].enable = True
         diffCorr.max_iterations = 1
+
         code = driver.run_mcs()
         code0 = RunCode.PROFILE_FAILURE
         Assert.assertEqual(code0, code)
+
+        code = driver.run_and_check_mcs()
+        Assert.assertEqual(code0, code)
+
         driver.begin_run()
         (IMCSSegment(targSeq)).run()
         driver.end_run()
@@ -3246,9 +3259,14 @@ longitude = 121;"""
         driver.main_sequence.remove("TargetSequence")
 
         stop: "IMCSSegment" = driver.main_sequence.insert(SegmentType.STOP, "STOP", "Initial_State")
+
         code = driver.run_mcs()
         code0 = RunCode.STOPPED
         Assert.assertEqual(code0, code)
+
+        code = driver.run_and_check_mcs()
+        Assert.assertEqual(code0, code)
+
         driver.begin_run()
         stop.run()
         driver.end_run()
@@ -3259,6 +3277,10 @@ longitude = 121;"""
         code = driver.run_mcs()
         code0 = RunCode.MARCHING
         Assert.assertEqual(code0, code)
+
+        code = driver.run_and_check_mcs()
+        Assert.assertEqual(code0, code)
+
         seg: "IMCSSegment" = driver.main_sequence["Propagate"]
         driver.begin_run()
         seg.run()
@@ -4667,6 +4689,8 @@ longitude = 121;"""
         Assert.assertFalse(FlightDynamicsRecordCreator.use_default_record_name)
         FlightDynamicsRecordCreator.record_name = "My Dynamics Record"
         Assert.assertEqual("My Dynamics Record", FlightDynamicsRecordCreator.record_name)
+        FlightDynamicsRecordCreator.record_notes = "Test Record Notes"
+        Assert.assertEqual("Test Record Notes", FlightDynamicsRecordCreator.record_notes)
 
         # Preview with epoch after the end time of the segment
         FlightDynamicsRecordCreator.epoch = "2 Jul 1999 00:00:00.000"
@@ -4743,7 +4767,7 @@ longitude = 121;"""
         fdr: "FlightDynamicsRecord" = clr.CastAs(compInfoFDRC, FlightDynamicsRecord)
         Assert.assertIsNotNone(fdr)
         Assert.assertEqual("Test_Earth_J2", fdr.propagator_name)
-        Assert.assertEqual("Add record notes...", fdr.notes)
+        Assert.assertEqual("Test Record Notes", fdr.notes)
         fdr.notes = "These are my notes!"
         Assert.assertEqual("These are my notes!", fdr.notes)
         Assert.assertTrue(("Record created on:" in fdr.record_time_stamp))
@@ -4769,7 +4793,7 @@ longitude = 121;"""
 
         # IComponentInfo
         Assert.assertFalse(compInfoFDRC.is_read_only())
-        Assert.assertTrue(("A prototypical " in compInfoFDRC.description))
+        Assert.assertTrue(("Test Earth J2" in compInfoFDRC.description))
         compInfoFDRC.user_comment = "My new user comment!"
         Assert.assertEqual("My new user comment!", compInfoFDRC.user_comment)
         compInfoFDRC.name = "My Dynamics Record XYZ"
@@ -6096,6 +6120,12 @@ longitude = 121;"""
         param.long_term_sigma = 4
         Assert.assertEqual(4, param.long_term_sigma)
 
+        holdUnit: str = TestBase.Application.units_preferences.get_current_unit_abbrv("TimeUnit")
+        TestBase.Application.units_preferences.set_current_unit("TimeUnit", "min")
+        param.half_life2 = 2
+        Assert.assertEqual(2, param.half_life2)
+        TestBase.Application.units_preferences.set_current_unit("TimeUnit", holdUnit)
+
     # endregion
 
     # region InitialState_Stochastic_Params
@@ -6266,6 +6296,12 @@ longitude = 121;"""
             stochModelParams.half_life = -1
         with pytest.raises(Exception, match=RegexSubstringMatch("invalid")):
             stochModelParams.half_life = 100000000000.0
+
+        holdUnit: str = TestBase.Application.units_preferences.get_current_unit_abbrv("TimeUnit")
+        TestBase.Application.units_preferences.set_current_unit("TimeUnit", "min")
+        stochModelParams.half_life2 = 2
+        Assert.assertEqual(2, stochModelParams.half_life2)
+        TestBase.Application.units_preferences.set_current_unit("TimeUnit", holdUnit)
 
         with pytest.raises(Exception, match=RegexSubstringMatch("not supported by the current Stochastic Model")):
             stochModelParams.sigma_long_term = 0.3
@@ -6686,6 +6722,12 @@ longitude = 121;"""
             densityCorrection.half_life = -1
         with pytest.raises(Exception, match=RegexSubstringMatch("invalid")):
             densityCorrection.half_life = 100000000000.0
+
+        holdUnit: str = TestBase.Application.units_preferences.get_current_unit_abbrv("TimeUnit")
+        TestBase.Application.units_preferences.set_current_unit("TimeUnit", "min")
+        densityCorrection.half_life2 = 2
+        Assert.assertEqual(2, densityCorrection.half_life2)
+        TestBase.Application.units_preferences.set_current_unit("TimeUnit", holdUnit)
 
         densityCorrection.sigma_scale = 0
         Assert.assertEqual(0, densityCorrection.sigma_scale)

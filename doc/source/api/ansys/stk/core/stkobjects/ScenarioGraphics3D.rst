@@ -41,14 +41,16 @@ Overview
               - Chunk terrain cache size (MB).
             * - :py:attr:`~ansys.stk.core.stkobjects.ScenarioGraphics3D.draw_on_terrain`
               - Property determining how surface lines conform to the terrain on the globe, such as area and line targets boundaries, range rings, map details, etc.
+            * - :py:attr:`~ansys.stk.core.stkobjects.ScenarioGraphics3D.fonts`
+              - Retrieve font metrics.
             * - :py:attr:`~ansys.stk.core.stkobjects.ScenarioGraphics3D.is_negative_altitude_allowed`
               - Specify whether to allow negative altitudes for great arc vehicles and for facilities, places and targets.
             * - :py:attr:`~ansys.stk.core.stkobjects.ScenarioGraphics3D.large_font`
-              - Retrieve large font metrics.
+              - Do not use this property, as it is deprecated. Use ScenarioFonts instead. Retrieves large font metrics.
             * - :py:attr:`~ansys.stk.core.stkobjects.ScenarioGraphics3D.medium_font`
-              - Retrieve medium font metrics.
+              - Do not use this property, as it is deprecated. Use ScenarioFonts instead. Retrieves medium font metrics.
             * - :py:attr:`~ansys.stk.core.stkobjects.ScenarioGraphics3D.small_font`
-              - Retrieve small font metrics.
+              - Do not use this property, as it is deprecated. Use ScenarioFonts instead. Retrieves small font metrics.
             * - :py:attr:`~ansys.stk.core.stkobjects.ScenarioGraphics3D.surface_reference`
               - Opt to display the globe's surface at the mean sea level (MSL) or at the central body's reference ellipsoid (WGS84).
             * - :py:attr:`~ansys.stk.core.stkobjects.ScenarioGraphics3D.text_anti_aliasing_enabled`
@@ -103,6 +105,12 @@ Property detail
 
     Property determining how surface lines conform to the terrain on the globe, such as area and line targets boundaries, range rings, map details, etc.
 
+.. py:property:: fonts
+    :canonical: ansys.stk.core.stkobjects.ScenarioGraphics3D.fonts
+    :type: ScenarioFonts
+
+    Retrieve font metrics.
+
 .. py:property:: is_negative_altitude_allowed
     :canonical: ansys.stk.core.stkobjects.ScenarioGraphics3D.is_negative_altitude_allowed
     :type: bool
@@ -113,19 +121,19 @@ Property detail
     :canonical: ansys.stk.core.stkobjects.ScenarioGraphics3D.large_font
     :type: Scenario3dFont
 
-    Retrieve large font metrics.
+    Do not use this property, as it is deprecated. Use ScenarioFonts instead. Retrieves large font metrics.
 
 .. py:property:: medium_font
     :canonical: ansys.stk.core.stkobjects.ScenarioGraphics3D.medium_font
     :type: Scenario3dFont
 
-    Retrieve medium font metrics.
+    Do not use this property, as it is deprecated. Use ScenarioFonts instead. Retrieves medium font metrics.
 
 .. py:property:: small_font
     :canonical: ansys.stk.core.stkobjects.ScenarioGraphics3D.small_font
     :type: Scenario3dFont
 
-    Retrieve small font metrics.
+    Do not use this property, as it is deprecated. Use ScenarioFonts instead. Retrieves small font metrics.
 
 .. py:property:: surface_reference
     :canonical: ansys.stk.core.stkobjects.ScenarioGraphics3D.surface_reference

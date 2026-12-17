@@ -514,11 +514,16 @@ class GrpcClient(object):
                     self.BatchedRelease(self._released_objects)
                     self._released_objects = []
 
+    def _object_count(self):
+        import gc
+        gc.collect()
+        return len(self._objects)
+
     def _initialize_connection(self):
         connect_request = AgGrpcServices_pb2.EmptyMessage()
         connect_response = self.stub.GetConnectionMetadata(connect_request)
         server_version = f"{connect_response.version}.{connect_response.release}.{connect_response.update}"
-        expected_version = "13.1.0"
+        expected_version = "13.2.0"
         if server_version != expected_version:
             raise RuntimeError(f"Version mismatch between Python client and gRPC server. Expected STK {expected_version}, found STK {server_version}.")
         self._connection_id = connect_response.connection_id

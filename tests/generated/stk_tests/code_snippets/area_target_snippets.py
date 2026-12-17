@@ -90,13 +90,16 @@ class AreaTargetSnippets(CodeSnippetsTestBase):
     def SetAreaTargetBoundaryAndPosition(self, root: "STKObjectRoot", areaTarget: "AreaTarget"):
         # By using the fine grained interfaces,
         # BeginUpdate/EndUpdate prevent intermediate redraws
-        root.begin_update()
-        areaTarget.area_type = AreaType.PATTERN
-        patterns: "AreaTypePatternCollection" = clr.CastAs(areaTarget.area_type_data, AreaTypePatternCollection)
-        patterns.add(40.04, -76.304)
-        patterns.add(40.337, -75.922)
-        patterns.add(40.028, -75.628)
-        root.end_update()
+        try:
+            root.begin_update()
+            areaTarget.area_type = AreaType.PATTERN
+            patterns: "AreaTypePatternCollection" = clr.CastAs(areaTarget.area_type_data, AreaTypePatternCollection)
+            patterns.add(40.04, -76.304)
+            patterns.add(40.337, -75.922)
+            patterns.add(40.028, -75.628)
+
+        finally:
+            root.end_update()
 
     # endregion
 
@@ -121,13 +124,16 @@ class AreaTargetSnippets(CodeSnippetsTestBase):
     def SetEllipticalAreaTarget(self, root: "STKObjectRoot", areaTarget: "AreaTarget"):
         # By using the fine grained interfaces,
         # BeginUpdate/EndUpdate prevent intermediate redraws
-        root.begin_update()
-        areaTarget.area_type = AreaType.ELLIPSE
-        ellipse: "AreaTypeEllipse" = clr.CastAs(areaTarget.area_type_data, AreaTypeEllipse)
-        ellipse.semi_major_axis = 85.25  # in km (distance dimension)
-        ellipse.semi_minor_axis = 80.75  # in km (distance dimension)
-        ellipse.bearing = 44  # in deg (angle dimension)
-        root.end_update()
+        try:
+            root.begin_update()
+            areaTarget.area_type = AreaType.ELLIPSE
+            ellipse: "AreaTypeEllipse" = clr.CastAs(areaTarget.area_type_data, AreaTypeEllipse)
+            ellipse.semi_major_axis = 85.25  # in km (distance dimension)
+            ellipse.semi_minor_axis = 80.75  # in km (distance dimension)
+            ellipse.bearing = 44  # in deg (angle dimension)
+
+        finally:
+            root.end_update()
 
     # endregion
 

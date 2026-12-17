@@ -3,7 +3,7 @@ AccessConstraintAngle
 
 .. py:class:: ansys.stk.core.stkobjects.AccessConstraintAngle
 
-   Bases: :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`
+   Bases: :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`, :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint2`
 
    Class defining Angle constraints, limiting access to intervals during which the selected angle is within the specified minimum and maximum limits.
 
