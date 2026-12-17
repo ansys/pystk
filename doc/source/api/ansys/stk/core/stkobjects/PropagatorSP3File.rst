@@ -31,7 +31,7 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkobjects.PropagatorSP3File.start_time`
               - Get the start time of the ephemeris interval. Uses DateFormat dimension.
             * - :py:attr:`~ansys.stk.core.stkobjects.PropagatorSP3File.step_size`
-              - Get the step size.
+              - Get the step size in seconds.
             * - :py:attr:`~ansys.stk.core.stkobjects.PropagatorSP3File.stop_time`
               - Get the stop time of the ephemeris interval. Uses DateFormat dimension.
 
@@ -87,7 +87,7 @@ Property detail
     :canonical: ansys.stk.core.stkobjects.PropagatorSP3File.step_size
     :type: float
 
-    Get the step size.
+    Get the step size in seconds.
 
 .. py:property:: stop_time
     :canonical: ansys.stk.core.stkobjects.PropagatorSP3File.stop_time

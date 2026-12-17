@@ -3625,9 +3625,24 @@
             "NewName": "set_grid_values_fixed_number_of_steps"
         },
         {
+            "ParentScope": "IAgCrdnGridCoordinateDefinition",
+            "OldName": "SetGridValuesFixedStepEx",
+            "NewName": "set_grid_values_fixed_step_ex"
+        },
+        {
+            "ParentScope": "IAgCrdnGridCoordinateDefinition",
+            "OldName": "SetGridValuesCustomEx",
+            "NewName": "set_grid_values_custom_ex"
+        },
+        {
             "ParentScope": "IAgCrdnGridValuesCustom",
             "OldName": "Values",
             "NewName": "values"
+        },
+        {
+            "ParentScope": "IAgCrdnGridValuesCustom",
+            "OldName": "ValuesEx",
+            "NewName": "values_ex"
         },
         {
             "ParentScope": "IAgCrdnGridValuesFixedNumberOfSteps",
@@ -3668,6 +3683,26 @@
             "ParentScope": "IAgCrdnGridValuesFixedStep",
             "OldName": "Step",
             "NewName": "step"
+        },
+        {
+            "ParentScope": "IAgCrdnGridValuesFixedStep",
+            "OldName": "MinEx",
+            "NewName": "min_ex"
+        },
+        {
+            "ParentScope": "IAgCrdnGridValuesFixedStep",
+            "OldName": "MaxEx",
+            "NewName": "max_ex"
+        },
+        {
+            "ParentScope": "IAgCrdnGridValuesFixedStep",
+            "OldName": "ReferenceValueEx",
+            "NewName": "reference_value_ex"
+        },
+        {
+            "ParentScope": "IAgCrdnGridValuesFixedStep",
+            "OldName": "StepEx",
+            "NewName": "step_ex"
         },
         {
             "ParentScope": "IAgCrdnGridValuesMethod",
@@ -5638,6 +5673,11 @@
             "ParentScope": "IAgCrdnVectorScalarScaled",
             "OldName": "Dimension",
             "NewName": "dimension"
+        },
+        {
+            "ParentScope": "IAgCrdnVectorScalarScaled",
+            "OldName": "UseScalarScale",
+            "NewName": "use_scalar_scale"
         },
         {
             "ParentScope": "IAgCrdnVectorSurfaceNormal",

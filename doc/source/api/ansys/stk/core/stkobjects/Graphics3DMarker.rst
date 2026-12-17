@@ -19,7 +19,7 @@ Overview
             :widths: auto
 
             * - :py:attr:`~ansys.stk.core.stkobjects.Graphics3DMarker.set_marker_image_filename`
-              - Set the marker image file.
+              - Do not use this method, as it is deprecated. Please use MarkerType property to set marker image file.
 
     .. tab-item:: Properties
 
@@ -32,7 +32,7 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkobjects.Graphics3DMarker.marker_data`
               - The MarkerData property.
             * - :py:attr:`~ansys.stk.core.stkobjects.Graphics3DMarker.marker_type`
-              - Specify a 3D marker type to represent the object at the specified threshold. Setting the type with the enum eImageFile is invalid, use SetMarkerImageFile instead.
+              - Please set MarkerType property to eImageFile and use MarkerData property to get Graphics3DMarkerFile interface to set image file.
             * - :py:attr:`~ansys.stk.core.stkobjects.Graphics3DMarker.orientation_mode`
               - Control the rotation of the marker.
             * - :py:attr:`~ansys.stk.core.stkobjects.Graphics3DMarker.pixel_size`
@@ -72,7 +72,7 @@ Property detail
     :canonical: ansys.stk.core.stkobjects.Graphics3DMarker.marker_type
     :type: MarkerType
 
-    Specify a 3D marker type to represent the object at the specified threshold. Setting the type with the enum eImageFile is invalid, use SetMarkerImageFile instead.
+    Please set MarkerType property to eImageFile and use MarkerData property to get Graphics3DMarkerFile interface to set image file.
 
 .. py:property:: orientation_mode
     :canonical: ansys.stk.core.stkobjects.Graphics3DMarker.orientation_mode
@@ -110,7 +110,7 @@ Method detail
 .. py:method:: set_marker_image_filename(self, image_file: str) -> None
     :canonical: ansys.stk.core.stkobjects.Graphics3DMarker.set_marker_image_filename
 
-    Set the marker image file.
+    Do not use this method, as it is deprecated. Please use MarkerType property to set marker image file.
 
     :Parameters:
 

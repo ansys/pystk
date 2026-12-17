@@ -15937,13 +15937,15 @@ agcls.AgTypeNameMap["SpatialAnalysisToolVolumeGridFactory"] = SpatialAnalysisToo
 class SpatialAnalysisToolGridCoordinateDefinition(SupportsDeleteCallback):
     """Define a set of coordinate values."""
 
-    _num_methods = 5
+    _num_methods = 7
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_method_type_method_offset = 1
     _get_grid_values_method_method_offset = 2
     _set_fixed_step_method_offset = 3
     _set_custom_method_offset = 4
     _set_grid_values_fixed_number_of_steps_method_offset = 5
+    _set_grid_values_fixed_step_ex_method_offset = 6
+    _set_grid_values_custom_ex_method_offset = 7
     _metadata = {
         "iid_data" : (5499032275631072389, 13021984369541336212),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -15972,14 +15974,14 @@ class SpatialAnalysisToolGridCoordinateDefinition(SupportsDeleteCallback):
             "arg_types" : (agcom.DOUBLE, agcom.DOUBLE, agcom.VARIANT_BOOL, agcom.DOUBLE, agcom.DOUBLE, POINTER(agcom.PVOID),),
             "marshallers" : (agmarshall.DoubleArg, agmarshall.DoubleArg, agmarshall.VariantBoolArg, agmarshall.DoubleArg, agmarshall.DoubleArg, agmarshall.InterfaceOutArg,) }
     def set_fixed_step(self, min:float, max:float, include_min_max:bool, ref_value:float, fixed_step:float) -> "SpatialAnalysisToolGridValuesFixedStep":
-        """Set grid values type to fixed step."""
+        """Do not use this method, as it is deprecated. Use SetGridValuesFixedStepEx."""
         return self._intf.invoke(SpatialAnalysisToolGridCoordinateDefinition._metadata, SpatialAnalysisToolGridCoordinateDefinition._set_fixed_step_metadata, min, max, include_min_max, ref_value, fixed_step, OutArg())
 
     _set_custom_metadata = { "offset" : _set_custom_method_offset,
             "arg_types" : (POINTER(agcom.LPSAFEARRAY), POINTER(agcom.PVOID),),
             "marshallers" : (agmarshall.LPSafearrayArg, agmarshall.InterfaceOutArg,) }
     def set_custom(self, values:list) -> "SpatialAnalysisToolGridValuesCustom":
-        """Set grid values type to custom values."""
+        """Do not use this method, as it is deprecated. Use SetGridValuesCustomEx."""
         return self._intf.invoke(SpatialAnalysisToolGridCoordinateDefinition._metadata, SpatialAnalysisToolGridCoordinateDefinition._set_custom_metadata, values, OutArg())
 
     _set_grid_values_fixed_number_of_steps_metadata = { "offset" : _set_grid_values_fixed_number_of_steps_method_offset,
@@ -15988,6 +15990,20 @@ class SpatialAnalysisToolGridCoordinateDefinition(SupportsDeleteCallback):
     def set_grid_values_fixed_number_of_steps(self, min:"Quantity", max:"Quantity", num_steps:int) -> "SpatialAnalysisToolGridValuesFixedNumberOfSteps":
         """Set grid values type to fixed number of steps with min and max as Quantity."""
         return self._intf.invoke(SpatialAnalysisToolGridCoordinateDefinition._metadata, SpatialAnalysisToolGridCoordinateDefinition._set_grid_values_fixed_number_of_steps_metadata, min, max, num_steps, OutArg())
+
+    _set_grid_values_fixed_step_ex_metadata = { "offset" : _set_grid_values_fixed_step_ex_method_offset,
+            "arg_types" : (agcom.PVOID, agcom.PVOID, agcom.VARIANT_BOOL, agcom.PVOID, agcom.PVOID, POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceInArg("Quantity"), agmarshall.InterfaceInArg("Quantity"), agmarshall.VariantBoolArg, agmarshall.InterfaceInArg("Quantity"), agmarshall.InterfaceInArg("Quantity"), agmarshall.InterfaceOutArg,) }
+    def set_grid_values_fixed_step_ex(self, min:"Quantity", max:"Quantity", include_min_max:bool, ref_value:"Quantity", fixed_step:"Quantity") -> "SpatialAnalysisToolGridValuesFixedStep":
+        """Set grid values type to fixed step using provided Quantity values. All quantities must have a matching dimension."""
+        return self._intf.invoke(SpatialAnalysisToolGridCoordinateDefinition._metadata, SpatialAnalysisToolGridCoordinateDefinition._set_grid_values_fixed_step_ex_metadata, min, max, include_min_max, ref_value, fixed_step, OutArg())
+
+    _set_grid_values_custom_ex_metadata = { "offset" : _set_grid_values_custom_ex_method_offset,
+            "arg_types" : (POINTER(agcom.LPSAFEARRAY), POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.LPSafearrayArg, agmarshall.InterfaceOutArg,) }
+    def set_grid_values_custom_ex(self, values:list) -> "SpatialAnalysisToolGridValuesCustom":
+        """Set grid values type to custom values using an array of Quantity. At least two quantities must be provided. All quantities must have a matching dimension."""
+        return self._intf.invoke(SpatialAnalysisToolGridCoordinateDefinition._metadata, SpatialAnalysisToolGridCoordinateDefinition._set_grid_values_custom_ex_metadata, values, OutArg())
 
     _property_names[method_type] = "method_type"
     _property_names[grid_values_method] = "grid_values_method"
@@ -16009,12 +16025,14 @@ agcls.AgClassCatalog.add_catalog_entry((4865586167248892235, 1431657402648925223
 agcls.AgTypeNameMap["SpatialAnalysisToolGridCoordinateDefinition"] = SpatialAnalysisToolGridCoordinateDefinition
 
 class SpatialAnalysisToolGridValuesCustom(ISpatialAnalysisToolGridValuesMethod, SupportsDeleteCallback):
-    """Fixed step grid values."""
+    """A collection of grid quantity values."""
 
-    _num_methods = 2
+    _num_methods = 4
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_values_method_offset = 1
     _set_values_method_offset = 2
+    _get_values_ex_method_offset = 3
+    _set_values_ex_method_offset = 4
     _metadata = {
         "iid_data" : (5609560893807480692, 2985732294296044190),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -16028,7 +16046,7 @@ class SpatialAnalysisToolGridValuesCustom(ISpatialAnalysisToolGridValuesMethod, 
             "marshallers" : (agmarshall.LPSafearrayArg,) }
     @property
     def values(self) -> list:
-        """Custom set of coordinate values."""
+        """Do not use this property, as it is deprecated. Use ValuesEx."""
         return self._intf.get_property(SpatialAnalysisToolGridValuesCustom._metadata, SpatialAnalysisToolGridValuesCustom._get_values_metadata)
 
     _set_values_metadata = { "offset" : _set_values_method_offset,
@@ -16038,7 +16056,23 @@ class SpatialAnalysisToolGridValuesCustom(ISpatialAnalysisToolGridValuesMethod, 
     def values(self, values:list) -> None:
         return self._intf.set_property(SpatialAnalysisToolGridValuesCustom._metadata, SpatialAnalysisToolGridValuesCustom._set_values_metadata, values)
 
+    _get_values_ex_metadata = { "offset" : _get_values_ex_method_offset,
+            "arg_types" : (POINTER(agcom.LPSAFEARRAY),),
+            "marshallers" : (agmarshall.LPSafearrayArg,) }
+    @property
+    def values_ex(self) -> list:
+        """Custom set of grid values as an array of Quantity."""
+        return self._intf.get_property(SpatialAnalysisToolGridValuesCustom._metadata, SpatialAnalysisToolGridValuesCustom._get_values_ex_metadata)
+
+    _set_values_ex_metadata = { "offset" : _set_values_ex_method_offset,
+            "arg_types" : (agcom.LPSAFEARRAY,),
+            "marshallers" : (agmarshall.LPSafearrayArg,) }
+    @values_ex.setter
+    def values_ex(self, values_ex:list) -> None:
+        return self._intf.set_property(SpatialAnalysisToolGridValuesCustom._metadata, SpatialAnalysisToolGridValuesCustom._set_values_ex_metadata, values_ex)
+
     _property_names[values] = "values"
+    _property_names[values_ex] = "values_ex"
 
     def __init__(self, source_object=None):
         """Construct an object of type SpatialAnalysisToolGridValuesCustom."""
@@ -16147,7 +16181,7 @@ agcls.AgTypeNameMap["SpatialAnalysisToolGridValuesFixedNumberOfSteps"] = Spatial
 class SpatialAnalysisToolGridValuesFixedStep(ISpatialAnalysisToolGridValuesMethod, SupportsDeleteCallback):
     """Fixed step grid values."""
 
-    _num_methods = 10
+    _num_methods = 18
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_minimum_method_offset = 1
     _set_minimum_method_offset = 2
@@ -16159,6 +16193,14 @@ class SpatialAnalysisToolGridValuesFixedStep(ISpatialAnalysisToolGridValuesMetho
     _set_reference_value_method_offset = 8
     _get_step_method_offset = 9
     _set_step_method_offset = 10
+    _get_min_ex_method_offset = 11
+    _set_min_ex_method_offset = 12
+    _get_max_ex_method_offset = 13
+    _set_max_ex_method_offset = 14
+    _get_reference_value_ex_method_offset = 15
+    _set_reference_value_ex_method_offset = 16
+    _get_step_ex_method_offset = 17
+    _set_step_ex_method_offset = 18
     _metadata = {
         "iid_data" : (5562723411714831987, 5368203146430764958),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -16172,7 +16214,7 @@ class SpatialAnalysisToolGridValuesFixedStep(ISpatialAnalysisToolGridValuesMetho
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def minimum(self) -> float:
-        """Minimum coordinate value."""
+        """Do not use this property, as it is deprecated. Use MinEx instead."""
         return self._intf.get_property(SpatialAnalysisToolGridValuesFixedStep._metadata, SpatialAnalysisToolGridValuesFixedStep._get_minimum_metadata)
 
     _set_minimum_metadata = { "offset" : _set_minimum_method_offset,
@@ -16187,7 +16229,7 @@ class SpatialAnalysisToolGridValuesFixedStep(ISpatialAnalysisToolGridValuesMetho
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def maximum(self) -> float:
-        """Maximum coordinate value."""
+        """Do not use this property, as it is deprecated. Use MaxEx instead."""
         return self._intf.get_property(SpatialAnalysisToolGridValuesFixedStep._metadata, SpatialAnalysisToolGridValuesFixedStep._get_maximum_metadata)
 
     _set_maximum_metadata = { "offset" : _set_maximum_method_offset,
@@ -16217,7 +16259,7 @@ class SpatialAnalysisToolGridValuesFixedStep(ISpatialAnalysisToolGridValuesMetho
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def reference_value(self) -> float:
-        """Reference coordinate value from which steps are taken."""
+        """Do not use this property, as it is deprecated. Use ReferenceValueEx instead."""
         return self._intf.get_property(SpatialAnalysisToolGridValuesFixedStep._metadata, SpatialAnalysisToolGridValuesFixedStep._get_reference_value_metadata)
 
     _set_reference_value_metadata = { "offset" : _set_reference_value_method_offset,
@@ -16232,7 +16274,7 @@ class SpatialAnalysisToolGridValuesFixedStep(ISpatialAnalysisToolGridValuesMetho
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def step(self) -> float:
-        """Step between subsequent coordinate values."""
+        """Do not use this property, as it is deprecated. Use StepEx instead."""
         return self._intf.get_property(SpatialAnalysisToolGridValuesFixedStep._metadata, SpatialAnalysisToolGridValuesFixedStep._get_step_metadata)
 
     _set_step_metadata = { "offset" : _set_step_method_offset,
@@ -16242,11 +16284,75 @@ class SpatialAnalysisToolGridValuesFixedStep(ISpatialAnalysisToolGridValuesMetho
     def step(self, step:float) -> None:
         return self._intf.set_property(SpatialAnalysisToolGridValuesFixedStep._metadata, SpatialAnalysisToolGridValuesFixedStep._set_step_metadata, step)
 
+    _get_min_ex_metadata = { "offset" : _get_min_ex_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceOutArg,) }
+    @property
+    def min_ex(self) -> "Quantity":
+        """Minimum coordinate value."""
+        return self._intf.get_property(SpatialAnalysisToolGridValuesFixedStep._metadata, SpatialAnalysisToolGridValuesFixedStep._get_min_ex_metadata)
+
+    _set_min_ex_metadata = { "offset" : _set_min_ex_method_offset,
+            "arg_types" : (agcom.PVOID,),
+            "marshallers" : (agmarshall.InterfaceInArg("Quantity"),) }
+    @min_ex.setter
+    def min_ex(self, min_ex:"Quantity") -> None:
+        return self._intf.set_property(SpatialAnalysisToolGridValuesFixedStep._metadata, SpatialAnalysisToolGridValuesFixedStep._set_min_ex_metadata, min_ex)
+
+    _get_max_ex_metadata = { "offset" : _get_max_ex_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceOutArg,) }
+    @property
+    def max_ex(self) -> "Quantity":
+        """Maximum coordinate value."""
+        return self._intf.get_property(SpatialAnalysisToolGridValuesFixedStep._metadata, SpatialAnalysisToolGridValuesFixedStep._get_max_ex_metadata)
+
+    _set_max_ex_metadata = { "offset" : _set_max_ex_method_offset,
+            "arg_types" : (agcom.PVOID,),
+            "marshallers" : (agmarshall.InterfaceInArg("Quantity"),) }
+    @max_ex.setter
+    def max_ex(self, max_ex:"Quantity") -> None:
+        return self._intf.set_property(SpatialAnalysisToolGridValuesFixedStep._metadata, SpatialAnalysisToolGridValuesFixedStep._set_max_ex_metadata, max_ex)
+
+    _get_reference_value_ex_metadata = { "offset" : _get_reference_value_ex_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceOutArg,) }
+    @property
+    def reference_value_ex(self) -> "Quantity":
+        """Reference coordinate value from which steps are taken."""
+        return self._intf.get_property(SpatialAnalysisToolGridValuesFixedStep._metadata, SpatialAnalysisToolGridValuesFixedStep._get_reference_value_ex_metadata)
+
+    _set_reference_value_ex_metadata = { "offset" : _set_reference_value_ex_method_offset,
+            "arg_types" : (agcom.PVOID,),
+            "marshallers" : (agmarshall.InterfaceInArg("Quantity"),) }
+    @reference_value_ex.setter
+    def reference_value_ex(self, reference_value_ex:"Quantity") -> None:
+        return self._intf.set_property(SpatialAnalysisToolGridValuesFixedStep._metadata, SpatialAnalysisToolGridValuesFixedStep._set_reference_value_ex_metadata, reference_value_ex)
+
+    _get_step_ex_metadata = { "offset" : _get_step_ex_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceOutArg,) }
+    @property
+    def step_ex(self) -> "Quantity":
+        """Step between subsequent coordinate values."""
+        return self._intf.get_property(SpatialAnalysisToolGridValuesFixedStep._metadata, SpatialAnalysisToolGridValuesFixedStep._get_step_ex_metadata)
+
+    _set_step_ex_metadata = { "offset" : _set_step_ex_method_offset,
+            "arg_types" : (agcom.PVOID,),
+            "marshallers" : (agmarshall.InterfaceInArg("Quantity"),) }
+    @step_ex.setter
+    def step_ex(self, step_ex:"Quantity") -> None:
+        return self._intf.set_property(SpatialAnalysisToolGridValuesFixedStep._metadata, SpatialAnalysisToolGridValuesFixedStep._set_step_ex_metadata, step_ex)
+
     _property_names[minimum] = "minimum"
     _property_names[maximum] = "maximum"
     _property_names[include_minimum_maximum] = "include_minimum_maximum"
     _property_names[reference_value] = "reference_value"
     _property_names[step] = "step"
+    _property_names[min_ex] = "min_ex"
+    _property_names[max_ex] = "max_ex"
+    _property_names[reference_value_ex] = "reference_value_ex"
+    _property_names[step_ex] = "step_ex"
 
     def __init__(self, source_object=None):
         """Construct an object of type SpatialAnalysisToolGridValuesFixedStep."""
@@ -25474,7 +25580,7 @@ agcls.AgTypeNameMap["VectorGeometryToolVectorScalarLinearCombination"] = VectorG
 class VectorGeometryToolVectorScalarScaled(IAnalysisWorkbenchComponent, IAnalysisWorkbenchComponentTimeProperties, IVectorGeometryToolVector, SupportsDeleteCallback):
     """Scaled version of the input vector using scalar."""
 
-    _num_methods = 12
+    _num_methods = 14
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_input_vector_method_offset = 1
     _set_input_vector_method_offset = 2
@@ -25488,6 +25594,8 @@ class VectorGeometryToolVectorScalarScaled(IAnalysisWorkbenchComponent, IAnalysi
     _set_dimension_inheritance_method_offset = 10
     _get_dimension_method_offset = 11
     _set_dimension_method_offset = 12
+    _get_use_scalar_scale_method_offset = 13
+    _set_use_scalar_scale_method_offset = 14
     _metadata = {
         "iid_data" : (4960358814124068078, 5912488089489145998),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -25586,12 +25694,28 @@ class VectorGeometryToolVectorScalarScaled(IAnalysisWorkbenchComponent, IAnalysi
     def dimension(self, dimension:str) -> None:
         return self._intf.set_property(VectorGeometryToolVectorScalarScaled._metadata, VectorGeometryToolVectorScalarScaled._set_dimension_metadata, dimension)
 
+    _get_use_scalar_scale_metadata = { "offset" : _get_use_scalar_scale_method_offset,
+            "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @property
+    def use_scalar_scale(self) -> bool:
+        """Whether to use the scale of the input scalar."""
+        return self._intf.get_property(VectorGeometryToolVectorScalarScaled._metadata, VectorGeometryToolVectorScalarScaled._get_use_scalar_scale_metadata)
+
+    _set_use_scalar_scale_metadata = { "offset" : _set_use_scalar_scale_method_offset,
+            "arg_types" : (agcom.VARIANT_BOOL,),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @use_scalar_scale.setter
+    def use_scalar_scale(self, use_scalar_scale:bool) -> None:
+        return self._intf.set_property(VectorGeometryToolVectorScalarScaled._metadata, VectorGeometryToolVectorScalarScaled._set_use_scalar_scale_metadata, use_scalar_scale)
+
     _property_names[input_vector] = "input_vector"
     _property_names[input_scalar] = "input_scalar"
     _property_names[scale_factor] = "scale_factor"
     _property_names[normalize] = "normalize"
     _property_names[dimension_inheritance] = "dimension_inheritance"
     _property_names[dimension] = "dimension"
+    _property_names[use_scalar_scale] = "use_scalar_scale"
 
     def __init__(self, source_object=None):
         """Construct an object of type VectorGeometryToolVectorScalarScaled."""
@@ -28915,7 +29039,7 @@ agcls.AgClassCatalog.add_catalog_entry((5761098629475697076, 1365203469650237533
 agcls.AgTypeNameMap["AnalysisWorkbenchPointLocateInSystemWithRateResult"] = AnalysisWorkbenchPointLocateInSystemWithRateResult
 
 class AnalysisWorkbenchSystemTransformResult(IAnalysisWorkbenchMethodCallResult, SupportsDeleteCallback):
-    """Contains the results returned with IVectorGeometryToolSystem.TransformFrom and IAnalysisWorkbenchComponentSystem.TransformTo methods."""
+    """Contains the results returned with IVectorGeometryToolSystem.TransformFrom and IVectorGeometryToolSystem.TransformTo methods."""
 
     _num_methods = 2
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
@@ -28967,7 +29091,7 @@ agcls.AgClassCatalog.add_catalog_entry((4817842955153372763, 1192737216982411945
 agcls.AgTypeNameMap["AnalysisWorkbenchSystemTransformResult"] = AnalysisWorkbenchSystemTransformResult
 
 class AnalysisWorkbenchSystemTransformWithRateResult(IAnalysisWorkbenchMethodCallResult, SupportsDeleteCallback):
-    """Contains the results returned with IVectorGeometryToolSystem.TransformFromWithRate and IAnalysisWorkbenchComponentSystem.TransformToWithRate methods."""
+    """Contains the results returned with IVectorGeometryToolSystem.TransformFromWithRate and IVectorGeometryToolSystem.TransformToWithRate methods."""
 
     _num_methods = 3
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods

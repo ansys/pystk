@@ -88,6 +88,11 @@
             "ParentScope": "IAgRemoteFrameBuffer",
             "OldName": "UpdateDirectXRenderingTexture",
             "NewName": "update_directx_rendering_texture"
+        },
+        {
+            "ParentScope": "IAgRemoteFrameBuffer",
+            "OldName": "ResetDirectXInterop",
+            "NewName": "reset_direct_x_interop"
         }
     ],
     "InterfaceMappings": [

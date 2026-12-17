@@ -213,6 +213,8 @@ class EarlyBoundTests(TestBase):
             vmAnalysisInterval.time_array = "Scenario/VolumetricTests OneMinuteSampleTimes"
         with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
             vmAnalysisInterval.step_size = 60
+        with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
+            vmAnalysisInterval.step_size2 = 60
 
         vmAnalysisInterval.set_spatial_calcuation_evaluation_type(
             VolumetricSpatialCalculationEvaluationType.AT_TIMES_FROM_TIME_ARRAY
@@ -229,6 +231,8 @@ class EarlyBoundTests(TestBase):
 
         with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
             vmAnalysisInterval.step_size = 60
+        with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
+            vmAnalysisInterval.step_size2 = 60
 
         vmAnalysisInterval.set_spatial_calcuation_evaluation_type(
             VolumetricSpatialCalculationEvaluationType.AT_TIMES_AT_STEP_SIZE
@@ -249,6 +253,22 @@ class EarlyBoundTests(TestBase):
             vmAnalysisInterval.step_size = 0
         with pytest.raises(Exception, match=RegexSubstringMatch("invalid")):
             vmAnalysisInterval.step_size = 86401
+
+        vmAnalysisInterval.step_size2 = 0.001
+        Assert.assertEqual(0.001, vmAnalysisInterval.step_size2)
+        vmAnalysisInterval.step_size2 = 86400
+        Assert.assertEqual(86400, vmAnalysisInterval.step_size2)
+        with pytest.raises(Exception, match=RegexSubstringMatch("invalid")):
+            vmAnalysisInterval.step_size2 = 0
+        with pytest.raises(Exception, match=RegexSubstringMatch("invalid")):
+            vmAnalysisInterval.step_size2 = 86401
+
+        # System.Windows.Forms.MessageBox.Show(vmAnalysisInterval.StepSize2.ToString());
+        hold: str = TestBase.Application.units_preferences.get_current_unit_abbrv("TimeUnit")
+        TestBase.Application.units_preferences.set_current_unit("TimeUnit", "hr")
+        vmAnalysisInterval.step_size2 = 2
+        # System.Windows.Forms.MessageBox.Show(vmAnalysisInterval.StepSize2.ToString());
+        TestBase.Application.units_preferences.set_current_unit("TimeUnit", hold)
 
         Console.WriteLine("XXX Volumetric.EarlyBoundTests.Interval_Evaluation - END")
 

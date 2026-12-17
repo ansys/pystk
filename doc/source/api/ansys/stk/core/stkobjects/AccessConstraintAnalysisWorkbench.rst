@@ -3,7 +3,7 @@ AccessConstraintAnalysisWorkbench
 
 .. py:class:: ansys.stk.core.stkobjects.AccessConstraintAnalysisWorkbench
 
-   Bases: :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`
+   Bases: :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`, :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint2`
 
    Class related to Analysis Workbench constraints.
 

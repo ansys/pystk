@@ -21,13 +21,13 @@ Overview
             * - :py:attr:`~ansys.stk.core.graphics.KmlGraphics.load`
               - Load a kml document from a string containing the document.
             * - :py:attr:`~ansys.stk.core.graphics.KmlGraphics.load_async`
-              - Load a kml document asynchronously from a string containing the document. The document loaded event is raised when the document is loaded.
+              - Load a kml document asynchronously from a string containing the document. The DocumentLoaded event is raised when the document is loaded.
             * - :py:attr:`~ansys.stk.core.graphics.KmlGraphics.load_document`
               - Load a kml document from a uri.
             * - :py:attr:`~ansys.stk.core.graphics.KmlGraphics.load_document_async`
-              - Load a kml document asynchronously from a uri. The document loaded event is raised when the document is loaded.
+              - Load a kml document asynchronously from a uri. The DocumentLoaded event is raised when the document is loaded.
             * - :py:attr:`~ansys.stk.core.graphics.KmlGraphics.load_document_async_string`
-              - Load a kml document asynchronously from a Uri. The document loaded event is raised when the document is loaded.
+              - Load a kml document asynchronously from a Uri. The DocumentLoaded event is raised when the document is loaded.
             * - :py:attr:`~ansys.stk.core.graphics.KmlGraphics.load_document_string`
               - Load a kml document from a Uri.
             * - :py:attr:`~ansys.stk.core.graphics.KmlGraphics.unload`
@@ -84,7 +84,7 @@ Method detail
 .. py:method:: load_async(self, kml_document: str) -> None
     :canonical: ansys.stk.core.graphics.KmlGraphics.load_async
 
-    Load a kml document asynchronously from a string containing the document. The document loaded event is raised when the document is loaded.
+    Load a kml document asynchronously from a string containing the document. The DocumentLoaded event is raised when the document is loaded.
 
     :Parameters:
 
@@ -112,7 +112,7 @@ Method detail
 .. py:method:: load_document_async(self, kml_uri: str) -> None
     :canonical: ansys.stk.core.graphics.KmlGraphics.load_document_async
 
-    Load a kml document asynchronously from a uri. The document loaded event is raised when the document is loaded.
+    Load a kml document asynchronously from a uri. The DocumentLoaded event is raised when the document is loaded.
 
     :Parameters:
 
@@ -126,7 +126,7 @@ Method detail
 .. py:method:: load_document_async_string(self, kml_uri: str) -> None
     :canonical: ansys.stk.core.graphics.KmlGraphics.load_document_async_string
 
-    Load a kml document asynchronously from a Uri. The document loaded event is raised when the document is loaded.
+    Load a kml document asynchronously from a Uri. The DocumentLoaded event is raised when the document is loaded.
 
     :Parameters:
 

@@ -82,29 +82,31 @@ class MtoSnippets(CodeSnippetsTestBase):
         lon0: float = -75.595
         alt0: float = 0
 
-        root.begin_update()  # Call BeginUpdate for STK engine to delay updates
+        try:
+            root.begin_update()  # Call BeginUpdate for STK engine to delay updates
 
-        i: int = 0
-        while i < trackCount:
-            track: "MTOTrack" = mto.tracks.add(i)
-            date: "Date" = root.conversion_utility.new_date("UTCG", str(scenario.start_time))
+            i: int = 0
+            while i < trackCount:
+                track: "MTOTrack" = mto.tracks.add(i)
+                date: "Date" = root.conversion_utility.new_date("UTCG", str(scenario.start_time))
 
-            # Interpolate mto points
-            j: int = 0
-            while j < pointCount:
-                lat: float = lat0 + (1 * i)
-                lon: float = lon0 + (0.1 * j)
-                alt: float = alt0
+                # Interpolate mto points
+                j: int = 0
+                while j < pointCount:
+                    lat: float = lat0 + (1 * i)
+                    lon: float = lon0 + (0.1 * j)
+                    alt: float = alt0
 
-                date = date.add("sec", 120)
+                    date = date.add("sec", 120)
 
-                track.points.add_point(date.format("UTCG"), lat, lon, alt)
+                    track.points.add_point(date.format("UTCG"), lat, lon, alt)
 
-                j += 1
+                    j += 1
 
-            i += 1
+                i += 1
 
-        root.end_update()
+        finally:
+            root.end_update()
 
     # endregion
 

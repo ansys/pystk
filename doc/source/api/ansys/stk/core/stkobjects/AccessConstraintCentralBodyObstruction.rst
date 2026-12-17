@@ -3,7 +3,7 @@ AccessConstraintCentralBodyObstruction
 
 .. py:class:: ansys.stk.core.stkobjects.AccessConstraintCentralBodyObstruction
 
-   Bases: :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`
+   Bases: :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`, :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint2`
 
    Class defining constraints in terms of obstruction by a specified central body.
 

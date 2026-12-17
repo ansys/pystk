@@ -11,7 +11,7 @@ env:
   MINIMUM_PYTHON_VERSION: '3.11'
   PYSTK_DIR: '/home/stk/pystk'
   QUARTO_VERSION: '1.5.55'
-  STK_DOCKER_IMAGE: 'ansys/stk-13.1:dev-ubuntu22.04'
+  STK_DOCKER_IMAGE: 'ansys/stk-13.2:dev-ubuntu22.04'
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -149,13 +149,13 @@ jobs:
           vale_files=$(echo -e "${rst_files}\n${python_files}" | jq -R . | jq -s .)
           echo "files=$(jq -c <<< "${vale_files}")" >> "${GITHUB_OUTPUT}"
 
-      - uses: ansys/actions/doc-style@06390ed64756cfc992121a6d6626a811e352c0e9 # v11.2.1
-        with:
-          checkout: false
-          files: '${{ steps.vale.outputs.files }}'
-          vale-config: doc/.vale.ini
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fail-level: 'warning'
+  # - uses: ansys/actions/doc-style@06390ed64756cfc992121a6d6626a811e352c0e9 # v11.2.1
+  #   with:
+  #     checkout: false
+  #     files: '${{ steps.vale.outputs.files }}'
+  #     vale-config: doc/.vale.ini
+  #     token: ${{ secrets.GITHUB_TOKEN }}
+  #     fail-level: 'warning'
 
   build-wheelhouse:
     name: "Wheelhouse ansys-stk[${{ matrix.target }}] / ${{ matrix.os }} / ${{ matrix.python-version

@@ -20,6 +20,8 @@ Overview
 
             * - :py:attr:`~ansys.stk.core.stkobjects.TransmitterGraphics.boresight_color`
               - The color in which boresight graphics display.
+            * - :py:attr:`~ansys.stk.core.stkobjects.TransmitterGraphics.boresight_graphics`
+              - Get the 2D Boresight Graphics properties for the transmitter.
             * - :py:attr:`~ansys.stk.core.stkobjects.TransmitterGraphics.boresight_marker_style`
               - The marker style used to represent the boresight graphically.
             * - :py:attr:`~ansys.stk.core.stkobjects.TransmitterGraphics.contour_graphics`
@@ -46,6 +48,12 @@ Property detail
     :type: Color
 
     The color in which boresight graphics display.
+
+.. py:property:: boresight_graphics
+    :canonical: ansys.stk.core.stkobjects.TransmitterGraphics.boresight_graphics
+    :type: BoresightGraphics
+
+    Get the 2D Boresight Graphics properties for the transmitter.
 
 .. py:property:: boresight_marker_style
     :canonical: ansys.stk.core.stkobjects.TransmitterGraphics.boresight_marker_style

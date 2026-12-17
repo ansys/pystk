@@ -12080,21 +12080,21 @@ class KmlGraphics(SupportsDeleteCallback):
             "arg_types" : (agcom.BSTR,),
             "marshallers" : (agmarshall.BStrArg,) }
     def load_document_async(self, kml_uri:str) -> None:
-        """Load a kml document asynchronously from a uri. The document loaded event is raised when the document is loaded."""
+        """Load a kml document asynchronously from a uri. The DocumentLoaded event is raised when the document is loaded."""
         return self._intf.invoke(KmlGraphics._metadata, KmlGraphics._load_document_async_metadata, kml_uri)
 
     _load_document_async_string_metadata = { "offset" : _load_document_async_string_method_offset,
             "arg_types" : (agcom.BSTR,),
             "marshallers" : (agmarshall.BStrArg,) }
     def load_document_async_string(self, kml_uri:str) -> None:
-        """Load a kml document asynchronously from a Uri. The document loaded event is raised when the document is loaded."""
+        """Load a kml document asynchronously from a Uri. The DocumentLoaded event is raised when the document is loaded."""
         return self._intf.invoke(KmlGraphics._metadata, KmlGraphics._load_document_async_string_metadata, kml_uri)
 
     _load_async_metadata = { "offset" : _load_async_method_offset,
             "arg_types" : (agcom.BSTR,),
             "marshallers" : (agmarshall.BStrArg,) }
     def load_async(self, kml_document:str) -> None:
-        """Load a kml document asynchronously from a string containing the document. The document loaded event is raised when the document is loaded."""
+        """Load a kml document asynchronously from a string containing the document. The DocumentLoaded event is raised when the document is loaded."""
         return self._intf.invoke(KmlGraphics._metadata, KmlGraphics._load_async_metadata, kml_document)
 
     _unload_metadata = { "offset" : _unload_method_offset,
@@ -13946,7 +13946,7 @@ class PointBatchPrimitive(IPrimitive, SupportsDeleteCallback):
     >>> manager.render()
     """
 
-    _num_methods = 34
+    _num_methods = 41
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_display_outline_method_offset = 1
     _set_display_outline_method_offset = 2
@@ -13982,6 +13982,13 @@ class PointBatchPrimitive(IPrimitive, SupportsDeleteCallback):
     _get_central_body_clipped_method_offset = 32
     _set_central_body_clipped_method_offset = 33
     _set_with_optional_parameters_method_offset = 34
+    _set_with_optional_parameters_and_render_hint_method_offset = 35
+    _set_cartographic_with_optional_parameters_method_offset = 36
+    _set_cartographic_with_optional_parameters_and_render_pass_method_offset = 37
+    _set_partial_with_optional_parameters_method_offset = 38
+    _set_partial_with_optional_parameters_indices_order_and_render_pass_method_offset = 39
+    _set_partial_cartographic_with_optional_parameters_method_offset = 40
+    _set_partial_cartographic_with_optional_parameters_indices_order_and_render_pass_method_offset = 41
     _metadata = {
         "iid_data" : (4907018134519311818, 5049913687853084042),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -14086,7 +14093,7 @@ class PointBatchPrimitive(IPrimitive, SupportsDeleteCallback):
             "marshallers" : (agmarshall.InterfaceOutArg,) }
     @property
     def distance_display_condition_per_point(self) -> "DistanceDisplayCondition":
-        """Get or set a distance display condition that is evaluated per point in the point batch during rendering. This is different than display condition, which is evaluated once for the entire point batch..."""
+        """Get or set a distance display condition that is evaluated per point in the point batch during rendering. This is different from display condition, which is evaluated once for the entire point batch..."""
         return self._intf.get_property(PointBatchPrimitive._metadata, PointBatchPrimitive._get_distance_display_condition_per_point_metadata)
 
     _set_distance_display_condition_per_point_metadata = { "offset" : _set_distance_display_condition_per_point_method_offset,
@@ -14236,8 +14243,57 @@ class PointBatchPrimitive(IPrimitive, SupportsDeleteCallback):
             "arg_types" : (POINTER(agcom.LPSAFEARRAY), POINTER(agcom.LPSAFEARRAY), agcom.PVOID, agcom.LONG,),
             "marshallers" : (agmarshall.LPSafearrayArg, agmarshall.LPSafearrayArg, agmarshall.InterfaceInArg("PointBatchPrimitiveOptionalParameters"), agmarshall.EnumArg(RenderPassHint),) }
     def set_with_optional_parameters(self, positions:list, colors:list, optional_parameters:"PointBatchPrimitiveOptionalParameters", render_pass_hint:"RenderPassHint") -> None:
-        """Define the positions, colors, and optional parameters of points in a point batch. The points are rendered in the primitive's reference frame. renderPassHint is provided for efficiency."""
+        """Do not use this method, as it is deprecated. Colors are now included in the optional parameters. Defines the positions, colors, and optional parameters of points in a point batch. The points are rendered in the primitive's reference frame..."""
         return self._intf.invoke(PointBatchPrimitive._metadata, PointBatchPrimitive._set_with_optional_parameters_metadata, positions, colors, optional_parameters, render_pass_hint)
+
+    _set_with_optional_parameters_and_render_hint_metadata = { "offset" : _set_with_optional_parameters_and_render_hint_method_offset,
+            "arg_types" : (POINTER(agcom.LPSAFEARRAY), agcom.PVOID, agcom.LONG,),
+            "marshallers" : (agmarshall.LPSafearrayArg, agmarshall.InterfaceInArg("PointBatchPrimitiveOptionalParameters"), agmarshall.EnumArg(RenderPassHint),) }
+    def set_with_optional_parameters_and_render_hint(self, positions:list, optional_parameters:"PointBatchPrimitiveOptionalParameters", render_pass_hint:"RenderPassHint") -> None:
+        """Define the positions, and optional parameters of points in a point batch. The points are rendered in the primitive's reference frame. renderPassHint is provided for efficiency."""
+        return self._intf.invoke(PointBatchPrimitive._metadata, PointBatchPrimitive._set_with_optional_parameters_and_render_hint_metadata, positions, optional_parameters, render_pass_hint)
+
+    _set_cartographic_with_optional_parameters_metadata = { "offset" : _set_cartographic_with_optional_parameters_method_offset,
+            "arg_types" : (agcom.BSTR, POINTER(agcom.LPSAFEARRAY), agcom.PVOID,),
+            "marshallers" : (agmarshall.BStrArg, agmarshall.LPSafearrayArg, agmarshall.InterfaceInArg("PointBatchPrimitiveOptionalParameters"),) }
+    def set_cartographic_with_optional_parameters(self, central_body:str, positions:list, optional_parameters:"PointBatchPrimitiveOptionalParameters") -> None:
+        """For convenience. Defines the positions of points in a point batch using cartographic positions. This is equivalent to converting each position in positions to cartesian and calling Set."""
+        return self._intf.invoke(PointBatchPrimitive._metadata, PointBatchPrimitive._set_cartographic_with_optional_parameters_metadata, central_body, positions, optional_parameters)
+
+    _set_cartographic_with_optional_parameters_and_render_pass_metadata = { "offset" : _set_cartographic_with_optional_parameters_and_render_pass_method_offset,
+            "arg_types" : (agcom.BSTR, POINTER(agcom.LPSAFEARRAY), agcom.PVOID, agcom.LONG,),
+            "marshallers" : (agmarshall.BStrArg, agmarshall.LPSafearrayArg, agmarshall.InterfaceInArg("PointBatchPrimitiveOptionalParameters"), agmarshall.EnumArg(RenderPassHint),) }
+    def set_cartographic_with_optional_parameters_and_render_pass(self, central_body:str, positions:list, optional_parameters:"PointBatchPrimitiveOptionalParameters", render_pass_hint:"RenderPassHint") -> None:
+        """For convenience. Defines the positions of points in a point batch using cartographic positions. This is equivalent to converting each position in positions to cartesian and calling Set. renderPassHint is provided for efficiency."""
+        return self._intf.invoke(PointBatchPrimitive._metadata, PointBatchPrimitive._set_cartographic_with_optional_parameters_and_render_pass_metadata, central_body, positions, optional_parameters, render_pass_hint)
+
+    _set_partial_with_optional_parameters_metadata = { "offset" : _set_partial_with_optional_parameters_method_offset,
+            "arg_types" : (POINTER(agcom.LPSAFEARRAY), agcom.PVOID, POINTER(agcom.LPSAFEARRAY),),
+            "marshallers" : (agmarshall.LPSafearrayArg, agmarshall.InterfaceInArg("PointBatchPrimitiveOptionalParameters"), agmarshall.LPSafearrayArg,) }
+    def set_partial_with_optional_parameters(self, positions:list, optional_parameters:"PointBatchPrimitiveOptionalParameters", indices:list) -> None:
+        """Update a subset of positions and/or colors in a point batch."""
+        return self._intf.invoke(PointBatchPrimitive._metadata, PointBatchPrimitive._set_partial_with_optional_parameters_metadata, positions, optional_parameters, indices)
+
+    _set_partial_with_optional_parameters_indices_order_and_render_pass_metadata = { "offset" : _set_partial_with_optional_parameters_indices_order_and_render_pass_method_offset,
+            "arg_types" : (POINTER(agcom.LPSAFEARRAY), agcom.PVOID, POINTER(agcom.LPSAFEARRAY), agcom.LONG, agcom.LONG,),
+            "marshallers" : (agmarshall.LPSafearrayArg, agmarshall.InterfaceInArg("PointBatchPrimitiveOptionalParameters"), agmarshall.LPSafearrayArg, agmarshall.EnumArg(PrimitiveIndicesOrderHint), agmarshall.EnumArg(RenderPassHint),) }
+    def set_partial_with_optional_parameters_indices_order_and_render_pass(self, positions:list, optional_parameters:"PointBatchPrimitiveOptionalParameters", indices:list, indices_order_hint:"PrimitiveIndicesOrderHint", render_pass_hint:"RenderPassHint") -> None:
+        """Update a subset of positions and/or colors in a point batch."""
+        return self._intf.invoke(PointBatchPrimitive._metadata, PointBatchPrimitive._set_partial_with_optional_parameters_indices_order_and_render_pass_metadata, positions, optional_parameters, indices, indices_order_hint, render_pass_hint)
+
+    _set_partial_cartographic_with_optional_parameters_metadata = { "offset" : _set_partial_cartographic_with_optional_parameters_method_offset,
+            "arg_types" : (agcom.BSTR, POINTER(agcom.LPSAFEARRAY), agcom.PVOID, POINTER(agcom.LPSAFEARRAY),),
+            "marshallers" : (agmarshall.BStrArg, agmarshall.LPSafearrayArg, agmarshall.InterfaceInArg("PointBatchPrimitiveOptionalParameters"), agmarshall.LPSafearrayArg,) }
+    def set_partial_cartographic_with_optional_parameters(self, central_body:str, positions:list, optional_parameters:"PointBatchPrimitiveOptionalParameters", indices:list) -> None:
+        """For convenience. Updates a subset of positions and/or colors in a point batch using cartographic positions. This is equivalent to converting each position in positions to cartesian and calling SetPartial."""
+        return self._intf.invoke(PointBatchPrimitive._metadata, PointBatchPrimitive._set_partial_cartographic_with_optional_parameters_metadata, central_body, positions, optional_parameters, indices)
+
+    _set_partial_cartographic_with_optional_parameters_indices_order_and_render_pass_metadata = { "offset" : _set_partial_cartographic_with_optional_parameters_indices_order_and_render_pass_method_offset,
+            "arg_types" : (agcom.BSTR, POINTER(agcom.LPSAFEARRAY), agcom.PVOID, POINTER(agcom.LPSAFEARRAY), agcom.LONG, agcom.LONG,),
+            "marshallers" : (agmarshall.BStrArg, agmarshall.LPSafearrayArg, agmarshall.InterfaceInArg("PointBatchPrimitiveOptionalParameters"), agmarshall.LPSafearrayArg, agmarshall.EnumArg(PrimitiveIndicesOrderHint), agmarshall.EnumArg(RenderPassHint),) }
+    def set_partial_cartographic_with_optional_parameters_indices_order_and_render_pass(self, central_body:str, positions:list, optional_parameters:"PointBatchPrimitiveOptionalParameters", indices:list, indices_order_hint:"PrimitiveIndicesOrderHint", render_pass_hint:"RenderPassHint") -> None:
+        """For convenience. Updates a subset of positions and/or colors in a point batch using cartographic positions. This is equivalent to converting each position in positions to cartesian and calling SetPartial."""
+        return self._intf.invoke(PointBatchPrimitive._metadata, PointBatchPrimitive._set_partial_cartographic_with_optional_parameters_indices_order_and_render_pass_metadata, central_body, positions, optional_parameters, indices, indices_order_hint, render_pass_hint)
 
     _property_names[display_outline] = "display_outline"
     _property_names[outline_color] = "outline_color"
@@ -14272,9 +14328,13 @@ agcls.AgTypeNameMap["PointBatchPrimitive"] = PointBatchPrimitive
 class PointBatchPrimitiveOptionalParameters(SupportsDeleteCallback):
     """Optional per-point parameters for point batch primitive that overrides the point batch primitive's global parameters..."""
 
-    _num_methods = 1
+    _num_methods = 5
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _set_pixel_sizes_method_offset = 1
+    _set_colors_method_offset = 2
+    _set_outline_colors_method_offset = 3
+    _set_outline_thickness_method_offset = 4
+    _set_min_max_view_distances_method_offset = 5
     _metadata = {
         "iid_data" : (5205056675059894066, 5948443580933544383),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -14289,6 +14349,34 @@ class PointBatchPrimitiveOptionalParameters(SupportsDeleteCallback):
     def set_pixel_sizes(self, pixel_sizes:list) -> None:
         """Define a collection of pixel sizes, one for each point in the point batch."""
         return self._intf.invoke(PointBatchPrimitiveOptionalParameters._metadata, PointBatchPrimitiveOptionalParameters._set_pixel_sizes_metadata, pixel_sizes)
+
+    _set_colors_metadata = { "offset" : _set_colors_method_offset,
+            "arg_types" : (POINTER(agcom.LPSAFEARRAY),),
+            "marshallers" : (agmarshall.LPSafearrayArg,) }
+    def set_colors(self, colors:list) -> None:
+        """Define a collection of colors, one for each point in the point batch."""
+        return self._intf.invoke(PointBatchPrimitiveOptionalParameters._metadata, PointBatchPrimitiveOptionalParameters._set_colors_metadata, colors)
+
+    _set_outline_colors_metadata = { "offset" : _set_outline_colors_method_offset,
+            "arg_types" : (POINTER(agcom.LPSAFEARRAY),),
+            "marshallers" : (agmarshall.LPSafearrayArg,) }
+    def set_outline_colors(self, colors:list) -> None:
+        """Define a collection of colors, one for each point in the point batch."""
+        return self._intf.invoke(PointBatchPrimitiveOptionalParameters._metadata, PointBatchPrimitiveOptionalParameters._set_outline_colors_metadata, colors)
+
+    _set_outline_thickness_metadata = { "offset" : _set_outline_thickness_method_offset,
+            "arg_types" : (POINTER(agcom.LPSAFEARRAY),),
+            "marshallers" : (agmarshall.LPSafearrayArg,) }
+    def set_outline_thickness(self, outline_thicknesses:list) -> None:
+        """Define a collection of outline thickness values, one for each point in the point batch."""
+        return self._intf.invoke(PointBatchPrimitiveOptionalParameters._metadata, PointBatchPrimitiveOptionalParameters._set_outline_thickness_metadata, outline_thicknesses)
+
+    _set_min_max_view_distances_metadata = { "offset" : _set_min_max_view_distances_method_offset,
+            "arg_types" : (POINTER(agcom.LPSAFEARRAY),),
+            "marshallers" : (agmarshall.LPSafearrayArg,) }
+    def set_min_max_view_distances(self, min_max_distances:list) -> None:
+        """Define a collection of min/max view distances, one for each point in the point batch. Individual points will be displayed if the camera is within the min/max distance for the point."""
+        return self._intf.invoke(PointBatchPrimitiveOptionalParameters._metadata, PointBatchPrimitiveOptionalParameters._set_min_max_view_distances_metadata, min_max_distances)
 
 
     def __init__(self, source_object=None):

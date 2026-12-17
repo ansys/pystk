@@ -82,6 +82,13 @@ class FOMHelper(object):
             with pytest.raises(Exception):
                 oConstraint.time_step = 0.0099
 
+            holdUnit: str = self.m_oRoot.units_preferences.get_current_unit_abbrv("TimeUnit")
+            self.m_oRoot.units_preferences.set_current_unit("TimeUnit", "min")
+            oConstraint.time_step2 = 2
+            Assert.assertEqual(2, oConstraint.time_step2)
+            self.m_oRoot.units_preferences.set_current_unit("TimeUnit", holdUnit)
+            # System.Windows.Forms.MessageBox.Show("A");
+
             # ConstraintName and Constraint
             oConstraint.constraint = "AngularRate"
             Assert.assertEqual("AngularRate", oConstraint.constraint)
@@ -320,6 +327,33 @@ class FOMHelper(object):
             Assert.assertEqual(60, srt.time_step)
             with pytest.raises(Exception):
                 srt.time_step = -10
+
+            hold: str = self.m_oRoot.units_preferences.get_current_unit_abbrv("TimeUnit")
+            self.m_oRoot.units_preferences.set_current_unit("TimeUnit", "min")
+
+            srt.command_prep_time2 = 1
+            Assert.assertEqual(1, srt.command_prep_time2)
+
+            srt.commanding_time2 = 2
+            Assert.assertEqual(2, srt.commanding_time2)
+
+            srt.pre_collection_time2 = 3
+            Assert.assertEqual(3, srt.pre_collection_time2)
+
+            srt.collection_time2 = 4
+            Assert.assertEqual(4, srt.collection_time2)
+
+            srt.post_collection_time2 = 5
+            Assert.assertEqual(5, srt.post_collection_time2)
+
+            srt.downlink_time2 = 6
+            Assert.assertEqual(6, srt.downlink_time2)
+
+            srt.time_step2 = 7
+            Assert.assertEqual(7, srt.time_step2)
+
+            # System.Windows.Forms.MessageBox.Show("A");
+            self.m_oRoot.units_preferences.set_current_unit("TimeUnit", hold)
         elif eType == FigureOfMeritDefinitionType.AGE_OF_DATA:
             # Compute
             self.Compute(clr.CastAs(oDefinition, FigureOfMeritDefinitionAgeOfData))
@@ -355,6 +389,15 @@ class FOMHelper(object):
             Assert.assertTrue(sd.should_update_accesses)
             sd.should_update_accesses = False
             Assert.assertFalse(sd.should_update_accesses)
+
+            sd.time_step = 60
+            Assert.assertEqual(60, sd.time_step)
+
+            holdUnit: str = self.m_oRoot.units_preferences.get_current_unit_abbrv("TimeUnit")
+            self.m_oRoot.units_preferences.set_current_unit("TimeUnit", "min")
+            sd.time_step2 = 2
+            Assert.assertEqual(2, sd.time_step2)
+            self.m_oRoot.units_preferences.set_current_unit("TimeUnit", holdUnit)
         elif eType == FigureOfMeritDefinitionType.SYSTEM_AGE_OF_DATA:
             # Compute
             self.Compute(clr.CastAs(oDefinition, IFigureOfMeritDefinitionCompute))
@@ -454,6 +497,33 @@ class FOMHelper(object):
                 saod.time_step = 0
             with pytest.raises(Exception, match=RegexSubstringMatch("invalid")):
                 saod.time_step = 3601
+
+            hold: str = self.m_oRoot.units_preferences.get_current_unit_abbrv("TimeUnit")
+            self.m_oRoot.units_preferences.set_current_unit("TimeUnit", "min")
+
+            saod.command_prep_time2 = 1
+            Assert.assertEqual(1, saod.command_prep_time2)
+
+            saod.commanding_time2 = 2
+            Assert.assertEqual(2, saod.commanding_time2)
+
+            saod.pre_collection_time2 = 3
+            Assert.assertEqual(3, saod.pre_collection_time2)
+
+            saod.collection_time2 = 4
+            Assert.assertEqual(4, saod.collection_time2)
+
+            saod.post_collection_time2 = 5
+            Assert.assertEqual(5, saod.post_collection_time2)
+
+            saod.downlink_time2 = 6
+            Assert.assertEqual(6, saod.downlink_time2)
+
+            saod.time_step2 = 7
+            Assert.assertEqual(7, saod.time_step2)
+
+            # System.Windows.Forms.MessageBox.Show("A");
+            self.m_oRoot.units_preferences.set_current_unit("TimeUnit", hold)
         else:
             Assert.fail("Invalid definition type - {0}", eType)
 
@@ -881,6 +951,16 @@ class FOMHelper(object):
         Assert.assertEqual(12.34, oDOP.time_step)
         with pytest.raises(Exception):
             oDOP.time_step = 12345.67
+
+        # TimeStep2
+        dop2: "IFigureOfMeritDefinitionDilutionOfPrecision2" = clr.CastAs(
+            oDOP, IFigureOfMeritDefinitionDilutionOfPrecision2
+        )
+        holdUnit: str = self.m_oRoot.units_preferences.get_current_unit_abbrv("TimeUnit")
+        self.m_oRoot.units_preferences.set_current_unit("TimeUnit", "min")
+        dop2.time_step2 = 2
+        Assert.assertEqual(2, dop2.time_step2)
+        self.m_oRoot.units_preferences.set_current_unit("TimeUnit", holdUnit)
 
     # endregion
 
@@ -1618,6 +1698,19 @@ class FOMHelper(object):
                 )
                 Assert.assertEqual(LineStyle.DOT_DASHED, oObjCovFOM.graphics.static.contours.line_style)
 
+                self.m_logger.WriteLine6(
+                    "\tThe current object coverage (static) contour LineTranslucency is: {0}",
+                    oObjCovFOM.graphics.static.contours.line_translucency,
+                )
+                oObjCovFOM.graphics.static.contours.line_translucency = 77.7
+                self.m_logger.WriteLine6(
+                    "\tThe new object coverage (static)  contour LineTranslucency is: {0}",
+                    oObjCovFOM.graphics.static.contours.line_translucency,
+                )
+                Assert.assertAlmostEqual(
+                    77.7, oObjCovFOM.graphics.static.contours.line_translucency, delta=Math2.Epsilon12
+                )
+
                 # animation
                 self.m_logger.WriteLine3(
                     "\tThe current object coverage (animation) contour LineWidth is: {0}",
@@ -1640,6 +1733,19 @@ class FOMHelper(object):
                     oObjCovFOM.graphics.animation_settings.contours.line_style,
                 )
                 Assert.assertEqual(LineStyle.DOT_DASHED, oObjCovFOM.graphics.animation_settings.contours.line_style)
+
+                self.m_logger.WriteLine6(
+                    "\tThe current object coverage (animation) contour LineTranslucency is: {0}",
+                    oObjCovFOM.graphics.animation_settings.contours.line_translucency,
+                )
+                oObjCovFOM.graphics.animation_settings.contours.line_translucency = 66.6
+                self.m_logger.WriteLine6(
+                    "\tThe new object coverage (animation) contour LineTranslucency is: {0}",
+                    oObjCovFOM.graphics.animation_settings.contours.line_translucency,
+                )
+                Assert.assertAlmostEqual(
+                    66.6, oObjCovFOM.graphics.animation_settings.contours.line_translucency, delta=Math2.Epsilon12
+                )
 
                 oStkObjectCoverage.clear_coverage()
 

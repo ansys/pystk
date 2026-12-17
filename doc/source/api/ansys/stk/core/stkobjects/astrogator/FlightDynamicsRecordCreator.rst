@@ -37,6 +37,8 @@ Overview
               - Get the flight dynamics record preview.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.FlightDynamicsRecordCreator.record_name`
               - Get or set the flight dynamics record name.
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.FlightDynamicsRecordCreator.record_notes`
+              - Get or set the flight dynamics record notes.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.FlightDynamicsRecordCreator.segment_name`
               - Get or set the segment to pull the ephemeris from.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.FlightDynamicsRecordCreator.use_default_record_name`
@@ -77,6 +79,12 @@ Property detail
     :type: str
 
     Get or set the flight dynamics record name.
+
+.. py:property:: record_notes
+    :canonical: ansys.stk.core.stkobjects.astrogator.FlightDynamicsRecordCreator.record_notes
+    :type: str
+
+    Get or set the flight dynamics record notes.
 
 .. py:property:: segment_name
     :canonical: ansys.stk.core.stkobjects.astrogator.FlightDynamicsRecordCreator.segment_name

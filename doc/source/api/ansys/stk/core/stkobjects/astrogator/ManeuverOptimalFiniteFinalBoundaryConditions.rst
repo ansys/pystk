@@ -27,7 +27,9 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFiniteFinalBoundaryConditions.l`
               - Bound limits for element L.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFiniteFinalBoundaryConditions.lower_delta_final_time`
-              - Lower delta for final time.
+              - Do not use this property, as it is deprecated. Lower delta for final time. Value is in seconds.
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFiniteFinalBoundaryConditions.lower_delta_final_time2`
+              - Lower delta for final time. Uses Time Dimension.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFiniteFinalBoundaryConditions.p`
               - Bound limits for element p.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFiniteFinalBoundaryConditions.provide_runtime_type_info`
@@ -37,7 +39,9 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFiniteFinalBoundaryConditions.set_from_final_guess`
               - Set initial boundary conditions from initial guess.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFiniteFinalBoundaryConditions.upper_delta_final_time`
-              - Upper delta for final time.
+              - Do not use this property, as it is deprecated. Upper delta for final time. Value is in seconds.
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFiniteFinalBoundaryConditions.upper_delta_final_time2`
+              - Upper delta for final time. Uses Time Dimension.
 
 
 Import detail
@@ -79,7 +83,13 @@ Property detail
     :canonical: ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFiniteFinalBoundaryConditions.lower_delta_final_time
     :type: float
 
-    Lower delta for final time.
+    Do not use this property, as it is deprecated. Lower delta for final time. Value is in seconds.
+
+.. py:property:: lower_delta_final_time2
+    :canonical: ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFiniteFinalBoundaryConditions.lower_delta_final_time2
+    :type: float
+
+    Lower delta for final time. Uses Time Dimension.
 
 .. py:property:: p
     :canonical: ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFiniteFinalBoundaryConditions.p
@@ -109,6 +119,12 @@ Property detail
     :canonical: ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFiniteFinalBoundaryConditions.upper_delta_final_time
     :type: float
 
-    Upper delta for final time.
+    Do not use this property, as it is deprecated. Upper delta for final time. Value is in seconds.
+
+.. py:property:: upper_delta_final_time2
+    :canonical: ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFiniteFinalBoundaryConditions.upper_delta_final_time2
+    :type: float
+
+    Upper delta for final time. Uses Time Dimension.
 
 

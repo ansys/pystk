@@ -25,6 +25,7 @@ from test_util import *
 from access_constraints.access_constraint_helper import *
 from antenna.antenna_helper import *
 from assertion_harness import *
+from boresight_graphics.boresight_graphics_helper import *
 from chain_analysis_options_helper import *
 from display_times_helper import *
 from interfaces.stk_objects import *
@@ -1234,6 +1235,28 @@ class EarlyBoundTests(TestBase):
 
         with pytest.raises(Exception, match=RegexSubstringMatch("must be in")):
             EarlyBoundTests.transmitterGraphics.boresight_marker_style = "Bogus"
+
+    # endregion
+
+    # region IAgTransmitter_BoresightGraphicsInterface
+    @category("Graphics Tests")
+    def test_IAgTransmitter_BoresightGraphicsInterface(self):
+        bsg: "BoresightGraphics" = clr.CastAs(
+            EarlyBoundTests.transmitter.graphics.boresight_graphics, BoresightGraphics
+        )
+        helper = BoresightGraphicsHelper()
+        helper.TestBoresightGraphicsInterface(bsg)
+
+        tg: "TransmitterGraphics" = clr.CastAs(EarlyBoundTests.transmitter.graphics, TransmitterGraphics)
+        tg.show_boresight = True
+        Assert.assertTrue(bsg.show)
+        tg.show_boresight = False
+        Assert.assertFalse(bsg.show)
+
+        bsg.show = True
+        Assert.assertTrue(tg.show_boresight)
+        bsg.show = False
+        Assert.assertFalse(tg.show_boresight)
 
     # endregion
 
@@ -3142,5 +3165,12 @@ class EarlyBoundTests(TestBase):
             EarlyBoundTests.transmitter.rf_environment.propagation_channel, TestBase.Application
         )
         helper.RunCustomModels()
+
+    # endregion
+
+    # region AntennaVolumeGenerator
+    def test_AntennaVolumeGenerator(self):
+        helper = AntennaVolumeGeneratorHelper(TestBase.Application)
+        helper.Run(clr.CastAs(EarlyBoundTests.transmitter, IAntennaVolumeGeneratorFactory))
 
     # endregion

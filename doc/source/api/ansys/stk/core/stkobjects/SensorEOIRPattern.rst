@@ -36,12 +36,16 @@ Overview
               - Type of jitter specification.
             * - :py:attr:`~ansys.stk.core.stkobjects.SensorEOIRPattern.line_of_site_jitter`
               - The standard deviation of the Gaussian model LineOfSiteJitter for the sensor in angular space for the specified integration time.
+            * - :py:attr:`~ansys.stk.core.stkobjects.SensorEOIRPattern.over_sample_factor`
+              - Over sample factor settings.
             * - :py:attr:`~ansys.stk.core.stkobjects.SensorEOIRPattern.processing_level`
               - The tap point output ProcessingLevel for the sensor specifying the stage in the imaging pipeline to produce simulated images and output files.
             * - :py:attr:`~ansys.stk.core.stkobjects.SensorEOIRPattern.scan_mode`
               - Type of scan mode specification.
             * - :py:attr:`~ansys.stk.core.stkobjects.SensorEOIRPattern.use_motion_blur`
               - The status flag for determining if the sensor should apply coarse motion blur to the simulated images or not.
+            * - :py:attr:`~ansys.stk.core.stkobjects.SensorEOIRPattern.use_render_boost`
+              - Enable/disable the use of render boost
 
 
 Import detail
@@ -103,6 +107,12 @@ Property detail
 
     The standard deviation of the Gaussian model LineOfSiteJitter for the sensor in angular space for the specified integration time.
 
+.. py:property:: over_sample_factor
+    :canonical: ansys.stk.core.stkobjects.SensorEOIRPattern.over_sample_factor
+    :type: SensorEOIROverSampleFactor
+
+    Over sample factor settings.
+
 .. py:property:: processing_level
     :canonical: ansys.stk.core.stkobjects.SensorEOIRPattern.processing_level
     :type: SensorEOIRProcessingLevelType
@@ -120,5 +130,11 @@ Property detail
     :type: bool
 
     The status flag for determining if the sensor should apply coarse motion blur to the simulated images or not.
+
+.. py:property:: use_render_boost
+    :canonical: ansys.stk.core.stkobjects.SensorEOIRPattern.use_render_boost
+    :type: bool
+
+    Enable/disable the use of render boost
 
 

@@ -491,6 +491,35 @@ class STKObjectHelper(object):
         Assert.assertEqual("Changed1", metadata["Key1"])
         Assert.assertEqual("Changed3", metadata["Key3"])
 
+        metadata.modify_key_by_name("Key1", "KeyOne")
+        Assert.assertEqual("Changed1", metadata["KeyOne"])
+        Assert.assertFalse(metadata.contains("Key1"))
+        with pytest.raises(Exception, match=RegexSubstringMatch("Spaces not permitted in key.")):
+            metadata.modify_key_by_name("KeyTwo", "Key Two")
+        with pytest.raises(Exception, match=RegexSubstringMatch("Specified key not found.")):
+            metadata.modify_key_by_name("Key_Two", "NewName")
+        with pytest.raises(Exception, match=RegexSubstringMatch("Key may contain only alphanumerics and underscores.")):
+            metadata.modify_key_by_name("KeyTwo", "Key&Two")
+
+        metadata.modify_key_by_index(1, "KeyTwo")
+        Assert.assertEqual("Changed3", metadata["KeyTwo"])
+        Assert.assertFalse(metadata.contains("Key3"))
+        with pytest.raises(Exception, match=RegexSubstringMatch("New key already exists.")):
+            metadata.modify_key_by_index(0, "KeyTwo")
+        with pytest.raises(Exception, match=RegexSubstringMatch("Index is out of range.")):
+            metadata.modify_key_by_index(2, "KeyTwo")
+
+        metadata.modify_value_by_index(1, "ChangedTwo")
+        Assert.assertEqual("ChangedTwo", metadata["KeyTwo"])
+        with pytest.raises(Exception, match=RegexSubstringMatch("Index is out of range.")):
+            metadata.modify_value_by_index(3, "Changed")
+
+        metadata.remove_by_index(0)
+        Assert.assertEqual(1, metadata.count)
+        Assert.assertEqual("ChangedTwo", metadata["KeyTwo"])
+        with pytest.raises(Exception, match=RegexSubstringMatch("Index is out of range.")):
+            metadata.remove_by_index(1)
+
         metadata.remove_all()
         Assert.assertEqual(0, metadata.count)
 
@@ -1243,39 +1272,44 @@ class VODataDisplayHelper(object):
 
             iIndex += 1
 
-        self.m_oRoot.begin_update()
-        self.m_logger.WriteLine3("The current Data Display collection contains: {0} elements.", oDataCollection.count)
-        iIndex: int = 0
-        while iIndex < Array.Length(arAvailable):
-            oDataDisp: "Graphics3DDataDisplayElement" = None
-            strAvailable: str = str(arAvailable[iIndex])
-            if oDataCollection.is_pre_data_required(strAvailable):
-                preData: str = "Missile/Missile1"
-                if strAvailable.startswith("Crdn") or ("EphemerisChooseAxes" == strAvailable):
-                    preData = "Satellite/Satellite1 Body Axes"
+        try:
+            self.m_oRoot.begin_update()
+            self.m_logger.WriteLine3(
+                "The current Data Display collection contains: {0} elements.", oDataCollection.count
+            )
+            iIndex: int = 0
+            while iIndex < Array.Length(arAvailable):
+                oDataDisp: "Graphics3DDataDisplayElement" = None
+                strAvailable: str = str(arAvailable[iIndex])
+                if oDataCollection.is_pre_data_required(strAvailable):
+                    preData: str = "Missile/Missile1"
+                    if strAvailable.startswith("Crdn") or ("EphemerisChooseAxes" == strAvailable):
+                        preData = "Satellite/Satellite1 Body Axes"
 
-                oDataDisp = oDataCollection.add_data_display_requiring_pre_data(strAvailable, preData)
-                Assert.assertIsNotNone(oDataDisp)
-                self.m_logger.WriteLine7("\tAdded element: {0} (with PreData - {1})", oDataDisp.name, preData)
-                break
+                    oDataDisp = oDataCollection.add_data_display_requiring_pre_data(strAvailable, preData)
+                    Assert.assertIsNotNone(oDataDisp)
+                    self.m_logger.WriteLine7("\tAdded element: {0} (with PreData - {1})", oDataDisp.name, preData)
+                    break
 
-            if (not oDataCollection.is_pre_data_required(strAvailable)) and (oDataCollection.count == 0):
-                oDataDisp = oDataCollection.add(strAvailable)
-                Assert.assertIsNotNone(oDataDisp)
-                self.m_logger.WriteLine5("\tAdded element: {0}", oDataDisp.name)
+                if (not oDataCollection.is_pre_data_required(strAvailable)) and (oDataCollection.count == 0):
+                    oDataDisp = oDataCollection.add(strAvailable)
+                    Assert.assertIsNotNone(oDataDisp)
+                    self.m_logger.WriteLine5("\tAdded element: {0}", oDataDisp.name)
 
-            iIndex += 1
+                iIndex += 1
 
-        # Count
-        iSize = oDataCollection.count
-        self.m_logger.WriteLine3("The new Data Display collection contains: {0} elements.", iSize)
-        dataDisplayElement: "Graphics3DDataDisplayElement"
-        for dataDisplayElement in oDataCollection:
-            self.m_logger.WriteLine5("\tElement: {0}", dataDisplayElement.name)
+            # Count
+            iSize = oDataCollection.count
+            self.m_logger.WriteLine3("The new Data Display collection contains: {0} elements.", iSize)
+            dataDisplayElement: "Graphics3DDataDisplayElement"
+            for dataDisplayElement in oDataCollection:
+                self.m_logger.WriteLine5("\tElement: {0}", dataDisplayElement.name)
 
-            self.ElementTest(dataDisplayElement)
+                self.ElementTest(dataDisplayElement)
 
-        self.m_oRoot.end_update()
+        finally:
+            self.m_oRoot.end_update()
+
         if oDataCollection.count > 0:
             # RemoveAt
             oDataCollection.remove_at(0)
@@ -1396,6 +1430,12 @@ class VODataDisplayHelper(object):
         oVODataDisplayElement.add_to_all_windows()
         Assert.assertEqual(True, oVODataDisplayElement.is_displayed_in_window(sAll))
         Assert.assertEqual(False, oVODataDisplayElement.is_displayed_in_window(sTitle))
+
+        sTitle = str(arAvailableWindows[1])
+        voWindows = [sTitle]
+
+        oVODataDisplayElement.set_graphics_3d_windows(voWindows)
+        Assert.assertTrue(oVODataDisplayElement.is_displayed_in_window(sTitle))
 
     # endregion
 
