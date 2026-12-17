@@ -9,6 +9,486 @@ This document contains the release notes for the PySTK project.
 
 .. towncrier release notes start
 
+`0.3.1 <https://github.com/ansys/pystk/releases/tag/v0.3.1>`_ - December 15, 2026
+=================================================================================
+
+.. tab-set::
+
+
+  .. tab-item:: Added
+
+    .. list-table::
+        :header-rows: 0
+        :widths: auto
+
+        * - Use app.outdir instead of app.srcdir in conf.py
+          - `#1084 <https://github.com/ansys/pystk/pull/1084>`_
+
+        * - All extra to reference optional groups
+          - `#1108 <https://github.com/ansys/pystk/pull/1108>`_
+
+        * - Integrate uv lock and tox-uv for development
+          - `#1109 <https://github.com/ansys/pystk/pull/1109>`_
+
+        * - Enforce docstring coverage with interrogate
+          - `#1113 <https://github.com/ansys/pystk/pull/1113>`_
+
+        * - Support Python versions from 3.11 up to 3.14
+          - `#1140 <https://github.com/ansys/pystk/pull/1140>`_
+
+
+  .. tab-item:: Fixed
+
+    .. list-table::
+        :header-rows: 0
+        :widths: auto
+
+        * - Download example files
+          - `#1033 <https://github.com/ansys/pystk/pull/1033>`_
+
+        * - Vale configuration for examples
+          - `#1034 <https://github.com/ansys/pystk/pull/1034>`_
+
+        * - Jupyter widgets threading
+          - `#1077 <https://github.com/ansys/pystk/pull/1077>`_
+
+        * - Delete old mapping file
+          - `#1153 <https://github.com/ansys/pystk/pull/1153>`_
+
+        * - Synchronize with upstream internal repo
+          - `#1162 <https://github.com/ansys/pystk/pull/1162>`_
+
+        * - Update API doc and code snippets
+          - `#1166 <https://github.com/ansys/pystk/pull/1166>`_
+
+        * - Ignore latest examples until published
+          - `#1172 <https://github.com/ansys/pystk/pull/1172>`_
+
+        * - Expand \`atten\` abbreviation, remove \`DE\` expansion
+          - `#1176 <https://github.com/ansys/pystk/pull/1176>`_
+
+
+  .. tab-item:: Documentation
+
+    .. list-table::
+        :header-rows: 0
+        :widths: auto
+
+        * - Geosynchronous phasing example
+          - `#950 <https://github.com/ansys/pystk/pull/950>`_
+
+        * - Ignore linkcheck on repository changelog links
+          - `#1003 <https://github.com/ansys/pystk/pull/1003>`_
+
+        * - Ignore linkcheck on wheelhouses
+          - `#1004 <https://github.com/ansys/pystk/pull/1004>`_
+
+        * - Add the RF Spectrum Filters Example
+          - `#1042 <https://github.com/ansys/pystk/pull/1042>`_
+
+        * - Fix search page
+          - `#1046 <https://github.com/ansys/pystk/pull/1046>`_
+
+        * - Add missile-test-interference
+          - `#1051 <https://github.com/ansys/pystk/pull/1051>`_
+
+        * - Replace affection by affecting
+          - `#1057 <https://github.com/ansys/pystk/pull/1057>`_
+
+        * - Document the use of no_graphics
+          - `#1067 <https://github.com/ansys/pystk/pull/1067>`_
+
+        * - Add solar eclipse example
+          - `#1082 <https://github.com/ansys/pystk/pull/1082>`_
+
+        * - Re-enable linkcheck for links to examples
+          - `#1098 <https://github.com/ansys/pystk/pull/1098>`_
+
+        * - Add inclination maneuver example
+          - `#1121 <https://github.com/ansys/pystk/pull/1121>`_
+
+        * - Add sun-synchronous orbit example
+          - `#1123 <https://github.com/ansys/pystk/pull/1123>`_
+
+        * - Add low-thrust spiral transfer example
+          - `#1127 <https://github.com/ansys/pystk/pull/1127>`_
+
+        * - Update CONTRIBUTORS.md with the latest contributors
+          - `#1154 <https://github.com/ansys/pystk/pull/1154>`_
+
+        * - Sort API docs and fix a few read-only property docs
+          - `#1168 <https://github.com/ansys/pystk/pull/1168>`_
+
+        * - Fixed a few names and abbreviations
+          - `#1170 <https://github.com/ansys/pystk/pull/1170>`_
+
+        * - Normalize blank lines
+          - `#1174 <https://github.com/ansys/pystk/pull/1174>`_
+
+
+  .. tab-item:: Dependencies
+
+    .. list-table::
+        :header-rows: 0
+        :widths: auto
+
+        * - Bump dev version to v0.4.dev0
+          - `#994 <https://github.com/ansys/pystk/pull/994>`_
+
+        * - Bump actions/upload-artifact from 7.0.0 to 7.0.1 in the actions group
+          - `#995 <https://github.com/ansys/pystk/pull/995>`_
+
+        * - Bump plotly from 6.6.0 to 6.7.0
+          - `#996 <https://github.com/ansys/pystk/pull/996>`_
+
+        * - Bump build from 1.4.2 to 1.4.3
+          - `#997 <https://github.com/ansys/pystk/pull/997>`_
+
+        * - Bump typer from 0.24.1 to 0.24.2
+          - `#999 <https://github.com/ansys/pystk/pull/999>`_
+
+        * - Bump ansys/actions from 10.2.12 to 10.3.0 in the actions group
+          - `#1000 <https://github.com/ansys/pystk/pull/1000>`_
+
+        * - Bump build from 1.4.3 to 1.4.4
+          - `#1001 <https://github.com/ansys/pystk/pull/1001>`_
+
+        * - Bump matplotlib from 3.10.8 to 3.10.9
+          - `#1002 <https://github.com/ansys/pystk/pull/1002>`_
+
+        * - Bump typer from 0.24.2 to 0.25.0
+          - `#1005 <https://github.com/ansys/pystk/pull/1005>`_
+
+        * - Bump jupyterlab from 4.5.6 to 4.5.7 in the doc group
+          - `#1006 <https://github.com/ansys/pystk/pull/1006>`_
+
+        * - Bump build from 1.4.4 to 1.5.0
+          - `#1007 <https://github.com/ansys/pystk/pull/1007>`_
+
+        * - Bump typer from 0.25.0 to 0.25.1
+          - `#1008 <https://github.com/ansys/pystk/pull/1008>`_
+
+        * - Bump pytz from 2026.1.post1 to 2026.2 in the tests group
+          - `#1009 <https://github.com/ansys/pystk/pull/1009>`_
+
+        * - Bump actions/labeler from 6.0.1 to 6.1.0 in the actions group across 1 directory
+          - `#1010 <https://github.com/ansys/pystk/pull/1010>`_
+
+        * - Bump jupyter-server from 2.17.0 to 2.18.0 in the doc group
+          - `#1011 <https://github.com/ansys/pystk/pull/1011>`_
+
+        * - Bump the doc group with 2 updates
+          - `#1012 <https://github.com/ansys/pystk/pull/1012>`_, `#1040 <https://github.com/ansys/pystk/pull/1040>`_, `#1105 <https://github.com/ansys/pystk/pull/1105>`_
+
+        * - Bump jupyter-server from 2.18.1 to 2.18.2 in the doc group
+          - `#1013 <https://github.com/ansys/pystk/pull/1013>`_
+
+        * - Bump ansys/actions from 10.3.0 to 10.3.1 in the actions group
+          - `#1014 <https://github.com/ansys/pystk/pull/1014>`_
+
+        * - Bump the doc group across 1 directory with 2 updates
+          - `#1016 <https://github.com/ansys/pystk/pull/1016>`_
+
+        * - Bump ansys-sphinx-theme from 1.8.0 to 1.8.1 in the doc group
+          - `#1017 <https://github.com/ansys/pystk/pull/1017>`_
+
+        * - Bump jupytext from 1.19.2 to 1.19.3 in the doc group
+          - `#1018 <https://github.com/ansys/pystk/pull/1018>`_
+
+        * - Bump the actions group with 2 updates
+          - `#1019 <https://github.com/ansys/pystk/pull/1019>`_, `#1063 <https://github.com/ansys/pystk/pull/1063>`_, `#1117 <https://github.com/ansys/pystk/pull/1117>`_
+
+        * - Bump ansys-sphinx-theme from 1.8.1 to 1.8.2 in the doc group
+          - `#1020 <https://github.com/ansys/pystk/pull/1020>`_
+
+        * - Bump safety from 3.7.0 to 3.8.0
+          - `#1021 <https://github.com/ansys/pystk/pull/1021>`_
+
+        * - Bump typer from 0.25.1 to 0.26.1
+          - `#1022 <https://github.com/ansys/pystk/pull/1022>`_
+
+        * - Bump typer from 0.26.1 to 0.26.2
+          - `#1023 <https://github.com/ansys/pystk/pull/1023>`_
+
+        * - Bump jupyter-server from 2.18.2 to 2.19.0 in the doc group
+          - `#1024 <https://github.com/ansys/pystk/pull/1024>`_
+
+        * - Bump safety from 3.8.0 to 3.8.1
+          - `#1025 <https://github.com/ansys/pystk/pull/1025>`_
+
+        * - Bump typer from 0.26.2 to 0.26.4
+          - `#1026 <https://github.com/ansys/pystk/pull/1026>`_
+
+        * - Bump typer from 0.26.4 to 0.26.5
+          - `#1027 <https://github.com/ansys/pystk/pull/1027>`_
+
+        * - Bump actions/checkout from 6.0.2 to 6.0.3 in the actions group
+          - `#1028 <https://github.com/ansys/pystk/pull/1028>`_
+
+        * - Bump typer from 0.26.5 to 0.26.7
+          - `#1029 <https://github.com/ansys/pystk/pull/1029>`_
+
+        * - Bump jupyterlab from 4.5.7 to 4.5.8 in the doc group across 1 directory
+          - `#1031 <https://github.com/ansys/pystk/pull/1031>`_
+
+        * - Bump plotly from 6.7.0 to 6.8.0
+          - `#1032 <https://github.com/ansys/pystk/pull/1032>`_
+
+        * - Bump codecov/codecov-action from 6.0.1 to 7.0.0 in the actions group
+          - `#1035 <https://github.com/ansys/pystk/pull/1035>`_
+
+        * - Bump ipykernel from 6.31.0 to 7.3.0
+          - `#1036 <https://github.com/ansys/pystk/pull/1036>`_
+
+        * - Bump ansys-sphinx-theme from 1.8.2 to 1.9.0 in the doc group
+          - `#1037 <https://github.com/ansys/pystk/pull/1037>`_
+
+        * - Bump pytest from 9.0.3 to 9.1.0 in the tests group
+          - `#1039 <https://github.com/ansys/pystk/pull/1039>`_
+
+        * - Bump actions/checkout from 6.0.3 to 7.0.0 in the actions group
+          - `#1041 <https://github.com/ansys/pystk/pull/1041>`_
+
+        * - Bump jupyterlab from 4.5.9 to 4.6.0 in the doc group
+          - `#1043 <https://github.com/ansys/pystk/pull/1043>`_
+
+        * - Bump pytest from 9.1.0 to 9.1.1 in the tests group across 1 directory
+          - `#1044 <https://github.com/ansys/pystk/pull/1044>`_
+
+        * - Bump jupytext from 1.19.3 to 1.19.4 in the doc group
+          - `#1045 <https://github.com/ansys/pystk/pull/1045>`_
+
+        * - Bump actions/setup-python from 6.2.0 to 6.3.0 in the actions group
+          - `#1047 <https://github.com/ansys/pystk/pull/1047>`_
+
+        * - Bump typer from 0.26.7 to 0.26.8
+          - `#1048 <https://github.com/ansys/pystk/pull/1048>`_
+
+        * - Bump the actions group with 11 updates
+          - `#1049 <https://github.com/ansys/pystk/pull/1049>`_, `#1080 <https://github.com/ansys/pystk/pull/1080>`_, `#1081 <https://github.com/ansys/pystk/pull/1081>`_, `#1083 <https://github.com/ansys/pystk/pull/1083>`_, `#1085 <https://github.com/ansys/pystk/pull/1085>`_, `#1091 <https://github.com/ansys/pystk/pull/1091>`_, `#1132 <https://github.com/ansys/pystk/pull/1132>`_, `#1137 <https://github.com/ansys/pystk/pull/1137>`_, `#1155 <https://github.com/ansys/pystk/pull/1155>`_, `#1160 <https://github.com/ansys/pystk/pull/1160>`_
+
+        * - Bump jupyterlab from 4.6.0 to 4.6.1 in the doc group across 1 directory
+          - `#1050 <https://github.com/ansys/pystk/pull/1050>`_
+
+        * - Bump actions/labeler from 6.1.0 to 6.2.0 in the actions group
+          - `#1052 <https://github.com/ansys/pystk/pull/1052>`_
+
+        * - Bump sphinxcontrib-mermaid from 2.0.2 to 2.0.3 in the doc group across 1 directory
+          - `#1053 <https://github.com/ansys/pystk/pull/1053>`_
+
+        * - Bump plotly from 6.8.0 to 6.9.0
+          - `#1054 <https://github.com/ansys/pystk/pull/1054>`_
+
+        * - Bump typer from 0.26.8 to 0.27.0
+          - `#1058 <https://github.com/ansys/pystk/pull/1058>`_
+
+        * - Bump the actions group across 1 directory with 13 updates
+          - `#1060 <https://github.com/ansys/pystk/pull/1060>`_
+
+        * - Bump sphinxcontrib-mermaid from 2.0.3 to 2.1.0 in the doc group
+          - `#1062 <https://github.com/ansys/pystk/pull/1062>`_
+
+        * - Bump jupyterlab from 4.6.1 to 4.6.2 in the doc group
+          - `#1064 <https://github.com/ansys/pystk/pull/1064>`_
+
+        * - Bump jupytext from 1.19.4 to 1.19.5 in the doc group
+          - `#1065 <https://github.com/ansys/pystk/pull/1065>`_
+
+        * - Bump pytz from 2026.2 to 2026.3.post1 in the tests group
+          - `#1068 <https://github.com/ansys/pystk/pull/1068>`_
+
+        * - Bump ansys/actions to v10.3.6
+          - `#1070 <https://github.com/ansys/pystk/pull/1070>`_
+
+        * - Bump pypa/gh-action-pypi-publish from 1.14.1 to 1.14.2 in the actions group
+          - `#1071 <https://github.com/ansys/pystk/pull/1071>`_
+
+        * - Bump libcst from 1.8.6 to 1.9.0
+          - `#1074 <https://github.com/ansys/pystk/pull/1074>`_
+
+        * - Bump typer from 0.27.0 to 0.27.1
+          - `#1075 <https://github.com/ansys/pystk/pull/1075>`_
+
+        * - Update flit-core requirement from <4,>=3.2 to >=3.2,<5
+          - `#1076 <https://github.com/ansys/pystk/pull/1076>`_
+
+        * - Bump jupyterlab from 4.6.2 to 4.6.3 in the doc group
+          - `#1079 <https://github.com/ansys/pystk/pull/1079>`_
+
+        * - Bump vale from 3.13.0.0 to 3.17.1.0
+          - `#1087 <https://github.com/ansys/pystk/pull/1087>`_
+
+        * - Bump vale from 3.17.1.0 to 3.18.0.0
+          - `#1088 <https://github.com/ansys/pystk/pull/1088>`_
+
+        * - Bump plotly from 6.9.0 to 7.0.0
+          - `#1089 <https://github.com/ansys/pystk/pull/1089>`_
+
+        * - Bump jupyter-server from 2.20.0 to 2.21.0 in the doc group
+          - `#1090 <https://github.com/ansys/pystk/pull/1090>`_
+
+        * - Bump build from 1.5.0 to 1.6.0
+          - `#1092 <https://github.com/ansys/pystk/pull/1092>`_
+
+        * - Bump typer from 0.27.1 to 0.27.2
+          - `#1093 <https://github.com/ansys/pystk/pull/1093>`_
+
+        * - Bump vale from 3.18.0.0 to 3.19.0.0
+          - `#1095 <https://github.com/ansys/pystk/pull/1095>`_
+
+        * - Bump sphinxcontrib-mermaid from 2.1.0 to 2.1.1 in the doc group
+          - `#1096 <https://github.com/ansys/pystk/pull/1096>`_
+
+        * - Bump vale from 3.19.0.0 to 3.20.0.0
+          - `#1101 <https://github.com/ansys/pystk/pull/1101>`_
+
+        * - Bump build from 1.6.0 to 1.6.1
+          - `#1102 <https://github.com/ansys/pystk/pull/1102>`_
+
+        * - Bump vale from 3.20.0.0 to 3.21.0.0
+          - `#1103 <https://github.com/ansys/pystk/pull/1103>`_
+
+        * - Bump codecov/codecov-action from 7.0.0 to 7.1.0 in the actions group
+          - `#1104 <https://github.com/ansys/pystk/pull/1104>`_
+
+        * - Bump plotly from 7.0.0 to 7.1.0
+          - `#1106 <https://github.com/ansys/pystk/pull/1106>`_
+
+        * - Bump codecov/codecov-action from 7.1.0 to 7.1.1 in the actions group
+          - `#1107 <https://github.com/ansys/pystk/pull/1107>`_
+
+        * - Bump vale from 3.21.0.0 to 3.22.0.0
+          - `#1110 <https://github.com/ansys/pystk/pull/1110>`_
+
+        * - Bump jupyterlab from 4.6.3 to 4.6.4 in the doc group
+          - `#1111 <https://github.com/ansys/pystk/pull/1111>`_
+
+        * - Bump pytz from 2026.3.post1 to 2026.4 in the tests group
+          - `#1112 <https://github.com/ansys/pystk/pull/1112>`_
+
+        * - Bump pytz from 2026.4 to 2026.5 in the tests group
+          - `#1114 <https://github.com/ansys/pystk/pull/1114>`_
+
+        * - Bump jupytext from 1.19.5 to 1.19.6 in the doc group
+          - `#1115 <https://github.com/ansys/pystk/pull/1115>`_
+
+        * - Bump typer from 0.27.2 to 0.27.3
+          - `#1116 <https://github.com/ansys/pystk/pull/1116>`_
+
+        * - Bump nbconvert from 7.17.1 to 7.17.2 in the doc group
+          - `#1118 <https://github.com/ansys/pystk/pull/1118>`_
+
+        * - Add dev dependency group using include-group
+          - `#1120 <https://github.com/ansys/pystk/pull/1120>`_
+
+        * - Bump vale from 3.22.0.0 to 3.25.1.0
+          - `#1130 <https://github.com/ansys/pystk/pull/1130>`_
+
+        * - Bump the tests group across 1 directory with 2 updates
+          - `#1134 <https://github.com/ansys/pystk/pull/1134>`_
+
+        * - Bump jupyterlab from 4.6.4 to 4.6.5 in the doc group across 1 directory
+          - `#1135 <https://github.com/ansys/pystk/pull/1135>`_
+
+        * - Bump vale from 3.25.1.0 to 3.26.0.1
+          - `#1136 <https://github.com/ansys/pystk/pull/1136>`_
+
+        * - Bump the pre-commit-hooks group across 1 directory with 5 updates
+          - `#1141 <https://github.com/ansys/pystk/pull/1141>`_
+
+        * - Bump the doc group across 1 directory with 5 updates
+          - `#1144 <https://github.com/ansys/pystk/pull/1144>`_
+
+        * - Update typer requirement from <0.26.0,>=0.16.0 to >=0.16.0,<0.30.0
+          - `#1145 <https://github.com/ansys/pystk/pull/1145>`_
+
+        * - Bump pandas from 2.3.3 to 3.1.1
+          - `#1146 <https://github.com/ansys/pystk/pull/1146>`_
+
+        * - Bump matplotlib from 3.10.9 to 3.11.2
+          - `#1147 <https://github.com/ansys/pystk/pull/1147>`_
+
+        * - Bump ipykernel from 7.3.0 to 7.4.0
+          - `#1148 <https://github.com/ansys/pystk/pull/1148>`_
+
+        * - Bump vale from 3.26.0.1 to 3.27.0.0
+          - `#1152 <https://github.com/ansys/pystk/pull/1152>`_
+
+        * - Bump jupytext from 1.19.6 to 1.19.7 in the doc group
+          - `#1156 <https://github.com/ansys/pystk/pull/1156>`_
+
+        * - Bump vale from 3.27.0.0 to 3.28.1.0
+          - `#1157 <https://github.com/ansys/pystk/pull/1157>`_
+
+        * - Bump plotly from 7.1.0 to 7.2.0
+          - `#1161 <https://github.com/ansys/pystk/pull/1161>`_
+
+        * - Bump vale from 3.28.1.0 to 3.29.0.0
+          - `#1163 <https://github.com/ansys/pystk/pull/1163>`_
+
+        * - Bump pandas from 3.1.1 to 3.1.2
+          - `#1164 <https://github.com/ansys/pystk/pull/1164>`_
+
+        * - Bump https://github.com/ansys/pre-commit-hooks from v0.8.1 to 0.8.4 in the pre-commit-hooks group
+          - `#1165 <https://github.com/ansys/pystk/pull/1165>`_
+
+        * - Bump https://github.com/tox-dev/pyproject-fmt from v2.31.3 to 2.31.4 in the pre-commit-hooks group
+          - `#1167 <https://github.com/ansys/pystk/pull/1167>`_
+
+        * - Bump jupyterlab from 4.6.6 to 4.6.7 in the doc group
+          - `#1169 <https://github.com/ansys/pystk/pull/1169>`_
+
+        * - Bump jupytext from 1.19.7 to 1.19.8 in the doc group
+          - `#1177 <https://github.com/ansys/pystk/pull/1177>`_
+
+        * - Bump the pre-commit-hooks group with 2 updates
+          - `#1178 <https://github.com/ansys/pystk/pull/1178>`_
+
+
+  .. tab-item:: Maintenance
+
+    .. list-table::
+        :header-rows: 0
+        :widths: auto
+
+        * - Update CHANGELOG for v0.3.0
+          - `#993 <https://github.com/ansys/pystk/pull/993>`_
+
+        * - Update pre-commit and ansys/actions
+          - `#1119 <https://github.com/ansys/pystk/pull/1119>`_
+
+        * - Update license headers
+          - `#1122 <https://github.com/ansys/pystk/pull/1122>`_
+
+        * - Do not build examples when running linkcheck
+          - `#1124 <https://github.com/ansys/pystk/pull/1124>`_
+
+        * - Add pre-commit ecosystem to dependabot
+          - `#1125 <https://github.com/ansys/pystk/pull/1125>`_
+
+        * - Update missing or outdated files
+          - `#1158 <https://github.com/ansys/pystk/pull/1158>`_
+
+        * - Freeze hook versions in the \`\`.pre-commit-config.yaml\`\` file
+          - `#1159 <https://github.com/ansys/pystk/pull/1159>`_
+
+        * - Explicitly install unzip on Windows runners
+          - `#1171 <https://github.com/ansys/pystk/pull/1171>`_, `#1175 <https://github.com/ansys/pystk/pull/1175>`_
+
+
+  .. tab-item:: Test
+
+    .. list-table::
+        :header-rows: 0
+        :widths: auto
+
+        * - Pin matplotlib at 3.10.9
+          - `#1038 <https://github.com/ansys/pystk/pull/1038>`_
+
+        * - Improve flaky test
+          - `#1151 <https://github.com/ansys/pystk/pull/1151>`_
+
+
 `0.3.0 <https://github.com/ansys/pystk/releases/tag/v0.3.0>`_ - April 17, 2026
 ==============================================================================
 

@@ -39,9 +39,6 @@ Summary
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.ICentralBodyComponentEphemeris`
               - The central body ephemeris source.
 
-            * - :py:class:`~ansys.stk.core.stkobjects.astrogator.ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides`
-              - Properties for the JPL DE ephemeris source.
-
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.ICentralBodyComponentShape`
               - The central body shape.
 
@@ -205,7 +202,7 @@ Summary
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.CentralBodyComponentEphemerisFile`
               - Central Body Ephemeris - File.
 
-            * - :py:class:`~ansys.stk.core.stkobjects.astrogator.CentralBodyComponentEphemerisJPLDesignExplorerOptimizer`
+            * - :py:class:`~ansys.stk.core.stkobjects.astrogator.CentralBodyComponentEphemerisJPLDE`
               - Central Body Ephemeris - JPL DE.
 
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.CentralBodyComponentEphemerisJPLSpice`
@@ -1773,7 +1770,6 @@ Object Model components specifically designed to support STK Astrogator.
      IBurnout<astrogator/IBurnout>
      ICentralBodyComponentAttitude<astrogator/ICentralBodyComponentAttitude>
      ICentralBodyComponentEphemeris<astrogator/ICentralBodyComponentEphemeris>
-     ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides<astrogator/ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides>
      ICentralBodyComponentShape<astrogator/ICentralBodyComponentShape>
      IDisplaySystem<astrogator/IDisplaySystem>
      IElement<astrogator/IElement>
@@ -1832,7 +1828,7 @@ Object Model components specifically designed to support STK Astrogator.
      CentralBodyComponentCollection<astrogator/CentralBodyComponentCollection>
      CentralBodyComponentEphemerisAnalyticOrbit<astrogator/CentralBodyComponentEphemerisAnalyticOrbit>
      CentralBodyComponentEphemerisFile<astrogator/CentralBodyComponentEphemerisFile>
-     CentralBodyComponentEphemerisJPLDesignExplorerOptimizer<astrogator/CentralBodyComponentEphemerisJPLDesignExplorerOptimizer>
+     CentralBodyComponentEphemerisJPLDE<astrogator/CentralBodyComponentEphemerisJPLDE>
      CentralBodyComponentEphemerisJPLSpice<astrogator/CentralBodyComponentEphemerisJPLSpice>
      CentralBodyComponentEphemerisPlanetary<astrogator/CentralBodyComponentEphemerisPlanetary>
      CentralBodyComponentGravityModel<astrogator/CentralBodyComponentGravityModel>

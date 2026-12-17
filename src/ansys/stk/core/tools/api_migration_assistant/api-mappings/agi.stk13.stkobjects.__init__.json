@@ -10097,7 +10097,7 @@
         {
             "ParentScope": "IAgAntennaModelGaussian",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelGaussian",
@@ -10132,7 +10132,7 @@
         {
             "ParentScope": "IAgAntennaModelParabolic",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelParabolic",
@@ -10167,7 +10167,7 @@
         {
             "ParentScope": "IAgAntennaModelSquareHorn",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelSquareHorn",
@@ -10422,7 +10422,7 @@
         {
             "ParentScope": "IAgAntennaModelHelix",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelCosecantSquared",
@@ -11432,7 +11432,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureCircularCosine",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureCircularCosine",
@@ -11472,7 +11472,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureCircularUniform",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureCircularUniform",
@@ -11512,7 +11512,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureCircularCosineSquared",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureCircularCosineSquared",
@@ -11552,7 +11552,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureCircularBessel",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureCircularBessel",
@@ -11602,7 +11602,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureCircularBesselEnvelope",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureCircularBesselEnvelope",
@@ -11652,7 +11652,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureCircularCosinePedestal",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureCircularCosinePedestal",
@@ -11697,7 +11697,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureCircularCosineSquaredPedestal",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureCircularCosineSquaredPedestal",
@@ -11742,7 +11742,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureCircularSincIntPower",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureCircularSincIntPower",
@@ -11787,7 +11787,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureCircularSincRealPower",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureCircularSincRealPower",
@@ -11832,7 +11832,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureRectangularUniform",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureRectangularUniform",
@@ -11882,7 +11882,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureRectangularCosineSquared",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureRectangularCosineSquared",
@@ -11932,7 +11932,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureRectangularCosine",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureRectangularCosine",
@@ -11982,7 +11982,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureRectangularCosinePedestal",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureRectangularCosinePedestal",
@@ -12037,7 +12037,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureRectangularCosineSquaredPedestal",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureRectangularCosineSquaredPedestal",
@@ -12092,7 +12092,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureRectangularSincIntPower",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureRectangularSincIntPower",
@@ -12147,7 +12147,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureRectangularSincRealPower",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureRectangularSincRealPower",
@@ -43403,7 +43403,7 @@
         {
             "ParentScope": "AgEEphemSourceType",
             "OldName": "eEphemJPLDE",
-            "NewName": "JPL_DEVELOPMENTAL_EPHEMERIS"
+            "NewName": "JPLDE"
         },
         {
             "ParentScope": "AgEEphemSourceType",
@@ -45813,7 +45813,7 @@
         {
             "ParentScope": "AgEThirdBodyGravSourceType",
             "OldName": "eJPLDE",
-            "NewName": "JPL_DEVELOPMENTAL_EPHEMERIS"
+            "NewName": "JPLDE"
         },
         {
             "ParentScope": "AgEThirdBodyGravSourceType",
