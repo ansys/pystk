@@ -29,9 +29,9 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkobjects.IAccessConstraint.is_plugin`
               - Return true if the access constraint is a plugin.
             * - :py:attr:`~ansys.stk.core.stkobjects.IAccessConstraint.maximum_relative_motion`
-              - Maximum relative motion used in adaptive sampling.
+              - Do not use this property, as it is deprecated. Maximum relative motion used in adaptive sampling. Value is in radians.
             * - :py:attr:`~ansys.stk.core.stkobjects.IAccessConstraint.maximum_time_step`
-              - Maximum time step used in adaptive sampling.
+              - Do not use this property, as it is deprecated. Maximum time step used in adaptive sampling. Value is in seconds.
 
 
 Examples
@@ -267,12 +267,12 @@ Property detail
     :canonical: ansys.stk.core.stkobjects.IAccessConstraint.maximum_relative_motion
     :type: float
 
-    Maximum relative motion used in adaptive sampling.
+    Do not use this property, as it is deprecated. Maximum relative motion used in adaptive sampling. Value is in radians.
 
 .. py:property:: maximum_time_step
     :canonical: ansys.stk.core.stkobjects.IAccessConstraint.maximum_time_step
     :type: float
 
-    Maximum time step used in adaptive sampling.
+    Do not use this property, as it is deprecated. Maximum time step used in adaptive sampling. Value is in seconds.
 
 

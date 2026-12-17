@@ -26,6 +26,7 @@ from assert_extension import *
 from assertion_harness import *
 from interfaces.stk_objects import *
 from logger import *
+from math2 import *
 from vehicle.vehicle_basic import *
 from ansys.stk.core.utilities.colors import *
 from ansys.stk.core.stkobjects import *
@@ -118,6 +119,7 @@ class EarlyBoundTests(TestBase):
         EarlyBoundTests.AG_CH.recompute_automatically = True
         TestBase.logger.WriteLine4("\tThe new AutoRecompute is: {0}", EarlyBoundTests.AG_CH.recompute_automatically)
         Assert.assertTrue(EarlyBoundTests.AG_CH.recompute_automatically)
+
         # DataSaveMode
         TestBase.logger.WriteLine6("\tThe current DataSaveMode is: {0}", EarlyBoundTests.AG_CH.data_save_mode)
         EarlyBoundTests.AG_CH.data_save_mode = DataSaveMode.DONT_SAVE_ACCESSES
@@ -131,13 +133,14 @@ class EarlyBoundTests(TestBase):
         Assert.assertEqual(DataSaveMode.SAVE_ACCESSES, EarlyBoundTests.AG_CH.data_save_mode)
         with pytest.raises(Exception):
             EarlyBoundTests.AG_CH.data_save_mode = DataSaveMode.UNKNOWN
+
         # TimePeriodType
         TestBase.logger.WriteLine6("\tThe current TimePeriodType is: {0}", EarlyBoundTests.AG_CH.time_period_type)
-        # SetTimePeriodType
 
+        # SetTimePeriodType
         eType: "ChainTimePeriodType"
-        # SetTimePeriodType
 
+        # SetTimePeriodType
         for eType in Enum.GetValues(clr.TypeOf(ChainTimePeriodType)):
             if eType == ChainTimePeriodType.UNKNOWN:
                 with pytest.raises(Exception):
@@ -188,6 +191,7 @@ class EarlyBoundTests(TestBase):
             "\tThe new AccessIntervalsFile is: {0}", EarlyBoundTests.AG_CH.access_intervals_filename
         )
         Assert.assertEqual("", EarlyBoundTests.AG_CH.access_intervals_filename)
+
         # TimeConvergence
         TestBase.logger.WriteLine6("\tThe current TimeConvergence is: {0}", EarlyBoundTests.AG_CH.time_convergence)
         EarlyBoundTests.AG_CH.time_convergence = 0.2
@@ -195,6 +199,7 @@ class EarlyBoundTests(TestBase):
         Assert.assertEqual(0.2, EarlyBoundTests.AG_CH.time_convergence)
         with pytest.raises(Exception):
             EarlyBoundTests.AG_CH.time_convergence = -2.3
+
         # EnableLightTimeDelay
         TestBase.logger.WriteLine4(
             "\tThe current EnableLightTimeDelay is: {0}", EarlyBoundTests.AG_CH.enable_light_time_delay
@@ -209,11 +214,13 @@ class EarlyBoundTests(TestBase):
             "\tThe new EnableLightTimeDelay is: {0}", EarlyBoundTests.AG_CH.enable_light_time_delay
         )
         Assert.assertTrue(EarlyBoundTests.AG_CH.enable_light_time_delay)
+
         # MaxTimeStep
         TestBase.logger.WriteLine6("\tThe current MaxTimeStep is: {0}", EarlyBoundTests.AG_CH.maximum_time_step)
         EarlyBoundTests.AG_CH.maximum_time_step = 10.11
         TestBase.logger.WriteLine6("\tThe new MaxTimeStep is: {0}", EarlyBoundTests.AG_CH.maximum_time_step)
         Assert.assertEqual(10.11, EarlyBoundTests.AG_CH.maximum_time_step)
+
         # DetectEventsBasedOnSamplesOnly
         TestBase.logger.WriteLine4(
             "\tThe current DetectEventsBasedOnSamplesOnly is: {0}",
@@ -231,12 +238,15 @@ class EarlyBoundTests(TestBase):
             EarlyBoundTests.AG_CH.detect_events_based_on_samples_only,
         )
         Assert.assertTrue(EarlyBoundTests.AG_CH.detect_events_based_on_samples_only)
+
         # EventDetection
         oEDHelper = AccessEventDetectionHelper()
         oEDHelper.Run(EarlyBoundTests.AG_CH.event_detection, False)
+
         # Sampling
         oSHelper = AccessSamplingHelper()
         oSHelper.Run(EarlyBoundTests.AG_CH.sampling, False)
+
         # ConstConstraintsMode
         currentConstConstraintsMode: "ChainConstellationConstraintsMode" = EarlyBoundTests.AG_CH.const_constraints_mode
         TestBase.logger.WriteLine6(
@@ -255,6 +265,66 @@ class EarlyBoundTests(TestBase):
         with pytest.raises(Exception):
             EarlyBoundTests.AG_CH.const_constraints_mode = ChainConstellationConstraintsMode.UNKNOWN
         EarlyBoundTests.AG_CH.const_constraints_mode = currentConstConstraintsMode
+
+        # AllowPlatformRevisiting
+        initAllowPlatformRevisiting: bool = EarlyBoundTests.AG_CH.allow_platform_revisiting
+        TestBase.logger.WriteLine4(
+            "\tThe current AllowPlatformRevisiting is: {0}", EarlyBoundTests.AG_CH.allow_platform_revisiting
+        )
+        EarlyBoundTests.AG_CH.allow_platform_revisiting = False
+        Assert.assertFalse(EarlyBoundTests.AG_CH.allow_platform_revisiting)
+        TestBase.logger.WriteLine4(
+            "\tThe new AllowPlatformRevisiting is: {0}", EarlyBoundTests.AG_CH.allow_platform_revisiting
+        )
+        EarlyBoundTests.AG_CH.allow_platform_revisiting = True
+        Assert.assertTrue(EarlyBoundTests.AG_CH.allow_platform_revisiting)
+        EarlyBoundTests.AG_CH.allow_platform_revisiting = initAllowPlatformRevisiting
+
+        # AllowPlatformRevisiting and MaxNumSequentialPlatformLinks
+        initLimitNumberSequentialPlatformLinks: bool = EarlyBoundTests.AG_CH.limit_number_of_sequential_platform_links
+        TestBase.logger.WriteLine4(
+            "\tThe current LimitNumberSequentialPlatformLinks is: {0}",
+            EarlyBoundTests.AG_CH.limit_number_of_sequential_platform_links,
+        )
+        EarlyBoundTests.AG_CH.limit_number_of_sequential_platform_links = False
+        Assert.assertFalse(EarlyBoundTests.AG_CH.limit_number_of_sequential_platform_links)
+        TestBase.logger.WriteLine4(
+            "\tThe new LimitNumberSequentialPlatformLinks is: {0}",
+            EarlyBoundTests.AG_CH.limit_number_of_sequential_platform_links,
+        )
+        EarlyBoundTests.AG_CH.limit_number_of_sequential_platform_links = True
+        Assert.assertTrue(EarlyBoundTests.AG_CH.limit_number_of_sequential_platform_links)
+
+        # MaxNumSequentialPlatformLinks
+        EarlyBoundTests.AG_CH.limit_number_of_sequential_platform_links = True
+        initMaxNumSequentialPlatformLinks: int = EarlyBoundTests.AG_CH.maximum_number_of_sequential_platform_links
+        TestBase.logger.WriteLine3(
+            "\tThe current MaxNumSequentialPlatformLinks is: {0}",
+            EarlyBoundTests.AG_CH.maximum_number_of_sequential_platform_links,
+        )
+        EarlyBoundTests.AG_CH.maximum_number_of_sequential_platform_links = 10
+        Assert.assertEqual(10, EarlyBoundTests.AG_CH.maximum_number_of_sequential_platform_links)
+        TestBase.logger.WriteLine3(
+            "\tThe new MaxNumSequentialPlatformLinks is: {0}",
+            EarlyBoundTests.AG_CH.maximum_number_of_sequential_platform_links,
+        )
+        EarlyBoundTests.AG_CH.maximum_number_of_sequential_platform_links = 11
+        Assert.assertEqual(11, EarlyBoundTests.AG_CH.maximum_number_of_sequential_platform_links)
+        TestBase.logger.WriteLine3(
+            "\tThe new MaxNumSequentialPlatformLinks is: {0}",
+            EarlyBoundTests.AG_CH.maximum_number_of_sequential_platform_links,
+        )
+        with pytest.raises(Exception):
+            EarlyBoundTests.AG_CH.maximum_number_of_sequential_platform_links = -2
+        EarlyBoundTests.AG_CH.limit_number_of_sequential_platform_links = False
+        with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
+            EarlyBoundTests.AG_CH.maximum_number_of_sequential_platform_links = 2
+
+        # Restore AllowPlatformRevisiting and MaxNumSequentialPlatformLinks state
+        EarlyBoundTests.AG_CH.limit_number_of_sequential_platform_links = True
+        EarlyBoundTests.AG_CH.maximum_number_of_sequential_platform_links = initMaxNumSequentialPlatformLinks
+        EarlyBoundTests.AG_CH.limit_number_of_sequential_platform_links = initLimitNumberSequentialPlatformLinks
+
         TestBase.logger.WriteLine("----- THE CHAIN ADVANCED TEST ----- END -----")
 
     # endregion
@@ -945,6 +1015,8 @@ class EarlyBoundTests(TestBase):
         with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
             strandAnalyticsOpts.type = ChainOptimalStrandMetricType.STRAND_METRIC_PROCESSING_DELAY
         with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
+            strandAnalyticsOpts.network_throughput_type = ChainNetworkThroughputType.BEST_STRANDS
+        with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
             strandAnalyticsOpts.calc_scalar_type = (
                 ChainOptimalStrandCalculationScalarMetricType.STRAND_CALCULATION_SCALAR_METRIC_NAME
             )
@@ -1024,6 +1096,7 @@ class EarlyBoundTests(TestBase):
         Assert.assertEqual(ChainOptimalStrandMetricType.STRAND_METRIC_CALCULATION_SCALAR, strandAnalyticsOpts.type)
         with pytest.raises(Exception, match=RegexSubstringMatch("One or more arguments are invalid.")):
             strandAnalyticsOpts.calc_scalar_type = ChainOptimalStrandCalculationScalarMetricType.UNKNOWN
+
         strandAnalyticsOpts.calc_scalar_type = (
             ChainOptimalStrandCalculationScalarMetricType.STRAND_CALCULATION_SCALAR_METRIC_NAME
         )
@@ -1102,9 +1175,22 @@ class EarlyBoundTests(TestBase):
             with pytest.raises(Exception, match=RegexSubstringMatch("invalid")):
                 strandAnalyticsOpts.num_strands_to_store = 10001
 
+            with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
+                strandAnalyticsOpts.network_throughput_type = ChainNetworkThroughputType.BEST_STRANDS
+
         else:
             with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
                 strandAnalyticsOpts.num_strands_to_store = 1
+
+            strandAnalyticsOpts.network_throughput_type = ChainNetworkThroughputType.BEST_STRANDS
+            Assert.assertEqual(ChainNetworkThroughputType.BEST_STRANDS, strandAnalyticsOpts.network_throughput_type)
+            strandAnalyticsOpts.network_throughput_type = ChainNetworkThroughputType.MAX_TOTAL_THROUGHPUT
+            Assert.assertEqual(
+                ChainNetworkThroughputType.MAX_TOTAL_THROUGHPUT, strandAnalyticsOpts.network_throughput_type
+            )
+
+            with pytest.raises(Exception, match=RegexSubstringMatch("One or more arguments are invalid.")):
+                strandAnalyticsOpts.network_throughput_type = ChainNetworkThroughputType.UNKNOWN
 
     # endregion
 
@@ -1239,6 +1325,7 @@ class EarlyBoundTests(TestBase):
             oAnimation.line_width = -1
         with pytest.raises(Exception):
             oAnimation.line_width = 11
+
         TestBase.logger.WriteLine6("\tThe current OptimalPathLineWidth is: {0}", oAnimation.optimal_path_line_width)
         oAnimation.optimal_path_line_width = LineWidth.WIDTH2
         TestBase.logger.WriteLine6("\tThe new OptimalPathLineWidth is: {0}", oAnimation.optimal_path_line_width)
@@ -1247,6 +1334,29 @@ class EarlyBoundTests(TestBase):
             oAnimation.optimal_path_line_width = -1
         with pytest.raises(Exception):
             oAnimation.optimal_path_line_width = 11
+
+        # LineTranslucency
+        TestBase.logger.WriteLine6("\tThe current LineTranslucency is: {0}", oAnimation.line_translucency)
+        oAnimation.line_translucency = 55.0
+        TestBase.logger.WriteLine6("\tThe new LineTranslucency is: {0}", oAnimation.line_translucency)
+        Assert.assertAlmostEqual(55.0, oAnimation.line_translucency, delta=Math2.Epsilon3)
+        with pytest.raises(Exception):
+            oAnimation.line_translucency = -1.0
+        with pytest.raises(Exception):
+            oAnimation.line_translucency = 101.0
+
+        TestBase.logger.WriteLine6(
+            "\tThe current OptimalPathLineTranslucency is: {0}", oAnimation.optimal_path_line_translucency
+        )
+        oAnimation.optimal_path_line_translucency = 44.0
+        TestBase.logger.WriteLine6(
+            "\tThe new OptimalPathLineTranslucency is: {0}", oAnimation.optimal_path_line_translucency
+        )
+        Assert.assertAlmostEqual(44.0, oAnimation.optimal_path_line_translucency, delta=Math2.Epsilon3)
+        with pytest.raises(Exception):
+            oAnimation.optimal_path_line_translucency = -1.0
+        with pytest.raises(Exception):
+            oAnimation.optimal_path_line_translucency = 101.0
 
         # IsDirectionVisible
         TestBase.logger.WriteLine4("\tThe current IsDirectionVisible is: {0}", oAnimation.show_link_numbers_in_strands)
@@ -1311,6 +1421,8 @@ class EarlyBoundTests(TestBase):
         with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
             oAnimation.network_throughput_link_line_width = LineWidth.WIDTH4
         with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
+            oAnimation.network_throughput_link_line_translucency = 50.0
+        with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
             oAnimation.network_throughput_link_data_mode = ChainGraphics2DNetworkDataMode.PCT
         with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
             oAnimation.network_throughput_zero_pct_contour_color = Colors.from_argb(16768494)
@@ -1340,6 +1452,8 @@ class EarlyBoundTests(TestBase):
         with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
             oAnimation.network_throughput_link_line_width = LineWidth.WIDTH4
         with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
+            oAnimation.network_throughput_link_line_translucency = 50.0
+        with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
             oAnimation.network_throughput_link_data_mode = ChainGraphics2DNetworkDataMode.PCT
         oAnimation.show_network_throughput_node_graphics_2d = False
         oAnimation.show_network_throughput_link_graphics_2d = False
@@ -1351,6 +1465,8 @@ class EarlyBoundTests(TestBase):
             oAnimation.network_throughput_link_labels_include_num_strands = True
         with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
             oAnimation.network_throughput_link_line_width = LineWidth.WIDTH4
+        with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
+            oAnimation.network_throughput_link_line_translucency = 50.0
         with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
             oAnimation.network_throughput_link_data_mode = ChainGraphics2DNetworkDataMode.PCT
 
@@ -1448,6 +1564,13 @@ class EarlyBoundTests(TestBase):
         Assert.assertEqual(LineWidth.WIDTH3, oAnimation.network_throughput_link_line_width)
         oAnimation.network_throughput_link_line_width = LineWidth.WIDTH5
         Assert.assertEqual(LineWidth.WIDTH5, oAnimation.network_throughput_link_line_width)
+
+        oAnimation.network_throughput_link_line_translucency = 33.0
+        Assert.assertAlmostEqual(33.0, oAnimation.network_throughput_link_line_translucency, delta=Math2.Epsilon3)
+        with pytest.raises(Exception):
+            oAnimation.network_throughput_link_line_translucency = -1.0
+        with pytest.raises(Exception):
+            oAnimation.network_throughput_link_line_translucency = 101.0
 
         # Test contour levels
         oAnimation.network_throughput_node_data_mode = ChainGraphics2DNetworkDataMode.DATA_RATE

@@ -28,6 +28,8 @@ Overview
               - Contour level display properties.
             * - :py:attr:`~ansys.stk.core.stkobjects.IFigureOfMeritGraphics2DContours.line_style`
               - Contour lines style.
+            * - :py:attr:`~ansys.stk.core.stkobjects.IFigureOfMeritGraphics2DContours.line_translucency`
+              - Contour lines translucency.
             * - :py:attr:`~ansys.stk.core.stkobjects.IFigureOfMeritGraphics2DContours.line_width`
               - Contour Lines width.
             * - :py:attr:`~ansys.stk.core.stkobjects.IFigureOfMeritGraphics2DContours.ramp_color`
@@ -82,6 +84,12 @@ Property detail
     :type: LineStyle
 
     Contour lines style.
+
+.. py:property:: line_translucency
+    :canonical: ansys.stk.core.stkobjects.IFigureOfMeritGraphics2DContours.line_translucency
+    :type: float
+
+    Contour lines translucency.
 
 .. py:property:: line_width
     :canonical: ansys.stk.core.stkobjects.IFigureOfMeritGraphics2DContours.line_width

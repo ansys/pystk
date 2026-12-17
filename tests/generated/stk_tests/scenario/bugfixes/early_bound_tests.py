@@ -308,3 +308,17 @@ class EarlyBoundTests(TestBase):
 
         TestBase.Application.close_scenario()
         TestBase.CleanupUserDirectory()
+
+    def test_BUG_PLAT_40107_CreateScenario_FullAttrPath(self):
+        TestBase.Application.close_scenario()
+        TestBase.Application.new_scenario("Minerva")
+        tempScenarioPathname: str = Path.Combine(TestBase.TemporaryDirectory, "Minerva.sc")
+        TestBase.Application.save_scenario_as(tempScenarioPathname)
+        if File.Exists(tempScenarioPathname):
+            File.Delete(tempScenarioPathname)
+
+        else:
+            Assert.fail("Scenario file was not created.")
+
+        TestBase.Application.close_scenario()
+        TestBase.LoadTestScenario(Path.Combine("ScenarioTests", "ScenarioTests.sc"))

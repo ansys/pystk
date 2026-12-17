@@ -3,7 +3,7 @@ AccessConstraintGroundTrack
 
 .. py:class:: ansys.stk.core.stkobjects.AccessConstraintGroundTrack
 
-   Bases: :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`
+   Bases: :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`, :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint2`
 
    Class related to the Ground Track constraint, which constrains access to the Ascending or Descending side of the Satellite's ground track.
 

@@ -26,6 +26,8 @@ Overview
               - Opt whether to show the data display in the selected location.
             * - :py:attr:`~ansys.stk.core.stkobjects.Graphics3DDataDisplayElement.remove_from_window`
               - Remove the data display from a 3D window.
+            * - :py:attr:`~ansys.stk.core.stkobjects.Graphics3DDataDisplayElement.set_graphics_3d_windows`
+              - Add the data display to multiple 3D windows.
 
     .. tab-item:: Properties
 
@@ -321,6 +323,20 @@ Method detail
     :Parameters:
 
         **title** : :obj:`~str`
+
+
+    :Returns:
+
+        :obj:`~None`
+
+.. py:method:: set_graphics_3d_windows(self, vo_windows: list) -> None
+    :canonical: ansys.stk.core.stkobjects.Graphics3DDataDisplayElement.set_graphics_3d_windows
+
+    Add the data display to multiple 3D windows.
+
+    :Parameters:
+
+        **vo_windows** : :obj:`~list`
 
 
     :Returns:

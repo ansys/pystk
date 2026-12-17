@@ -30,6 +30,7 @@ test_skipped_msg = ""
 try:
     import numpy as np
     import pandas as pd
+    from pandas.api.types import is_string_dtype
 except:
     skip_test = True
     test_skipped_msg = "STK DataAnalysis utility tests skipped because pandas or numpy installs could not be found."
@@ -215,9 +216,9 @@ class DataAnalysisUtilTests(unittest.TestCase):
         self.assertEqual(len(expected_results_df.index), 11352)
         self.assertEqual(len(expected_results_df.columns), 11)
 
-        self.assertEqual(expected_results_df["region name"].dtype, "object")
-        self.assertEqual(expected_results_df["access start"].dtype, "object")
-        self.assertEqual(expected_results_df["asset full name"].dtype, "object")
+        self.assertTrue(is_string_dtype(expected_results_df["region name"].dtype))
+        self.assertTrue(is_string_dtype(expected_results_df["access start"].dtype))
+        self.assertTrue(is_string_dtype(expected_results_df["asset full name"].dtype))
         self.assertEqual(expected_results_df["area coverage"].dtype, "float64")
 
     @unittest.skipIf(skip_test, test_skipped_msg)

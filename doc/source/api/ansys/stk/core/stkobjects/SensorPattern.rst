@@ -39,6 +39,9 @@ Overview
             * - :py:attr:`~EOIR`
               - EOIR: defined by Band Properties.
 
+            * - :py:attr:`~SAR_PROJECTION`
+              - SAR projection: synthesizes the aperture of a larger antenna than is actually present. The pattern is defined by points on the ground meeting min and max ground elevation angle criteria and thus varies with time.
+
             * - :py:attr:`~UNKNOWN`
               - Unknown/unsupported sensor pattern.
 

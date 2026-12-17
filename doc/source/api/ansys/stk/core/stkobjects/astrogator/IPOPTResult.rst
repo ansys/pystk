@@ -3,7 +3,7 @@ IPOPTResult
 
 .. py:class:: ansys.stk.core.stkobjects.astrogator.IPOPTResult
 
-   Properties for objecvtive and constraints of a IPOPT profile.
+   Properties for objective and constraints of a IPOPT profile.
 
 .. py:currentmodule:: IPOPTResult
 

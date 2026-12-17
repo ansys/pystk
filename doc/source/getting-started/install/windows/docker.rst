@@ -161,7 +161,7 @@ Example
       --workdir C:\working-directory ^
       --name stk-python3.14 ^
       --entrypoint cmd ^
-      ansys/stk-13.1:dev-windowsservercore-ltsc2019-python3.14
+      ansys/stk-13.2:dev-windowsservercore-ltsc2019-python3.14
 
 
 Install PySTK in the container

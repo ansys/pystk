@@ -3525,9 +3525,64 @@
             "NewName": "set_with_optional_parameters"
         },
         {
+            "ParentScope": "IAgStkGraphicsPointBatchPrimitive",
+            "OldName": "SetWithOptionalParametersAndRenderHint",
+            "NewName": "set_with_optional_parameters_and_render_hint"
+        },
+        {
+            "ParentScope": "IAgStkGraphicsPointBatchPrimitive",
+            "OldName": "SetCartographicWithOptionalParameters",
+            "NewName": "set_cartographic_with_optional_parameters"
+        },
+        {
+            "ParentScope": "IAgStkGraphicsPointBatchPrimitive",
+            "OldName": "SetCartographicWithOptionalParametersAndRenderPass",
+            "NewName": "set_cartographic_with_optional_parameters_and_render_pass"
+        },
+        {
+            "ParentScope": "IAgStkGraphicsPointBatchPrimitive",
+            "OldName": "SetPartialWithOptionalParameters",
+            "NewName": "set_partial_with_optional_parameters"
+        },
+        {
+            "ParentScope": "IAgStkGraphicsPointBatchPrimitive",
+            "OldName": "SetPartialWithOptionalParametersIndicesOrderAndRenderPass",
+            "NewName": "set_partial_with_optional_parameters_indices_order_and_render_pass"
+        },
+        {
+            "ParentScope": "IAgStkGraphicsPointBatchPrimitive",
+            "OldName": "SetPartialCartographicWithOptionalParameters",
+            "NewName": "set_partial_cartographic_with_optional_parameters"
+        },
+        {
+            "ParentScope": "IAgStkGraphicsPointBatchPrimitive",
+            "OldName": "SetPartialCartographicWithOptionalParametersIndicesOrderAndRenderPass",
+            "NewName": "set_partial_cartographic_with_optional_parameters_indices_order_and_render_pass"
+        },
+        {
             "ParentScope": "IAgStkGraphicsPointBatchPrimitiveOptionalParameters",
             "OldName": "SetPixelSizes",
             "NewName": "set_pixel_sizes"
+        },
+        {
+            "ParentScope": "IAgStkGraphicsPointBatchPrimitiveOptionalParameters",
+            "OldName": "SetColors",
+            "NewName": "set_colors"
+        },
+        {
+            "ParentScope": "IAgStkGraphicsPointBatchPrimitiveOptionalParameters",
+            "OldName": "SetOutlineColors",
+            "NewName": "set_outline_colors"
+        },
+        {
+            "ParentScope": "IAgStkGraphicsPointBatchPrimitiveOptionalParameters",
+            "OldName": "SetOutlineThickness",
+            "NewName": "set_outline_thickness"
+        },
+        {
+            "ParentScope": "IAgStkGraphicsPointBatchPrimitiveOptionalParameters",
+            "OldName": "SetMinMaxViewDistances",
+            "NewName": "set_min_max_view_distances"
         },
         {
             "ParentScope": "IAgStkGraphicsPolylinePrimitive",

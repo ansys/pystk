@@ -157,7 +157,7 @@ Example
       --volume working-directory:/home/stk/pystk \
       --name stk-python3.12 \
       --entrypoint /bin/bash \
-      ansys/stk-13.1:dev-ubuntu22.04-python3.12
+      ansys/stk-13.2:dev-ubuntu22.04-python3.12
 
 Install PySTK in the container
 ==============================

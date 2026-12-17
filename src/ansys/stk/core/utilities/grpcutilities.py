@@ -200,9 +200,9 @@ class GrpcCallBatcher(object):
         """
         Create an object of type future_type that supports batching operations.
 
-        source_obj is an STK Object Model type, e.g. STKObjectRoot.
-        future_provider is a member method or property of source_obj, e.g. STKObjectRoot.CurrentScenario.
-        future_type is the STK Object Model type that is returned from future_provider, e.g. Scenario.
+        source_obj is an STK Object Model type, e.g. AgStkObjectRoot.
+        future_provider is a member method or property of source_obj, e.g. IAgStkObjectRoot.CurrentScenario.
+        future_type is the STK Object Model type that is returned from future_provider, e.g. AgScenario.
         args are the arguments passed to future_provider if applicable.
         """
         if self._disable_batching:
@@ -210,10 +210,10 @@ class GrpcCallBatcher(object):
         if not self._batching:
             raise SyntaxError("Batcher must be active to create futures.")
         if not callable(future_type):
-            raise SyntaxError("Future class type must be a full STK Object type (e.g. Scenario, not Scenario).")
+            raise SyntaxError("Future class type must be a full STK Object type (e.g. Scenario, not ISTKObject).")
         future = future_type()
         if not isinstance(future, SupportsDeleteCallback):
-            raise SyntaxError("Future class type must be a full STK Object type (e.g. Scenario, not Scenario).")
+            raise SyntaxError("Future class type must be a full STK Object type (e.g. Scenario, not ISTKObject).")
         intf_proxy = GrpcInterfaceFuture(self, self._next_future_id, source_obj, future_provider, *args)
         intf_pimpl = GrpcInterfacePimpl(intf_proxy)
         future._private_init(intf_pimpl)

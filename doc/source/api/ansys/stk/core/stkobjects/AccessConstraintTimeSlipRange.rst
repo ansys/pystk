@@ -3,7 +3,7 @@ AccessConstraintTimeSlipRange
 
 .. py:class:: ansys.stk.core.stkobjects.AccessConstraintTimeSlipRange
 
-   Bases: :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`
+   Bases: :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`, :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint2`
 
    Class for controlling the use the Time Slip constraint for a missile or launch vehicle, used with the Close Approach Tool.
 
