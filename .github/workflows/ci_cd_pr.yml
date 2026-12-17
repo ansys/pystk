@@ -149,7 +149,7 @@ jobs:
           vale_files=$(echo -e "${rst_files}\n${python_files}" | jq -R . | jq -s .)
           echo "files=$(jq -c <<< "${vale_files}")" >> "${GITHUB_OUTPUT}"
 
-    # - uses: ansys/actions/doc-style@06390ed64756cfc992121a6d6626a811e352c0e9 # v11.2.1
+  # - uses: ansys/actions/doc-style@06390ed64756cfc992121a6d6626a811e352c0e9 # v11.2.1
   #   with:
   #     checkout: false
   #     files: '${{ steps.vale.outputs.files }}'
