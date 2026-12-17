@@ -7374,19 +7374,85 @@ class BasicAttitudeStandardHelper(object):
         if oProfile.type == "GPS":
             oGPS: "AttitudeProfileGPS" = AttitudeProfileGPS(oProfile)
             Assert.assertIsNotNone(oGPS)
-            # ModelType
+            modelType: "GPSAttitudeModelType" = oGPS.model_type
             self.m_logger.WriteLine6("\t\t\t\tThe current ModelType is: {0}", oGPS.model_type)
-            oGPS.model_type = GPSAttitudeModelType.BLOCK_IIA_NOMINAL
-            self.m_logger.WriteLine6("\t\t\t\tThe new ModelType is: {0}", oGPS.model_type)
-            Assert.assertEqual(GPSAttitudeModelType.BLOCK_IIA_NOMINAL, oGPS.model_type)
-            oGPS.model_type = GPSAttitudeModelType.BLOCK_IIR_NOMINAL
-            self.m_logger.WriteLine6("\t\t\t\tThe new ModelType is: {0}", oGPS.model_type)
-            Assert.assertEqual(GPSAttitudeModelType.BLOCK_IIR_NOMINAL, oGPS.model_type)
+
+            # Deprecated ModelType
             oGPS.model_type = GPSAttitudeModelType.GYM95
             self.m_logger.WriteLine6("\t\t\t\tThe new ModelType is: {0}", oGPS.model_type)
             Assert.assertEqual(GPSAttitudeModelType.GYM95, oGPS.model_type)
-            with pytest.raises(Exception):
+
+            oGPS.model_type = GPSAttitudeModelType.BLOCK_IIA_NOMINAL
+            self.m_logger.WriteLine6("\t\t\t\tThe new ModelType is: {0}", oGPS.model_type)
+            Assert.assertEqual(GPSAttitudeModelType.BLOCK_IIA_NOMINAL, oGPS.model_type)
+
+            oGPS.model_type = GPSAttitudeModelType.BLOCK_IIR_NOMINAL
+            self.m_logger.WriteLine6("\t\t\t\tThe new ModelType is: {0}", oGPS.model_type)
+            Assert.assertEqual(GPSAttitudeModelType.BLOCK_IIR_NOMINAL, oGPS.model_type)
+
+            # Mixing deprecated and new properties
+            # Setting to Block IIA through new property should be equivalent to setting to GYM 95 through old property
+            oGPS.model_type2 = GPSAttitudeModelType2.MODEL_BLOCK_IIA
+            self.m_logger.WriteLine6("\t\t\t\tThe new ModelType is: {0}", oGPS.model_type)
+            Assert.assertEqual(GPSAttitudeModelType.GYM95, oGPS.model_type)
+
+            with pytest.raises(Exception, match=RegexSubstringMatch("must be in")):
                 oGPS.model_type = GPSAttitudeModelType.UNKNOWN
+
+            # Current ModelType
+            self.m_logger.WriteLine6("\t\t\t\tThe current ModelType is: {0}", oGPS.model_type2)
+            oGPS.model_type2 = GPSAttitudeModelType2.MODEL_BLOCK_IIA_NOMINAL
+            self.m_logger.WriteLine6("\t\t\t\tThe new ModelType is: {0}", oGPS.model_type2)
+            Assert.assertEqual(GPSAttitudeModelType2.MODEL_BLOCK_IIA_NOMINAL, oGPS.model_type2)
+
+            # Mixing deprecated and new properties
+            # Setting to GYM 95 through old property should be equivalent to setting to Block IIA through new property
+            oGPS.model_type = GPSAttitudeModelType.GYM95
+            self.m_logger.WriteLine6("\t\t\t\tThe new ModelType is: {0}", oGPS.model_type2)
+            Assert.assertEqual(GPSAttitudeModelType2.MODEL_BLOCK_IIA, oGPS.model_type2)
+
+            oGPS.model_type2 = GPSAttitudeModelType2.BLOCK_IIR_NOMINAL
+            self.m_logger.WriteLine6("\t\t\t\tThe new ModelType is: {0}", oGPS.model_type2)
+            Assert.assertEqual(GPSAttitudeModelType2.BLOCK_IIR_NOMINAL, oGPS.model_type2)
+
+            oGPS.model_type2 = GPSAttitudeModelType2.MODEL_BLOCK_IIA_NOMINAL
+            self.m_logger.WriteLine6("\t\t\t\tThe new ModelType is: {0}", oGPS.model_type2)
+            Assert.assertEqual(GPSAttitudeModelType2.MODEL_BLOCK_IIA_NOMINAL, oGPS.model_type2)
+
+            oGPS.model_type2 = GPSAttitudeModelType2.BLOCK_IIF_NOMINAL
+            self.m_logger.WriteLine6("\t\t\t\tThe new ModelType is: {0}", oGPS.model_type2)
+            Assert.assertEqual(GPSAttitudeModelType2.BLOCK_IIF_NOMINAL, oGPS.model_type2)
+
+            oGPS.model_type2 = GPSAttitudeModelType2.MODEL_BLOCK_IIA
+            self.m_logger.WriteLine6("\t\t\t\tThe new ModelType is: {0}", oGPS.model_type2)
+            Assert.assertEqual(GPSAttitudeModelType2.MODEL_BLOCK_IIA, oGPS.model_type2)
+
+            oGPS.model_type2 = GPSAttitudeModelType2.BLOCK_IIR
+            self.m_logger.WriteLine6("\t\t\t\tThe new ModelType is: {0}", oGPS.model_type2)
+            Assert.assertEqual(GPSAttitudeModelType2.BLOCK_IIR, oGPS.model_type2)
+
+            oGPS.model_type2 = GPSAttitudeModelType2.BLOCK_IIF
+            self.m_logger.WriteLine6("\t\t\t\tThe new ModelType is: {0}", oGPS.model_type2)
+            Assert.assertEqual(GPSAttitudeModelType2.BLOCK_IIF, oGPS.model_type2)
+
+            oGPS.model_type2 = GPSAttitudeModelType2.GALILEO_NOMINAL
+            self.m_logger.WriteLine6("\t\t\t\tThe new ModelType is: {0}", oGPS.model_type2)
+            Assert.assertEqual(GPSAttitudeModelType2.GALILEO_NOMINAL, oGPS.model_type2)
+
+            oGPS.model_type2 = GPSAttitudeModelType2.GALILEO_IOV
+            self.m_logger.WriteLine6("\t\t\t\tThe new ModelType is: {0}", oGPS.model_type2)
+            Assert.assertEqual(GPSAttitudeModelType2.GALILEO_IOV, oGPS.model_type2)
+
+            oGPS.model_type2 = GPSAttitudeModelType2.GALILEO_FOC
+            self.m_logger.WriteLine6("\t\t\t\tThe new ModelType is: {0}", oGPS.model_type2)
+            Assert.assertEqual(GPSAttitudeModelType2.GALILEO_FOC, oGPS.model_type2)
+
+            oGPS.model_type2 = GPSAttitudeModelType2.QZSS
+            self.m_logger.WriteLine6("\t\t\t\tThe new ModelType is: {0}", oGPS.model_type2)
+            Assert.assertEqual(GPSAttitudeModelType2.QZSS, oGPS.model_type2)
+
+            with pytest.raises(Exception, match=RegexSubstringMatch("must be in")):
+                oGPS.model_type2 = GPSAttitudeModelType2.UNKNOWN
 
     # endregion
 

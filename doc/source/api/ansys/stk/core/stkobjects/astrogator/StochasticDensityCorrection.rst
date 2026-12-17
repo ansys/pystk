@@ -23,7 +23,9 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.StochasticDensityCorrection.density_ratio_root`
               - Mapping of density uncertainty goes as K^(1/n).
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.StochasticDensityCorrection.half_life`
-              - Density Correction Half-life.
+              - Do not use this property, as it is deprecated. Density Correction Half-life. Value is in seconds.
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.StochasticDensityCorrection.half_life2`
+              - Density Correction Half-life. Uses Time Dimension.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.StochasticDensityCorrection.sigma`
               - Uncertainty in relative density at periapsis for non-Earth atmospheres.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.StochasticDensityCorrection.sigma_scale`
@@ -57,7 +59,13 @@ Property detail
     :canonical: ansys.stk.core.stkobjects.astrogator.StochasticDensityCorrection.half_life
     :type: float
 
-    Density Correction Half-life.
+    Do not use this property, as it is deprecated. Density Correction Half-life. Value is in seconds.
+
+.. py:property:: half_life2
+    :canonical: ansys.stk.core.stkobjects.astrogator.StochasticDensityCorrection.half_life2
+    :type: float
+
+    Density Correction Half-life. Uses Time Dimension.
 
 .. py:property:: sigma
     :canonical: ansys.stk.core.stkobjects.astrogator.StochasticDensityCorrection.sigma

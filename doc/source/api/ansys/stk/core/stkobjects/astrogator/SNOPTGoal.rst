@@ -24,6 +24,9 @@ Overview
             * - :py:attr:`~BOUND`
               - Bound.
 
+            * - :py:attr:`~MAXIMIZE`
+              - Maximize.
+
 
 Import detail
 -------------

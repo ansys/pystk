@@ -464,7 +464,7 @@ Summary
               - Define a set of coordinate values.
 
             * - :py:class:`~ansys.stk.core.analysis_workbench.SpatialAnalysisToolGridValuesCustom`
-              - Fixed step grid values.
+              - A collection of grid quantity values.
 
             * - :py:class:`~ansys.stk.core.analysis_workbench.SpatialAnalysisToolGridValuesFixedNumberOfSteps`
               - Fixed step grid values.

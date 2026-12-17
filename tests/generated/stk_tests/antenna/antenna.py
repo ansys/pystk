@@ -25,6 +25,7 @@ from test_util import *
 from access_constraints.access_constraint_helper import *
 from antenna.antenna_helper import *
 from assertion_harness import *
+from boresight_graphics.boresight_graphics_helper import *
 from chain_analysis_options_helper import *
 from display_times_helper import *
 from interfaces.stk_objects import *
@@ -47,6 +48,7 @@ class EarlyBoundTests(TestBase):
 
     # region DataMembers
     ANTENNA_NAME: str = "AntennaTest"
+    FFD_ANTENNA_NAME: str = "FfdAntennaTest"
     oSat: "ISTKObject" = None
     oAntenna: "ISTKObject" = None
     antenna: "Antenna" = None
@@ -58,6 +60,7 @@ class EarlyBoundTests(TestBase):
     antennaContour: "IAntennaContour" = None
     antennaContourGain: "AntennaContourGain" = None
     antennaOrientation: "IOrientation" = None
+    ffdAntennaModel: "AntennaModelANSYSffdFormat" = None
     # endregion
 
     # region OneTimeSetUp
@@ -73,6 +76,14 @@ class EarlyBoundTests(TestBase):
             )
             EarlyBoundTests.antenna = clr.CastAs(EarlyBoundTests.oAntenna, Antenna)
             EarlyBoundTests.antennaOrientation = EarlyBoundTests.antenna.orientation
+
+            ffdAntennaObject: "Antenna" = clr.CastAs(
+                EarlyBoundTests.oSat.children.new(STKObjectType.ANTENNA, EarlyBoundTests.FFD_ANTENNA_NAME), Antenna
+            )
+            ffdAntennaObject.model_component_linking.set_component("ANSYS ffd Format")
+            EarlyBoundTests.ffdAntennaModel = clr.CastAs(
+                ffdAntennaObject.model_component_linking.component, AntennaModelANSYSffdFormat
+            )
             if not TestBase.NoGraphicsMode:
                 EarlyBoundTests.antennaVO = EarlyBoundTests.antenna.graphics_3d
                 EarlyBoundTests.VOVector = EarlyBoundTests.antennaVO.vector
@@ -109,6 +120,11 @@ class EarlyBoundTests(TestBase):
             EarlyBoundTests.oSat.children.unload(STKObjectType.ANTENNA, EarlyBoundTests.ANTENNA_NAME)
 
         EarlyBoundTests.oAntenna = None
+        if EarlyBoundTests.oSat.children.contains(STKObjectType.ANTENNA, EarlyBoundTests.FFD_ANTENNA_NAME):
+            EarlyBoundTests.oSat.children.unload(STKObjectType.ANTENNA, EarlyBoundTests.FFD_ANTENNA_NAME)
+
+        EarlyBoundTests.ffdAntennaModel = None
+
         TestBase.Uninitialize()
 
     # endregion
@@ -200,6 +216,13 @@ class EarlyBoundTests(TestBase):
     def test_VOVectors(self):
         oHelper = VOVectorsHelper(self.Units, TestBase.Application)
         oHelper.Run(EarlyBoundTests.VOVector, True)
+
+    # endregion
+
+    # region AntennaVolumeGenerator
+    def test_AntennaVolumeGenerator(self):
+        helper = AntennaVolumeGeneratorHelper(TestBase.Application)
+        helper.Run(clr.CastAs(EarlyBoundTests.antenna, IAntennaVolumeGeneratorFactory))
 
     # endregion
 
@@ -668,6 +691,181 @@ class EarlyBoundTests(TestBase):
 
     # endregion
 
+    # region FFDExport
+
+    @staticmethod
+    def SetAntennaExternalFile(antennaModel: "IAntennaModel"):
+        if clr.Is(antennaModel, AntennaModelANSYSffdFormat):
+            AntennaHelper.SetTestFile(AntennaModelANSYSffdFormat(antennaModel))
+
+        elif clr.Is(antennaModel, AntennaModelScriptPlugin):
+            AntennaHelper.SetTestFile2(AntennaModelScriptPlugin(antennaModel))
+
+        elif clr.Is(antennaModel, AntennaModelExternal):
+            AntennaHelper.SetTestFile3(AntennaModelExternal(antennaModel))
+
+        elif clr.Is(antennaModel, AntennaModelGIMROC):
+            AntennaHelper.SetTestFile4(AntennaModelGIMROC(antennaModel))
+
+        elif clr.Is(antennaModel, AntennaModelIEEE1979):
+            AntennaHelper.SetTestFile5(AntennaModelIEEE1979(antennaModel))
+
+        elif clr.Is(antennaModel, AntennaModelIntelSat):
+            AntennaHelper.SetTestFile6(AntennaModelIntelSat(antennaModel))
+
+        elif clr.Is(antennaModel, AntennaModelHfssEepArray):
+            AntennaHelper.SetPlanarTestFile(AntennaModelHfssEepArray(antennaModel))
+
+        elif clr.Is(antennaModel, AntennaModelRemcomUanFormat):
+            AntennaHelper.SetTestFile8(AntennaModelRemcomUanFormat(antennaModel))
+
+        elif clr.Is(antennaModel, AntennaModelTicraGRASPFormat):
+            AntennaHelper.SetTestFile9(AntennaModelTicraGRASPFormat(antennaModel))
+
+        elif clr.Is(antennaModel, AntennaModelElevationAzimuthCuts):
+            AntennaHelper.SetTestFile7(AntennaModelElevationAzimuthCuts(antennaModel))
+
+    def test_FFDExport(self):
+        TestBase.Application.units_preferences.set_current_unit("FrequencyUnit", "GHz")
+
+        supportedAntennaModels = EarlyBoundTests.antenna.model_component_linking.supported_components
+        supportedAntennaModel: str
+        for supportedAntennaModel in supportedAntennaModels:
+            if supportedAntennaModel == "HFSS Design":
+                continue
+            if (supportedAntennaModel == "Antenna Script") and (not OSHelper.SupportsScriptPlugins()):
+                continue
+
+            EarlyBoundTests.antenna.model_component_linking.set_component(supportedAntennaModel)
+            antennaModel: "IAntennaFarFieldDataPatternSource" = clr.CastAs(
+                EarlyBoundTests.antenna.model_component_linking.component, IAntennaFarFieldDataPatternSource
+            )
+            if clr.Is(EarlyBoundTests.antenna.model_component_linking.component, IAntennaModelOpticalSimple):
+                Assert.assertIsNone(
+                    antennaModel,
+                    String.Format(
+                        "{0} Assertion: Expect optical antenna model to not cast to the IAntennaFarFieldDataPatternSource interface.",
+                        supportedAntennaModel,
+                    ),
+                )
+
+            else:
+                Assert.assertIsNotNone(
+                    antennaModel,
+                    String.Format(
+                        "{0} Assertion: Expect antenna model to cast to the IAntennaFarFieldDataPatternSource interface.",
+                        supportedAntennaModel,
+                    ),
+                )
+
+                EarlyBoundTests.SetAntennaExternalFile(IAntennaModel(antennaModel))
+
+                outputFile: str = TestBase.PathCombine(Path.GetTempPath(), "AntennaExport.ffd")
+                if File.Exists(outputFile):
+                    File.Delete(outputFile)
+
+                def code1():
+                    nonlocal antennaModel, outputFile
+                    antennaModel.export_far_field_data_to_file(0.0, 14.5, 0.0, 1.0, 1, 181, outputFile)
+
+                ex = ExceptionAssert.Throws(code1)
+                StringAssert.Contains(
+                    "Invalid clockAngleCount parameter, value must be greater than or equal to 2",
+                    str(ex),
+                    String.Format("{0} Assertion:  Exception message mismatch", supportedAntennaModel),
+                )
+
+                def code2():
+                    nonlocal antennaModel, outputFile
+                    antennaModel.export_far_field_data_to_file(0.0, 14.5, 0.0, 1.0, 361, 1, outputFile)
+
+                ex = ExceptionAssert.Throws(code2)
+                StringAssert.Contains(
+                    "Invalid coneAngleCount parameter, value must be greater than or equal to 2",
+                    str(ex),
+                    String.Format("{0} Assertion:  Exception message mismatch", supportedAntennaModel),
+                )
+
+                def code3():
+                    nonlocal antennaModel, outputFile
+                    antennaModel.export_far_field_data_to_file(0.0, 0.0, 0.0, 1.0, 361, 181, outputFile)
+
+                ex = ExceptionAssert.Throws(code3)
+                StringAssert.Contains(
+                    "Invalid frequency parameter, value must be greater than 0.0 Hz",
+                    str(ex),
+                    String.Format("{0} Assertion:  Exception message mismatch", supportedAntennaModel),
+                )
+
+                def code4():
+                    nonlocal antennaModel, outputFile
+                    antennaModel.export_far_field_data_to_file(0.0, 14.5, 0.0, -0.5, 361, 181, outputFile)
+
+                ex = ExceptionAssert.Throws(code4)
+                StringAssert.Contains(
+                    "Invalid polarizationAxialRatio parameter. Value must be greater than 1.0 or less than -1.0.",
+                    str(ex),
+                    String.Format("{0} Assertion:  Exception message mismatch", supportedAntennaModel),
+                )
+
+                def code5():
+                    nonlocal antennaModel, outputFile
+                    antennaModel.export_far_field_data_to_file(0.0, 14.5, 0.0, 0.5, 361, 181, outputFile)
+
+                ex = ExceptionAssert.Throws(code5)
+                StringAssert.Contains(
+                    "Invalid polarizationAxialRatio parameter. Value must be greater than 1.0 or less than -1.0.",
+                    str(ex),
+                    String.Format("{0} Assertion:  Exception message mismatch", supportedAntennaModel),
+                )
+
+                def code6():
+                    nonlocal antennaModel, outputFile
+                    antennaModel.export_far_field_data_to_file(0.0, 14.5, -0.1, 1.0, 361, 181, outputFile)
+
+                ex = ExceptionAssert.Throws(code6)
+                StringAssert.Contains(
+                    "Invalid polarizationTiltAngle parameter. Value outside valid range of 0 to 180 degrees",
+                    str(ex),
+                    String.Format("{0} Assertion:  Exception message mismatch", supportedAntennaModel),
+                )
+
+                def code7():
+                    nonlocal antennaModel, outputFile
+                    antennaModel.export_far_field_data_to_file(0.0, 14.5, 181, 1.0, 361, 181, outputFile)
+
+                ex = ExceptionAssert.Throws(code7)
+                StringAssert.Contains(
+                    "Invalid polarizationTiltAngle parameter. Value outside valid range of 0 to 180 degrees",
+                    str(ex),
+                    String.Format("{0} Assertion:  Exception message mismatch", supportedAntennaModel),
+                )
+
+                def code8():
+                    nonlocal antennaModel
+                    antennaModel.export_far_field_data_to_file(0.0, 14.5, 0.0, 1.0, 361, 181, String.Empty)
+
+                ex = ExceptionAssert.Throws(code8)
+                StringAssert.Contains(
+                    "Error opening ffd file",
+                    str(ex),
+                    String.Format("{0} Assertion:  Exception message mismatch", supportedAntennaModel),
+                )
+
+                try:
+                    antennaModel.export_far_field_data_to_file(0.0, 14.5, 0.0, 1.0, 361, 181, outputFile)
+                    Assert.assertTrue(File.Exists(outputFile))
+
+                    # Load the exported FFD file back into the "Ansys ffd Format" antenna to make sure it is valid file.
+                    EarlyBoundTests.ffdAntennaModel.filename = outputFile
+
+                except Exception as exportEx:
+                    raise Exception(String.Format("{0} Assertion: {1}", supportedAntennaModel, str(exportEx)))
+
+                File.Delete(outputFile)
+
+    # endregion
+
     # ----------------------------------------------------------------
 
     # region IAgAntennaGraphics_ShowBoresight
@@ -710,6 +908,26 @@ class EarlyBoundTests(TestBase):
         Assert.assertTrue(EarlyBoundTests.antennaGraphics.show)
         EarlyBoundTests.antennaGraphics.show = False
         Assert.assertFalse(EarlyBoundTests.antennaGraphics.show)
+
+    # endregion
+
+    # region IAgAntenna_BoresightGraphicsInterface
+    @category("Graphics Tests")
+    def test_IAgAntenna_BoresightGraphicsInterface(self):
+        bsg: "BoresightGraphics" = clr.CastAs(EarlyBoundTests.antenna.graphics.boresight_graphics, BoresightGraphics)
+        helper = BoresightGraphicsHelper()
+        helper.TestBoresightGraphicsInterface(bsg)
+
+        ag: "AntennaGraphics" = clr.CastAs(EarlyBoundTests.antenna.graphics, AntennaGraphics)
+        ag.show_boresight = True
+        Assert.assertTrue(bsg.show)
+        ag.show_boresight = False
+        Assert.assertFalse(bsg.show)
+
+        bsg.show = True
+        Assert.assertTrue(ag.show_boresight)
+        bsg.show = False
+        Assert.assertFalse(ag.show_boresight)
 
     # endregion
 
@@ -989,12 +1207,12 @@ class EarlyBoundTests(TestBase):
     def test_IAgAntennaContourGain_SetNumPoints_ExpectedException(
         self, azStart: float, azStop: float, azNumPoints: int, elStart: float, elStop: float, elNumPoints: int
     ):
-        def code1():
+        def code9():
             EarlyBoundTests.antennaContourGain.set_number_of_points(
                 azStart, azStop, azNumPoints, elStart, elStop, elNumPoints
             )
 
-        ex = ExceptionAssert.Throws(code1)
+        ex = ExceptionAssert.Throws(code9)
         StringAssert.Contains("is invalid", str(ex), "Exception message mismatch")
 
     # endregion
@@ -1005,12 +1223,12 @@ class EarlyBoundTests(TestBase):
     def test_IAgAntennaContourGain_SetNumPoints_ExpectedException2(
         self, azStart: float, azStop: float, azNumPoints: int, elStart: float, elStop: float, elNumPoints: int
     ):
-        def code2():
+        def code10():
             EarlyBoundTests.antennaContourGain.set_number_of_points(
                 azStart, azStop, azNumPoints, elStart, elStop, elNumPoints
             )
 
-        ex = ExceptionAssert.Throws(code2)
+        ex = ExceptionAssert.Throws(code10)
         StringAssert.Contains("16 million", str(ex), "Exception message mismatch")
 
     # endregion
@@ -1081,10 +1299,10 @@ class EarlyBoundTests(TestBase):
     def test_IAgAntennaContourGain_SetResolution_ExpectedException(
         self, azStart: float, azStop: float, azRes: float, elStart: float, elStop: float, elRes: float
     ):
-        def code3():
+        def code11():
             EarlyBoundTests.antennaContourGain.set_resolution(azStart, azStop, azRes, elStart, elStop, elRes)
 
-        ex = ExceptionAssert.Throws(code3)
+        ex = ExceptionAssert.Throws(code11)
         StringAssert.Contains("is invalid", str(ex), "Exception message mismatch")
 
     # endregion
@@ -1244,12 +1462,12 @@ class EarlyBoundTests(TestBase):
     def test_IAgAntennaVolumeGraphics_SetNumPoints_ExpectedException(
         self, azStart: float, azStop: float, azNumPoints: int, elStart: float, elStop: float, elNumPoints: int
     ):
-        def code4():
+        def code12():
             EarlyBoundTests.antennaVolumeGraphics.set_number_of_points(
                 azStart, azStop, azNumPoints, elStart, elStop, elNumPoints
             )
 
-        ex = ExceptionAssert.Throws(code4)
+        ex = ExceptionAssert.Throws(code12)
         StringAssert.Contains("is invalid", str(ex), "Exception message mismatch")
 
     # endregion
@@ -1260,12 +1478,12 @@ class EarlyBoundTests(TestBase):
     def test_IAgAntennaVolumeGraphics_SetNumPoints_ExpectedException2(
         self, azStart: float, azStop: float, azNumPoints: int, elStart: float, elStop: float, elNumPoints: int
     ):
-        def code5():
+        def code13():
             EarlyBoundTests.antennaVolumeGraphics.set_number_of_points(
                 azStart, azStop, azNumPoints, elStart, elStop, elNumPoints
             )
 
-        ex = ExceptionAssert.Throws(code5)
+        ex = ExceptionAssert.Throws(code13)
         StringAssert.Contains("16 million", str(ex), "Exception message mismatch")
 
     # endregion
@@ -1336,10 +1554,10 @@ class EarlyBoundTests(TestBase):
     def test_IAgAntennaVolumeGraphics_SetResolution_ExpectedException(
         self, azStart: float, azStop: float, azRes: float, elStart: float, elStop: float, elRes: float
     ):
-        def code6():
+        def code14():
             EarlyBoundTests.antennaVolumeGraphics.set_resolution(azStart, azStop, azRes, elStart, elStop, elRes)
 
-        ex = ExceptionAssert.Throws(code6)
+        ex = ExceptionAssert.Throws(code14)
         StringAssert.Contains("is invalid", str(ex), "Exception message mismatch")
 
     # endregion
@@ -1407,6 +1625,17 @@ class EarlyBoundTests(TestBase):
         Assert.assertTrue(EffectiveRadiusMethod.use_extrapolation)
         EffectiveRadiusMethod.use_extrapolation = False
         Assert.assertFalse(EffectiveRadiusMethod.use_extrapolation)
+
+        holdUnit: str = TestBase.Application.units_preferences.get_current_unit_abbrv("DistanceUnit")
+        TestBase.Application.units_preferences.set_current_unit("DistanceUnit", "ft")
+
+        EffectiveRadiusMethod.ceiling2 = 1
+        Assert.assertEqual(1, EffectiveRadiusMethod.ceiling2)
+
+        EffectiveRadiusMethod.max_target_altitude2 = 2
+        Assert.assertEqual(2, EffectiveRadiusMethod.max_target_altitude2)
+
+        TestBase.Application.units_preferences.set_current_unit("DistanceUnit", holdUnit)
 
     def Test_IAgRfModelITURP8344(self, ITURP8344: "RefractionModelITURP8344"):
         ITURP8344.ceiling = 0.0
@@ -1531,6 +1760,20 @@ class EarlyBoundTests(TestBase):
         Assert.assertTrue(SCFMethod.use_extrapolation)
         SCFMethod.use_extrapolation = False
         Assert.assertFalse(SCFMethod.use_extrapolation)
+
+        holdUnit: str = TestBase.Application.units_preferences.get_current_unit_abbrv("DistanceUnit")
+        TestBase.Application.units_preferences.set_current_unit("DistanceUnit", "ft")
+
+        SCFMethod.ceiling2 = 1
+        Assert.assertEqual(1, SCFMethod.ceiling2)
+
+        SCFMethod.atmosphere_altitude2 = 2
+        Assert.assertEqual(2, SCFMethod.atmosphere_altitude2)
+
+        SCFMethod.min_target_altitude2 = 3
+        Assert.assertEqual(3, SCFMethod.min_target_altitude2)
+
+        TestBase.Application.units_preferences.set_current_unit("DistanceUnit", holdUnit)
 
     # endregion
 

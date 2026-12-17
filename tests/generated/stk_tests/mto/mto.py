@@ -415,14 +415,16 @@ class EarlyBoundTests(TestBase):
         # Track extend
         start = DateTime.Now.Ticks
 
-        TestBase.Application.begin_update()
+        try:
+            TestBase.Application.begin_update()
 
-        oTrackCollection: "MTOTrackCollection" = EarlyBoundTests.AG_MTO.tracks
-        oTrack: "MTOTrack" = oTrackCollection.add(0)
-        Assert.assertEqual(1, EarlyBoundTests.AG_MTO.tracks.count)
-        oTrack.points.extend(timeArray, latArray, lonArray, altArray)
+            oTrackCollection: "MTOTrackCollection" = EarlyBoundTests.AG_MTO.tracks
+            oTrack: "MTOTrack" = oTrackCollection.add(0)
+            Assert.assertEqual(1, EarlyBoundTests.AG_MTO.tracks.count)
+            oTrack.points.extend(timeArray, latArray, lonArray, altArray)
 
-        TestBase.Application.end_update()
+        finally:
+            TestBase.Application.end_update()
 
         stop = DateTime.Now.Ticks
 
@@ -453,11 +455,13 @@ class EarlyBoundTests(TestBase):
         # Command File
         start = DateTime.Now.Ticks
 
-        TestBase.Application.begin_update()
+        try:
+            TestBase.Application.begin_update()
 
-        EarlyBoundTests.AG_MTO.tracks.load_command_file(TestBase.GetScenarioFile("MtoPerformance.txt"))
+            EarlyBoundTests.AG_MTO.tracks.load_command_file(TestBase.GetScenarioFile("MtoPerformance.txt"))
 
-        TestBase.Application.end_update()
+        finally:
+            TestBase.Application.end_update()
 
         stop = DateTime.Now.Ticks
 
@@ -491,15 +495,17 @@ class EarlyBoundTests(TestBase):
         # Track addition
         start = DateTime.Now.Ticks
 
-        TestBase.Application.begin_update()
+        try:
+            TestBase.Application.begin_update()
 
-        i: int = 0
-        while i < 1000:
-            EarlyBoundTests.AG_MTO.tracks.add(i)
+            i: int = 0
+            while i < 1000:
+                EarlyBoundTests.AG_MTO.tracks.add(i)
 
-            i += 1
+                i += 1
 
-        TestBase.Application.end_update()
+        finally:
+            TestBase.Application.end_update()
 
         stop = DateTime.Now.Ticks
 
@@ -1944,6 +1950,10 @@ class EarlyBoundTests(TestBase):
         oGfxTrack.fade_times.pre_fade_time = 100
         Assert.assertEqual(100, oGfxTrack.fade_times.pre_fade_time)
 
+        # PLAT-41580 - If this is set to true then VoTrack test fails on Linux with JUnit.
+        oGfxTrack.fade_times.use_pre_fade = False
+        Assert.assertEqual(False, oGfxTrack.fade_times.use_pre_fade)
+
         oGfxTrack.show_graphics = True
         Assert.assertEqual(True, oGfxTrack.show_graphics)
         oGfxTrack.show_label = True
@@ -1998,6 +2008,10 @@ class EarlyBoundTests(TestBase):
         Assert.assertEqual(200, oGfxTrack.fade_times.post_fade_time)
         oGfxTrack.fade_times.pre_fade_time = 100
         Assert.assertEqual(100, oGfxTrack.fade_times.pre_fade_time)
+
+        # PLAT-41580 - If this is set to true then VoTrack test fails on Linux with JUnit.
+        oGfxTrack.fade_times.use_pre_fade = False
+        Assert.assertEqual(False, oGfxTrack.fade_times.use_pre_fade)
 
         oGfxTrack.show_graphics = True
         Assert.assertEqual(True, oGfxTrack.show_graphics)
@@ -2078,9 +2092,12 @@ class EarlyBoundTests(TestBase):
         oTrackGfxCollection.recycling = not oTrackGfxCollection.recycling
         TestBase.logger.WriteLine4("\tThe new Recycling flag is: {0}", oTrackGfxCollection.recycling)
 
-        TestBase.Application.begin_update()
-        self.GraphicsTrackHelper2(oGfxTrack)
-        TestBase.Application.end_update()
+        try:
+            TestBase.Application.begin_update()
+            self.GraphicsTrackHelper2(oGfxTrack)
+
+        finally:
+            TestBase.Application.end_update()
 
         EarlyBoundTests.AG_MTO.tracks.remove_all()
         TestBase.logger.WriteLine("----- Basic MTO Graphics Test ----- END -----")
@@ -2103,7 +2120,9 @@ class EarlyBoundTests(TestBase):
         AssertEx.AreEqual(Colors.from_argb(16384253), oNewGfxTrack.marker.color)
 
         Assert.assertEqual(True, oNewGfxTrack.fade_times.use_post_fade)
-        Assert.assertEqual(True, oNewGfxTrack.fade_times.use_pre_fade)
+        # PLAT-41580 - If this is set to true then VoTrack test fails on Linux with JUnit.
+        # Assert.AreEqual(true, oNewGfxTrack.FadeTimes.UsePreFade);
+        Assert.assertEqual(False, oNewGfxTrack.fade_times.use_pre_fade)
 
         Assert.assertEqual(200, oNewGfxTrack.fade_times.post_fade_time)
         Assert.assertEqual(100, oNewGfxTrack.fade_times.pre_fade_time)
@@ -2262,46 +2281,48 @@ class EarlyBoundTests(TestBase):
         TestBase.logger.WriteLine4("\tThe new IsVisible flag is: {0}", oVOTrack.show_graphics)
         Assert.assertEqual(False, oVOTrack.show_graphics)
 
-        TestBase.Application.begin_update()
+        try:
+            TestBase.Application.begin_update()
 
-        # Marker (read-only)
-        self.VOTrackMarkerHelper(oVOTrack.marker, True)
-        # Point (read-only)
-        self.VOTrackPointHelper(oVOTrack.point, True)
-        # Model (read-only)
-        self.VOTrackModelHelper(oVOTrack.model, True)
-        # Label (read-only)
-        oOLHelper = VOOffsetLabelHelper(self.Units)
-        oOLHelper.Run(oVOTrack.label, True)
-        # SwapDistances (read-only)
-        self.VOTrackSwapDistancesHelper(oVOTrack.swap_distances, True)
+            # Marker (read-only)
+            self.VOTrackMarkerHelper(oVOTrack.marker, True)
+            # Point (read-only)
+            self.VOTrackPointHelper(oVOTrack.point, True)
+            # Model (read-only)
+            self.VOTrackModelHelper(oVOTrack.model, True)
+            # Label (read-only)
+            oOLHelper = VOOffsetLabelHelper(self.Units)
+            oOLHelper.Run(oVOTrack.label, True)
+            # SwapDistances (read-only)
+            self.VOTrackSwapDistancesHelper(oVOTrack.swap_distances, True)
 
-        # IsVisible (true)
-        oVOTrack.show_graphics = True
-        TestBase.logger.WriteLine4("\tThe new IsVisible flag is: {0}", oVOTrack.show_graphics)
-        Assert.assertEqual(True, oVOTrack.show_graphics)
-        # Marker
-        self.VOTrackMarkerHelper(oVOTrack.marker, False)
-        # Point
-        self.VOTrackPointHelper(oVOTrack.point, False)
-        # Model
-        self.VOTrackModelHelper(oVOTrack.model, False)
-        # Label
-        oOLHelper.Run(oVOTrack.label, False)
-        # SwapDistances
-        self.VOTrackSwapDistancesHelper(oVOTrack.swap_distances, False)
-        # RangeContours
-        oRCHelper = VORangeContoursHelper(self.Units)
-        oRCHelper.Run(oVOTrack.range_contours)
-        # DropLines
-        self.VOTrackDropLinesHelper(oVOTrack.drop_lines)
+            # IsVisible (true)
+            oVOTrack.show_graphics = True
+            TestBase.logger.WriteLine4("\tThe new IsVisible flag is: {0}", oVOTrack.show_graphics)
+            Assert.assertEqual(True, oVOTrack.show_graphics)
+            # Marker
+            self.VOTrackMarkerHelper(oVOTrack.marker, False)
+            # Point
+            self.VOTrackPointHelper(oVOTrack.point, False)
+            # Model
+            self.VOTrackModelHelper(oVOTrack.model, False)
+            # Label
+            oOLHelper.Run(oVOTrack.label, False)
+            # SwapDistances
+            self.VOTrackSwapDistancesHelper(oVOTrack.swap_distances, False)
+            # RangeContours
+            oRCHelper = VORangeContoursHelper(self.Units)
+            oRCHelper.Run(oVOTrack.range_contours)
+            # DropLines
+            self.VOTrackDropLinesHelper(oVOTrack.drop_lines)
 
-        oVOTrack.should_fade_over_trail_time = True
-        Assert.assertTrue(oVOTrack.should_fade_over_trail_time)
-        oVOTrack.should_fade_over_trail_time = False
-        Assert.assertFalse(oVOTrack.should_fade_over_trail_time)
+            oVOTrack.should_fade_over_trail_time = True
+            Assert.assertTrue(oVOTrack.should_fade_over_trail_time)
+            oVOTrack.should_fade_over_trail_time = False
+            Assert.assertFalse(oVOTrack.should_fade_over_trail_time)
 
-        TestBase.Application.end_update()
+        finally:
+            TestBase.Application.end_update()
 
         TestBase.logger.WriteLine("----- VO TRACK ----- END -----")
 
@@ -2329,29 +2350,56 @@ class EarlyBoundTests(TestBase):
 
     # endregion
 
+    # region Test_IAgVOMarkerFile method
+    def Test_IAgVOMarkerFile(self, oFile: "Graphics3DMarkerFile"):
+        oFile.filename = TestBase.PathCombine("STKData", "VO", "Markers", "Star.ppm")
+        Assert.assertEqual(TestBase.PathCombine("STKData", "VO", "Markers", "Star.ppm"), oFile.filename)
+        oFile.filename = TestBase.PathCombine("STKData", "VO", "Markers", "Ship.ppm")
+        Assert.assertEqual(TestBase.PathCombine("STKData", "VO", "Markers", "Ship.ppm"), oFile.filename)
+        with pytest.raises(Exception, match=RegexSubstringMatch("does not exist")):
+            oFile.filename = TestBase.PathCombine("STKData", "VO", "Markers", "Bogus.ppm")
+
+        Assert.assertEqual(
+            Path.GetFullPath(TestBase.PathCombine(TestBase.GetSTKHomeDir(), "STKData", "VO", "Markers", "Ship.ppm")),
+            Path.GetFullPath(oFile.file_path),
+        )
+
+        oFile.is_transparent = False
+        Assert.assertFalse(oFile.is_transparent)
+        oFile.is_transparent = True
+        Assert.assertTrue(oFile.is_transparent)
+
+        oFile.use_soft_transparency = False
+        Assert.assertFalse(oFile.use_soft_transparency)
+        oFile.use_soft_transparency = True
+        Assert.assertTrue(oFile.use_soft_transparency)
+
+    # endregion
+
     # region VOTrackMarkerHelper
     def VOTrackMarkerHelper(self, oMarker: "MTOGraphics3DMarker", bReadOnly: bool):
         Assert.assertIsNotNone(oMarker)
 
         strAngleUnit: str = self.Units.get_current_unit_abbrv("AngleUnit")
-        self.Units.set_current_unit("AngleUnit", "rad")
+        self.Units.set_current_unit("AngleUnit", "deg")
         if bReadOnly:
             with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
-                oMarker.marker_type = MarkerType.SHAPE
+                oMarker.marker_type = MarkerType.IMAGE_FILE
             with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
-                oMarker.pixel_size = 12
+                oMarker.pixel_size = 1
+            with pytest.raises(
+                Exception,
+                match=RegexSubstringMatch("Please set the orientation mode to angle before setting this property."),
+            ):
+                oMarker.rotate_from_north = True
             with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
                 oMarker.angle = 1.23
             with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
-                oMarker.rotate_from_north = True
+                oMarker.orientation_mode = Graphics3DMarkerOrientation.ANGLE
             with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
-                oMarker.x_origin = Graphics3DMarkerOriginType.RIGHT
+                oMarker.x_origin = Graphics3DMarkerOriginType.LEFT
             with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
-                oMarker.y_origin = Graphics3DMarkerOriginType.BOTTOM
-            with pytest.raises(Exception, match=RegexSubstringMatch("read")):
-                oMarker.set_marker_image_filename(Path.Combine(TestBase.GetSTKHomeDir(), r"VO\Markers\Fire.ppm"))
-            with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
-                oMarker.orientation_mode = Graphics3DMarkerOrientation.FOLLOW_DIRECTION
+                oMarker.y_origin = Graphics3DMarkerOriginType.TOP
 
         else:
             oMarker.marker_type = MarkerType.SHAPE
@@ -2364,55 +2412,95 @@ class EarlyBoundTests(TestBase):
             oShape.style = MarkerShape3d.SHAPE_POINT
             Assert.assertEqual(MarkerShape3d.SHAPE_POINT, oShape.style)
             with pytest.raises(RuntimeError):
-                oF: "Graphics3DMarkerFile" = Graphics3DMarkerFile(oMarker.marker_data)
+                voMarkerFileX: "Graphics3DMarkerFile" = Graphics3DMarkerFile(oMarker.marker_data)
 
-            oMarker.marker_type = MarkerType.IMAGE_FILE
+            oMarker.marker_type = (
+                MarkerType.IMAGE_FILE
+            )  # This property will not be set to this enum. See below, and see helpstrings.
+            oMarker.set_marker_image_filename(
+                TestBase.PathCombine("STKData", "VO", "Markers", "Ship.ppm")
+            )  # This will set the MarkerType to IMAGE_FILE
             Assert.assertEqual(MarkerType.IMAGE_FILE, oMarker.marker_type)
 
             oFile: "Graphics3DMarkerFile" = clr.CastAs(oMarker.marker_data, Graphics3DMarkerFile)
             Assert.assertIsNotNone(oFile)
-            self.VOMarkerFileHelper(oFile)
+            self.Test_IAgVOMarkerFile(oFile)
             with pytest.raises(RuntimeError):
                 oShape = Graphics3DMarkerShape(oMarker.marker_data)
 
-            oMarker.pixel_size = 12
-            Assert.assertEqual(12, oMarker.pixel_size)
+            oMarker.pixel_size = 1
+            Assert.assertEqual(1, oMarker.pixel_size)
+            oMarker.pixel_size = 1024
+            Assert.assertEqual(1024, oMarker.pixel_size)
             with pytest.raises(Exception, match=RegexSubstringMatch("invalid")):
-                oMarker.pixel_size = 1234
+                oMarker.pixel_size = 0
+            with pytest.raises(Exception, match=RegexSubstringMatch("invalid")):
+                oMarker.pixel_size = 1025
 
+            with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
+                oMarker.angle = 180
+
+            holdOrientationMode: "Graphics3DMarkerOrientation" = oMarker.orientation_mode
+
+            oMarker.orientation_mode = Graphics3DMarkerOrientation.NONE  # uncheck both checkboxes
+            Assert.assertEqual(Graphics3DMarkerOrientation.NONE, oMarker.orientation_mode)
+            # System.Windows.Forms.MessageBox.Show("none");
+
+            with pytest.raises(Exception, match=RegexSubstringMatch("set the orientation mode to angle")):
+                oMarker.rotate_from_north = True
+
+            oMarker.orientation_mode = Graphics3DMarkerOrientation.ANGLE  # check just the Rotate checkbox
+            Assert.assertEqual(Graphics3DMarkerOrientation.ANGLE, oMarker.orientation_mode)
+            # System.Windows.Forms.MessageBox.Show("angle");
+
+            oMarker.angle = -360
+            Assert.assertEqual(-360, oMarker.angle)
+            oMarker.angle = 360
+            Assert.assertEqual(360, oMarker.angle)
+            with pytest.raises(Exception, match=RegexSubstringMatch("invalid")):
+                oMarker.angle = -361
+            with pytest.raises(Exception, match=RegexSubstringMatch("invalid")):
+                oMarker.angle = 361
+
+            oMarker.rotate_from_north = True  # check Rotate and Rotate From North checkboxes
+            Assert.assertTrue(oMarker.rotate_from_north)
+            # System.Windows.Forms.MessageBox.Show("rotate from north");
+
+            oMarker.orientation_mode = (
+                Graphics3DMarkerOrientation.FOLLOW_DIRECTION
+            )  # check Rotate and Rotate To Follow checkboxes
+            Assert.assertEqual(Graphics3DMarkerOrientation.FOLLOW_DIRECTION, oMarker.orientation_mode)
+            # System.Windows.Forms.MessageBox.Show("follow dir");
+
+            with pytest.raises(Exception, match=RegexSubstringMatch("set the orientation mode to angle")):
+                oMarker.rotate_from_north = True
+
+            oMarker.orientation_mode = holdOrientationMode
+
+            oMarker.x_origin = Graphics3DMarkerOriginType.LEFT
+            Assert.assertEqual(Graphics3DMarkerOriginType.LEFT, oMarker.x_origin)
+            oMarker.x_origin = Graphics3DMarkerOriginType.CENTER
+            Assert.assertEqual(Graphics3DMarkerOriginType.CENTER, oMarker.x_origin)
             oMarker.x_origin = Graphics3DMarkerOriginType.RIGHT
             Assert.assertEqual(Graphics3DMarkerOriginType.RIGHT, oMarker.x_origin)
             with pytest.raises(Exception, match=RegexSubstringMatch("One or more arguments are invalid")):
                 oMarker.x_origin = Graphics3DMarkerOriginType.TOP
 
+            with pytest.raises(Exception, match=RegexSubstringMatch("One or more arguments are invalid")):
+                oMarker.x_origin = Graphics3DMarkerOriginType.BOTTOM
+            oMarker.y_origin = Graphics3DMarkerOriginType.TOP
+            Assert.assertEqual(Graphics3DMarkerOriginType.TOP, oMarker.y_origin)
+            oMarker.y_origin = Graphics3DMarkerOriginType.CENTER
+            Assert.assertEqual(Graphics3DMarkerOriginType.CENTER, oMarker.y_origin)
             oMarker.y_origin = Graphics3DMarkerOriginType.BOTTOM
             Assert.assertEqual(Graphics3DMarkerOriginType.BOTTOM, oMarker.y_origin)
+
             with pytest.raises(Exception, match=RegexSubstringMatch("One or more arguments are invalid")):
                 oMarker.y_origin = Graphics3DMarkerOriginType.LEFT
 
-            oMarker.orientation_mode = Graphics3DMarkerOrientation.NONE
-            Assert.assertEqual(Graphics3DMarkerOrientation.NONE, oMarker.orientation_mode)
-
-            with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
-                oMarker.angle = 1.23
-
-            oMarker.orientation_mode = Graphics3DMarkerOrientation.FOLLOW_DIRECTION
-            Assert.assertEqual(Graphics3DMarkerOrientation.FOLLOW_DIRECTION, oMarker.orientation_mode)
-
-            oMarker.angle = 1.23456
-            Assert.assertEqual(1.23456, oMarker.angle)
-            with pytest.raises(Exception, match=RegexSubstringMatch("invalid")):
-                oMarker.angle = 12.3
-
-            oMarker.orientation_mode = Graphics3DMarkerOrientation.ANGLE
-            Assert.assertEqual(Graphics3DMarkerOrientation.ANGLE, oMarker.orientation_mode)
-
-            oMarker.angle = 1.23456
-            Assert.assertEqual(1.23456, oMarker.angle)
-            with pytest.raises(Exception, match=RegexSubstringMatch("invalid")):
-                oMarker.angle = 12.3
-
-        self.Units.set_current_unit("AngleUnit", strAngleUnit)
+            with pytest.raises(Exception, match=RegexSubstringMatch("One or more arguments are invalid")):
+                oMarker.y_origin = Graphics3DMarkerOriginType.RIGHT
+            self.Units.set_current_unit("AngleUnit", strAngleUnit)
 
     # endregion
 
@@ -2841,46 +2929,48 @@ class EarlyBoundTests(TestBase):
         TestBase.logger.WriteLine4("\tThe new IsVisible flag is: {0}", oTrack.show_graphics)
         Assert.assertEqual(False, oTrack.show_graphics)
 
-        TestBase.Application.begin_update()
+        try:
+            TestBase.Application.begin_update()
 
-        # Marker (read-only)
-        self.VOTrackMarkerHelper(oTrack.marker, True)
-        # Point (read-only)
-        self.VOTrackPointHelper(oTrack.point, True)
-        # Model (read-only)
-        self.VOTrackModelHelper(oTrack.model, True)
-        # Label (read-only)
-        oOLHelper = VOOffsetLabelHelper(self.Units)
-        oOLHelper.Run(oTrack.label, True)
-        # SwapDistances (read-only)
-        self.VOTrackSwapDistancesHelper(oTrack.swap_distances, True)
+            # Marker (read-only)
+            self.VOTrackMarkerHelper(oTrack.marker, True)
+            # Point (read-only)
+            self.VOTrackPointHelper(oTrack.point, True)
+            # Model (read-only)
+            self.VOTrackModelHelper(oTrack.model, True)
+            # Label (read-only)
+            oOLHelper = VOOffsetLabelHelper(self.Units)
+            oOLHelper.Run(oTrack.label, True)
+            # SwapDistances (read-only)
+            self.VOTrackSwapDistancesHelper(oTrack.swap_distances, True)
 
-        # IsVisible (true)
-        oTrack.show_graphics = True
-        TestBase.logger.WriteLine4("\tThe new IsVisible flag is: {0}", oTrack.show_graphics)
-        Assert.assertEqual(True, oTrack.show_graphics)
-        # Marker
-        self.VOTrackMarkerHelper(oTrack.marker, False)
-        # Point
-        self.VOTrackPointHelper(oTrack.point, False)
-        # Model
-        self.VOTrackModelHelper(oTrack.model, False)
-        # Label
-        oOLHelper.Run(oTrack.label, False)
-        # SwapDistances
-        self.VOTrackSwapDistancesHelper(oTrack.swap_distances, False)
-        # RangeContours
-        oRCHelper = VORangeContoursHelper(self.Units)
-        oRCHelper.Run(oTrack.range_contours)
-        # DropLines
-        self.VOTrackDropLinesHelper(oTrack.drop_lines)
+            # IsVisible (true)
+            oTrack.show_graphics = True
+            TestBase.logger.WriteLine4("\tThe new IsVisible flag is: {0}", oTrack.show_graphics)
+            Assert.assertEqual(True, oTrack.show_graphics)
+            # Marker
+            self.VOTrackMarkerHelper(oTrack.marker, False)
+            # Point
+            self.VOTrackPointHelper(oTrack.point, False)
+            # Model
+            self.VOTrackModelHelper(oTrack.model, False)
+            # Label
+            oOLHelper.Run(oTrack.label, False)
+            # SwapDistances
+            self.VOTrackSwapDistancesHelper(oTrack.swap_distances, False)
+            # RangeContours
+            oRCHelper = VORangeContoursHelper(self.Units)
+            oRCHelper.Run(oTrack.range_contours)
+            # DropLines
+            self.VOTrackDropLinesHelper(oTrack.drop_lines)
 
-        oTrack.should_fade_over_trail_time = True
-        Assert.assertTrue(oTrack.should_fade_over_trail_time)
-        oTrack.should_fade_over_trail_time = False
-        Assert.assertFalse(oTrack.should_fade_over_trail_time)
+            oTrack.should_fade_over_trail_time = True
+            Assert.assertTrue(oTrack.should_fade_over_trail_time)
+            oTrack.should_fade_over_trail_time = False
+            Assert.assertFalse(oTrack.should_fade_over_trail_time)
 
-        TestBase.Application.end_update()
+        finally:
+            TestBase.Application.end_update()
 
         TestBase.logger.WriteLine("----- MTO VO DEFAULT TRACK ----- END -----")
 

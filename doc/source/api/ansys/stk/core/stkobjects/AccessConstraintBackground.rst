@@ -3,7 +3,7 @@ AccessConstraintBackground
 
 .. py:class:: ansys.stk.core.stkobjects.AccessConstraintBackground
 
-   Bases: :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`
+   Bases: :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`, :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint2`
 
    Class related to the Background constraint, which constrains access periods based on whether the Earth is or is not in the background.
 

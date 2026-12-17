@@ -31,7 +31,7 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkdesktop.STKDesktopApplication.set_grpc_options`
               - Set advanced-usage options for the gRPC client.
             * - :py:attr:`~ansys.stk.core.stkdesktop.STKDesktopApplication.shutdown`
-              - Close this STK Desktop instance (or detach if the instance was obtained through STKDesktop.AttachToApplication()).
+              - Close this STK Desktop instance.
 
 .. tab-set::
 
@@ -119,7 +119,7 @@ Method detail
 .. py:method:: shutdown(self) -> None
     :canonical: ansys.stk.core.stkdesktop.STKDesktopApplication.shutdown
 
-    Close this STK Desktop instance (or detach if the instance was obtained through STKDesktop.AttachToApplication()).
+    Close this STK Desktop instance.
 
     :Returns:
 

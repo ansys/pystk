@@ -38,6 +38,10 @@ Overview
               - Is the named constraint supported for this object.
             * - :py:attr:`~ansys.stk.core.stkobjects.AccessConstraintCollection.item`
               - Return an AccessConstraint interface using an index.
+            * - :py:attr:`~ansys.stk.core.stkobjects.AccessConstraintCollection.remove_all`
+              - Remove all items from the collection.
+            * - :py:attr:`~ansys.stk.core.stkobjects.AccessConstraintCollection.remove_by_index`
+              - Remove an item given an index.
             * - :py:attr:`~ansys.stk.core.stkobjects.AccessConstraintCollection.remove_constraint`
               - Remove a constraint from the collection.
             * - :py:attr:`~ansys.stk.core.stkobjects.AccessConstraintCollection.remove_named_constraint`
@@ -250,6 +254,29 @@ Method detail
     :Returns:
 
         :obj:`~IAccessConstraint`
+
+.. py:method:: remove_all(self) -> None
+    :canonical: ansys.stk.core.stkobjects.AccessConstraintCollection.remove_all
+
+    Remove all items from the collection.
+
+    :Returns:
+
+        :obj:`~None`
+
+.. py:method:: remove_by_index(self, index: int) -> None
+    :canonical: ansys.stk.core.stkobjects.AccessConstraintCollection.remove_by_index
+
+    Remove an item given an index.
+
+    :Parameters:
+
+        **index** : :obj:`~int`
+
+
+    :Returns:
+
+        :obj:`~None`
 
 .. py:method:: remove_constraint(self, constraint: AccessConstraintType) -> None
     :canonical: ansys.stk.core.stkobjects.AccessConstraintCollection.remove_constraint

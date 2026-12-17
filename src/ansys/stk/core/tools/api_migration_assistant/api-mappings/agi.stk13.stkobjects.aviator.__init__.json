@@ -7815,6 +7815,46 @@
             "NewName": "get_as_procedure"
         },
         {
+            "ParentScope": "IAgAvtrProcedureBasicManeuver",
+            "OldName": "StopMaxAlt",
+            "NewName": "stop_max_altitude"
+        },
+        {
+            "ParentScope": "IAgAvtrProcedureBasicManeuver",
+            "OldName": "UseStopMaxAlt",
+            "NewName": "use_stop_max_altitude"
+        },
+        {
+            "ParentScope": "IAgAvtrProcedureBasicManeuver",
+            "OldName": "StopMinAlt",
+            "NewName": "stop_min_altitude"
+        },
+        {
+            "ParentScope": "IAgAvtrProcedureBasicManeuver",
+            "OldName": "UseStopMinAlt",
+            "NewName": "use_stop_min_altitude"
+        },
+        {
+            "ParentScope": "IAgAvtrProcedureBasicManeuver",
+            "OldName": "StopClimbAlt",
+            "NewName": "stop_climb_altitude"
+        },
+        {
+            "ParentScope": "IAgAvtrProcedureBasicManeuver",
+            "OldName": "UseStopClimbAlt",
+            "NewName": "use_stop_climb_altitude"
+        },
+        {
+            "ParentScope": "IAgAvtrProcedureBasicManeuver",
+            "OldName": "StopDescentAlt",
+            "NewName": "stop_descent_altitude"
+        },
+        {
+            "ParentScope": "IAgAvtrProcedureBasicManeuver",
+            "OldName": "UseStopDescentAlt",
+            "NewName": "use_stop_descent_altitude"
+        },
+        {
             "ParentScope": "IAgAvtrSiteWaypoint",
             "OldName": "Latitude",
             "NewName": "latitude"

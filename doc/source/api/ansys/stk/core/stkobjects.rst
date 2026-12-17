@@ -40,6 +40,9 @@ Summary
             * - :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`
               - AccessConstraint used to access the AccessConstraint attributes.
 
+            * - :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint2`
+              - Extend the AccessConstraint attributes.
+
             * - :py:class:`~ansys.stk.core.stkobjects.IAccessConstraintMinMaxBase`
               - Access Constraint used for min/max constraints.
 
@@ -58,6 +61,9 @@ Summary
             * - :py:class:`~ansys.stk.core.stkobjects.IAntennaContour`
               - IAntennaContour Interface for a antenna's contour properties.
 
+            * - :py:class:`~ansys.stk.core.stkobjects.IAntennaFarFieldDataPatternSource`
+              - Provide access to the properties for exporting antenna far field pattern data to an Ansys FFD formatted text file.
+
             * - :py:class:`~ansys.stk.core.stkobjects.IAntennaHFSSDesign`
               - Provide access to the properties and methods defining an HFSS design.
 
@@ -66,6 +72,15 @@ Summary
 
             * - :py:class:`~ansys.stk.core.stkobjects.IAntennaModelOpticalSimple`
               - Provide access to the properties and methods defining a simple optical antenna model.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.IAntennaVolumeColoringMethod`
+              - Provide access to the properties of the antenna volume coloring method.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.IAntennaVolumeGeneratorFactory`
+              - Provide an interface for constructing antenna volume generators.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.IAntennaVolumeGridDefinitionMethod`
+              - Provide access to the properties of the antenna volume grid definition method.
 
             * - :py:class:`~ansys.stk.core.stkobjects.IAreaTypeData`
               - Base interface IAreaTypeData. AreaTypePatternCollection and AreaTypeEllipse derive from it.
@@ -179,6 +194,9 @@ Summary
               - IFigureOfMeritDefinitionData.
 
             * - :py:class:`~ansys.stk.core.stkobjects.IFigureOfMeritDefinitionDilutionOfPrecision`
+              - Dilution Of Precision Figure of Merit.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.IFigureOfMeritDefinitionDilutionOfPrecision2`
               - Dilution Of Precision Figure of Merit.
 
             * - :py:class:`~ansys.stk.core.stkobjects.IFigureOfMeritDefinitionResponseTime`
@@ -356,7 +374,7 @@ Summary
               - Provide access to the properties and methods defining a scattering point provider.
 
             * - :py:class:`~ansys.stk.core.stkobjects.ISensorPattern`
-              - Base interface ISensorPattern. SensorComplexConicPattern, SensorCustomPattern, SensorHalfPowerPattern, SensorRectangularPattern, SensorSARPattern, SensorEOIRPattern and SensorSimpleConicPattern implement this interface.
+              - Base interface ISensorPattern. SensorComplexConicPattern, SensorCustomPattern, SensorHalfPowerPattern, SensorRectangularPattern, SensorSARPattern, SensorSARProjectionPattern, SensorEOIRPattern and SensorSimpleConicPattern implement this interface.
 
             * - :py:class:`~ansys.stk.core.stkobjects.ISensorPointing`
               - Base interface ISensorPointing. SensorPointing3DModel, SensorPointingExternal, SensorPointingFixed, SensorPointingFixedInAxes, SensorPointingGrazingAltitude, SensorPointingTargeted, SensorPointingAlongVector and SensorPointingSchedule implement this interface.
@@ -710,6 +728,9 @@ Summary
             * - :py:class:`~ansys.stk.core.stkobjects.AntennaHFSSDesign`
               - Class defining an HFSS design.
 
+            * - :py:class:`~ansys.stk.core.stkobjects.AntennaHFSSDesignBladeMonopole`
+              - Class defining an HFSS blade monopole design.
+
             * - :py:class:`~ansys.stk.core.stkobjects.AntennaHFSSDesignHelixQuadrifilarShort`
               - Class defining an HFSS helix quadrifilar short design.
 
@@ -890,8 +911,17 @@ Summary
             * - :py:class:`~ansys.stk.core.stkobjects.AntennaSystem`
               - Class defining an antenna system.
 
+            * - :py:class:`~ansys.stk.core.stkobjects.AntennaVolumeColoringMethodColorRamp`
+              - Class defining the antenna volume coloring method.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.AntennaVolumeGenerator`
+              - Class defining the antenna object.
+
             * - :py:class:`~ansys.stk.core.stkobjects.AntennaVolumeGraphics`
               - Class defining 3D Volume Graphics properties of a Antenna.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.AntennaVolumeGridDefinitionMethodPolar`
+              - Class defining the antenna volume coloring method.
 
             * - :py:class:`~ansys.stk.core.stkobjects.AntennaVolumeLevel`
               - Class defining an antenna volume level.
@@ -1069,6 +1099,9 @@ Summary
 
             * - :py:class:`~ansys.stk.core.stkobjects.BeerBouguerLambertLawLayerCollection`
               - Class defining collection of Beer-Bouguer-Lamber Law atmosphere layers.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.BoresightGraphics`
+              - Class defining the 2D Boresight Graphics properties of a Sensor, Transmitter, Radar, etc.
 
             * - :py:class:`~ansys.stk.core.stkobjects.CentralBody`
               - A central body coclass.
@@ -3023,6 +3056,12 @@ Summary
             * - :py:class:`~ansys.stk.core.stkobjects.ScenarioEarthData`
               - Class defining the Earth Orientation Parameters of a Scenario.
 
+            * - :py:class:`~ansys.stk.core.stkobjects.ScenarioFont`
+              - Font properties for Scenario Graphics.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.ScenarioFonts`
+              - Class to access font properties for Scenario Graphics.
+
             * - :py:class:`~ansys.stk.core.stkobjects.ScenarioGraphics`
               - Class defining the 2D Graphics properties of a Scenario.
 
@@ -3148,6 +3187,12 @@ Summary
 
             * - :py:class:`~ansys.stk.core.stkobjects.SensorSARPattern`
               - Class defining the Synthetic Aperture Radar (SAR) pattern for a Sensor.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.SensorSARProjectionPattern`
+              - Class defining the Synthetic Aperture Radar (SAR) Projection pattern for a Sensor.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.SensorSARProjectionSide`
+              - Class defining the side settings for a SAR Projection pattern sensor
 
             * - :py:class:`~ansys.stk.core.stkobjects.SensorSimpleConicPattern`
               - Class defining the simple conic pattern for a Sensor.
@@ -3289,6 +3334,48 @@ Summary
 
             * - :py:class:`~ansys.stk.core.stkobjects.STKObjectRoot`
               - Top-level object in the Object Model Hierarchy.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.STKPreferencesCesiumIonAccessToken`
+              - Class defining an cesium ion access token.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.STKPreferencesCesiumIonAccessTokensCollection`
+              - Class defining the cesium ion access token collection.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.STKPreferencesCesiumIonConfiguration`
+              - Class defining an cesium ion config.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.STKPreferencesCesiumIonConfigurationsCollection`
+              - Class defining the cesium ion config collection.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.STKPreferencesDataServices`
+              - Allow configuring data services preferences.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.STKPreferencesGoogleMaps`
+              - Allow configuring Google Maps preferences.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.STKPreferencesGPSPropagator`
+              - Allow configuring GPS propagator defaults preferences.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.STKPreferencesGrpcServer`
+              - Allow configuring gRPPC server preferences.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.STKPreferencesMinerva`
+              - Allow configuring Minerva preferences.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.STKPreferencesPropagatorDefaults`
+              - Allow configuring propagator defaults preferences.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.STKPreferencesSGP4Propagator`
+              - Allow configuring SGP4 propagator defaults preferences.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.STKPreferencesStandardObjectDataService`
+              - Class defining an standard object data item.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.STKPreferencesStandardObjectDataServicesCollection`
+              - Class defining the standard object data collection.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.STKPreferencesTerrainServer`
+              - Allow configuring terrain server preferences.
 
             * - :py:class:`~ansys.stk.core.stkobjects.Subset`
               - The Subset class.
@@ -4173,6 +4260,12 @@ Summary
             * - :py:class:`~ansys.stk.core.stkobjects.AntennaModelType`
               - Antenna model types.
 
+            * - :py:class:`~ansys.stk.core.stkobjects.AntennaVolumeColoringMethodType`
+              - Antenna Volume coloring method.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.AntennaVolumeGridDefinitionMethodType`
+              - Antenna Volume grid definition method.
+
             * - :py:class:`~ansys.stk.core.stkobjects.AreaType`
               - Methods of defining the area target's boundaries.
 
@@ -4241,6 +4334,9 @@ Summary
 
             * - :py:class:`~ansys.stk.core.stkobjects.ChainGraphics2DNetworkDataMode`
               - Chain graphics network data mode, show percentage or data rate usage.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.ChainNetworkThroughputType`
+              - Chain network throughput type.
 
             * - :py:class:`~ansys.stk.core.stkobjects.ChainOptimalStrandCalculationScalarMetricType`
               - Chain optimal strand calculation scalar type.
@@ -4513,6 +4609,9 @@ Summary
               - Options for the VORefCrdn Type.
 
             * - :py:class:`~ansys.stk.core.stkobjects.GPSAttitudeModelType`
+              - Do not use this enumeration, as it is deprecated. Use GPSAttitudeModelType2 instead. GPS attitude profile model types.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.GPSAttitudeModelType2`
               - GPS attitude profile model types.
 
             * - :py:class:`~ansys.stk.core.stkobjects.GPSReferenceWeek`
@@ -4653,6 +4752,9 @@ Summary
             * - :py:class:`~ansys.stk.core.stkobjects.MTOVisibilityMode`
               - MTO Visibility Mode.
 
+            * - :py:class:`~ansys.stk.core.stkobjects.MultipathBoundingBoxMode`
+              - Multi-path's bounding box mode.
+
             * - :py:class:`~ansys.stk.core.stkobjects.NoiseTemperatureComputeType`
               - System noise temperature compute type.
 
@@ -4701,11 +4803,23 @@ Summary
             * - :py:class:`~ansys.stk.core.stkobjects.PropagatorDisplayCoordinateType`
               - Propagator Display Coordinate Types.
 
+            * - :py:class:`~ansys.stk.core.stkobjects.PropagatorGPSRetrieveMode`
+              - Determine the GPS retrieve mode for propagator.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.PropagatorSGP4RetrieveMode`
+              - Determine the SGP4 retrieve mode for propagator.
+
             * - :py:class:`~ansys.stk.core.stkobjects.PropagatorSGP4SwitchMethod`
               - TLE Switch method for the SGP4 propagator.
 
+            * - :py:class:`~ansys.stk.core.stkobjects.PropagatorSwitchMode`
+              - Determine the switch mode for propagator.
+
             * - :py:class:`~ansys.stk.core.stkobjects.PropagatorType`
               - Vehicle propagators (available for vehicle types listed in parentheses).
+
+            * - :py:class:`~ansys.stk.core.stkobjects.PropagatorUpdateMode`
+              - Determine the update mode for propagator.
 
             * - :py:class:`~ansys.stk.core.stkobjects.PulseWidthMode`
               - Radar search/track pulse width modes.
@@ -4806,6 +4920,9 @@ Summary
             * - :py:class:`~ansys.stk.core.stkobjects.ScenarioEndLoopType`
               - Scenario animation cycle options.
 
+            * - :py:class:`~ansys.stk.core.stkobjects.ScenarioPointSize`
+              - Font size in points.
+
             * - :py:class:`~ansys.stk.core.stkobjects.ScenarioRefreshDeltaType`
               - Scenario animation refresh update options.
 
@@ -4857,6 +4974,9 @@ Summary
             * - :py:class:`~ansys.stk.core.stkobjects.SensorEOIRJitterType`
               - EOIR jitter type.
 
+            * - :py:class:`~ansys.stk.core.stkobjects.SensorEOIROverSampleFactor`
+              - EOIR : over sample factor settings.
+
             * - :py:class:`~ansys.stk.core.stkobjects.SensorEOIRProcessingLevelType`
               - EOIR processing levels.
 
@@ -4898,6 +5018,12 @@ Summary
 
             * - :py:class:`~ansys.stk.core.stkobjects.SensorRefractionType`
               - Sensor refraction models.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.SensorSARProjectionReferenceDirection`
+              - Options for specifying the forward direction for the SAR Projection sensor field of view pattern.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.SensorSARProjectionSideEnabled`
+              - Options for specifying the sides that are enabled in the SAR Projection sensor field of view pattern.
 
             * - :py:class:`~ansys.stk.core.stkobjects.SensorScanMode`
               - Options for the Sensor Spinning Scan Mode.
@@ -4952,6 +5078,9 @@ Summary
 
             * - :py:class:`~ansys.stk.core.stkobjects.StatisticType`
               - The different statistics that might be available for a data set.
+
+            * - :py:class:`~ansys.stk.core.stkobjects.STKGrpcAuthenticationMode`
+              - Determine the authentication mode for the gRPC server.
 
             * - :py:class:`~ansys.stk.core.stkobjects.STKObjectType`
               - STK objects.
@@ -5245,15 +5374,20 @@ The following is an overview of the classes, interfaces and enumerations of the 
 
      IAccessAdvanced<stkobjects/IAccessAdvanced>
      IAccessConstraint<stkobjects/IAccessConstraint>
+     IAccessConstraint2<stkobjects/IAccessConstraint2>
      IAccessConstraintMinMaxBase<stkobjects/IAccessConstraintMinMaxBase>
      IAccessInterval<stkobjects/IAccessInterval>
      IAnimation<stkobjects/IAnimation>
      IAntennaBeam<stkobjects/IAntennaBeam>
      IAntennaBeamSelectionStrategy<stkobjects/IAntennaBeamSelectionStrategy>
      IAntennaContour<stkobjects/IAntennaContour>
+     IAntennaFarFieldDataPatternSource<stkobjects/IAntennaFarFieldDataPatternSource>
      IAntennaHFSSDesign<stkobjects/IAntennaHFSSDesign>
      IAntennaModel<stkobjects/IAntennaModel>
      IAntennaModelOpticalSimple<stkobjects/IAntennaModelOpticalSimple>
+     IAntennaVolumeColoringMethod<stkobjects/IAntennaVolumeColoringMethod>
+     IAntennaVolumeGeneratorFactory<stkobjects/IAntennaVolumeGeneratorFactory>
+     IAntennaVolumeGridDefinitionMethod<stkobjects/IAntennaVolumeGridDefinitionMethod>
      IAreaTypeData<stkobjects/IAreaTypeData>
      IAtmosphericAbsorptionModel<stkobjects/IAtmosphericAbsorptionModel>
      IAtmosphericAbsorptionModelTIREM<stkobjects/IAtmosphericAbsorptionModelTIREM>
@@ -5292,6 +5426,7 @@ The following is an overview of the classes, interfaces and enumerations of the 
      IFigureOfMeritDefinitionCompute<stkobjects/IFigureOfMeritDefinitionCompute>
      IFigureOfMeritDefinitionData<stkobjects/IFigureOfMeritDefinitionData>
      IFigureOfMeritDefinitionDilutionOfPrecision<stkobjects/IFigureOfMeritDefinitionDilutionOfPrecision>
+     IFigureOfMeritDefinitionDilutionOfPrecision2<stkobjects/IFigureOfMeritDefinitionDilutionOfPrecision2>
      IFigureOfMeritDefinitionResponseTime<stkobjects/IFigureOfMeritDefinitionResponseTime>
      IFigureOfMeritGraphics2DAttributes<stkobjects/IFigureOfMeritGraphics2DAttributes>
      IFigureOfMeritGraphics2DContours<stkobjects/IFigureOfMeritGraphics2DContours>
@@ -5472,6 +5607,7 @@ The following is an overview of the classes, interfaces and enumerations of the 
      AntennaGraphics<stkobjects/AntennaGraphics>
      AntennaGraphics3D<stkobjects/AntennaGraphics3D>
      AntennaHFSSDesign<stkobjects/AntennaHFSSDesign>
+     AntennaHFSSDesignBladeMonopole<stkobjects/AntennaHFSSDesignBladeMonopole>
      AntennaHFSSDesignHelixQuadrifilarShort<stkobjects/AntennaHFSSDesignHelixQuadrifilarShort>
      AntennaHFSSDesignSlotGap<stkobjects/AntennaHFSSDesignSlotGap>
      AntennaHFSSDesignWireDipole<stkobjects/AntennaHFSSDesignWireDipole>
@@ -5532,7 +5668,10 @@ The following is an overview of the classes, interfaces and enumerations of the 
      AntennaModelTicraGRASPFormat<stkobjects/AntennaModelTicraGRASPFormat>
      AntennaNoiseTemperature<stkobjects/AntennaNoiseTemperature>
      AntennaSystem<stkobjects/AntennaSystem>
+     AntennaVolumeColoringMethodColorRamp<stkobjects/AntennaVolumeColoringMethodColorRamp>
+     AntennaVolumeGenerator<stkobjects/AntennaVolumeGenerator>
      AntennaVolumeGraphics<stkobjects/AntennaVolumeGraphics>
+     AntennaVolumeGridDefinitionMethodPolar<stkobjects/AntennaVolumeGridDefinitionMethodPolar>
      AntennaVolumeLevel<stkobjects/AntennaVolumeLevel>
      AntennaVolumeLevelCollection<stkobjects/AntennaVolumeLevelCollection>
      AreaTarget<stkobjects/AreaTarget>
@@ -5592,6 +5731,7 @@ The following is an overview of the classes, interfaces and enumerations of the 
      BeamformerUniform<stkobjects/BeamformerUniform>
      BeerBouguerLambertLawLayer<stkobjects/BeerBouguerLambertLawLayer>
      BeerBouguerLambertLawLayerCollection<stkobjects/BeerBouguerLambertLawLayerCollection>
+     BoresightGraphics<stkobjects/BoresightGraphics>
      CentralBody<stkobjects/CentralBody>
      CentralBodyCollection<stkobjects/CentralBodyCollection>
      CentralBodyEllipsoid<stkobjects/CentralBodyEllipsoid>
@@ -6243,6 +6383,8 @@ The following is an overview of the classes, interfaces and enumerations of the 
      ScenarioDatabase<stkobjects/ScenarioDatabase>
      ScenarioDatabaseCollection<stkobjects/ScenarioDatabaseCollection>
      ScenarioEarthData<stkobjects/ScenarioEarthData>
+     ScenarioFont<stkobjects/ScenarioFont>
+     ScenarioFonts<stkobjects/ScenarioFonts>
      ScenarioGraphics<stkobjects/ScenarioGraphics>
      ScenarioGraphics3D<stkobjects/ScenarioGraphics3D>
      ScenarioSpaceEnvironment<stkobjects/ScenarioSpaceEnvironment>
@@ -6285,6 +6427,8 @@ The following is an overview of the classes, interfaces and enumerations of the 
      SensorProjectionObjectAltitude<stkobjects/SensorProjectionObjectAltitude>
      SensorRectangularPattern<stkobjects/SensorRectangularPattern>
      SensorSARPattern<stkobjects/SensorSARPattern>
+     SensorSARProjectionPattern<stkobjects/SensorSARProjectionPattern>
+     SensorSARProjectionSide<stkobjects/SensorSARProjectionSide>
      SensorSimpleConicPattern<stkobjects/SensorSimpleConicPattern>
      SensorTarget<stkobjects/SensorTarget>
      SensorTargetCollection<stkobjects/SensorTargetCollection>
@@ -6332,6 +6476,20 @@ The following is an overview of the classes, interfaces and enumerations of the 
      STKObjectModelContext<stkobjects/STKObjectModelContext>
      STKObjectPreDeleteEventArguments<stkobjects/STKObjectPreDeleteEventArguments>
      STKObjectRoot<stkobjects/STKObjectRoot>
+     STKPreferencesCesiumIonAccessToken<stkobjects/STKPreferencesCesiumIonAccessToken>
+     STKPreferencesCesiumIonAccessTokensCollection<stkobjects/STKPreferencesCesiumIonAccessTokensCollection>
+     STKPreferencesCesiumIonConfiguration<stkobjects/STKPreferencesCesiumIonConfiguration>
+     STKPreferencesCesiumIonConfigurationsCollection<stkobjects/STKPreferencesCesiumIonConfigurationsCollection>
+     STKPreferencesDataServices<stkobjects/STKPreferencesDataServices>
+     STKPreferencesGoogleMaps<stkobjects/STKPreferencesGoogleMaps>
+     STKPreferencesGPSPropagator<stkobjects/STKPreferencesGPSPropagator>
+     STKPreferencesGrpcServer<stkobjects/STKPreferencesGrpcServer>
+     STKPreferencesMinerva<stkobjects/STKPreferencesMinerva>
+     STKPreferencesPropagatorDefaults<stkobjects/STKPreferencesPropagatorDefaults>
+     STKPreferencesSGP4Propagator<stkobjects/STKPreferencesSGP4Propagator>
+     STKPreferencesStandardObjectDataService<stkobjects/STKPreferencesStandardObjectDataService>
+     STKPreferencesStandardObjectDataServicesCollection<stkobjects/STKPreferencesStandardObjectDataServicesCollection>
+     STKPreferencesTerrainServer<stkobjects/STKPreferencesTerrainServer>
      Subset<stkobjects/Subset>
      Swath<stkobjects/Swath>
      SystemNoiseTemperature<stkobjects/SystemNoiseTemperature>
@@ -6630,6 +6788,8 @@ The following is an overview of the classes, interfaces and enumerations of the 
     ≔ AntennaModelCosecantSquaredSidelobeType<stkobjects/AntennaModelCosecantSquaredSidelobeType>
     ≔ AntennaModelInputType<stkobjects/AntennaModelInputType>
     ≔ AntennaModelType<stkobjects/AntennaModelType>
+    ≔ AntennaVolumeColoringMethodType<stkobjects/AntennaVolumeColoringMethodType>
+    ≔ AntennaVolumeGridDefinitionMethodType<stkobjects/AntennaVolumeGridDefinitionMethodType>
     ≔ AreaType<stkobjects/AreaType>
     ≔ AtmosphericAbsorptionModelType<stkobjects/AtmosphericAbsorptionModelType>
     ≔ AtmosphericDensityModel<stkobjects/AtmosphericDensityModel>
@@ -6653,6 +6813,7 @@ The following is an overview of the classes, interfaces and enumerations of the 
     ≔ ChainConstellationConstraintsMode<stkobjects/ChainConstellationConstraintsMode>
     ≔ ChainCoverageAssetMode<stkobjects/ChainCoverageAssetMode>
     ≔ ChainGraphics2DNetworkDataMode<stkobjects/ChainGraphics2DNetworkDataMode>
+    ≔ ChainNetworkThroughputType<stkobjects/ChainNetworkThroughputType>
     ≔ ChainOptimalStrandCalculationScalarMetricType<stkobjects/ChainOptimalStrandCalculationScalarMetricType>
     ≔ ChainOptimalStrandCompareStrandsType<stkobjects/ChainOptimalStrandCompareStrandsType>
     ≔ ChainOptimalStrandLinkCompareType<stkobjects/ChainOptimalStrandLinkCompareType>
@@ -6744,6 +6905,7 @@ The following is an overview of the classes, interfaces and enumerations of the 
     ≔ GeodeticSize<stkobjects/GeodeticSize>
     ≔ GeometricElementType<stkobjects/GeometricElementType>
     ≔ GPSAttitudeModelType<stkobjects/GPSAttitudeModelType>
+    ≔ GPSAttitudeModelType2<stkobjects/GPSAttitudeModelType2>
     ≔ GPSReferenceWeek<stkobjects/GPSReferenceWeek>
     ≔ Graphics3DACAPCoefficientDataType<stkobjects/Graphics3DACAPCoefficientDataType>
     ≔ Graphics3DACAPSolarActivityConfigurationType<stkobjects/Graphics3DACAPSolarActivityConfigurationType>
@@ -6790,6 +6952,7 @@ The following is an overview of the classes, interfaces and enumerations of the 
     ≔ MTORangeMode<stkobjects/MTORangeMode>
     ≔ MTOTrackEvaluationType<stkobjects/MTOTrackEvaluationType>
     ≔ MTOVisibilityMode<stkobjects/MTOVisibilityMode>
+    ≔ MultipathBoundingBoxMode<stkobjects/MultipathBoundingBoxMode>
     ≔ NoiseTemperatureComputeType<stkobjects/NoiseTemperatureComputeType>
     ≔ NoiseTemperatureMethod<stkobjects/NoiseTemperatureMethod>
     ≔ NoteShowType<stkobjects/NoteShowType>
@@ -6806,8 +6969,12 @@ The following is an overview of the classes, interfaces and enumerations of the 
     ≔ PRFMode<stkobjects/PRFMode>
     ≔ ProjectionHorizontalDatumType<stkobjects/ProjectionHorizontalDatumType>
     ≔ PropagatorDisplayCoordinateType<stkobjects/PropagatorDisplayCoordinateType>
+    ≔ PropagatorGPSRetrieveMode<stkobjects/PropagatorGPSRetrieveMode>
+    ≔ PropagatorSGP4RetrieveMode<stkobjects/PropagatorSGP4RetrieveMode>
     ≔ PropagatorSGP4SwitchMethod<stkobjects/PropagatorSGP4SwitchMethod>
+    ≔ PropagatorSwitchMode<stkobjects/PropagatorSwitchMode>
     ≔ PropagatorType<stkobjects/PropagatorType>
+    ≔ PropagatorUpdateMode<stkobjects/PropagatorUpdateMode>
     ≔ PulseWidthMode<stkobjects/PulseWidthMode>
     ≔ RadarActivityType<stkobjects/RadarActivityType>
     ≔ RadarContinuousWaveAnalysisMode<stkobjects/RadarContinuousWaveAnalysisMode>
@@ -6841,6 +7008,7 @@ The following is an overview of the classes, interfaces and enumerations of the 
     ≔ ScatteringPointProviderType<stkobjects/ScatteringPointProviderType>
     ≔ Scenario3dPointSize<stkobjects/Scenario3dPointSize>
     ≔ ScenarioEndLoopType<stkobjects/ScenarioEndLoopType>
+    ≔ ScenarioPointSize<stkobjects/ScenarioPointSize>
     ≔ ScenarioRefreshDeltaType<stkobjects/ScenarioRefreshDeltaType>
     ≔ ScenarioTimeStepType<stkobjects/ScenarioTimeStepType>
     ≔ SensorAltitudeCrossingDirection<stkobjects/SensorAltitudeCrossingDirection>
@@ -6858,6 +7026,7 @@ The following is an overview of the classes, interfaces and enumerations of the 
     ≔ SensorEOIRBandSpectralShape<stkobjects/SensorEOIRBandSpectralShape>
     ≔ SensorEOIRBandWavelengthType<stkobjects/SensorEOIRBandWavelengthType>
     ≔ SensorEOIRJitterType<stkobjects/SensorEOIRJitterType>
+    ≔ SensorEOIROverSampleFactor<stkobjects/SensorEOIROverSampleFactor>
     ≔ SensorEOIRProcessingLevelType<stkobjects/SensorEOIRProcessingLevelType>
     ≔ SensorEOIRScanMode<stkobjects/SensorEOIRScanMode>
     ≔ SensorGraphics3DInheritFrom2D<stkobjects/SensorGraphics3DInheritFrom2D>
@@ -6872,6 +7041,8 @@ The following is an overview of the classes, interfaces and enumerations of the 
     ≔ SensorPointingTargetedBoresightType<stkobjects/SensorPointingTargetedBoresightType>
     ≔ SensorProjectionDistanceType<stkobjects/SensorProjectionDistanceType>
     ≔ SensorRefractionType<stkobjects/SensorRefractionType>
+    ≔ SensorSARProjectionReferenceDirection<stkobjects/SensorSARProjectionReferenceDirection>
+    ≔ SensorSARProjectionSideEnabled<stkobjects/SensorSARProjectionSideEnabled>
     ≔ SensorScanMode<stkobjects/SensorScanMode>
     ≔ SolarRadiationPressureModelType<stkobjects/SolarRadiationPressureModelType>
     ≔ SolarRadiationPressureShadowModelType<stkobjects/SolarRadiationPressureShadowModelType>
@@ -6890,6 +7061,7 @@ The following is an overview of the classes, interfaces and enumerations of the 
     ≔ SpiceInterpolation<stkobjects/SpiceInterpolation>
     ≔ StarReferenceFrame<stkobjects/StarReferenceFrame>
     ≔ StatisticType<stkobjects/StatisticType>
+    ≔ STKGrpcAuthenticationMode<stkobjects/STKGrpcAuthenticationMode>
     ≔ STKObjectType<stkobjects/STKObjectType>
     ≔ SurfaceLinesTerrain<stkobjects/SurfaceLinesTerrain>
     ≔ SurfaceReference<stkobjects/SurfaceReference>

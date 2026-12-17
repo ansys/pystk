@@ -19,15 +19,21 @@ Overview
             :widths: auto
 
             * - :py:attr:`~ansys.stk.core.stkobjects.RefractionModelSCFMethod.atmosphere_altitude`
+              - Do not use this property, as it is deprecated. Altitude of the atmosphere. Used to compute the knee bend point of the refracted path. Value is in meters.
+            * - :py:attr:`~ansys.stk.core.stkobjects.RefractionModelSCFMethod.atmosphere_altitude2`
               - Altitude of the atmosphere. Used to compute the knee bend point of the refracted path. Uses Distance Dimension.
             * - :py:attr:`~ansys.stk.core.stkobjects.RefractionModelSCFMethod.ceiling`
+              - Do not use this property, as it is deprecated. Refraction will be ignored if object altitude is higher than the ceiling. Value is in meters.
+            * - :py:attr:`~ansys.stk.core.stkobjects.RefractionModelSCFMethod.ceiling2`
               - Refraction will be ignored if object altitude is higher than the ceiling. Uses Distance Dimension.
             * - :py:attr:`~ansys.stk.core.stkobjects.RefractionModelSCFMethod.coefficients`
               - Get the polynomial coefficients.
             * - :py:attr:`~ansys.stk.core.stkobjects.RefractionModelSCFMethod.knee_bend_factor`
               - Used to compute the distance to the knee bend point of the refracted path. Dimensionless.
-            * - :py:attr:`~ansys.stk.core.stkobjects.RefractionModelSCFMethod.minimum_target_altitude`
+            * - :py:attr:`~ansys.stk.core.stkobjects.RefractionModelSCFMethod.min_target_altitude2`
               - Minimum altitude of target for which the refraction will be computed unless extrapolation is used. Uses Distance Dimension.
+            * - :py:attr:`~ansys.stk.core.stkobjects.RefractionModelSCFMethod.minimum_target_altitude`
+              - Do not use this property, as it is deprecated. Minimum altitude of target for which the refraction will be computed unless extrapolation is used. Value is in meters.
             * - :py:attr:`~ansys.stk.core.stkobjects.RefractionModelSCFMethod.refraction_index`
               - Index of refraction at the surface. Dimensionless.
             * - :py:attr:`~ansys.stk.core.stkobjects.RefractionModelSCFMethod.use_extrapolation`
@@ -51,10 +57,22 @@ Property detail
     :canonical: ansys.stk.core.stkobjects.RefractionModelSCFMethod.atmosphere_altitude
     :type: float
 
+    Do not use this property, as it is deprecated. Altitude of the atmosphere. Used to compute the knee bend point of the refracted path. Value is in meters.
+
+.. py:property:: atmosphere_altitude2
+    :canonical: ansys.stk.core.stkobjects.RefractionModelSCFMethod.atmosphere_altitude2
+    :type: float
+
     Altitude of the atmosphere. Used to compute the knee bend point of the refracted path. Uses Distance Dimension.
 
 .. py:property:: ceiling
     :canonical: ansys.stk.core.stkobjects.RefractionModelSCFMethod.ceiling
+    :type: float
+
+    Do not use this property, as it is deprecated. Refraction will be ignored if object altitude is higher than the ceiling. Value is in meters.
+
+.. py:property:: ceiling2
+    :canonical: ansys.stk.core.stkobjects.RefractionModelSCFMethod.ceiling2
     :type: float
 
     Refraction will be ignored if object altitude is higher than the ceiling. Uses Distance Dimension.
@@ -71,11 +89,17 @@ Property detail
 
     Used to compute the distance to the knee bend point of the refracted path. Dimensionless.
 
+.. py:property:: min_target_altitude2
+    :canonical: ansys.stk.core.stkobjects.RefractionModelSCFMethod.min_target_altitude2
+    :type: float
+
+    Minimum altitude of target for which the refraction will be computed unless extrapolation is used. Uses Distance Dimension.
+
 .. py:property:: minimum_target_altitude
     :canonical: ansys.stk.core.stkobjects.RefractionModelSCFMethod.minimum_target_altitude
     :type: float
 
-    Minimum altitude of target for which the refraction will be computed unless extrapolation is used. Uses Distance Dimension.
+    Do not use this property, as it is deprecated. Minimum altitude of target for which the refraction will be computed unless extrapolation is used. Value is in meters.
 
 .. py:property:: refraction_index
     :canonical: ansys.stk.core.stkobjects.RefractionModelSCFMethod.refraction_index

@@ -38,6 +38,8 @@ class GatorHelper(object):
 
     bIsStkX: bool = False
 
+    m_root: "STKObjectRoot" = None
+
     @staticmethod
     def TestOrbitState(oState: "State"):
         GatorHelper.TestRuntimeTypeInfo(oState)
@@ -5377,6 +5379,19 @@ class GatorHelper(object):
         finalBoundary.upper_delta_final_time = 2.0
         Assert.assertEqual(2.0, finalBoundary.upper_delta_final_time)
 
+        # TestRuntimeTypeInfo(finalBoundary.ProvideRuntimeTypeInfo);
+
+        holdUnit: str = GatorHelper.m_root.units_preferences.get_current_unit_abbrv("TimeUnit")
+        GatorHelper.m_root.units_preferences.set_current_unit("TimeUnit", "min")
+
+        finalBoundary.lower_delta_final_time2 = 2
+        Assert.assertEqual(2, finalBoundary.lower_delta_final_time2)
+
+        finalBoundary.upper_delta_final_time2 = 3
+        Assert.assertEqual(3, finalBoundary.upper_delta_final_time2)
+
+        GatorHelper.m_root.units_preferences.set_current_unit("TimeUnit", holdUnit)
+
     @staticmethod
     def Test_IAgVAManeuverOptimalFinitePathBoundaryConditions(
         pathBoundary: "ManeuverOptimalFinitePathBoundaryConditions",
@@ -5459,6 +5474,25 @@ class GatorHelper(object):
         Assert.assertEqual(20.0, pathBoundary.upper_bound_elevation)
         pathBoundary.lower_bound_elevation = 10.0
         Assert.assertEqual(10.0, pathBoundary.lower_bound_elevation)
+
+        # TestRuntimeTypeInfo(pathBoundary.ProvideRuntimeTypeInfo);
+
+        holdUnit: str = GatorHelper.m_root.units_preferences.get_current_unit_abbrv("AngleUnit")
+        GatorHelper.m_root.units_preferences.set_current_unit("AngleUnit", "deg")
+
+        pathBoundary.lower_bound_azimuth2 = 2
+        Assert.assertEqual(2, pathBoundary.lower_bound_azimuth2)
+
+        pathBoundary.upper_bound_azimuth2 = 3
+        Assert.assertEqual(3, pathBoundary.upper_bound_azimuth2)
+
+        pathBoundary.lower_bound_elevation2 = 4
+        Assert.assertEqual(4, pathBoundary.lower_bound_elevation2)
+
+        pathBoundary.upper_bound_elevation2 = 5
+        Assert.assertEqual(5, pathBoundary.upper_bound_elevation2)
+
+        GatorHelper.m_root.units_preferences.set_current_unit("AngleUnit", holdUnit)
 
     @staticmethod
     def Test_IAgVAManeuverOptimalFiniteSNOPTOptimizer(optimizer: "ManeuverOptimalFiniteSNOPTOptimizer"):
@@ -6293,6 +6327,13 @@ class GatorHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("link assignment failed")):
             lambert.coord_system_name = "CentralBody/Earth Bogus"
 
+        holdDistanceUnit: str = GatorHelper.m_root.units_preferences.get_current_unit_abbrv("DistanceUnit")
+        GatorHelper.m_root.units_preferences.set_current_unit("DistanceUnit", "km")
+        holdTimeUnit: str = GatorHelper.m_root.units_preferences.get_current_unit_abbrv("TimeUnit")
+        GatorHelper.m_root.units_preferences.set_current_unit("TimeUnit", "min")
+        holdAngleUnit: str = GatorHelper.m_root.units_preferences.get_current_unit_abbrv("AngleUnit")
+        GatorHelper.m_root.units_preferences.set_current_unit("AngleUnit", "rad")
+
         lambert.set_target_coord_type(LambertTargetCoordinateType.CARTESIAN)
         Assert.assertEqual(LambertTargetCoordinateType.CARTESIAN, lambert.target_coordinate_type)
 
@@ -6305,6 +6346,13 @@ class GatorHelper(object):
         Assert.assertEqual(20.0, lambert.target_position_y)
         lambert.target_position_z = 30.0
         Assert.assertEqual(30.0, lambert.target_position_z)
+
+        lambert.target_position_x2 = 11.0
+        Assert.assertEqual(11.0, lambert.target_position_x2)
+        lambert.target_position_y2 = 22.0
+        Assert.assertEqual(22.0, lambert.target_position_y2)
+        lambert.target_position_z2 = 33.0
+        Assert.assertEqual(33.0, lambert.target_position_z2)
 
         with pytest.raises(
             Exception,
@@ -6327,6 +6375,27 @@ class GatorHelper(object):
             ),
         ):
             lambert.target_velocity_z = 60.0
+        with pytest.raises(
+            Exception,
+            match=RegexSubstringMatch(
+                "only allowed when Calculate Second Maneuver at Destination is enabled and Target Coordinate Type is Cartesian"
+            ),
+        ):
+            lambert.target_velocity_x2 = 40.0
+        with pytest.raises(
+            Exception,
+            match=RegexSubstringMatch(
+                "only allowed when Calculate Second Maneuver at Destination is enabled and Target Coordinate Type is Cartesian"
+            ),
+        ):
+            lambert.target_velocity_y2 = 50.0
+        with pytest.raises(
+            Exception,
+            match=RegexSubstringMatch(
+                "only allowed when Calculate Second Maneuver at Destination is enabled and Target Coordinate Type is Cartesian"
+            ),
+        ):
+            lambert.target_velocity_z2 = 60.0
 
         lambert.enable_second_maneuver = True
         Assert.assertTrue(lambert.enable_second_maneuver)
@@ -6337,6 +6406,14 @@ class GatorHelper(object):
         Assert.assertEqual(20.0, lambert.target_position_y)
         lambert.target_position_z = 30.0
         Assert.assertEqual(30.0, lambert.target_position_z)
+
+        lambert.target_position_x2 = 11.0
+        Assert.assertEqual(11.0, lambert.target_position_x2)
+        lambert.target_position_y2 = 22.0
+        Assert.assertEqual(22.0, lambert.target_position_y2)
+        lambert.target_position_z2 = 33.0
+        Assert.assertEqual(33.0, lambert.target_position_z2)
+
         lambert.target_velocity_x = 40.0
         Assert.assertEqual(40.0, lambert.target_velocity_x)
         lambert.target_velocity_y = 50.0
@@ -6344,18 +6421,35 @@ class GatorHelper(object):
         lambert.target_velocity_z = 60.0
         Assert.assertEqual(60.0, lambert.target_velocity_z)
 
+        lambert.target_velocity_x2 = 44.0
+        Assert.assertEqual(44.0, lambert.target_velocity_x2)
+        lambert.target_velocity_y2 = 55.0
+        Assert.assertEqual(55.0, lambert.target_velocity_y2)
+        lambert.target_velocity_z2 = 66.0
+        Assert.assertEqual(66.0, lambert.target_velocity_z2)
+
         with pytest.raises(Exception, match=RegexSubstringMatch("allowed when Target Coordinate Type is Keplerian")):
             lambert.target_semimajor_axis = 70.0
         with pytest.raises(Exception, match=RegexSubstringMatch("allowed when Target Coordinate Type is Keplerian")):
+            lambert.target_semimajor_axis2 = 70.0
+        with pytest.raises(Exception, match=RegexSubstringMatch("allowed when Target Coordinate Type is Keplerian")):
             lambert.target_eccentricity = 80.0
         with pytest.raises(Exception, match=RegexSubstringMatch("allowed when Target Coordinate Type is Keplerian")):
-            lambert.target_inclination = 90.0
+            lambert.target_inclination = 1.5
+        with pytest.raises(Exception, match=RegexSubstringMatch("allowed when Target Coordinate Type is Keplerian")):
+            lambert.target_inclination2 = 1.5
         with pytest.raises(Exception, match=RegexSubstringMatch("allowed when Target Coordinate Type is Keplerian")):
             lambert.target_right_ascension_of_ascending_node = 100.0
         with pytest.raises(Exception, match=RegexSubstringMatch("allowed when Target Coordinate Type is Keplerian")):
+            lambert.target_right_ascension_of_ascending_node2 = 100.0
+        with pytest.raises(Exception, match=RegexSubstringMatch("allowed when Target Coordinate Type is Keplerian")):
             lambert.target_argument_of_periapsis = 110.0
         with pytest.raises(Exception, match=RegexSubstringMatch("allowed when Target Coordinate Type is Keplerian")):
+            lambert.target_argument_of_periapsis2 = 110.0
+        with pytest.raises(Exception, match=RegexSubstringMatch("allowed when Target Coordinate Type is Keplerian")):
             lambert.target_true_anomaly = 120.0
+        with pytest.raises(Exception, match=RegexSubstringMatch("allowed when Target Coordinate Type is Keplerian")):
+            lambert.target_true_anomaly2 = 120.0
 
         lambert.set_target_coord_type(LambertTargetCoordinateType.KEPLERIAN)
         Assert.assertEqual(LambertTargetCoordinateType.KEPLERIAN, lambert.target_coordinate_type)
@@ -6364,14 +6458,27 @@ class GatorHelper(object):
         Assert.assertEqual(70.0, lambert.target_semimajor_axis)
         lambert.target_eccentricity = 80.0
         Assert.assertEqual(80.0, lambert.target_eccentricity)
-        lambert.target_inclination = 90.0
-        Assert.assertEqual(90.0, lambert.target_inclination)
+        lambert.target_inclination = 1.5
+        Assert.assertEqual(1.5, lambert.target_inclination)
         lambert.target_right_ascension_of_ascending_node = 100.0
         Assert.assertEqual(100.0, lambert.target_right_ascension_of_ascending_node)
         lambert.target_argument_of_periapsis = 110.0
         Assert.assertEqual(110.0, lambert.target_argument_of_periapsis)
         lambert.target_true_anomaly = 120.0
         Assert.assertEqual(120.0, lambert.target_true_anomaly)
+
+        lambert.target_semimajor_axis2 = 71.0
+        Assert.assertEqual(71.0, lambert.target_semimajor_axis2)
+        lambert.target_eccentricity = 81.0
+        Assert.assertEqual(81.0, lambert.target_eccentricity)
+        lambert.target_inclination2 = 1.51
+        Assert.assertEqual(1.51, lambert.target_inclination2)
+        lambert.target_right_ascension_of_ascending_node2 = 101.0
+        Assert.assertEqual(101.0, lambert.target_right_ascension_of_ascending_node2)
+        lambert.target_argument_of_periapsis2 = 111.0
+        Assert.assertEqual(111.0, lambert.target_argument_of_periapsis2)
+        lambert.target_true_anomaly2 = 121.0
+        Assert.assertEqual(121.0, lambert.target_true_anomaly2)
 
         with pytest.raises(Exception, match=RegexSubstringMatch("allowed when Target Coordinate Type is Cartesian")):
             lambert.target_position_x = 10.0
@@ -6401,10 +6508,39 @@ class GatorHelper(object):
         ):
             lambert.target_velocity_z = 60.0
 
+        with pytest.raises(Exception, match=RegexSubstringMatch("allowed when Target Coordinate Type is Cartesian")):
+            lambert.target_position_x2 = 10.0
+        with pytest.raises(Exception, match=RegexSubstringMatch("allowed when Target Coordinate Type is Cartesian")):
+            lambert.target_position_y2 = 20.0
+        with pytest.raises(Exception, match=RegexSubstringMatch("allowed when Target Coordinate Type is Cartesian")):
+            lambert.target_position_z2 = 30.0
+        with pytest.raises(
+            Exception,
+            match=RegexSubstringMatch(
+                "allowed when Calculate Second Maneuver at Destination is enabled and Target Coordinate Type is Cartesian"
+            ),
+        ):
+            lambert.target_velocity_x2 = 40.0
+        with pytest.raises(
+            Exception,
+            match=RegexSubstringMatch(
+                "allowed when Calculate Second Maneuver at Destination is enabled and Target Coordinate Type is Cartesian"
+            ),
+        ):
+            lambert.target_velocity_y2 = 50.0
+        with pytest.raises(
+            Exception,
+            match=RegexSubstringMatch(
+                "allowed when Calculate Second Maneuver at Destination is enabled and Target Coordinate Type is Cartesian"
+            ),
+        ):
+            lambert.target_velocity_z2 = 60.0
+
         lambert.solution_option = LambertSolutionOptionType.FIXED_TIME
         Assert.assertEqual(LambertSolutionOptionType.FIXED_TIME, lambert.solution_option)
 
         Assert.assertEqual(0.0, lambert.time_of_flight)
+        Assert.assertEqual(0.0, lambert.time_of_flight2)
         Assert.assertEqual(0, lambert.revolutions)
         Assert.assertEqual(LambertOrbitalEnergyType.LOW, lambert.orbital_energy)
         with pytest.raises(
@@ -6420,6 +6556,9 @@ class GatorHelper(object):
         Assert.assertEqual(LambertOrbitalEnergyType.LOW, lambert.orbital_energy)
         lambert.orbital_energy = LambertOrbitalEnergyType.HIGH
         Assert.assertEqual(LambertOrbitalEnergyType.HIGH, lambert.orbital_energy)
+
+        lambert.time_of_flight2 = 11.0
+        Assert.assertEqual(11.0, lambert.time_of_flight2)
 
         lambert.solution_option = LambertSolutionOptionType.MIN_ECCENTRICITY
         Assert.assertEqual(LambertSolutionOptionType.MIN_ECCENTRICITY, lambert.solution_option)
@@ -6454,6 +6593,9 @@ class GatorHelper(object):
         Assert.assertEqual(150.0, lambert.central_body_collision_altitude_padding)
         lambert.central_body_collision_altitude_padding = 250.0
         Assert.assertEqual(250.0, lambert.central_body_collision_altitude_padding)
+
+        lambert.central_body_collision_altitude_padding2 = 251.0
+        Assert.assertEqual(251.0, lambert.central_body_collision_altitude_padding2)
 
         lambert.enable_write_to_first_maneuver = False
         Assert.assertFalse(lambert.enable_write_to_first_maneuver)
@@ -6531,6 +6673,10 @@ class GatorHelper(object):
         ts.segments.remove("Maneuver1")
         ts.segments.remove("Propagate1")
 
+        GatorHelper.m_root.units_preferences.set_current_unit("DistanceUnit", holdDistanceUnit)
+        GatorHelper.m_root.units_preferences.set_current_unit("TimeUnit", holdTimeUnit)
+        GatorHelper.m_root.units_preferences.set_current_unit("AngleUnit", holdAngleUnit)
+
     @staticmethod
     def TestProfileLambertSearchProfile(iAgVAProfile: "IProfile", ts: "MCSTargetSequence"):
         maneuver: "MCSManeuver" = MCSManeuver(ts.segments.insert(SegmentType.MANEUVER, "Maneuver", "-"))
@@ -6560,6 +6706,13 @@ class GatorHelper(object):
         lambert.enable_target_match_phase = False
         Assert.assertFalse(lambert.enable_target_match_phase)
 
+        holdDistanceUnit: str = GatorHelper.m_root.units_preferences.get_current_unit_abbrv("DistanceUnit")
+        GatorHelper.m_root.units_preferences.set_current_unit("DistanceUnit", "km")
+        holdTimeUnit: str = GatorHelper.m_root.units_preferences.get_current_unit_abbrv("TimeUnit")
+        GatorHelper.m_root.units_preferences.set_current_unit("TimeUnit", "min")
+        holdAngleUnit: str = GatorHelper.m_root.units_preferences.get_current_unit_abbrv("AngleUnit")
+        GatorHelper.m_root.units_preferences.set_current_unit("AngleUnit", "rad")
+
         lambert.set_target_coord_type(LambertTargetCoordinateType.CARTESIAN)
         Assert.assertEqual(LambertTargetCoordinateType.CARTESIAN, lambert.target_coordinate_type)
 
@@ -6572,6 +6725,13 @@ class GatorHelper(object):
         Assert.assertEqual(20.0, lambert.target_position_y)
         lambert.target_position_z = 30.0
         Assert.assertEqual(30.0, lambert.target_position_z)
+
+        lambert.target_position_x2 = 11.0
+        Assert.assertEqual(11.0, lambert.target_position_x2)
+        lambert.target_position_y2 = 22.0
+        Assert.assertEqual(22.0, lambert.target_position_y2)
+        lambert.target_position_z2 = 33.0
+        Assert.assertEqual(33.0, lambert.target_position_z2)
 
         with pytest.raises(
             Exception,
@@ -6594,6 +6754,27 @@ class GatorHelper(object):
             ),
         ):
             lambert.target_velocity_z = 60.0
+        with pytest.raises(
+            Exception,
+            match=RegexSubstringMatch(
+                "only allowed when Calculate Second Maneuver at Destination is enabled and Target Coordinate Type is Cartesian"
+            ),
+        ):
+            lambert.target_velocity_x2 = 40.0
+        with pytest.raises(
+            Exception,
+            match=RegexSubstringMatch(
+                "only allowed when Calculate Second Maneuver at Destination is enabled and Target Coordinate Type is Cartesian"
+            ),
+        ):
+            lambert.target_velocity_y2 = 50.0
+        with pytest.raises(
+            Exception,
+            match=RegexSubstringMatch(
+                "only allowed when Calculate Second Maneuver at Destination is enabled and Target Coordinate Type is Cartesian"
+            ),
+        ):
+            lambert.target_velocity_z2 = 60.0
 
         lambert.enable_second_maneuver = True
         Assert.assertTrue(lambert.enable_second_maneuver)
@@ -6604,6 +6785,14 @@ class GatorHelper(object):
         Assert.assertEqual(20.0, lambert.target_position_y)
         lambert.target_position_z = 30.0
         Assert.assertEqual(30.0, lambert.target_position_z)
+
+        lambert.target_position_x2 = 11.0
+        Assert.assertEqual(11.0, lambert.target_position_x2)
+        lambert.target_position_y2 = 22.0
+        Assert.assertEqual(22.0, lambert.target_position_y2)
+        lambert.target_position_z2 = 33.0
+        Assert.assertEqual(33.0, lambert.target_position_z2)
+
         lambert.target_velocity_x = 40.0
         Assert.assertEqual(40.0, lambert.target_velocity_x)
         lambert.target_velocity_y = 50.0
@@ -6611,18 +6800,35 @@ class GatorHelper(object):
         lambert.target_velocity_z = 60.0
         Assert.assertEqual(60.0, lambert.target_velocity_z)
 
+        lambert.target_velocity_x2 = 44.0
+        Assert.assertEqual(44.0, lambert.target_velocity_x2)
+        lambert.target_velocity_y2 = 55.0
+        Assert.assertEqual(55.0, lambert.target_velocity_y2)
+        lambert.target_velocity_z2 = 66.0
+        Assert.assertEqual(66.0, lambert.target_velocity_z2)
+
         with pytest.raises(Exception, match=RegexSubstringMatch("allowed when Target Coordinate Type is Keplerian")):
             lambert.target_semimajor_axis = 70.0
         with pytest.raises(Exception, match=RegexSubstringMatch("allowed when Target Coordinate Type is Keplerian")):
+            lambert.target_semimajor_axis2 = 70.0
+        with pytest.raises(Exception, match=RegexSubstringMatch("allowed when Target Coordinate Type is Keplerian")):
             lambert.target_eccentricity = 80.0
         with pytest.raises(Exception, match=RegexSubstringMatch("allowed when Target Coordinate Type is Keplerian")):
-            lambert.target_inclination = 90.0
+            lambert.target_inclination = 1.5
+        with pytest.raises(Exception, match=RegexSubstringMatch("allowed when Target Coordinate Type is Keplerian")):
+            lambert.target_inclination2 = 1.5
         with pytest.raises(Exception, match=RegexSubstringMatch("allowed when Target Coordinate Type is Keplerian")):
             lambert.target_right_ascension_of_ascending_node = 100.0
         with pytest.raises(Exception, match=RegexSubstringMatch("allowed when Target Coordinate Type is Keplerian")):
+            lambert.target_right_ascension_of_ascending_node2 = 100.0
+        with pytest.raises(Exception, match=RegexSubstringMatch("allowed when Target Coordinate Type is Keplerian")):
             lambert.target_argument_of_periapsis = 110.0
         with pytest.raises(Exception, match=RegexSubstringMatch("allowed when Target Coordinate Type is Keplerian")):
+            lambert.target_argument_of_periapsis2 = 110.0
+        with pytest.raises(Exception, match=RegexSubstringMatch("allowed when Target Coordinate Type is Keplerian")):
             lambert.target_true_anomaly = 120.0
+        with pytest.raises(Exception, match=RegexSubstringMatch("allowed when Target Coordinate Type is Keplerian")):
+            lambert.target_true_anomaly2 = 120.0
 
         lambert.set_target_coord_type(LambertTargetCoordinateType.KEPLERIAN)
         Assert.assertEqual(LambertTargetCoordinateType.KEPLERIAN, lambert.target_coordinate_type)
@@ -6631,14 +6837,27 @@ class GatorHelper(object):
         Assert.assertEqual(70.0, lambert.target_semimajor_axis)
         lambert.target_eccentricity = 80.0
         Assert.assertEqual(80.0, lambert.target_eccentricity)
-        lambert.target_inclination = 90.0
-        Assert.assertEqual(90.0, lambert.target_inclination)
+        lambert.target_inclination = 1.5
+        Assert.assertEqual(1.5, lambert.target_inclination)
         lambert.target_right_ascension_of_ascending_node = 100.0
         Assert.assertEqual(100.0, lambert.target_right_ascension_of_ascending_node)
         lambert.target_argument_of_periapsis = 110.0
         Assert.assertEqual(110.0, lambert.target_argument_of_periapsis)
         lambert.target_true_anomaly = 120.0
         Assert.assertEqual(120.0, lambert.target_true_anomaly)
+
+        lambert.target_semimajor_axis2 = 71.0
+        Assert.assertEqual(71.0, lambert.target_semimajor_axis2)
+        lambert.target_eccentricity = 81.0
+        Assert.assertEqual(81.0, lambert.target_eccentricity)
+        lambert.target_inclination2 = 1.51
+        Assert.assertEqual(1.51, lambert.target_inclination2)
+        lambert.target_right_ascension_of_ascending_node2 = 101.0
+        Assert.assertEqual(101.0, lambert.target_right_ascension_of_ascending_node2)
+        lambert.target_argument_of_periapsis2 = 111.0
+        Assert.assertEqual(111.0, lambert.target_argument_of_periapsis2)
+        lambert.target_true_anomaly2 = 121.0
+        Assert.assertEqual(121.0, lambert.target_true_anomaly2)
 
         with pytest.raises(Exception, match=RegexSubstringMatch("allowed when Target Coordinate Type is Cartesian")):
             lambert.target_position_x = 10.0
@@ -6667,6 +6886,33 @@ class GatorHelper(object):
             ),
         ):
             lambert.target_velocity_z = 60.0
+        with pytest.raises(Exception, match=RegexSubstringMatch("allowed when Target Coordinate Type is Cartesian")):
+            lambert.target_position_x2 = 10.0
+        with pytest.raises(Exception, match=RegexSubstringMatch("allowed when Target Coordinate Type is Cartesian")):
+            lambert.target_position_y2 = 20.0
+        with pytest.raises(Exception, match=RegexSubstringMatch("allowed when Target Coordinate Type is Cartesian")):
+            lambert.target_position_z2 = 30.0
+        with pytest.raises(
+            Exception,
+            match=RegexSubstringMatch(
+                "allowed when Calculate Second Maneuver at Destination is enabled and Target Coordinate Type is Cartesian"
+            ),
+        ):
+            lambert.target_velocity_x2 = 40.0
+        with pytest.raises(
+            Exception,
+            match=RegexSubstringMatch(
+                "allowed when Calculate Second Maneuver at Destination is enabled and Target Coordinate Type is Cartesian"
+            ),
+        ):
+            lambert.target_velocity_y2 = 50.0
+        with pytest.raises(
+            Exception,
+            match=RegexSubstringMatch(
+                "allowed when Calculate Second Maneuver at Destination is enabled and Target Coordinate Type is Cartesian"
+            ),
+        ):
+            lambert.target_velocity_z2 = 60.0
 
         lambert.enable_write_departure_delay_to_first_propagate = False
         Assert.assertFalse(lambert.enable_write_departure_delay_to_first_propagate)
@@ -6786,10 +7032,37 @@ class GatorHelper(object):
         lambert.central_body_collision_altitude_padding = 700.0
         Assert.assertEqual(700.0, lambert.central_body_collision_altitude_padding)
 
+        lambert.latest_departure_time2 = 201.0
+        Assert.assertEqual(201.0, lambert.latest_departure_time2)
+        with pytest.raises(Exception, match=RegexSubstringMatch("invalid")):
+            lambert.latest_departure_time2 = -1.0
+
+        lambert.earliest_arrival_time2 = 301.0
+        Assert.assertEqual(301.0, lambert.earliest_arrival_time2)
+        with pytest.raises(Exception, match=RegexSubstringMatch("invalid")):
+            lambert.earliest_arrival_time2 = -1.0
+
+        lambert.latest_arrival_time2 = 401.0
+        Assert.assertEqual(401.0, lambert.latest_arrival_time2)
+        with pytest.raises(Exception, match=RegexSubstringMatch("invalid")):
+            lambert.latest_arrival_time2 = -1.0
+
+        lambert.grid_search_time_step2 = 501.0
+        Assert.assertEqual(501.0, lambert.grid_search_time_step2)
+        with pytest.raises(Exception, match=RegexSubstringMatch("invalid")):
+            lambert.grid_search_time_step2 = -1.0
+
+        lambert.central_body_collision_altitude_padding2 = 701.0
+        Assert.assertEqual(701.0, lambert.central_body_collision_altitude_padding2)
+
         ts.segments.remove("Maneuver")
         ts.segments.remove("Propagate")
         ts.segments.remove("Maneuver1")
         ts.segments.remove("Propagate1")
+
+        GatorHelper.m_root.units_preferences.set_current_unit("DistanceUnit", holdDistanceUnit)
+        GatorHelper.m_root.units_preferences.set_current_unit("TimeUnit", holdTimeUnit)
+        GatorHelper.m_root.units_preferences.set_current_unit("AngleUnit", holdAngleUnit)
 
     @staticmethod
     def TestProfileGoldenSection(iAgVAProfile: "IProfile", ts: "MCSTargetSequence", root: "STKObjectRoot"):

@@ -26,6 +26,7 @@ from access_constraints.access_constraint_helper import *
 from app_provider import *
 from assert_extension import *
 from assertion_harness import *
+from boresight_graphics.boresight_graphics_helper import *
 from chain_analysis_options_helper import *
 from display_times_helper import *
 from interfaces.stk_objects import *
@@ -567,6 +568,13 @@ class BugFixes(TestBase):
         pattern = sensor.pattern
         Assert.assertIsNotNone(pattern)
 
+        TestBase.Application.execute_command(
+            "Define */Satellite/Shuttle1/Sensor/Horizon1 SARProjection Side Right Enabled False Side Left Enabled True MinElevation 10.0 MaxElevation 60.0 ForwardExclusion 40.0 AftExclusion 30.0 RefDirection LocalHorizontalVelocity"
+        )
+        Assert.assertEqual(SensorPattern.SAR_PROJECTION, sensor.pattern_type)
+        pattern = sensor.pattern
+        Assert.assertIsNotNone(pattern)
+
         TestBase.Application.execute_command("Define */Satellite/Shuttle1/Sensor/Horizon1 SimpleCone 80.0")
         Assert.assertEqual(SensorPattern.SIMPLE_CONIC, sensor.pattern_type)
         pattern = sensor.pattern
@@ -635,6 +643,23 @@ class BugFixes(TestBase):
         (ISTKObject(sensor)).unload()
         shuttleSat.unload()
 
+    # endregion
+
+    # region PLAT_40915
+    def test_PLAT_40915(self):
+        objFac: "ISTKObject" = TestBase.Application.current_scenario.children.new(STKObjectType.FACILITY, "Fac40915")
+        sensor: "Sensor" = clr.CastAs(objFac.children.new(STKObjectType.SENSOR, "Sensor40915"), Sensor)
+
+        sensor.set_pointing_type(SensorPointing.FIXED_IN_PARENT_BODY_AXES)
+        fixedPt: "SensorPointingFixed" = clr.CastAs(sensor.pointing, SensorPointingFixed)
+        azel: "IOrientationAzEl" = clr.CastAs(fixedPt.orientation.convert_to(OrientationType.AZ_EL), IOrientationAzEl)
+        azel.azimuth = 10
+        azel.elevation = 20
+        azel.about_boresight = AzElAboutBoresight.ROTATE
+        fixedPt.orientation.assign(azel)
+
+        TestBase.Application.current_scenario.children.unload(STKObjectType.FACILITY, "Fac40915")
+
 
 class SensorHelper(object):
     def __init__(self, oRoot: "STKObjectRoot"):
@@ -694,6 +719,7 @@ class SensorHelper(object):
         Console.WriteLine(DateTime.Now.TimeOfDay.ToString())
         if not TestBase.NoGraphicsMode:
             self.Graphics()
+            self.BoresightGraphics()
             Console.WriteLine(DateTime.Now.TimeOfDay.ToString())
             self.DisplayTimes()
             Console.WriteLine(DateTime.Now.TimeOfDay.ToString())
@@ -963,6 +989,133 @@ class SensorHelper(object):
             oRectangular.angular_resolution = 0.001
         with pytest.raises(Exception):
             oRectangular.angular_resolution = 10.1
+
+        # SetPatternType(SAR_PROJECTION)
+        self.m_oSensor.set_pattern_type(SensorPattern.SAR_PROJECTION)
+        Assert.assertEqual(SensorPattern.SAR_PROJECTION, self.m_oSensor.pattern_type)
+        oSARProj: "SensorSARProjectionPattern" = SensorSARProjectionPattern(self.m_oSensor.pattern)
+        Assert.assertIsNotNone(oSARProj)
+
+        leftSide: "SensorSARProjectionSide" = oSARProj.leftside_settings
+        Assert.assertIsNotNone(leftSide)
+
+        leftSide.enabled = False
+        Assert.assertEqual(leftSide.enabled, False)
+        leftSide.enabled = True
+        Assert.assertEqual(leftSide.enabled, True)
+
+        leftSide.min_elevation_angle = 12.3456789
+        Assert.assertEqual(12.3456789, leftSide.min_elevation_angle)
+        with pytest.raises(Exception):
+            leftSide.min_elevation_angle = 123.456
+        with pytest.raises(Exception):
+            leftSide.min_elevation_angle = -1.23456
+
+        leftSide.max_elevation_angle = 89.7654321
+        Assert.assertEqual(89.7654321, leftSide.max_elevation_angle)
+        with pytest.raises(Exception):
+            leftSide.max_elevation_angle = 123.456
+        with pytest.raises(Exception):
+            leftSide.max_elevation_angle = 1.23456
+        with pytest.raises(Exception):
+            leftSide.min_elevation_angle = 90
+
+        leftSide.set_elevation_angles(14, 15)
+        Assert.assertAlmostEqual(14, float(leftSide.min_elevation_angle), delta=1e-08)
+        Assert.assertAlmostEqual(15, float(leftSide.max_elevation_angle), delta=1e-08)
+        with pytest.raises(Exception):
+            leftSide.set_elevation_angles(15, 14)
+
+        leftSide.forward_exclusion_angle = 56.789
+        Assert.assertEqual(56.789, leftSide.forward_exclusion_angle)
+        with pytest.raises(Exception):
+            leftSide.forward_exclusion_angle = -56.789
+
+        leftSide.aft_exclusion_angle = 34.56789
+        Assert.assertEqual(34.56789, leftSide.aft_exclusion_angle)
+        with pytest.raises(Exception):
+            leftSide.aft_exclusion_angle = 150
+
+        leftSide.set_exclusion_angles(70, 80)
+        Assert.assertAlmostEqual(70, float(leftSide.forward_exclusion_angle), delta=0.01)
+        Assert.assertAlmostEqual(80, float(leftSide.aft_exclusion_angle), delta=0.001)
+        with pytest.raises(Exception):
+            leftSide.set_exclusion_angles(75, 150)
+
+        rightSide: "SensorSARProjectionSide" = oSARProj.leftside_settings
+        Assert.assertIsNotNone(rightSide)
+
+        rightSide.enabled = False
+        Assert.assertEqual(rightSide.enabled, False)
+        rightSide.enabled = True
+        Assert.assertEqual(rightSide.enabled, True)
+
+        rightSide.min_elevation_angle = 12.3456789
+        Assert.assertEqual(12.3456789, rightSide.min_elevation_angle)
+        with pytest.raises(Exception):
+            rightSide.min_elevation_angle = 123.456
+        with pytest.raises(Exception):
+            rightSide.min_elevation_angle = -1.23456
+
+        rightSide.max_elevation_angle = 89.7654321
+        Assert.assertEqual(89.7654321, rightSide.max_elevation_angle)
+        with pytest.raises(Exception):
+            rightSide.max_elevation_angle = 123.456
+        with pytest.raises(Exception):
+            rightSide.max_elevation_angle = 1.23456
+        with pytest.raises(Exception):
+            rightSide.min_elevation_angle = 90
+
+        rightSide.set_elevation_angles(14, 15)
+        Assert.assertAlmostEqual(14, float(rightSide.min_elevation_angle), delta=1e-08)
+        Assert.assertAlmostEqual(15, float(rightSide.max_elevation_angle), delta=1e-08)
+        with pytest.raises(Exception):
+            rightSide.set_elevation_angles(15, 14)
+
+        rightSide.forward_exclusion_angle = 56.789
+        Assert.assertEqual(56.789, rightSide.forward_exclusion_angle)
+        with pytest.raises(Exception):
+            rightSide.forward_exclusion_angle = -56.789
+
+        rightSide.aft_exclusion_angle = 34.56789
+        Assert.assertEqual(34.56789, rightSide.aft_exclusion_angle)
+        with pytest.raises(Exception):
+            rightSide.aft_exclusion_angle = 150
+
+        rightSide.set_exclusion_angles(70, 80)
+        Assert.assertAlmostEqual(70, float(rightSide.forward_exclusion_angle), delta=0.01)
+        Assert.assertAlmostEqual(80, float(rightSide.aft_exclusion_angle), delta=0.001)
+        with pytest.raises(Exception):
+            rightSide.set_exclusion_angles(75, 150)
+
+        oSARProj.reference_direction = (
+            SensorSARProjectionReferenceDirection.SAR_PROJECTION_REFERENCE_DIRECTION_LOCAL_HORIZONTAL_VELOCITY
+        )
+        Assert.assertEqual(
+            oSARProj.reference_direction,
+            SensorSARProjectionReferenceDirection.SAR_PROJECTION_REFERENCE_DIRECTION_LOCAL_HORIZONTAL_VELOCITY,
+        )
+        oSARProj.reference_direction = (
+            SensorSARProjectionReferenceDirection.SAR_PROJECTION_REFERENCE_DIRECTION_SUB_POINT_VELOCITY
+        )
+        Assert.assertEqual(
+            oSARProj.reference_direction,
+            SensorSARProjectionReferenceDirection.SAR_PROJECTION_REFERENCE_DIRECTION_SUB_POINT_VELOCITY,
+        )
+
+        oSARProj.offset_azimuth = 1.4
+        Assert.assertEqual(1.4, oSARProj.offset_azimuth)
+        with pytest.raises(Exception):
+            oSARProj.offset_azimuth = 270.0
+
+        oSARProj.angular_resolution = 0.1
+        Assert.assertAlmostEqual(float(oSARProj.angular_resolution), 0.1, delta=1e-06)
+        oSARProj.angular_resolution = 10.0
+        Assert.assertAlmostEqual(float(oSARProj.angular_resolution), 10.0, delta=1e-06)
+        with pytest.raises(Exception):
+            oSARProj.angular_resolution = 0.001
+        with pytest.raises(Exception):
+            oSARProj.angular_resolution = 10.1
 
         # SetPatternType(SAR)
         self.m_oSensor.set_pattern_type(SensorPattern.SAR)
@@ -3698,6 +3851,64 @@ class SensorHelper(object):
         self.m_logger.WriteLine6("\t\tThe new HorizontalHalfAngle is: {0}", oRectangular.horizontal_half_angle)
         Assert.assertEqual(43.21, oRectangular.horizontal_half_angle)
 
+        # DefineSARProjection
+        self.m_oSensor.common_tasks.set_pattern_sar_projection(
+            SensorSARProjectionSideEnabled.SAR_PROJECTION_SIDE_ENABLED_RIGHT_ONLY,
+            12.3456789,
+            89.7654321,
+            56.789,
+            34.56789,
+            SensorSARProjectionReferenceDirection.SAR_PROJECTION_REFERENCE_DIRECTION_LOCAL_HORIZONTAL_VELOCITY,
+            -2.34,
+        )
+        self.m_logger.WriteLine6("\tThe new PatternType is: {0}", self.m_oSensor.pattern_type)
+        Assert.assertEqual(SensorPattern.SAR_PROJECTION, self.m_oSensor.pattern_type)
+        # Pattern
+        oSARProj: "SensorSARProjectionPattern" = SensorSARProjectionPattern(self.m_oSensor.pattern)
+        Assert.assertIsNotNone(oSARProj)
+
+        leftSide: "SensorSARProjectionSide" = oSARProj.leftside_settings
+        Assert.assertIsNotNone(leftSide)
+        # Enabled
+        self.m_logger.WriteLine4("\t\tLeft Enabled is: {0}", leftSide.enabled)
+        Assert.assertEqual(leftSide.enabled, False)
+        # MinElevationAngle
+        self.m_logger.WriteLine6("\t\tLeft MinElevationAngle is: {0}", leftSide.min_elevation_angle)
+        # MaxElevationAngle
+        self.m_logger.WriteLine6("\t\tLeft MaxElevationAngle is: {0}", leftSide.max_elevation_angle)
+        # ForeExclusionAngle
+        self.m_logger.WriteLine6("\t\tLeft ForwardExclusionAngle is: {0}", leftSide.forward_exclusion_angle)
+        # AftExclusionAngle
+        self.m_logger.WriteLine6("\t\tLeft AftExclusionAngle is: {0}", leftSide.aft_exclusion_angle)
+
+        rightSide: "SensorSARProjectionSide" = oSARProj.rightside_settings
+        Assert.assertIsNotNone(rightSide)
+        # Enabled
+        self.m_logger.WriteLine4("\t\tRight Enabled is: {0}", rightSide.enabled)
+        Assert.assertEqual(rightSide.enabled, True)
+        # MinElevationAngle
+        self.m_logger.WriteLine6("\t\tRight MinElevationAngle is: {0}", rightSide.min_elevation_angle)
+        Assert.assertAlmostEqual(12.3456789, float(rightSide.min_elevation_angle), delta=1e-08)
+        # MaxElevationAngle
+        self.m_logger.WriteLine6("\t\tRight MaxElevationAngle is: {0}", rightSide.max_elevation_angle)
+        Assert.assertAlmostEqual(89.7654321, float(rightSide.max_elevation_angle), delta=1e-08)
+        # ForeExclusionAngle
+        self.m_logger.WriteLine6("\t\tRight ForwardExclusionAngle is: {0}", rightSide.forward_exclusion_angle)
+        Assert.assertAlmostEqual(56.789, float(rightSide.forward_exclusion_angle), delta=0.0001)
+        # AftExclusionAngle
+        self.m_logger.WriteLine6("\t\tRight AftExclusionAngle is: {0}", rightSide.aft_exclusion_angle)
+        Assert.assertAlmostEqual(34.56789, float(rightSide.aft_exclusion_angle), delta=1e-06)
+
+        # ReferenceDirection
+        self.m_logger.WriteLine6("\t\tThe current OffsetAzimuth is: {0}", oSARProj.reference_direction)
+        Assert.assertEqual(
+            SensorSARProjectionReferenceDirection.SAR_PROJECTION_REFERENCE_DIRECTION_LOCAL_HORIZONTAL_VELOCITY,
+            oSARProj.reference_direction,
+        )
+        # OffsetAzimuth
+        self.m_logger.WriteLine6("\t\tThe current OffsetAzimuth is: {0}", oSARProj.offset_azimuth)
+        Assert.assertAlmostEqual(-2.34, float(oSARProj.offset_azimuth), delta=0.0001)
+
         # DefineSAR
         self.m_oSensor.common_tasks.set_pattern_sar(12.3456789, 89.7654321, 56.789, 34.56789, 123.456789)
         self.m_logger.WriteLine6("\tThe new PatternType is: {0}", self.m_oSensor.pattern_type)
@@ -4799,6 +5010,28 @@ class SensorHelper(object):
 
     # endregion
 
+    # region BoresightGraphics
+    def BoresightGraphics(self):
+        self.m_logger.WriteLine("----- THE BORESIGHT GRAPHICS TEST ----- BEGIN -----")
+        # Graphics
+        oBoresightGraphics: "BoresightGraphics" = self.m_oSensor.graphics.boresight_graphics
+        helper = BoresightGraphicsHelper()
+        helper.TestBoresightGraphicsInterface(oBoresightGraphics)
+
+        sg: "SensorGraphics" = clr.CastAs(self.m_oSensor.graphics, SensorGraphics)
+        sg.enable_boresight_graphics_2d = True
+        Assert.assertTrue(oBoresightGraphics.show)
+        sg.enable_boresight_graphics_2d = False
+        Assert.assertFalse(oBoresightGraphics.show)
+
+        oBoresightGraphics.show = True
+        Assert.assertTrue(sg.enable_boresight_graphics_2d)
+        oBoresightGraphics.show = False
+        Assert.assertFalse(sg.enable_boresight_graphics_2d)
+
+        self.m_logger.WriteLine("----- THE BORESIGHT GRAPHICS TEST ----- END -----")
+
+    # endregion
     def SpatialInfo(self):
         helper = SpatialInfoHelper(self.m_oRoot)
         helper.Run(clr.CastAs(self.m_oSensor, ISTKObject))
@@ -4848,6 +5081,9 @@ class EOIRHelper(object):
 
     # region EOIR Helper methods
     def Test_IAgSnEOIRPattern(self, eoirPattern: "SensorEOIRPattern"):
+        eoirPattern.over_sample_factor = SensorEOIROverSampleFactor.SAMPLING_4X
+        Assert.assertEqual(SensorEOIROverSampleFactor.SAMPLING_4X, eoirPattern.over_sample_factor)
+
         self.Test_AgSnEOIRBandCollection(eoirPattern.bands)
 
         eoirPattern.processing_level = SensorEOIRProcessingLevelType.GEOMETRIC_INPUT
@@ -4972,6 +5208,54 @@ class EOIRHelper(object):
             eoirPattern.jitter_data_file_frequency_sampling = 1e-05
         with pytest.raises(Exception, match=RegexSubstringMatch("invalid")):
             eoirPattern.jitter_data_file_frequency_sampling = 10000000.0
+
+        eoirPattern.use_render_boost = True
+        Assert.assertTrue(eoirPattern.use_render_boost)
+
+        with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
+            eoirPattern.over_sample_factor = SensorEOIROverSampleFactor.SAMPLING_32X
+
+        eoirPattern.use_render_boost = False
+        Assert.assertFalse(eoirPattern.use_render_boost)
+        eoirPattern.bands[0].horizontal_pixels = 10
+        eoirPattern.bands[0].number_of_vertical_pixels = 10
+
+        # eoirPattern.OverSampleFactor = SensorEOIROverSampleFactor.SAMPLING_32X;
+        # Assert.AreEqual(SensorEOIROverSampleFactor.SAMPLING_32X, eoirPattern.OverSampleFactor);
+
+        eoirPattern.over_sample_factor = SensorEOIROverSampleFactor.SAMPLING_16X
+        Assert.assertEqual(SensorEOIROverSampleFactor.SAMPLING_16X, eoirPattern.over_sample_factor)
+
+        eoirPattern.over_sample_factor = SensorEOIROverSampleFactor.SAMPLING_8X
+        Assert.assertEqual(SensorEOIROverSampleFactor.SAMPLING_8X, eoirPattern.over_sample_factor)
+
+        eoirPattern.over_sample_factor = SensorEOIROverSampleFactor.SAMPLING_4X
+        Assert.assertEqual(SensorEOIROverSampleFactor.SAMPLING_4X, eoirPattern.over_sample_factor)
+
+        eoirPattern.over_sample_factor = SensorEOIROverSampleFactor.SAMPLING_2X
+        Assert.assertEqual(SensorEOIROverSampleFactor.SAMPLING_2X, eoirPattern.over_sample_factor)
+
+        eoirPattern.over_sample_factor = SensorEOIROverSampleFactor.SAMPLING_1X
+        Assert.assertEqual(SensorEOIROverSampleFactor.SAMPLING_1X, eoirPattern.over_sample_factor)
+
+        eoirPattern.over_sample_factor = SensorEOIROverSampleFactor.SAMPLING_1_DIV_2X
+        Assert.assertEqual(SensorEOIROverSampleFactor.SAMPLING_1_DIV_2X, eoirPattern.over_sample_factor)
+
+        eoirPattern.over_sample_factor = SensorEOIROverSampleFactor.SAMPLING_1_DIV_3X
+        Assert.assertEqual(SensorEOIROverSampleFactor.SAMPLING_1_DIV_3X, eoirPattern.over_sample_factor)
+
+        eoirPattern.over_sample_factor = SensorEOIROverSampleFactor.SAMPLING_1_DIV_4X
+        Assert.assertEqual(SensorEOIROverSampleFactor.SAMPLING_1_DIV_4X, eoirPattern.over_sample_factor)
+
+        eoirPattern.over_sample_factor = SensorEOIROverSampleFactor.SAMPLING_1_DIV_5X
+        Assert.assertEqual(SensorEOIROverSampleFactor.SAMPLING_1_DIV_5X, eoirPattern.over_sample_factor)
+
+        # fix for EOIR-1237
+        eoirPattern.over_sample_factor = SensorEOIROverSampleFactor.SAMPLING_4X
+        Assert.assertEqual(SensorEOIROverSampleFactor.SAMPLING_4X, eoirPattern.over_sample_factor)
+
+        eoirPattern.bands[0].horizontal_pixels = 1024
+        eoirPattern.bands[0].number_of_vertical_pixels = 1024
 
     def Test_AgSnEOIRBandCollection(self, bandColl: "SensorEOIRBandCollection"):
         Assert.assertEqual(1, bandColl.count)

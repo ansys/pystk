@@ -3,7 +3,7 @@ SNOPTResult
 
 .. py:class:: ansys.stk.core.stkobjects.astrogator.SNOPTResult
 
-   Properties for objecvtive and constraints of a SNOPT profile.
+   Properties for objective and constraints of a SNOPT profile.
 
 .. py:currentmodule:: SNOPTResult
 

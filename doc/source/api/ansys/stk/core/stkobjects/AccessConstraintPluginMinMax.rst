@@ -3,7 +3,7 @@ AccessConstraintPluginMinMax
 
 .. py:class:: ansys.stk.core.stkobjects.AccessConstraintPluginMinMax
 
-   Bases: :py:class:`~ansys.stk.core.stkobjects.IAccessConstraintMinMaxBase`, :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`
+   Bases: :py:class:`~ansys.stk.core.stkobjects.IAccessConstraintMinMaxBase`, :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`, :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint2`
 
    Class related to defining access plugin constraints in terms of minimum and/or maximum values.
 

@@ -263,6 +263,26 @@ class EarlyBoundTests(TestBase):
         AssertEx.AreEqual(uiNewColor, gfx.marker_color)
         gfx.label_name = "Finish"
 
+        # Marker options
+        gfx.marker_visible = False
+        Assert.assertFalse(gfx.marker_visible)
+        gfx.marker_visible = True
+        Assert.assertTrue(gfx.marker_visible)
+
+        # Test when marker properties cannot be set due to off options
+        gfx.show_graphics = False
+        with pytest.raises(Exception):
+            gfx.marker_visible = False
+        with pytest.raises(Exception):
+            gfx.marker_style = "Star"
+
+        gfx.show_graphics = True
+        gfx.marker_visible = False
+        with pytest.raises(Exception):
+            gfx.marker_style = "Star"
+
+        gfx.marker_visible = True
+
     # endregion
 
     # region GfxRangeContours

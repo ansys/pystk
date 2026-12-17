@@ -7752,7 +7752,7 @@ class ProcedureBasicManeuver(IProcedure, SupportsDeleteCallback):
     >>> basicManeuver.use_max_time_of_flight = False
     """
 
-    _num_methods = 37
+    _num_methods = 53
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_max_time_of_flight_method_offset = 1
     _set_max_time_of_flight_method_offset = 2
@@ -7791,6 +7791,22 @@ class ProcedureBasicManeuver(IProcedure, SupportsDeleteCallback):
     _get_control_time_constant_method_offset = 35
     _set_control_time_constant_method_offset = 36
     _get_as_procedure_method_offset = 37
+    _get_stop_max_altitude_method_offset = 38
+    _set_stop_max_altitude_method_offset = 39
+    _get_use_stop_max_altitude_method_offset = 40
+    _set_use_stop_max_altitude_method_offset = 41
+    _get_stop_min_altitude_method_offset = 42
+    _set_stop_min_altitude_method_offset = 43
+    _get_use_stop_min_altitude_method_offset = 44
+    _set_use_stop_min_altitude_method_offset = 45
+    _get_stop_climb_altitude_method_offset = 46
+    _set_stop_climb_altitude_method_offset = 47
+    _get_use_stop_climb_altitude_method_offset = 48
+    _set_use_stop_climb_altitude_method_offset = 49
+    _get_stop_descent_altitude_method_offset = 50
+    _set_stop_descent_altitude_method_offset = 51
+    _get_use_stop_descent_altitude_method_offset = 52
+    _set_use_stop_descent_altitude_method_offset = 53
     _metadata = {
         "iid_data" : (4994750454795561000, 9741175847225364635),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -8088,6 +8104,134 @@ class ProcedureBasicManeuver(IProcedure, SupportsDeleteCallback):
         """Get the procedure interface."""
         return self._intf.invoke(ProcedureBasicManeuver._metadata, ProcedureBasicManeuver._get_as_procedure_metadata, OutArg())
 
+    _get_stop_max_altitude_metadata = { "offset" : _get_stop_max_altitude_method_offset,
+            "arg_types" : (POINTER(agcom.Variant),),
+            "marshallers" : (agmarshall.VariantArg,) }
+    @property
+    def stop_max_altitude(self) -> typing.Any:
+        """Get the max altitude to stop at."""
+        return self._intf.get_property(ProcedureBasicManeuver._metadata, ProcedureBasicManeuver._get_stop_max_altitude_metadata)
+
+    _set_stop_max_altitude_metadata = { "offset" : _set_stop_max_altitude_method_offset,
+            "arg_types" : (agcom.Variant,),
+            "marshallers" : (agmarshall.VariantArg,) }
+    @stop_max_altitude.setter
+    def stop_max_altitude(self, value:typing.Any) -> None:
+        """Set the max altitude to stop at."""
+        return self._intf.set_property(ProcedureBasicManeuver._metadata, ProcedureBasicManeuver._set_stop_max_altitude_metadata, value)
+
+    _get_use_stop_max_altitude_metadata = { "offset" : _get_use_stop_max_altitude_method_offset,
+            "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @property
+    def use_stop_max_altitude(self) -> bool:
+        """Get whether to use the max alt stop condition."""
+        return self._intf.get_property(ProcedureBasicManeuver._metadata, ProcedureBasicManeuver._get_use_stop_max_altitude_metadata)
+
+    _set_use_stop_max_altitude_metadata = { "offset" : _set_use_stop_max_altitude_method_offset,
+            "arg_types" : (agcom.VARIANT_BOOL,),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @use_stop_max_altitude.setter
+    def use_stop_max_altitude(self, value:bool) -> None:
+        """Set whether to use the max alt stop condition."""
+        return self._intf.set_property(ProcedureBasicManeuver._metadata, ProcedureBasicManeuver._set_use_stop_max_altitude_metadata, value)
+
+    _get_stop_min_altitude_metadata = { "offset" : _get_stop_min_altitude_method_offset,
+            "arg_types" : (POINTER(agcom.Variant),),
+            "marshallers" : (agmarshall.VariantArg,) }
+    @property
+    def stop_min_altitude(self) -> typing.Any:
+        """Get the min altitude to stop at."""
+        return self._intf.get_property(ProcedureBasicManeuver._metadata, ProcedureBasicManeuver._get_stop_min_altitude_metadata)
+
+    _set_stop_min_altitude_metadata = { "offset" : _set_stop_min_altitude_method_offset,
+            "arg_types" : (agcom.Variant,),
+            "marshallers" : (agmarshall.VariantArg,) }
+    @stop_min_altitude.setter
+    def stop_min_altitude(self, value:typing.Any) -> None:
+        """Set the min altitude to stop at."""
+        return self._intf.set_property(ProcedureBasicManeuver._metadata, ProcedureBasicManeuver._set_stop_min_altitude_metadata, value)
+
+    _get_use_stop_min_altitude_metadata = { "offset" : _get_use_stop_min_altitude_method_offset,
+            "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @property
+    def use_stop_min_altitude(self) -> bool:
+        """Get whether to use the min alt stop condition."""
+        return self._intf.get_property(ProcedureBasicManeuver._metadata, ProcedureBasicManeuver._get_use_stop_min_altitude_metadata)
+
+    _set_use_stop_min_altitude_metadata = { "offset" : _set_use_stop_min_altitude_method_offset,
+            "arg_types" : (agcom.VARIANT_BOOL,),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @use_stop_min_altitude.setter
+    def use_stop_min_altitude(self, value:bool) -> None:
+        """Set whether to use the min alt stop condition."""
+        return self._intf.set_property(ProcedureBasicManeuver._metadata, ProcedureBasicManeuver._set_use_stop_min_altitude_metadata, value)
+
+    _get_stop_climb_altitude_metadata = { "offset" : _get_stop_climb_altitude_method_offset,
+            "arg_types" : (POINTER(agcom.Variant),),
+            "marshallers" : (agmarshall.VariantArg,) }
+    @property
+    def stop_climb_altitude(self) -> typing.Any:
+        """Get the min climb altitude change to stop at."""
+        return self._intf.get_property(ProcedureBasicManeuver._metadata, ProcedureBasicManeuver._get_stop_climb_altitude_metadata)
+
+    _set_stop_climb_altitude_metadata = { "offset" : _set_stop_climb_altitude_method_offset,
+            "arg_types" : (agcom.Variant,),
+            "marshallers" : (agmarshall.VariantArg,) }
+    @stop_climb_altitude.setter
+    def stop_climb_altitude(self, value:typing.Any) -> None:
+        """Set the min climb altitude change to stop at."""
+        return self._intf.set_property(ProcedureBasicManeuver._metadata, ProcedureBasicManeuver._set_stop_climb_altitude_metadata, value)
+
+    _get_use_stop_climb_altitude_metadata = { "offset" : _get_use_stop_climb_altitude_method_offset,
+            "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @property
+    def use_stop_climb_altitude(self) -> bool:
+        """Get whether to use the min climb stop condition."""
+        return self._intf.get_property(ProcedureBasicManeuver._metadata, ProcedureBasicManeuver._get_use_stop_climb_altitude_metadata)
+
+    _set_use_stop_climb_altitude_metadata = { "offset" : _set_use_stop_climb_altitude_method_offset,
+            "arg_types" : (agcom.VARIANT_BOOL,),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @use_stop_climb_altitude.setter
+    def use_stop_climb_altitude(self, value:bool) -> None:
+        """Set whether to use the min climb stop condition."""
+        return self._intf.set_property(ProcedureBasicManeuver._metadata, ProcedureBasicManeuver._set_use_stop_climb_altitude_metadata, value)
+
+    _get_stop_descent_altitude_metadata = { "offset" : _get_stop_descent_altitude_method_offset,
+            "arg_types" : (POINTER(agcom.Variant),),
+            "marshallers" : (agmarshall.VariantArg,) }
+    @property
+    def stop_descent_altitude(self) -> typing.Any:
+        """Get the min descent altitude change to stop at."""
+        return self._intf.get_property(ProcedureBasicManeuver._metadata, ProcedureBasicManeuver._get_stop_descent_altitude_metadata)
+
+    _set_stop_descent_altitude_metadata = { "offset" : _set_stop_descent_altitude_method_offset,
+            "arg_types" : (agcom.Variant,),
+            "marshallers" : (agmarshall.VariantArg,) }
+    @stop_descent_altitude.setter
+    def stop_descent_altitude(self, value:typing.Any) -> None:
+        """Set the min descent altitude change to stop at."""
+        return self._intf.set_property(ProcedureBasicManeuver._metadata, ProcedureBasicManeuver._set_stop_descent_altitude_metadata, value)
+
+    _get_use_stop_descent_altitude_metadata = { "offset" : _get_use_stop_descent_altitude_method_offset,
+            "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @property
+    def use_stop_descent_altitude(self) -> bool:
+        """Get whether to use the min descent stop condition."""
+        return self._intf.get_property(ProcedureBasicManeuver._metadata, ProcedureBasicManeuver._get_use_stop_descent_altitude_metadata)
+
+    _set_use_stop_descent_altitude_metadata = { "offset" : _set_use_stop_descent_altitude_method_offset,
+            "arg_types" : (agcom.VARIANT_BOOL,),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @use_stop_descent_altitude.setter
+    def use_stop_descent_altitude(self, value:bool) -> None:
+        """Set whether to use the min descent stop condition."""
+        return self._intf.set_property(ProcedureBasicManeuver._metadata, ProcedureBasicManeuver._set_use_stop_descent_altitude_metadata, value)
+
     _property_names[max_time_of_flight] = "max_time_of_flight"
     _property_names[use_max_time_of_flight] = "use_max_time_of_flight"
     _property_names[stop_fuel_state] = "stop_fuel_state"
@@ -8107,6 +8251,14 @@ class ProcedureBasicManeuver(IProcedure, SupportsDeleteCallback):
     _property_names[scale_fuel_flow] = "scale_fuel_flow"
     _property_names[attitude_blend_time] = "attitude_blend_time"
     _property_names[control_time_constant] = "control_time_constant"
+    _property_names[stop_max_altitude] = "stop_max_altitude"
+    _property_names[use_stop_max_altitude] = "use_stop_max_altitude"
+    _property_names[stop_min_altitude] = "stop_min_altitude"
+    _property_names[use_stop_min_altitude] = "use_stop_min_altitude"
+    _property_names[stop_climb_altitude] = "stop_climb_altitude"
+    _property_names[use_stop_climb_altitude] = "use_stop_climb_altitude"
+    _property_names[stop_descent_altitude] = "stop_descent_altitude"
+    _property_names[use_stop_descent_altitude] = "use_stop_descent_altitude"
 
     def __init__(self, source_object=None):
         """Construct an object of type ProcedureBasicManeuver."""
