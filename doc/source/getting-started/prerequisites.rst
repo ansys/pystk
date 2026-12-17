@@ -34,9 +34,9 @@ The STK desktop application or STK Engine must be installed and licensed on your
     :widths: auto
     :header-rows: 1
 
-    * - Ansys Release
-      - STK Release
-      - PySTK Release
+    * - Ansys release
+      - STK release
+      - PySTK release
     * - 2025r1
       - 12.10
       - 0.1.2
