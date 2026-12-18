@@ -9,6 +9,48 @@ This document contains the release notes for the PySTK project.
 
 .. towncrier release notes start
 
+`0.4.0 <https://github.com/ansys/pystk/releases/tag/v0.4.0>`_ - December 18, 2026
+=================================================================================
+
+.. tab-set::
+
+
+  .. tab-item:: Added
+
+    .. list-table::
+        :header-rows: 0
+        :widths: auto
+
+        * - Switch to STK 13.2.0
+          - `#1180 <https://github.com/ansys/pystk/pull/1180>`_
+
+
+  .. tab-item:: Dependencies
+
+    .. list-table::
+        :header-rows: 0
+        :widths: auto
+
+        * - Bump the doc group with 2 updates
+          - `#1181 <https://github.com/ansys/pystk/pull/1181>`_
+
+        * - Bump https://github.com/charliermarsh/ruff-pre-commit from v0.17.6 to 0.17.7 in the pre-commit-hooks group
+          - `#1182 <https://github.com/ansys/pystk/pull/1182>`_
+
+        * - Bump the actions group with 11 updates
+          - `#1183 <https://github.com/ansys/pystk/pull/1183>`_
+
+
+  .. tab-item:: Maintenance
+
+    .. list-table::
+        :header-rows: 0
+        :widths: auto
+
+        * - Update CHANGELOG for v0.3.1
+          - `#1179 <https://github.com/ansys/pystk/pull/1179>`_
+
+
 `0.3.1 <https://github.com/ansys/pystk/releases/tag/v0.3.1>`_ - December 15, 2026
 =================================================================================
 
