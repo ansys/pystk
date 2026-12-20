@@ -190,6 +190,7 @@ linkcheck_ignore = [
     # Spurious failures
     r"https://www.khronos.org/collada/",
     r"https://www.khronos.org/gltf/",
+    r"https://ntrs.nasa.gov/citations/19840010158",
     # Examples not yet published. Remove after the next documentation deploy.
     rf"https://{cname}/version/.*/examples/.*\.(py|ipynb|pdf)",
 ]
