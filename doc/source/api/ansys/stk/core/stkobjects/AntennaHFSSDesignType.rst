@@ -33,6 +33,9 @@ Overview
             * - :py:attr:`~HELIX_QUADRIFILAR_SHORT`
               - HFSS helix quadrifilar short design.
 
+            * - :py:attr:`~BLADE_MONOPOLE`
+              - HFSS blade monopole design.
+
 
 Import detail
 -------------

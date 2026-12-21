@@ -1382,6 +1382,10 @@ class OSHelper:
         return not OSHelper.IsLinux() and not OSHelper.IsRegFree()
 
     @staticmethod
+    def SupportsPemm():
+        return False
+
+    @staticmethod
     def SupportsRAE():
         return not OSHelper.IsLinux()
 

@@ -121,6 +121,59 @@ class EarlyBoundTests(TestBase):
 
     # endregion
 
+    # region Helper functions
+
+    def TestFont(self, font: "ScenarioFont", Size: str):
+        holdName: str = font.name
+
+        fontName: str
+
+        for fontName in font.available_fonts:
+            Assert.assertTrue(font.is_font_available(fontName))
+
+        if not OSHelper.IsLinux():
+            Assert.assertTrue(font.is_font_available("Arial"))
+            font.name = "Arial"
+            Assert.assertEqual("Arial", font.name)
+
+        else:
+            Assert.assertTrue(
+                font.is_font_available("-misc-fixed-medium-r-semicondensed--13-100-100-100-c-60-iso8859-1")
+            )
+            font.name = "-misc-fixed-medium-r-semicondensed--13-100-100-100-c-60-iso8859-1"
+            Assert.assertEqual("-misc-fixed-medium-r-semicondensed--13-100-100-100-c-60-iso8859-1", font.name)
+
+        Assert.assertFalse(font.is_font_available("Bogus"))
+        with pytest.raises(Exception, match=RegexSubstringMatch("Enumeration, must be in ")):
+            font.name = "Bogus"
+        if not OSHelper.IsLinux():
+            font.name = holdName
+            Assert.assertEqual(holdName, font.name)
+
+        font.bold = True
+        Assert.assertTrue(font.bold)
+        font.bold = False
+        Assert.assertFalse(font.bold)
+
+        font.italic = True
+        Assert.assertTrue(font.italic)
+        font.italic = False
+        Assert.assertFalse(font.italic)
+        if (not OSHelper.IsLinux()) or (OSHelper.IsLinux() and (Size != "Large")):
+            holdPointSize: "ScenarioPointSize" = font.point_size
+            font.point_size = ScenarioPointSize.FONT_SIZE_8
+            Assert.assertEqual(ScenarioPointSize.FONT_SIZE_8, font.point_size)
+            font.point_size = ScenarioPointSize.FONT_SIZE_72
+            Assert.assertEqual(ScenarioPointSize.FONT_SIZE_72, font.point_size)
+            font.point_size = holdPointSize
+            Assert.assertEqual(holdPointSize, font.point_size)
+
+    def TestFonts(self, fonts: "ScenarioFonts"):
+        self.TestFont(fonts.small, "Small")
+        self.TestFont(fonts.medium, "Medium")
+        self.TestFont(fonts.large, "Large")
+
+    # endregion
     # ******************************************************************************
 
     # region STKObject
@@ -1836,6 +1889,9 @@ class EarlyBoundTests(TestBase):
         with pytest.raises(Exception):
             gfx.text_outline_style = TextOutlineStyle.UNKNOWN
 
+        fonts: "ScenarioFonts" = gfx.fonts
+        self.TestFonts(fonts)
+
         # Hide/Show object graphics
 
         gfx.hide_object("Satellite/Satellite1", "1")
@@ -1846,6 +1902,13 @@ class EarlyBoundTests(TestBase):
         objects = ["Satellite/Satellite1", "Facility/Facility1"]
         gfx.hide_objects(objects, "1")
         gfx.show_objects(objects, "all")
+
+    @category("Graphics Tests")
+    def test_Graphics_FontConfig(self):
+        gfx: "ScenarioGraphics" = EarlyBoundTests.AG_SC.graphics
+        Assert.assertIsNotNone(gfx)
+        fonts: "ScenarioFonts" = gfx.fonts
+        self.TestFonts(fonts)
 
     # endregion
 

@@ -256,7 +256,7 @@ Scenario
   Scenario Management
     - :ref:`Save the current scenario <SaveAnOpenScenario>`
     - :ref:`Save the current scenario as a vdf <SaveScenarioAsVdf>`
-    - :ref:`Change the scenario font <ScenarioFont>`
+    - :ref:`Change the scenario font <SetScenarioFont>`
     - :ref:`Reset the scenario time <ScenarioReset>`
     - :ref:`Change animation mode <ScenarioAnimationMode>`
     - :ref:`Set the current scenario's time period <SetScenarioTimePeriod>`
@@ -2346,7 +2346,7 @@ Create a new planet
 
     # Scenario scenario: Scenario object
     planet = scenario.children.new(STKObjectType.PLANET, "Mars")
-    planet.common_tasks.set_position_source_central_body("Mars", EphemSourceType.JPLDE)
+    planet.common_tasks.set_position_source_central_body("Mars", EphemSourceType.JPL_DEVELOPMENTAL_EPHEMERIS)
 
 .. _AddGraphicsVector:
 
@@ -3888,7 +3888,7 @@ Save the current scenario as a vdf
     scenario = root.current_scenario
     root.preferences.vdf_preferences.save_scenario_as_vdf = True
 
-.. _ScenarioFont:
+.. _SetScenarioFont:
 
 Change the scenario font
 ========================

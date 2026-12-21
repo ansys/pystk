@@ -51,7 +51,10 @@ The STK desktop application or STK Engine must be installed and licensed on your
       - 0.2.1
     * - 2026r1
       - 13.1
-      - 0.3
+      - 0.3.1
+    * - 2027r1
+      - 13.2
+      - 0.4.0
 
 Install the STK Desktop application
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^

@@ -413,7 +413,7 @@ Summary
               - Properties for the list of IPOPT control parameters.
 
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.IPOPTResult`
-              - Properties for objecvtive and constraints of a IPOPT profile.
+              - Properties for objective and constraints of a IPOPT profile.
 
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.IPOPTResultCollection`
               - IPOPT result collection.
@@ -695,7 +695,7 @@ Summary
               - SNOPT control collection.
 
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.SNOPTResult`
-              - Properties for objecvtive and constraints of a SNOPT profile.
+              - Properties for objective and constraints of a SNOPT profile.
 
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.SNOPTResultCollection`
               - SNOPT result collection.
@@ -1691,6 +1691,9 @@ Summary
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.SNOPTGoal`
               - The Goal types for a SNOPT profile.
 
+            * - :py:class:`~ansys.stk.core.stkobjects.astrogator.SNOPTScaling`
+              - SNOPT scaling option.
+
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.SolarForceMethod`
               - The solar force method type for a spherical or N-plate SRP model.
 
@@ -2328,6 +2331,7 @@ Object Model components specifically designed to support STK Astrogator.
     ≔ ShadowModel<astrogator/ShadowModel>
     ≔ SmartRunMode<astrogator/SmartRunMode>
     ≔ SNOPTGoal<astrogator/SNOPTGoal>
+    ≔ SNOPTScaling<astrogator/SNOPTScaling>
     ≔ SolarForceMethod<astrogator/SolarForceMethod>
     ≔ SquaredType<astrogator/SquaredType>
     ≔ SRPCorrectionType<astrogator/SRPCorrectionType>

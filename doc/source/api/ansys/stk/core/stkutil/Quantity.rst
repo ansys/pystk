@@ -38,7 +38,7 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkutil.Quantity.dimension`
               - Get the name of the dimension.
             * - :py:attr:`~ansys.stk.core.stkutil.Quantity.unit`
-              - Get the current Unit abbreviation.
+              - Get the current unit abbreviation.
             * - :py:attr:`~ansys.stk.core.stkutil.Quantity.value`
               - Get or set the current value.
 
@@ -64,7 +64,7 @@ Property detail
     :canonical: ansys.stk.core.stkutil.Quantity.unit
     :type: str
 
-    Get the current Unit abbreviation.
+    Get the current unit abbreviation.
 
 .. py:property:: value
     :canonical: ansys.stk.core.stkutil.Quantity.value

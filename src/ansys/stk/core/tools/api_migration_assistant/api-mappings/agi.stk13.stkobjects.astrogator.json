@@ -365,6 +365,16 @@
             "NewName": "provide_runtime_type_info"
         },
         {
+            "ParentScope": "IAgVAManeuverOptimalFiniteFinalBoundaryConditions",
+            "OldName": "LowerDeltaFinalTime2",
+            "NewName": "lower_delta_final_time2"
+        },
+        {
+            "ParentScope": "IAgVAManeuverOptimalFiniteFinalBoundaryConditions",
+            "OldName": "UpperDeltaFinalTime2",
+            "NewName": "upper_delta_final_time2"
+        },
+        {
             "ParentScope": "IAgVAManeuverOptimalFinitePathBoundaryConditions",
             "OldName": "ComputeFromInitialGuess",
             "NewName": "compute_from_initial_guess"
@@ -398,6 +408,26 @@
             "ParentScope": "IAgVAManeuverOptimalFinitePathBoundaryConditions",
             "OldName": "ProvideRuntimeTypeInfo",
             "NewName": "provide_runtime_type_info"
+        },
+        {
+            "ParentScope": "IAgVAManeuverOptimalFinitePathBoundaryConditions",
+            "OldName": "LowerBoundAzimuth2",
+            "NewName": "lower_bound_azimuth2"
+        },
+        {
+            "ParentScope": "IAgVAManeuverOptimalFinitePathBoundaryConditions",
+            "OldName": "UpperBoundAzimuth2",
+            "NewName": "upper_bound_azimuth2"
+        },
+        {
+            "ParentScope": "IAgVAManeuverOptimalFinitePathBoundaryConditions",
+            "OldName": "LowerBoundElevation2",
+            "NewName": "lower_bound_elevation2"
+        },
+        {
+            "ParentScope": "IAgVAManeuverOptimalFinitePathBoundaryConditions",
+            "OldName": "UpperBoundElevation2",
+            "NewName": "upper_bound_elevation2"
         },
         {
             "ParentScope": "IAgVAManeuverOptimalFiniteSteeringNodeCollection",
@@ -783,6 +813,11 @@
             "ParentScope": "IAgVAFlightDynamicsRecordCreator",
             "OldName": "Reset",
             "NewName": "reset"
+        },
+        {
+            "ParentScope": "IAgVAFlightDynamicsRecordCreator",
+            "OldName": "RecordNotes",
+            "NewName": "record_notes"
         },
         {
             "ParentScope": "IAgVAFlightDynamicsRecordPreview",
@@ -2238,6 +2273,11 @@
             "ParentScope": "IAgVADriverMCS",
             "OldName": "SetAllProfileModes",
             "NewName": "set_all_profile_modes"
+        },
+        {
+            "ParentScope": "IAgVADriverMCS",
+            "OldName": "RunAndCheckMCS",
+            "NewName": "run_and_check_mcs"
         },
         {
             "ParentScope": "IAgVAElementCartesian",
@@ -5005,6 +5045,11 @@
             "NewName": "allow_internal_primal_infeasibility_measure_normalization"
         },
         {
+            "ParentScope": "IAgVAProfileSNOPTOptimizer",
+            "OldName": "SNOPTScaling",
+            "NewName": "snopt_scaling"
+        },
+        {
             "ParentScope": "IAgVASNOPTControl",
             "OldName": "Enable",
             "NewName": "enable"
@@ -5610,6 +5655,71 @@
             "NewName": "second_maneuver_segment"
         },
         {
+            "ParentScope": "IAgVAProfileLambertProfile",
+            "OldName": "TargetPositionX2",
+            "NewName": "target_position_x2"
+        },
+        {
+            "ParentScope": "IAgVAProfileLambertProfile",
+            "OldName": "TargetPositionY2",
+            "NewName": "target_position_y2"
+        },
+        {
+            "ParentScope": "IAgVAProfileLambertProfile",
+            "OldName": "TargetPositionZ2",
+            "NewName": "target_position_z2"
+        },
+        {
+            "ParentScope": "IAgVAProfileLambertProfile",
+            "OldName": "TargetVelocityX2",
+            "NewName": "target_velocity_x2"
+        },
+        {
+            "ParentScope": "IAgVAProfileLambertProfile",
+            "OldName": "TargetVelocityY2",
+            "NewName": "target_velocity_y2"
+        },
+        {
+            "ParentScope": "IAgVAProfileLambertProfile",
+            "OldName": "TargetVelocityZ2",
+            "NewName": "target_velocity_z2"
+        },
+        {
+            "ParentScope": "IAgVAProfileLambertProfile",
+            "OldName": "TargetSemimajorAxis2",
+            "NewName": "target_semimajor_axis2"
+        },
+        {
+            "ParentScope": "IAgVAProfileLambertProfile",
+            "OldName": "TargetInclination2",
+            "NewName": "target_inclination2"
+        },
+        {
+            "ParentScope": "IAgVAProfileLambertProfile",
+            "OldName": "TargetRightAscensionOfAscendingNode2",
+            "NewName": "target_right_ascension_of_ascending_node2"
+        },
+        {
+            "ParentScope": "IAgVAProfileLambertProfile",
+            "OldName": "TargetArgumentOfPeriapsis2",
+            "NewName": "target_argument_of_periapsis2"
+        },
+        {
+            "ParentScope": "IAgVAProfileLambertProfile",
+            "OldName": "TargetTrueAnomaly2",
+            "NewName": "target_true_anomaly2"
+        },
+        {
+            "ParentScope": "IAgVAProfileLambertProfile",
+            "OldName": "TimeOfFlight2",
+            "NewName": "time_of_flight2"
+        },
+        {
+            "ParentScope": "IAgVAProfileLambertProfile",
+            "OldName": "CentralBodyCollisionAltitudePadding2",
+            "NewName": "central_body_collision_altitude_padding2"
+        },
+        {
             "ParentScope": "IAgVAProfileLambertSearchProfile",
             "OldName": "CoordSystemName",
             "NewName": "coord_system_name"
@@ -5773,6 +5883,86 @@
             "ParentScope": "IAgVAProfileLambertSearchProfile",
             "OldName": "SecondManeuverSegment",
             "NewName": "second_maneuver_segment"
+        },
+        {
+            "ParentScope": "IAgVAProfileLambertSearchProfile",
+            "OldName": "TargetPositionX2",
+            "NewName": "target_position_x2"
+        },
+        {
+            "ParentScope": "IAgVAProfileLambertSearchProfile",
+            "OldName": "TargetPositionY2",
+            "NewName": "target_position_y2"
+        },
+        {
+            "ParentScope": "IAgVAProfileLambertSearchProfile",
+            "OldName": "TargetPositionZ2",
+            "NewName": "target_position_z2"
+        },
+        {
+            "ParentScope": "IAgVAProfileLambertSearchProfile",
+            "OldName": "TargetVelocityX2",
+            "NewName": "target_velocity_x2"
+        },
+        {
+            "ParentScope": "IAgVAProfileLambertSearchProfile",
+            "OldName": "TargetVelocityY2",
+            "NewName": "target_velocity_y2"
+        },
+        {
+            "ParentScope": "IAgVAProfileLambertSearchProfile",
+            "OldName": "TargetVelocityZ2",
+            "NewName": "target_velocity_z2"
+        },
+        {
+            "ParentScope": "IAgVAProfileLambertSearchProfile",
+            "OldName": "TargetSemimajorAxis2",
+            "NewName": "target_semimajor_axis2"
+        },
+        {
+            "ParentScope": "IAgVAProfileLambertSearchProfile",
+            "OldName": "TargetInclination2",
+            "NewName": "target_inclination2"
+        },
+        {
+            "ParentScope": "IAgVAProfileLambertSearchProfile",
+            "OldName": "TargetRightAscensionOfAscendingNode2",
+            "NewName": "target_right_ascension_of_ascending_node2"
+        },
+        {
+            "ParentScope": "IAgVAProfileLambertSearchProfile",
+            "OldName": "TargetArgumentOfPeriapsis2",
+            "NewName": "target_argument_of_periapsis2"
+        },
+        {
+            "ParentScope": "IAgVAProfileLambertSearchProfile",
+            "OldName": "TargetTrueAnomaly2",
+            "NewName": "target_true_anomaly2"
+        },
+        {
+            "ParentScope": "IAgVAProfileLambertSearchProfile",
+            "OldName": "LatestDepartureTime2",
+            "NewName": "latest_departure_time2"
+        },
+        {
+            "ParentScope": "IAgVAProfileLambertSearchProfile",
+            "OldName": "EarliestArrivalTime2",
+            "NewName": "earliest_arrival_time2"
+        },
+        {
+            "ParentScope": "IAgVAProfileLambertSearchProfile",
+            "OldName": "LatestArrivalTime2",
+            "NewName": "latest_arrival_time2"
+        },
+        {
+            "ParentScope": "IAgVAProfileLambertSearchProfile",
+            "OldName": "GridSearchTimeStep2",
+            "NewName": "grid_search_time_step2"
+        },
+        {
+            "ParentScope": "IAgVAProfileLambertSearchProfile",
+            "OldName": "CentralBodyCollisionAltitudePadding2",
+            "NewName": "central_body_collision_altitude_padding2"
         },
         {
             "ParentScope": "IAgVAProfileGoldenSection",
@@ -8225,6 +8415,11 @@
             "NewName": "density_increase_threshold"
         },
         {
+            "ParentScope": "IAgVAStochasticDensityCorrection",
+            "OldName": "HalfLife2",
+            "NewName": "half_life2"
+        },
+        {
             "ParentScope": "IAgVAStochasticModelParams",
             "OldName": "ModelType",
             "NewName": "model_type"
@@ -8258,6 +8453,11 @@
             "ParentScope": "IAgVAStochasticModelParams",
             "OldName": "DiffusionCoefficient",
             "NewName": "diffusion_coefficient"
+        },
+        {
+            "ParentScope": "IAgVAStochasticModelParams",
+            "OldName": "HalfLife2",
+            "NewName": "half_life2"
         },
         {
             "ParentScope": "IAgVACR3BPFunc",
@@ -11398,6 +11598,11 @@
             "ParentScope": "IAgVANPlateStochasticParam",
             "OldName": "LongTermSigma",
             "NewName": "long_term_sigma"
+        },
+        {
+            "ParentScope": "IAgVANPlateStochasticParam",
+            "OldName": "HalfLife2",
+            "NewName": "half_life2"
         },
         {
             "ParentScope": "IAgVAEngineModelThrustCoefficients",
@@ -16498,6 +16703,10 @@
             "NewName": "SNOPTGoal"
         },
         {
+            "OldName": "AgEVASNOPTScaling",
+            "NewName": "SNOPTScaling"
+        },
+        {
             "OldName": "AgEVAIPOPTGoal",
             "NewName": "IPOPTGoal"
         },
@@ -18813,6 +19022,11 @@
         },
         {
             "ParentScope": "AgEVASNOPTGoal",
+            "OldName": "eVASNOPTGoalMaximize",
+            "NewName": "MAXIMIZE"
+        },
+        {
+            "ParentScope": "AgEVASNOPTGoal",
             "OldName": "eVASNOPTGoalBound",
             "NewName": "BOUND"
         },
@@ -18820,6 +19034,21 @@
             "ParentScope": "AgEVASNOPTGoal",
             "OldName": "eVASNOPTGoalMinimize",
             "NewName": "MINIMIZE"
+        },
+        {
+            "ParentScope": "AgEVASNOPTScaling",
+            "OldName": "eVASNOPTScalingAll",
+            "NewName": "ALL"
+        },
+        {
+            "ParentScope": "AgEVASNOPTScaling",
+            "OldName": "eVASNOPTScalingLinear",
+            "NewName": "LINEAR"
+        },
+        {
+            "ParentScope": "AgEVASNOPTScaling",
+            "OldName": "eVASNOPTScalingNone",
+            "NewName": "NONE"
         },
         {
             "ParentScope": "AgEVAIPOPTGoal",

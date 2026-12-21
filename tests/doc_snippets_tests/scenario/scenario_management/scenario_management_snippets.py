@@ -273,7 +273,7 @@ class ScenarioManagementSnippets(CodeSnippetsTestBase):
         self.ScenarioFontSnippet(self.get_root())
 
     @code_snippet(
-        name="ScenarioFont",
+        name="SetScenarioFont",
         description="Change the scenario font",
         category="Scenario | Scenario Management",
         eid="stkobjects~ScenarioGraphics3D",

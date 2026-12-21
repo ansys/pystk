@@ -386,7 +386,7 @@ jinja_globals = {
     "SUPPORTED_PYTHON_VERSIONS": ["3.11", "3.12", "3.13", "3.14"],
     "SUPPORTED_PLATFORMS": ["windows", "ubuntu"],
     "PYSTK_VERSION": version,
-    "STK_VERSION": "13.1.0",
+    "STK_VERSION": "13.2.0",
 }
 
 jinja_contexts = {

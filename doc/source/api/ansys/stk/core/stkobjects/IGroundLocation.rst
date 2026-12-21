@@ -44,7 +44,7 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkobjects.IGroundLocation.ground_location_graphics_3d`
               - Get the 3D Graphics properties of the ground location.
             * - :py:attr:`~ansys.stk.core.stkobjects.IGroundLocation.height_above_ground`
-              - Height of ground above its model of the ground. Height is measured along the normal to surface defined by reference ellipsoid of the central body. Models the ground as an ellipsoid passing through the ground position. Uses Distance Dimension.
+              - Height of ground location above its model of the ground. Height is measured along the normal to surface defined by reference ellipsoid of the central body. Models the ground as an ellipsoid passing through the ground position. Uses Distance Dimension.
             * - :py:attr:`~ansys.stk.core.stkobjects.IGroundLocation.laser_environment`
               - Get the laser environment.
             * - :py:attr:`~ansys.stk.core.stkobjects.IGroundLocation.lighting_maximum_step`
@@ -58,13 +58,13 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkobjects.IGroundLocation.position`
               - Get the position of the ground location.
             * - :py:attr:`~ansys.stk.core.stkobjects.IGroundLocation.radar_cross_section`
-              - Return the radar cross sectoin.
+              - Return the radar cross section.
             * - :py:attr:`~ansys.stk.core.stkobjects.IGroundLocation.rf_environment`
               - Get the RF environment.
             * - :py:attr:`~ansys.stk.core.stkobjects.IGroundLocation.save_terrain_mask_data_in_binary`
               - Save terrain az-el mask data in binary.
             * - :py:attr:`~ansys.stk.core.stkobjects.IGroundLocation.terrain_norm`
-              - Get the normal to the local terrain.
+              - Get or set the normal to the local terrain.
             * - :py:attr:`~ansys.stk.core.stkobjects.IGroundLocation.terrain_norm_data`
               - Data used in specifying terrain slope.
             * - :py:attr:`~ansys.stk.core.stkobjects.IGroundLocation.use_local_time_offset`
@@ -118,7 +118,7 @@ Property detail
     :canonical: ansys.stk.core.stkobjects.IGroundLocation.height_above_ground
     :type: float
 
-    Height of ground above its model of the ground. Height is measured along the normal to surface defined by reference ellipsoid of the central body. Models the ground as an ellipsoid passing through the ground position. Uses Distance Dimension.
+    Height of ground location above its model of the ground. Height is measured along the normal to surface defined by reference ellipsoid of the central body. Models the ground as an ellipsoid passing through the ground position. Uses Distance Dimension.
 
 .. py:property:: laser_environment
     :canonical: ansys.stk.core.stkobjects.IGroundLocation.laser_environment
@@ -160,7 +160,7 @@ Property detail
     :canonical: ansys.stk.core.stkobjects.IGroundLocation.radar_cross_section
     :type: RadarCrossSectionInheritable
 
-    Return the radar cross sectoin.
+    Return the radar cross section.
 
 .. py:property:: rf_environment
     :canonical: ansys.stk.core.stkobjects.IGroundLocation.rf_environment
@@ -178,7 +178,7 @@ Property detail
     :canonical: ansys.stk.core.stkobjects.IGroundLocation.terrain_norm
     :type: TerrainNormalType
 
-    Get the normal to the local terrain.
+    Get or set the normal to the local terrain.
 
 .. py:property:: terrain_norm_data
     :canonical: ansys.stk.core.stkobjects.IGroundLocation.terrain_norm_data

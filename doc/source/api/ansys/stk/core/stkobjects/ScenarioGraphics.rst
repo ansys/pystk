@@ -45,6 +45,8 @@ Overview
               - Specify whether to display access static highlights, i.e. thick lines overlying the ground track of a vehicle during access periods.
             * - :py:attr:`~ansys.stk.core.stkobjects.ScenarioGraphics.allow_animation_update`
               - Specify whether to allow animation updates.
+            * - :py:attr:`~ansys.stk.core.stkobjects.ScenarioGraphics.fonts`
+              - Retrieve font metrics.
             * - :py:attr:`~ansys.stk.core.stkobjects.ScenarioGraphics.show_area_target_centroids`
               - Specify whether to display area target centroids.
             * - :py:attr:`~ansys.stk.core.stkobjects.ScenarioGraphics.show_element_set_number`
@@ -123,6 +125,12 @@ Property detail
     :type: bool
 
     Specify whether to allow animation updates.
+
+.. py:property:: fonts
+    :canonical: ansys.stk.core.stkobjects.ScenarioGraphics.fonts
+    :type: ScenarioFonts
+
+    Retrieve font metrics.
 
 .. py:property:: show_area_target_centroids
     :canonical: ansys.stk.core.stkobjects.ScenarioGraphics.show_area_target_centroids

@@ -90,9 +90,9 @@ Method detail
 
     Create an object of type future_type that supports batching operations.
 
-    source_obj is an STK Object Model type, e.g. STKObjectRoot.
-    future_provider is a member method or property of source_obj, e.g. STKObjectRoot.CurrentScenario.
-    future_type is the STK Object Model type that is returned from future_provider, e.g. Scenario.
+    source_obj is an STK Object Model type, e.g. AgStkObjectRoot.
+    future_provider is a member method or property of source_obj, e.g. IAgStkObjectRoot.CurrentScenario.
+    future_type is the STK Object Model type that is returned from future_provider, e.g. AgScenario.
     args are the arguments passed to future_provider if applicable.
 
 .. py:method:: execute_batch(self) -> None

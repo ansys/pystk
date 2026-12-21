@@ -5,7 +5,7 @@ SpatialAnalysisToolGridValuesCustom
 
    Bases: :py:class:`~ansys.stk.core.analysis_workbench.ISpatialAnalysisToolGridValuesMethod`
 
-   Fixed step grid values.
+   A collection of grid quantity values.
 
 .. py:currentmodule:: SpatialAnalysisToolGridValuesCustom
 
@@ -21,7 +21,9 @@ Overview
             :widths: auto
 
             * - :py:attr:`~ansys.stk.core.analysis_workbench.SpatialAnalysisToolGridValuesCustom.values`
-              - Custom set of coordinate values.
+              - Do not use this property, as it is deprecated. Use ValuesEx.
+            * - :py:attr:`~ansys.stk.core.analysis_workbench.SpatialAnalysisToolGridValuesCustom.values_ex`
+              - Custom set of grid values as an array of Quantity.
 
 
 Import detail
@@ -39,6 +41,12 @@ Property detail
     :canonical: ansys.stk.core.analysis_workbench.SpatialAnalysisToolGridValuesCustom.values
     :type: list
 
-    Custom set of coordinate values.
+    Do not use this property, as it is deprecated. Use ValuesEx.
+
+.. py:property:: values_ex
+    :canonical: ansys.stk.core.analysis_workbench.SpatialAnalysisToolGridValuesCustom.values_ex
+    :type: list
+
+    Custom set of grid values as an array of Quantity.
 
 

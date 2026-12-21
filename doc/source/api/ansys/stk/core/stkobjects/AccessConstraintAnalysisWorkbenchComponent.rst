@@ -3,7 +3,7 @@ AccessConstraintAnalysisWorkbenchComponent
 
 .. py:class:: ansys.stk.core.stkobjects.AccessConstraintAnalysisWorkbenchComponent
 
-   Bases: :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`
+   Bases: :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`, :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint2`
 
    Class related to Vector constraints.
 

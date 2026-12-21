@@ -1081,10 +1081,10 @@ class EarlyBoundTests(TestBase):
         someSchemaEntries: "List[str]" = [
             '<DataProviderCollection STKObject="Antenna">',
             '<DataPrv Name="AntennaGain" Desc="Antenna Gain" PropBitMask="513">',
-            '<PreData Desc="&quot;GainCutType { Azimuth | Elevation } {Parameters}&quot;. {Parameters} can be entered in any order. If GainCutType is Azimuth, then the following {Parameters} are required: MinElevation &lt;Value&gt; MaxElevation &lt;Value&gt; ElevationStep &lt;Value&gt; AzimuthValue &lt;Value&gt;. If GainCutType is Elevation, then the following {Parameters} are required: MinAzimuth &lt;Value&gt; MaxAzimuth &lt;Value&gt; AzimuthStep &lt;Value&gt; ElevationValue &lt;Value&gt;. In both cases, the following {Parameters} are optional: Time &apos;&lt;DateTimeValue&gt;&apos; CoordinateSystem { Polar | Rectangular | &apos;Spherical Az/El&apos; | &apos;UV Grid&apos; | &apos;Elev Over Azi&apos;}. All above &lt;Value&gt; are entered in scenario angle units. The Min, Max, AzimuthValue and ElevationValue values should be between -180 and 180 degrees. The Min must be less than the Max. The Step value should be between 0.001 and 30.0 degrees. The Time option allows the user to enter the time of the computation. If not entered the current scenario animation time will be used. If entered, the &apos;&lt;DateTimeValue&gt;&apos; is either in Object Model Date units (when using Object Model) or Scenario Date units, and is enclosed in single quotes."/>',
+            '<PreData Desc="&quot;GainCutType { Azimuth | Elevation } {Parameters}&quot;. {Parameters} can be entered in any order. If GainCutType is Azimuth, then the following {Parameters} are required: MinElevation &lt;Value&gt; MaxElevation &lt;Value&gt; ElevationStep &lt;Value&gt; AzimuthValue &lt;Value&gt;. If GainCutType is Elevation, then the following {Parameters} are required: MinAzimuth &lt;Value&gt; MaxAzimuth &lt;Value&gt; AzimuthStep &lt;Value&gt; ElevationValue &lt;Value&gt;. In both cases, the following {Parameters} are optional: Time &apos;&lt;DateTimeValue&gt;&apos; CoordinateSystem { Polar | Rectangular | &apos;Spherical Az/El&apos; }. All above &lt;Value&gt; are entered in scenario angle units. The Min, Max, AzimuthValue and ElevationValue values should be between -180 and 180 degrees. The Min must be less than the Max. The Step value should be between 0.001 and 30.0 degrees. The Time option allows the user to enter the time of the computation. If not entered the current scenario animation time will be used. If entered, the &apos;&lt;DateTimeValue&gt;&apos; is either in Object Model Date units (when using Object Model) or Scenario Date units, and is enclosed in single quotes."/>',
             '<Element Name="Elevation" Type="0" Dim="AngleUnit"/>',
             '<DataPrv Name="AntennaGainMatrix" Desc="Antenna Gain Matrix" PropBitMask="513">',
-            '<PreData Desc="&quot;{Parameters}&quot;. {Parameters} can be entered in any order. The following {Parameters} are required: MinElevation &lt;Value&gt; MaxElevation &lt;Value&gt; ElevationStep &lt;Value&gt; MinAzimuth &lt;Value&gt; MaxAzimuth &lt;Value&gt; AzimuthStep &lt;Value&gt;. The following {Parameters} are optional: Time &apos;&lt;DateTimeValue&gt;&apos; CoordinateSystem { Polar | Rectangular | &apos;Spherical Az/El&apos; | &apos;UV Grid&apos; | &apos;Elev Over Azi&apos; }. The Min, Max and Step &lt;Value&gt; are entered in scenario angle units. The Min and Max values should be between 0 and 360 degrees. The Min must be less than the Max. The Step value should be between 0.001 and 30.0 degrees. The Time option allows the user to enter the time of the computation. If not entered the current scenario animation time will be used. If entered, the &apos;&lt;DateTimeValue&gt;&apos; is either in Object Model Date units (when using Object Model) or Scenario Date units, and is enclosed in single quotes."/>',
+            '<PreData Desc="&quot;{Parameters}&quot;. {Parameters} can be entered in any order. The following {Parameters} are required: MinElevation &lt;Value&gt; MaxElevation &lt;Value&gt; ElevationStep &lt;Value&gt; MinAzimuth &lt;Value&gt; MaxAzimuth &lt;Value&gt; AzimuthStep &lt;Value&gt;. The following {Parameters} are optional: Time &apos;&lt;DateTimeValue&gt;&apos; CoordinateSystem { Polar | Rectangular | &apos;Spherical Az/El&apos; }. The Min, Max and Step &lt;Value&gt; are entered in scenario angle units. The Min and Max values should be between 0 and 360 degrees. The Min must be less than the Max. The Step value should be between 0.001 and 30.0 degrees. The Time option allows the user to enter the time of the computation. If not entered the current scenario animation time will be used. If entered, the &apos;&lt;DateTimeValue&gt;&apos; is either in Object Model Date units (when using Object Model) or Scenario Date units, and is enclosed in single quotes."/>',
             '<Element Name="Elevation" Type="0" Dim="AngleUnit"/>',
             '<DataPrv Name="AxesChooseAxes" Desc="Axes Choose Axes" PropBitMask="2" UsesSameElements="true">',
             '<PreData Desc="&quot;&lt;TruncObjectPath&gt; &lt;AxesName&gt;&quot; - e.g. &quot;CentralBody/Moon J2000&quot;"/>',
@@ -1802,7 +1802,7 @@ class EarlyBoundTests(TestBase):
         someSchemaEntries: "List[str]" = [
             '<DataProviderCollection STKObject="Radar">',
             '<DataPrv Name="AntennaGain" Desc="Antenna Gain" PropBitMask="513">',
-            '<PreData Desc="&quot;GainCutType { Azimuth | Elevation } {Parameters}&quot;. {Parameters} can be entered in any order. If GainCutType is Azimuth, then the following {Parameters} are required: MinElevation &lt;Value&gt; MaxElevation &lt;Value&gt; ElevationStep &lt;Value&gt; AzimuthValue &lt;Value&gt;. If GainCutType is Elevation, then the following {Parameters} are required: MinAzimuth &lt;Value&gt; MaxAzimuth &lt;Value&gt; AzimuthStep &lt;Value&gt; ElevationValue &lt;Value&gt;. In both cases, the following {Parameters} are optional: Time &apos;&lt;DateTimeValue&gt;&apos; CoordinateSystem { Polar | Rectangular | &apos;Spherical Az/El&apos; | &apos;UV Grid&apos; | &apos;Elev Over Azi&apos;}. All above &lt;Value&gt; are entered in scenario angle units. The Min, Max, AzimuthValue and ElevationValue values should be between -180 and 180 degrees. The Min must be less than the Max. The Step value should be between 0.001 and 30.0 degrees. The Time option allows the user to enter the time of the computation. If not entered the current scenario animation time will be used. If entered, the &apos;&lt;DateTimeValue&gt;&apos; is either in Object Model Date units (when using Object Model) or Scenario Date units, and is enclosed in single quotes."/>',
+            '<PreData Desc="&quot;GainCutType { Azimuth | Elevation } {Parameters}&quot;. {Parameters} can be entered in any order. If GainCutType is Azimuth, then the following {Parameters} are required: MinElevation &lt;Value&gt; MaxElevation &lt;Value&gt; ElevationStep &lt;Value&gt; AzimuthValue &lt;Value&gt;. If GainCutType is Elevation, then the following {Parameters} are required: MinAzimuth &lt;Value&gt; MaxAzimuth &lt;Value&gt; AzimuthStep &lt;Value&gt; ElevationValue &lt;Value&gt;. In both cases, the following {Parameters} are optional: Time &apos;&lt;DateTimeValue&gt;&apos; CoordinateSystem { Polar | Rectangular | &apos;Spherical Az/El&apos; }. All above &lt;Value&gt; are entered in scenario angle units. The Min, Max, AzimuthValue and ElevationValue values should be between -180 and 180 degrees. The Min must be less than the Max. The Step value should be between 0.001 and 30.0 degrees. The Time option allows the user to enter the time of the computation. If not entered the current scenario animation time will be used. If entered, the &apos;&lt;DateTimeValue&gt;&apos; is either in Object Model Date units (when using Object Model) or Scenario Date units, and is enclosed in single quotes."/>',
             '<Element Name="Elevation" Type="0" Dim="AngleUnit"/>',
             '<DataPrv Name="AxesChooseAxes" Desc="Axes Choose Axes" PropBitMask="2" UsesSameElements="true">',
             '<PreData Desc="&quot;&lt;TruncObjectPath&gt; &lt;AxesName&gt;&quot; - e.g. &quot;CentralBody/Moon J2000&quot;"/>',
@@ -1861,10 +1861,10 @@ class EarlyBoundTests(TestBase):
         someSchemaEntries: "List[str]" = [
             '<DataProviderCollection STKObject="Receiver">',
             '<DataPrv Name="AntennaGain" Desc="Antenna Gain" PropBitMask="513">',
-            '<PreData Desc="&quot;GainCutType { Azimuth | Elevation } {Parameters}&quot;. {Parameters} can be entered in any order. If GainCutType is Azimuth, then the following {Parameters} are required: MinElevation &lt;Value&gt; MaxElevation &lt;Value&gt; ElevationStep &lt;Value&gt; AzimuthValue &lt;Value&gt;. If GainCutType is Elevation, then the following {Parameters} are required: MinAzimuth &lt;Value&gt; MaxAzimuth &lt;Value&gt; AzimuthStep &lt;Value&gt; ElevationValue &lt;Value&gt;. In both cases, the following {Parameters} are optional: Time &apos;&lt;DateTimeValue&gt;&apos; CoordinateSystem { Polar | Rectangular | &apos;Spherical Az/El&apos; | &apos;UV Grid&apos; | &apos;Elev Over Azi&apos;}. All above &lt;Value&gt; are entered in scenario angle units. The Min, Max, AzimuthValue and ElevationValue values should be between -180 and 180 degrees. The Min must be less than the Max. The Step value should be between 0.001 and 30.0 degrees. The Time option allows the user to enter the time of the computation. If not entered the current scenario animation time will be used. If entered, the &apos;&lt;DateTimeValue&gt;&apos; is either in Object Model Date units (when using Object Model) or Scenario Date units, and is enclosed in single quotes."/>',
+            '<PreData Desc="&quot;GainCutType { Azimuth | Elevation } {Parameters}&quot;. {Parameters} can be entered in any order. If GainCutType is Azimuth, then the following {Parameters} are required: MinElevation &lt;Value&gt; MaxElevation &lt;Value&gt; ElevationStep &lt;Value&gt; AzimuthValue &lt;Value&gt;. If GainCutType is Elevation, then the following {Parameters} are required: MinAzimuth &lt;Value&gt; MaxAzimuth &lt;Value&gt; AzimuthStep &lt;Value&gt; ElevationValue &lt;Value&gt;. In both cases, the following {Parameters} are optional: Time &apos;&lt;DateTimeValue&gt;&apos; CoordinateSystem { Polar | Rectangular | &apos;Spherical Az/El&apos; }. All above &lt;Value&gt; are entered in scenario angle units. The Min, Max, AzimuthValue and ElevationValue values should be between -180 and 180 degrees. The Min must be less than the Max. The Step value should be between 0.001 and 30.0 degrees. The Time option allows the user to enter the time of the computation. If not entered the current scenario animation time will be used. If entered, the &apos;&lt;DateTimeValue&gt;&apos; is either in Object Model Date units (when using Object Model) or Scenario Date units, and is enclosed in single quotes."/>',
             '<Element Name="Elevation" Type="0" Dim="AngleUnit"/>',
             '<DataPrv Name="AntennaGainMatrix" Desc="Antenna Gain Matrix" PropBitMask="513">',
-            '<PreData Desc="&quot;{Parameters}&quot;. {Parameters} can be entered in any order. The following {Parameters} are required: MinElevation &lt;Value&gt; MaxElevation &lt;Value&gt; ElevationStep &lt;Value&gt; MinAzimuth &lt;Value&gt; MaxAzimuth &lt;Value&gt; AzimuthStep &lt;Value&gt;. The following {Parameters} are optional: Time &apos;&lt;DateTimeValue&gt;&apos; CoordinateSystem { Polar | Rectangular | &apos;Spherical Az/El&apos; | &apos;UV Grid&apos; | &apos;Elev Over Azi&apos; }. The Min, Max and Step &lt;Value&gt; are entered in scenario angle units. The Min and Max values should be between 0 and 360 degrees. The Min must be less than the Max. The Step value should be between 0.001 and 30.0 degrees. The Time option allows the user to enter the time of the computation. If not entered the current scenario animation time will be used. If entered, the &apos;&lt;DateTimeValue&gt;&apos; is either in Object Model Date units (when using Object Model) or Scenario Date units, and is enclosed in single quotes."/>',
+            '<PreData Desc="&quot;{Parameters}&quot;. {Parameters} can be entered in any order. The following {Parameters} are required: MinElevation &lt;Value&gt; MaxElevation &lt;Value&gt; ElevationStep &lt;Value&gt; MinAzimuth &lt;Value&gt; MaxAzimuth &lt;Value&gt; AzimuthStep &lt;Value&gt;. The following {Parameters} are optional: Time &apos;&lt;DateTimeValue&gt;&apos; CoordinateSystem { Polar | Rectangular | &apos;Spherical Az/El&apos; }. The Min, Max and Step &lt;Value&gt; are entered in scenario angle units. The Min and Max values should be between 0 and 360 degrees. The Min must be less than the Max. The Step value should be between 0.001 and 30.0 degrees. The Time option allows the user to enter the time of the computation. If not entered the current scenario animation time will be used. If entered, the &apos;&lt;DateTimeValue&gt;&apos; is either in Object Model Date units (when using Object Model) or Scenario Date units, and is enclosed in single quotes."/>',
             '<Element Name="Elevation" Type="0" Dim="AngleUnit"/>',
             '<DataPrv Name="AxesChooseAxes" Desc="Axes Choose Axes" PropBitMask="2" UsesSameElements="true">',
             '<PreData Desc="&quot;&lt;TruncObjectPath&gt; &lt;AxesName&gt;&quot; - e.g. &quot;CentralBody/Moon J2000&quot;"/>',
@@ -2155,10 +2155,10 @@ class EarlyBoundTests(TestBase):
             someSchemaEntries: "List[str]" = [
                 '<DataProviderCollection STKObject="Transmitter">',
                 '<DataPrv Name="AntennaGain" Desc="Antenna Gain" PropBitMask="513">',
-                '<PreData Desc="&quot;GainCutType { Azimuth | Elevation } {Parameters}&quot;. {Parameters} can be entered in any order. If GainCutType is Azimuth, then the following {Parameters} are required: MinElevation &lt;Value&gt; MaxElevation &lt;Value&gt; ElevationStep &lt;Value&gt; AzimuthValue &lt;Value&gt;. If GainCutType is Elevation, then the following {Parameters} are required: MinAzimuth &lt;Value&gt; MaxAzimuth &lt;Value&gt; AzimuthStep &lt;Value&gt; ElevationValue &lt;Value&gt;. In both cases, the following {Parameters} are optional: Time &apos;&lt;DateTimeValue&gt;&apos; CoordinateSystem { Polar | Rectangular | &apos;Spherical Az/El&apos; | &apos;UV Grid&apos; | &apos;Elev Over Azi&apos;}. All above &lt;Value&gt; are entered in scenario angle units. The Min, Max, AzimuthValue and ElevationValue values should be between -180 and 180 degrees. The Min must be less than the Max. The Step value should be between 0.001 and 30.0 degrees. The Time option allows the user to enter the time of the computation. If not entered the current scenario animation time will be used. If entered, the &apos;&lt;DateTimeValue&gt;&apos; is either in Object Model Date units (when using Object Model) or Scenario Date units, and is enclosed in single quotes."/>',
+                '<PreData Desc="&quot;GainCutType { Azimuth | Elevation } {Parameters}&quot;. {Parameters} can be entered in any order. If GainCutType is Azimuth, then the following {Parameters} are required: MinElevation &lt;Value&gt; MaxElevation &lt;Value&gt; ElevationStep &lt;Value&gt; AzimuthValue &lt;Value&gt;. If GainCutType is Elevation, then the following {Parameters} are required: MinAzimuth &lt;Value&gt; MaxAzimuth &lt;Value&gt; AzimuthStep &lt;Value&gt; ElevationValue &lt;Value&gt;. In both cases, the following {Parameters} are optional: Time &apos;&lt;DateTimeValue&gt;&apos; CoordinateSystem { Polar | Rectangular | &apos;Spherical Az/El&apos; }. All above &lt;Value&gt; are entered in scenario angle units. The Min, Max, AzimuthValue and ElevationValue values should be between -180 and 180 degrees. The Min must be less than the Max. The Step value should be between 0.001 and 30.0 degrees. The Time option allows the user to enter the time of the computation. If not entered the current scenario animation time will be used. If entered, the &apos;&lt;DateTimeValue&gt;&apos; is either in Object Model Date units (when using Object Model) or Scenario Date units, and is enclosed in single quotes."/>',
                 '<Element Name="Elevation" Type="0" Dim="AngleUnit"/>',
                 '<DataPrv Name="AntennaGainMatrix" Desc="Antenna Gain Matrix" PropBitMask="513">',
-                '<PreData Desc="&quot;{Parameters}&quot;. {Parameters} can be entered in any order. The following {Parameters} are required: MinElevation &lt;Value&gt; MaxElevation &lt;Value&gt; ElevationStep &lt;Value&gt; MinAzimuth &lt;Value&gt; MaxAzimuth &lt;Value&gt; AzimuthStep &lt;Value&gt;. The following {Parameters} are optional: Time &apos;&lt;DateTimeValue&gt;&apos; CoordinateSystem { Polar | Rectangular | &apos;Spherical Az/El&apos; | &apos;UV Grid&apos; | &apos;Elev Over Azi&apos; }. The Min, Max and Step &lt;Value&gt; are entered in scenario angle units. The Min and Max values should be between 0 and 360 degrees. The Min must be less than the Max. The Step value should be between 0.001 and 30.0 degrees. The Time option allows the user to enter the time of the computation. If not entered the current scenario animation time will be used. If entered, the &apos;&lt;DateTimeValue&gt;&apos; is either in Object Model Date units (when using Object Model) or Scenario Date units, and is enclosed in single quotes."/>',
+                '<PreData Desc="&quot;{Parameters}&quot;. {Parameters} can be entered in any order. The following {Parameters} are required: MinElevation &lt;Value&gt; MaxElevation &lt;Value&gt; ElevationStep &lt;Value&gt; MinAzimuth &lt;Value&gt; MaxAzimuth &lt;Value&gt; AzimuthStep &lt;Value&gt;. The following {Parameters} are optional: Time &apos;&lt;DateTimeValue&gt;&apos; CoordinateSystem { Polar | Rectangular | &apos;Spherical Az/El&apos; }. The Min, Max and Step &lt;Value&gt; are entered in scenario angle units. The Min and Max values should be between 0 and 360 degrees. The Min must be less than the Max. The Step value should be between 0.001 and 30.0 degrees. The Time option allows the user to enter the time of the computation. If not entered the current scenario animation time will be used. If entered, the &apos;&lt;DateTimeValue&gt;&apos; is either in Object Model Date units (when using Object Model) or Scenario Date units, and is enclosed in single quotes."/>',
                 '<Element Name="Elevation" Type="0" Dim="AngleUnit"/>',
                 '<DataPrv Name="AxesChooseAxes" Desc="Axes Choose Axes" PropBitMask="2" UsesSameElements="true">',
                 '<PreData Desc="&quot;&lt;TruncObjectPath&gt; &lt;AxesName&gt;&quot; - e.g. &quot;CentralBody/Moon J2000&quot;"/>',
@@ -2677,7 +2677,7 @@ class EarlyBoundTests(TestBase):
         # Verifying random datasets and their values
         Assert.assertEqual(16, oResult.sections.count)
         Assert.assertEqual(16, oResult.intervals.count)
-        Assert.assertEqual((16 * 13), oResult.data_sets.count)
+        Assert.assertEqual((16 * 14), oResult.data_sets.count)
         Assert.assertEqual(91, oResult.intervals[0].data_sets[0].count)
         Assert.assertEqual("Latitude", oResult.intervals[0].data_sets[0].dimension_name)
 
@@ -3853,12 +3853,12 @@ class EarlyBoundTests(TestBase):
             arValues2 = oResult.intervals[0].data_sets[1].get_values()
             arValues3 = oResult.intervals[0].data_sets[2].get_values()
 
-            Assert.assertEqual("5 Mar 2010 18:01:28.24036", str(arValues1[1])[0 : (0 + 25)])
+            Assert.assertEqual("5 Mar 2010 18:01:28.24254", str(arValues1[1])[0 : (0 + 25)])
             Assert.assertEqual(
-                ("5 Mar 2010 19:00:19.70308" if TestBase.UsingLatestICRFDataFiles else "5 Mar 2010 19:00:19.70130"),
+                ("5 Mar 2010 19:00:19.70707" if TestBase.UsingLatestICRFDataFiles else "5 Mar 2010 19:00:19.70707"),
                 str(arValues2[1])[0 : (0 + 25)],
             )
-            Assert.assertAlmostEqual(3531.462992230383, float(arValues3[1]), delta=0.01)
+            Assert.assertAlmostEqual(3531.4645800408366, float(arValues3[1]), delta=0.01)
 
         finally:
             TestBase.Application.close_scenario()
@@ -3892,12 +3892,12 @@ class EarlyBoundTests(TestBase):
             arValues2 = oResult.intervals[0].data_sets[1].get_values()
             arValues3 = oResult.intervals[0].data_sets[2].get_values()
 
-            Assert.assertEqual("5 Mar 2010 18:01:28.24036", str(arValues1[1])[0 : (0 + 25)])
+            Assert.assertEqual("5 Mar 2010 18:01:28.24254", str(arValues1[1])[0 : (0 + 25)])
             Assert.assertEqual(
-                ("5 Mar 2010 19:00:19.70308" if TestBase.UsingLatestICRFDataFiles else "5 Mar 2010 19:00:19.70130"),
+                ("5 Mar 2010 19:00:19.70707" if TestBase.UsingLatestICRFDataFiles else "5 Mar 2010 19:00:19.70707"),
                 str(arValues2[1])[0 : (0 + 25)],
             )
-            Assert.assertAlmostEqual(3531.462992230383, float(arValues3[1]), delta=0.01)
+            Assert.assertAlmostEqual(3531.4645800408366, float(arValues3[1]), delta=0.01)
 
         finally:
             TestBase.Application.close_scenario()
@@ -4140,10 +4140,35 @@ class EarlyBoundTests(TestBase):
                 action(dpi)
 
     def RecursiveObjectWalk(self, parent: "ISTKObject", action):
-        self.EnumerateObjectDataProviders(parent, action)
-        child: "ISTKObject"
-        for child in parent.children:
-            self.RecursiveObjectWalk(child, action)
+        if (
+            (
+                (
+                    (
+                        (
+                            (
+                                (
+                                    (
+                                        (parent.instance_name == "DataProvidersTests")
+                                        or (parent.instance_name == "AdvCAT1")
+                                    )
+                                    or (parent.instance_name == "a340")
+                                )
+                                or (parent.instance_name == "gps_const")
+                            )
+                            or (parent.instance_name == "Facility1")
+                        )
+                        or (parent.instance_name == "Satellite1")
+                    )
+                    or (parent.instance_name == "Receiver1")
+                )
+                or (parent.instance_name == "Sensor1")
+            )
+            or (parent.instance_name == "Satellite3")
+        ) or (parent.instance_name == "gps_2-01"):
+            self.EnumerateObjectDataProviders(parent, action)
+            child: "ISTKObject"
+            for child in parent.children:
+                self.RecursiveObjectWalk(child, action)
 
     def test_EnumerateDataProviders(self):
         if r"debug" in TestContext.CurrentContext.TestDirectory.lower():
@@ -4289,6 +4314,31 @@ class EarlyBoundTests(TestBase):
         acc.compute_access()
         res: "DataProviderResult" = acc.data_providers.get_data_provider_time_varying_from_path(
             "AER Data/Default"
+        ).execute("1 Jun 2004 12:00:00.00", "2 Jun 2004 12:00:00.00", 60.0)
+        i: int = 0
+        while i < res.intervals.count:
+            statRes: "DataProviderResultTimeVaryingExtremumResult" = (
+                res.intervals[i]
+                .data_sets.get_data_set_by_name("Elevation")
+                .statistics.compute_time_varying_extremum(TimeVaryingExtremum.MINIMUM)
+            )
+            Assert.assertAlmostEqual(float(expectedValues[i]), statRes.value, delta=0.001)
+            Assert.assertEqual(expectedTimes[i], str(statRes.time)[0 : (0 + len(str(expectedTimes[i])))])
+
+            i += 1
+
+    def test_TestComputeTimeVarWithMultipleIntvlsNonDefaultBackwardsCompatibleName(self):
+        expectedValues = [-18.233, -19.07, -18.102]
+
+        expectedTimes = ["1 Jun 2004 16:49:45.864", "1 Jun 2004 18:24:55.776", "1 Jun 2004 20:00:05.225"]
+
+        oSa: "ISTKObject" = TestBase.Application.current_scenario.children["Satellite1"]
+        oFac: "ISTKObject" = TestBase.Application.current_scenario.children.new(STKObjectType.FACILITY, "Facility3")
+        acc: "Access" = oSa.get_access_to_object(oFac)
+        acc.compute_access()
+        backwardsCompatibleDataPrvName: str = "AER Data/ECIVVLH"
+        res: "DataProviderResult" = acc.data_providers.get_data_provider_time_varying_from_path(
+            backwardsCompatibleDataPrvName
         ).execute("1 Jun 2004 12:00:00.00", "2 Jun 2004 12:00:00.00", 60.0)
         i: int = 0
         while i < res.intervals.count:

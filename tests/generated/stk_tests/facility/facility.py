@@ -271,6 +271,26 @@ class EarlyBoundTests(TestBase):
         AssertEx.AreEqual(uiNewColor, gfx.marker_color)
         gfx.label_name = "Finish"
 
+        # Marker options
+        gfx.marker_visible = False
+        Assert.assertFalse(gfx.marker_visible)
+        gfx.marker_visible = True
+        Assert.assertTrue(gfx.marker_visible)
+
+        # Test when marker properties cannot be set due to off options
+        gfx.show_graphics = False
+        with pytest.raises(Exception):
+            gfx.marker_visible = False
+        with pytest.raises(Exception):
+            gfx.marker_style = "Star"
+
+        gfx.show_graphics = True
+        gfx.marker_visible = False
+        with pytest.raises(Exception):
+            gfx.marker_style = "Star"
+
+        gfx.marker_visible = True
+
     # endregion
 
     # region GfxRangeContours
@@ -472,6 +492,21 @@ class EarlyBoundTests(TestBase):
     def test_ChainAnalysisOptions(self):
         helper = ChainAnalysisOptionsHelper()
         helper.Run(EarlyBoundTests.AG_FA.chain_analysis_options, False)
+
+        holdUnit: str = TestBase.Application.units_preferences.get_current_unit_abbrv("TimeUnit")
+        TestBase.Application.units_preferences.set_current_unit("TimeUnit", "min")
+        EarlyBoundTests.AG_FA.chain_analysis_options.processing_delay_time2 = 2
+        Assert.assertEqual(2, EarlyBoundTests.AG_FA.chain_analysis_options.processing_delay_time2)
+        TestBase.Application.units_preferences.set_current_unit("TimeUnit", holdUnit)
+
+        holdUnit1: str = TestBase.Application.units_preferences.get_current_unit_abbrv("Bits")
+        holdUnit2: str = TestBase.Application.units_preferences.get_current_unit_abbrv("SmallTime")
+        TestBase.Application.units_preferences.set_current_unit("Bits", "b")
+        TestBase.Application.units_preferences.set_current_unit("SmallTime", "msec")
+        EarlyBoundTests.AG_FA.chain_analysis_options.data_rate2 = 3
+        Assert.assertEqual(3, EarlyBoundTests.AG_FA.chain_analysis_options.data_rate2)
+        TestBase.Application.units_preferences.set_current_unit("Bits", holdUnit1)
+        TestBase.Application.units_preferences.set_current_unit("SmallTime", holdUnit2)
 
     # endregion
 
