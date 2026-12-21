@@ -3,276 +3,13 @@ PySTK code snippets
 
 The following code snippets demonstrate tasks that are commonly encountered when working with the PySTK API.
 
-How do I
-========
-
 Analysis Workbench
-  - :ref:`Create a new collection of interval list <CreateCollectionList>`
-  - :ref:`Create a new time interval <CreateTimeInterval>`
-  - :ref:`Create a new time instant <CreateTimeInstant>`
-  - :ref:`Get times from a defined time instant and create a cell array <GetTimesFromTimeInstant>`
-  - :ref:`Create a new orbit parameter set <CreateOrbitParameterSet>`
-  - :ref:`Create a new attitude parameter set <CreateAttitudeParameterSet>`
-  - :ref:`Get a scalar component and evaluate at a specific time <GetScalarAndEvaluate>`
-  - :ref:`Create a data element scalar <CreateDataElementScalar>`
-  - :ref:`Create a new vector magnitude scalar <CreateVectorMagScalar>`
-  - :ref:`Create a new assembled system <CreateAssembledSystem>`
-  - :ref:`Create new aligned and constrained axes <CreateAlignedConstrainedAxes>`
-  - :ref:`Create a new between vectors angle <CreateBetweenAngle>`
-  - :ref:`Create a new fixed at time instant point <CreateFixedTimeInstantPoint>`
-  - :ref:`Create a new model attachment point <CreateModelAttachmentPoint>`
-  - :ref:`Create a new fixed in system point <CreateFixedPoint>`
-  - :ref:`Create a new projection vector <CreateProjectionVector>`
-  - :ref:`Create a new custom script vector <CreateScriptVector>`
-  - :ref:`Create a new cross product vector <CreateCrossProductVector>`
-  - :ref:`Create a new fixed in axes vector <CreateFixedAxesVector>`
-  - :ref:`Create a new displacement vector <CreateDisplacementVector>`
-  - :ref:`Get a default VGT component on vehicle <GetVGTCompVehicle>`
-  - :ref:`Get the center point and inertial system of Earth central body <GetVGTPoint>`
-Camera
-  - :ref:`Change the camera reference frame <CameraReferenceFrame>`
-  - :ref:`Change the camera view to imagery extents <CameraExtents>`
-Colors
-  - :ref:`Get and set a four-channel color for the graphics of an STK graphics primitive <GetSetRGBAColor>`
-  - :ref:`Get and set a three-channel color for the graphics of an STK graphics primitive <GetSetRGBColor>`
-Connect
-  - :ref:`Extract data from connect results <ResultsConnectCommand>`
-  - :ref:`Use arrays to send and retrieve data with connect <ConnectCommandArrays>`
-  - :ref:`Execute multiple connect commands <ConnectCommandMultiple>`
-  - :ref:`Execute a connect command <ConnectCommand>`
-Data Analysis
-  - :ref:`Create a heat map of coverage definition results graphing duration by asset using a pandas dataframe <CoverageDefinitionResultsPandasDataFrameHeatMap>`
-  - :ref:`Compute descriptive statistics for access measurements using a pandas dataframe <DescriptiveStatisticsPandasDataFrame>`
-  - :ref:`Convert access data provider results to a pandas dataframe <AccessResultsToPandasDataFrame>`
-  - :ref:`Convert coverage definition data provider results to a pandas dataframe <CoverageDefinitionResultsToPandasDataFrame>`
-  - :ref:`Load a numpy array with flight profile data <FlightProfileNumpyArray>`
-Graphics
-  GlobeOverlays
-    - :ref:`Control the lighting of the 3D scene <SceneLighting>`
-    - :ref:`Control the display of stars and water texture <DisplayStarsWater>`
-    - :ref:`Add imagery and terrain to the scene <AddTerrainImagery>`
-
-  - :ref:`Display a primitive during an interval <DisplayPrimitiveInterval>`
-  - :ref:`Draw a solid cylinder primitive and set properties <SolidCylinderPrimitive>`
-  - :ref:`Draw a solid ellipsoid primitive and set properties <SolidEllipsoidPrimitive>`
-  - :ref:`Draw a solid box primitive and set properties <SolidBoxPrimitive>`
-  - :ref:`Draw a point primitive and set properties <PointPrimitive>`
-  - :ref:`Create a bounding sphere <BoundingSpherePrimitive>`
-  - :ref:`Draw a new texture screen overlay <DrawNewTextureScreenOverlay>`
-  - :ref:`Draw a new text primitive <TextPrimitive>`
-  - :ref:`Draw a new surface extent triangulator <SurfaceExtentTriangulator>`
-  - :ref:`Draw a new surface mesh <DrawNewSurfaceMeshPrimitive>`
-  - :ref:`Compute interpolated positions along a great arc <GreatArcInterpolatorPrimitives>`
-  - :ref:`Combine enumerations with the logical or operator <CylinderFillEnumeration>`
-Initialization
-  - :ref:`Attach to an already running STK runtime instance and get a reference to the STK object root <AttachSTKRuntimeSnippet>`
-  - :ref:`Start STK runtime and get a reference to the STK object root <CreateSTKRuntimeNewSnippet>`
-  - :ref:`Start STK Desktop and get a reference to the STK object root <CreateSTKNew>`
-  - :ref:`Get a reference to the STK object root using a running STK desktop application instance <AttachSTK>`
-  - :ref:`Initialize STK Engine in no graphics mode and get a reference to the STK object root <StartSTKEngineSnippetWithoutGfx>`
-  - :ref:`Initialize STK Engine with graphics and get a reference to the STK object root <StartSTKEngineWithGfx>`
-STK Objects
-  Access
-    - :ref:`Get access between objects by path using the existing accesses <GetAccesses>`
-    - :ref:`Configure the access interval to the availability time span of the object for which access is being computed <ConfigureAccessIntervalAvailability>`
-    - :ref:`Configure the access analysis time period to specified time instants <ConfigureAccessInterval>`
-    - :ref:`Compute and extract access interval times <ExtractAccessIntervals>`
-    - :ref:`Compute an access for one point <ComputeAccessPoint>`
-    - :ref:`Compute an access with advanced settings <ComputeAccessAdvancedSettings>`
-    - :ref:`Compute an access between two STK objects (using object path) <ComputeAccessPaths>`
-    - :ref:`Compute an access between two STK objects (using istkobject interface) <ComputeAccess>`
-    - :ref:`Remove all access constraints except for line of sight <RemoveAllConstraints>`
-    - :ref:`Add an exclusion zone access constraint <AddExclusionZoneConstraint>`
-    - :ref:`Add multiple access constraints of the same type to an STK object <AddMultipleConstraint>`
-    - :ref:`Add and configure an altitude access constraint <AddAltitudeConstraint>`
-    - :ref:`Add and configure a central body obstruction access constraint <AddCbObstructionConstraint>`
-    - :ref:`Add and configure a sun elevation angle access constraint <AddSunElevationAngleConstraint>`
-    - :ref:`Add and configure a lunar elevation angle access constraint <AddLunarElevationAngleConstraint>`
-    - :ref:`Add and configure a line of sight sun exclusion access constraint <AddSunExclusionConstraint>`
-    - :ref:`Add and configure a lighting condition access constraint <AddLightingConstraint>`
-    - :ref:`Return a list of available constraints <AvailableAccessConstraints>`
-    - :ref:`Get a handle to the object access constraints <AccessConstraints>`
-  AdvCAT
-    - :ref:`Create a new AdvCat object <CreateCAT>`
-  Aircraft
-    - :ref:`Set the attitude of the aircraft <AircraftAttitude>`
-    - :ref:`Add array of waypoints to aircraft <AddAircraftArrayPoints>`
-    - :ref:`Set the great arc propagator and add individual waypoints to an aircraft <AddAircraftPoints>`
-    - :ref:`Create a new aircraft (on the current scenario central body) <CreateAircraft>`
-  Area Target
-    - :ref:`List all points in an area target <ListAreaTargetPoints>`
-    - :ref:`Define an area target boundary and position from a list of lat/lon/alt (using common tasks) <CreateBoundaryAreaTargetList>`
-    - :ref:`Define an area target boundary and position from a list of lat/lon/alt <CreateBoundaryAreaTarget>`
-    - :ref:`Set an elliptical area target (using common tasks) <CreateAreaTargetCommon>`
-    - :ref:`Set an elliptical area target <CreateEllipticalAreaTarget>`
-    - :ref:`Create an area target (on the current scenario central body) <CreateAreaTarget>`
-  Chain
-    - :ref:`Print the strand intervals of the chain object <ChainStrandIntervals>`
-    - :ref:`Define and compute a chain (advanced) <CreateChainAdvanced>`
-    - :ref:`Define and compute a chain (basic) <ComputeChain>`
-    - :ref:`Create a chain (on the current scenario central body) <CreateChain>`
-  Constellation
-    - :ref:`Define a constellation <CreateConstellation>`
-  Coverage Definition
-    - :ref:`Compute coverage <CoverageCompute>`
-    - :ref:`Set advanced settings for coverage <CoverageAdvanced>`
-    - :ref:`Set the coverage interval to an object's availability analysis interval <SetCoverageIntervalToAvailability>`
-    - :ref:`Create a new coverage definition (on the current scenario central body) <CreateCoverage>`
-  Data Providers
-    - :ref:`Get data for specific points and elements <SingleTimesDataProvider>`
-    - :ref:`Get data for a single point in time <SingleTimeDataProvider>`
-    - :ref:`Extract elements from data providers with pre-data <DataProviderPreData>`
-    - :ref:`Extract elements from data providers with groups <GroupsDataProvider>`
-    - :ref:`Use a time-dependent data provider and request only specified elements <TimeDependentDataProviderElements>`
-    - :ref:`Use an interval data provider <IntervalDataProvider>`
-  Facility
-    Graphics
-      - :ref:`Display the AzEl mask in 2D/3D <FacilityAzElMaskDisplay>`
-
-    - :ref:`Add an AzEl mask to a facility <AzElMaskFacility>`
-    - :ref:`Get the Cartesian position of a facility <GetPositionFacility>`
-    - :ref:`Set the geodetic position of a facility <SetPositionFacility>`
-    - :ref:`Create a facility and set its height relative to ground level <SetHeightFacility>`
-    - :ref:`Get a valid reference to a facility <GetValidFacility>`
-    - :ref:`Create a facility (on the current scenario central body) <CreateFacility>`
-  Figure Of Merit
-    - :ref:`Configure the contours of the figure of merit (fom) and define a color ramp <FOMContoursColorRamp>`
-    - :ref:`Create a new figure of merit of type access duration <CreateFOM>`
-  Ground Vehicle
-    - :ref:`Add array of waypoints to a ground vehicle and interpolate over terrain <AddGroundVehicleArrayPoints>`
-    - :ref:`Set the great arc propagator and add individual waypoints to a ground vehicle <AddGroundVehiclePoints>`
-    - :ref:`Create a new ground vehicle (on the current scenario central body) <CreateVehicle>`
-  Line Target
-    - :ref:`Create a new line target (on the current scenario central body) <CreateLineTarget>`
-  Missile
-    - :ref:`Create a new missile (on the current scenario central body) <CreateMissile>`
-  MTO
-    - :ref:`Load multi-track object (MTO) track points from a file <MTOLoadTrack>`
-    - :ref:`Create a new MTO (on the current scenario central body) <CreateMTO>`
-  Object Coverage
-    - :ref:`Compute object coverage <ComputeObjectCoverage>`
-  Planet
-    Graphics
-      - :ref:`Modify a planet's 2D properties <ModifyPlanet2DGraphics>`
-
-    - :ref:`Create a new planet <CreatePlanet>`
-  Satellite
-    Graphics
-      - :ref:`Add a vector to display in 3D <AddGraphicsVector>`
-      - :ref:`Add fixed orbit system in 3D display <GraphicsOrbitSystem>`
-      - :ref:`Modify the detail threshold levels <GraphicsDetails>`
-      - :ref:`Change the 3D model and marker properties <GraphicsModel>`
-      - :ref:`Display drop lines in 3D window <GraphicsDropline>`
-      - :ref:`Add a data display to the 3D window <GraphicsDataDisplay>`
-      - :ref:`Change the display label of the vehicle <GraphicsLabel>`
-      - :ref:`Set 2D/3D pass display properties <GraphicsPass>`
-      - :ref:`Set vehicle lighting properties <GraphicsLighting>`
-      - :ref:`Set 2D swath <GraphicsSwath>`
-      - :ref:`Set 2D/3D range contours <GraphicsRangeContours>`
-      - :ref:`Set 2D/3D elevation contours <GraphicsElevationContours>`
-      - :ref:`Set 2D display times to custom and add intervals <CustomGraphics2D>`
-      - :ref:`Set 2D graphics display properties <BasicGraphics2D>`
-      - :ref:`Change the graphics resolution of the orbit for a smooth path <SatelliteGraphicsResolution>`
-    Astrogator
-      - :ref:`Run the Astrogator® mission control sequence (MCS) <AstrogatorRunMCS>`
-
-    - :ref:`Set satellite attitude external <SatelliteAttitudeExternal>`
-    - :ref:`Set satellite attitude targeting <SatelliteAttitudeTarget>`
-    - :ref:`Set satellite attitude basic spinning <SatelliteAttitudeSpinning>`
-    - :ref:`Export an ephemeris file to a scenario folder <ExportEphemerisFile>`
-    - :ref:`Set satellite propagator to sgp4 and propagate <SGP4Satellite>`
-    - :ref:`Set satellite propagator to spice and propagate <SPICESatellite>`
-    - :ref:`Set satellite propagator to Astrogator and clear segments <AstrogatorSatellite>`
-    - :ref:`Set satellite propagator to HPOP and set force model properties <HPOPSatellite>`
-    - :ref:`Set satellite propagator to j4 and assign Cartesian position <J4Satellite>`
-    - :ref:`Set the initial state of a satellite and propagate <SatelliteInitialState>`
-    - :ref:`Create a satellite (on the current scenario central body) <CreateSatellite>`
-  Sensor
-    Graphics
-      - :ref:`Sensor persistence <SensorPersistence>`
-
-    - :ref:`Sensor body mask <SensorBodyMask>`
-    - :ref:`Define sensor pointing fixed axes YPR <DefineSensorPointingFixedAxesYPR>`
-    - :ref:`Define sensor pointing fixed YPR <DefineSensorPointingFixedYPR>`
-    - :ref:`Define sensor pointing fixed axes quaternion <DefineSensorPointingFixedAxesQuaternion>`
-    - :ref:`Define sensor pointing fixed quaternion <DefineSensorPointingFixedQuaternion>`
-    - :ref:`Define sensor pointing fixed axes Euler <DefineSensorPointingFixedAxesEuler>`
-    - :ref:`Define sensor pointing fixed Euler <DefineSensorPointingFixedEuler>`
-    - :ref:`Define sensor pointing fixed axes AzEl <DefineSensorPointingFixedAxesAzEl>`
-    - :ref:`Define sensor pointing fixed AzEl <DefineSensorPointingFixedAzEl>`
-    - :ref:`Set sensor properties <SensorProperties>`
-    - :ref:`Attach a sensor object to a vehicle <CreateSensor>`
-  Vehicles
-    Common
-      Propagators
-        Aviator
-          - :ref:`Configure the advanced fixed wing tool and set the aircraft to use the resulting performance models <SetupAdvancedFixedWingTool>`
-          - :ref:`Set the configuration used for the mission <SetTheConfiguration>`
-          - :ref:`Set the aircraft used for the mission to an aircraft found in the aviator catalog <SetAviatorVehicle>`
-          - :ref:`Create a new performance model for an aircraft <CreatePerformanceModel>`
-          - :ref:`Configure the weather and atmosphere of the mission <ConfigureWeatherAtmosphere>`
-          - :ref:`Configure a runway site <ConfigureRunwaySite>`
-          - :ref:`Configure a runway site from a runway in the aviator catalog <ConfigureRunwayFromCatalog>`
-          - :ref:`Configure the wind and atmosphere for a procedure <ConfigureProcedureWindAtmos>`
-          - :ref:`Configure a procedure's time options <ConfigureProcedureTimeOptions>`
-          - :ref:`Rename a procedure and its site <ConfigureProcedure>`
-          - :ref:`Configure the performance models to be used in the phase <ConfigurePhasePerformanceModels>`
-          - :ref:`Configure the basic cruise performance model of an aircraft <ConfigureBasicCruisePerfModel>`
-          - :ref:`Configure the basic acceleration performance model of an aircraft <ConfigureBasicAccelerationPerfModel>`
-          - :ref:`Configure the aviator propagator <ConfigureAviatorPropagator>`
-          - :ref:`Add a takeoff procedure from a runway <AddTakeoffProcedure>`
-          - :ref:`Add a new phase and use the same performance models as the first phase <AddPhase>`
-          - :ref:`Add and configure a landing procedure <AddLandingProcedure>`
-          - :ref:`Add and configure an en-route procedure <AddEnrouteProcedure>`
-          - :ref:`Add and configure a basic maneuver procedure <AddBasicManeuverProcedure>`
-          - :ref:`Add and remove procedures <AddAndRemoveProcedures>`
-  Communications
-    Antenna
-      - :ref:`Modify antenna graphics <ModifyAntennaGraphics>`
-      - :ref:`Modify antenna orientation and position <ModifyAntennaOrientation>`
-      - :ref:`Modify antenna refraction <ModifyAntennaRefraction>`
-      - :ref:`Modify antenna model type <ModifyAntenna>`
-      - :ref:`Create a new antenna object <CreateAntenna>`
-    Receiver
-      - :ref:`Receiver additional gain <ReceiverAdditionalGain>`
-      - :ref:`Modify receiver filter properties <ModifyReceiverFilter>`
-      - :ref:`Modify receiver demodulator properties <ModifyReceiverDemodulator>`
-      - :ref:`Modify receiver system noise temperature <ModifyReceiverSysNoiseTemp>`
-      - :ref:`Modify orientation of the receiver antenna <ModifyReceiverOrientation>`
-      - :ref:`Modify receiver polarization properties <ModifyReceiverPolarization>`
-      - :ref:`Modify receiver embedded antenna <ModifyReceiverAntenna>`
-      - :ref:`Modify receiver model type <ModifyReceiverModel>`
-      - :ref:`Create a new receiver object <CreateReceiver>`
-    Transmitter
-      - :ref:`Transmitter additional gain <TransmitteradditionalGain>`
-      - :ref:`Modify a transmitter filter <ModifyTransmitterFilter>`
-      - :ref:`Modify a transmitter's modulator properties <ModifyTransmitterModulator>`
-      - :ref:`Modify a transmitter's orientation and position <ModifyTransmitterPolarizationOrientationAndPosition>`
-      - :ref:`Modify a transmitter's polarization properties <ModifyTransmitterPolarizationProperties>`
-      - :ref:`Modify a transmitter's embedded antenna <ModifyTransmitterAntenna>`
-      - :ref:`Modify a transmitter's model type <ModifyTransmitter>`
-      - :ref:`Create a new transmitter object <CreateTransmitter>`
-Scenario
-  Scenario Management
-    - :ref:`Save the current scenario <SaveAnOpenScenario>`
-    - :ref:`Save the current scenario as a vdf <SaveScenarioAsVdf>`
-    - :ref:`Change the scenario font <ScenarioFont>`
-    - :ref:`Reset the scenario time <ScenarioReset>`
-    - :ref:`Change animation mode <ScenarioAnimationMode>`
-    - :ref:`Set the current scenario's time period <SetScenarioTimePeriod>`
-    - :ref:`Set unit preferences for the object model <SetUnitPreferences>`
-    - :ref:`Create a new scenario <CreateScenario>`
-    - :ref:`Close the STK desktop application <CloseSTK>`
-    - :ref:`Manage STK desktop application events <STKDesktopEvents>`
-    - :ref:`Manage STK Engine events <STKEngineEvents>`
-    - :ref:`Close an open scenario <CloseScenario>`
-    - :ref:`Open a viewer data file <OpenVdfSTK>`
-
+------------------
 
 .. _CreateCollectionList:
 
 Create a new collection of interval list
-========================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -286,7 +23,7 @@ Create a new collection of interval list
 .. _CreateTimeInterval:
 
 Create a new time interval
-==========================
+~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -302,7 +39,7 @@ Create a new time interval
 .. _CreateTimeInstant:
 
 Create a new time instant
-=========================
+~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -318,7 +55,7 @@ Create a new time instant
 .. _GetTimesFromTimeInstant:
 
 Get times from a defined time instant and create a cell array
-=============================================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -337,7 +74,7 @@ Get times from a defined time instant and create a cell array
 .. _CreateOrbitParameterSet:
 
 Create a new orbit parameter set
-================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -352,7 +89,7 @@ Create a new orbit parameter set
 .. _CreateAttitudeParameterSet:
 
 Create a new attitude parameter set
-===================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -367,7 +104,7 @@ Create a new attitude parameter set
 .. _GetScalarAndEvaluate:
 
 Get a scalar component and evaluate at a specific time
-======================================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -380,7 +117,7 @@ Get a scalar component and evaluate at a specific time
 .. _CreateDataElementScalar:
 
 Create a data element scalar
-============================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -392,7 +129,7 @@ Create a data element scalar
 .. _CreateVectorMagScalar:
 
 Create a new vector magnitude scalar
-====================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -406,7 +143,7 @@ Create a new vector magnitude scalar
 .. _CreateAssembledSystem:
 
 Create a new assembled system
-=============================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -421,7 +158,7 @@ Create a new assembled system
 .. _CreateAlignedConstrainedAxes:
 
 Create new aligned and constrained axes
-=======================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -442,7 +179,7 @@ Create new aligned and constrained axes
 .. _CreateBetweenAngle:
 
 Create a new between vectors angle
-==================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -457,7 +194,7 @@ Create a new between vectors angle
 .. _CreateFixedTimeInstantPoint:
 
 Create a new fixed at time instant point
-========================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -472,7 +209,7 @@ Create a new fixed at time instant point
 .. _CreateModelAttachmentPoint:
 
 Create a new model attachment point
-===================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -484,7 +221,7 @@ Create a new model attachment point
 .. _CreateFixedPoint:
 
 Create a new fixed in system point
-==================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -496,7 +233,7 @@ Create a new fixed in system point
 .. _CreateProjectionVector:
 
 Create a new projection vector
-==============================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -511,7 +248,7 @@ Create a new projection vector
 .. _CreateScriptVector:
 
 Create a new custom script vector
-=================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -533,7 +270,7 @@ Create a new custom script vector
 .. _CreateCrossProductVector:
 
 Create a new cross product vector
-=================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -546,7 +283,7 @@ Create a new cross product vector
 .. _CreateFixedAxesVector:
 
 Create a new fixed in axes vector
-=================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -560,7 +297,7 @@ Create a new fixed in axes vector
 .. _CreateDisplacementVector:
 
 Create a new displacement vector
-================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -573,7 +310,7 @@ Create a new displacement vector
 .. _GetVGTCompVehicle:
 
 Get a default VGT component on vehicle
-======================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -590,7 +327,7 @@ Get a default VGT component on vehicle
 .. _GetVGTPoint:
 
 Get the center point and inertial system of Earth central body
-==============================================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -598,10 +335,13 @@ Get the center point and inertial system of Earth central body
     centerPtEarth = root.central_bodies.earth.analysis_workbench_components.points.item("Center")
     icrf = root.central_bodies.earth.analysis_workbench_components.systems.item("ICRF")
 
+Camera
+------
+
 .. _CameraReferenceFrame:
 
 Change the camera reference frame
-=================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -616,7 +356,7 @@ Change the camera reference frame
 .. _CameraExtents:
 
 Change the camera view to imagery extents
-=========================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -628,10 +368,13 @@ Change the camera view to imagery extents
     manager.scenes.item(0).camera.view_extent("Earth", extent)
     manager.render()
 
+Colors
+------
+
 .. _GetSetRGBAColor:
 
 Get and set a four-channel color for the graphics of an STK graphics primitive
-==============================================================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -649,7 +392,7 @@ Get and set a four-channel color for the graphics of an STK graphics primitive
 .. _GetSetRGBColor:
 
 Get and set a three-channel color for the graphics of an STK graphics primitive
-===============================================================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -662,10 +405,13 @@ Get and set a three-channel color for the graphics of an STK graphics primitive
     facility.graphics.color = Color.from_rgb(127, 255, 212)
     r, g, b = facility.graphics.color.get_rgb()
 
+Connect
+-------
+
 .. _ResultsConnectCommand:
 
 Extract data from connect results
-=================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -678,7 +424,7 @@ Extract data from connect results
 .. _ConnectCommandArrays:
 
 Use arrays to send and retrieve data with connect
-=================================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -696,7 +442,7 @@ Use arrays to send and retrieve data with connect
 .. _ConnectCommandMultiple:
 
 Execute multiple connect commands
-=================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -706,16 +452,19 @@ Execute multiple connect commands
 .. _ConnectCommand:
 
 Execute a connect command
-=========================
+~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
     root.execute_command("New / */Target MyTarget")
 
+Data Analysis
+-------------
+
 .. _CoverageDefinitionResultsPandasDataFrameHeatMap:
 
 Create a heat map of coverage definition results graphing duration by asset using a pandas dataframe
-====================================================================================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -749,7 +498,7 @@ Create a heat map of coverage definition results graphing duration by asset usin
 .. _DescriptiveStatisticsPandasDataFrame:
 
 Compute descriptive statistics for access measurements using a pandas dataframe
-===============================================================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -769,7 +518,7 @@ Compute descriptive statistics for access measurements using a pandas dataframe
 .. _AccessResultsToPandasDataFrame:
 
 Convert access data provider results to a pandas dataframe
-==========================================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -788,7 +537,7 @@ Convert access data provider results to a pandas dataframe
 .. _CoverageDefinitionResultsToPandasDataFrame:
 
 Convert coverage definition data provider results to a pandas dataframe
-=======================================================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -803,7 +552,7 @@ Convert coverage definition data provider results to a pandas dataframe
 .. _FlightProfileNumpyArray:
 
 Load a numpy array with flight profile data
-===========================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -838,10 +587,13 @@ Load a numpy array with flight profile data
     plt.tick_params(axis="y", labelsize=15)
     plt.grid(visible=True)
 
+Graphics
+--------
+
 .. _DisplayPrimitiveInterval:
 
 Display a primitive during an interval
-======================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -859,7 +611,7 @@ Display a primitive during an interval
 .. _SolidCylinderPrimitive:
 
 Draw a solid cylinder primitive and set properties
-==================================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -887,7 +639,7 @@ Draw a solid cylinder primitive and set properties
 .. _SolidEllipsoidPrimitive:
 
 Draw a solid ellipsoid primitive and set properties
-===================================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -917,7 +669,7 @@ Draw a solid ellipsoid primitive and set properties
 .. _SolidBoxPrimitive:
 
 Draw a solid box primitive and set properties
-=============================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -945,7 +697,7 @@ Draw a solid box primitive and set properties
 .. _PointPrimitive:
 
 Draw a point primitive and set properties
-=========================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -968,7 +720,7 @@ Draw a point primitive and set properties
 .. _BoundingSpherePrimitive:
 
 Create a bounding sphere
-========================
+~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -979,7 +731,7 @@ Create a bounding sphere
 .. _DrawNewTextureScreenOverlay:
 
 Draw a new texture screen overlay
-=================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -1006,7 +758,7 @@ Draw a new texture screen overlay
 .. _TextPrimitive:
 
 Draw a new text primitive
-=========================
+~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -1022,7 +774,7 @@ Draw a new text primitive
 .. _SurfaceExtentTriangulator:
 
 Draw a new surface extent triangulator
-======================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -1052,7 +804,7 @@ Draw a new surface extent triangulator
 .. _DrawNewSurfaceMeshPrimitive:
 
 Draw a new surface mesh
-=======================
+~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -1080,7 +832,7 @@ Draw a new surface mesh
 .. _GreatArcInterpolatorPrimitives:
 
 Compute interpolated positions along a great arc
-================================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -1097,7 +849,7 @@ Compute interpolated positions along a great arc
 .. _CylinderFillEnumeration:
 
 Combine enumerations with the logical or operator
-=================================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -1107,10 +859,74 @@ Combine enumerations with the logical or operator
     # using the `|` operator
     cyl_fill = CylinderFillOptions.BOTTOM_CAP | CylinderFillOptions.TOP_CAP
 
+GlobeOverlays
+~~~~~~~~~~~~~
+
+.. _SceneLighting:
+
+Control the lighting of the 3D scene
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. code-block:: python
+
+    # Scenario scenario: Scenario object
+    # Modify the lighting levels
+    manager = scenario.scene_manager
+    lighting = manager.scenes.item(0).lighting
+    lighting.ambient_intensity = 0.20  # Percent
+    lighting.diffuse_intensity = 4  # Percent
+    lighting.night_lights_intensity = 5  # Percent
+
+.. _DisplayStarsWater:
+
+Control the display of stars and water texture
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. code-block:: python
+
+    # Scenario scenario: Scenario object
+    # Turn off the stars and water texture
+    manager = scenario.scene_manager
+    manager.scenes.item(0).show_stars = False
+    manager.scenes.item(0).show_water_surface = False
+
+.. _AddTerrainImagery:
+
+Add imagery and terrain to the scene
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. code-block:: python
+
+    # Scenario scenario: Scenario object
+    # Retrieve the boundaries of the imported files
+    manager = scenario.scene_manager
+    # Add Terrain
+    installPath = r"C:\Program Files\AGI\STK_ODTK 13" if os.name == "nt" else os.environ["STK_INSTALL_DIR"]
+    terrainTile = manager.scenes.item(0).central_bodies.earth.terrain.add_uri_string(
+        os.path.join(installPath, "Data", "Resources", "stktraining", "samples", "SRTM_Skopje.pdtt")
+    )
+    extentTerrain = terrainTile.extent
+    print(
+        "Terrain boundaries: LatMin: %s LatMax: %s LonMin: %s LonMax: %s"
+        % (str(extentTerrain[0]), str(extentTerrain[2]), str(extentTerrain[1]), str(extentTerrain[3]))
+    )
+    # Add Imagery
+    imageryTile = manager.scenes.item(0).central_bodies.earth.imagery.add_uri_string(
+        os.path.join(installPath, "Data", "Resources", "stktraining", "imagery", "NPS_OrganPipeCactus_Map.pdttx")
+    )
+    extentImagery = imageryTile.extent
+    print(
+        "Imagery boundaries: LatMin: %s LatMax: %s LonMin: %s LonMax: %s"
+        % (str(extentImagery[0]), str(extentImagery[2]), str(extentImagery[1]), str(extentImagery[3]))
+    )
+
+Initialization
+--------------
+
 .. _AttachSTKRuntimeSnippet:
 
 Attach to an already running STK runtime instance and get a reference to the STK object root
-============================================================================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -1125,7 +941,7 @@ Attach to an already running STK runtime instance and get a reference to the STK
 .. _CreateSTKRuntimeNewSnippet:
 
 Start STK runtime and get a reference to the STK object root
-============================================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -1140,7 +956,7 @@ Start STK runtime and get a reference to the STK object root
 .. _CreateSTKNew:
 
 Start STK Desktop and get a reference to the STK object root
-============================================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -1160,7 +976,7 @@ Start STK Desktop and get a reference to the STK object root
 .. _AttachSTK:
 
 Get a reference to the STK object root using a running STK desktop application instance
-=======================================================================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -1175,7 +991,7 @@ Get a reference to the STK object root using a running STK desktop application i
 .. _StartSTKEngineSnippetWithoutGfx:
 
 Initialize STK Engine in no graphics mode and get a reference to the STK object root
-====================================================================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -1190,7 +1006,7 @@ Initialize STK Engine in no graphics mode and get a reference to the STK object 
 .. _StartSTKEngineWithGfx:
 
 Initialize STK Engine with graphics and get a reference to the STK object root
-==============================================================================
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. code-block:: python
 
@@ -1202,10 +1018,16 @@ Initialize STK Engine with graphics and get a reference to the STK object root
     # Get the STK Object Root interface
     root = stk.new_object_root()
 
+STK Objects
+-----------
+
+Access
+~~~~~~
+
 .. _GetAccesses:
 
 Get access between objects by path using the existing accesses
-==============================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1224,7 +1046,7 @@ Get access between objects by path using the existing accesses
 .. _ConfigureAccessIntervalAvailability:
 
 Configure the access interval to the availability time span of the object for which access is being computed
-============================================================================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1244,7 +1066,7 @@ Configure the access interval to the availability time span of the object for wh
 .. _ConfigureAccessInterval:
 
 Configure the access analysis time period to specified time instants
-====================================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1280,7 +1102,7 @@ Configure the access analysis time period to specified time instants
 .. _ExtractAccessIntervals:
 
 Compute and extract access interval times
-=========================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1295,7 +1117,7 @@ Compute and extract access interval times
 .. _ComputeAccessPoint:
 
 Compute an access for one point
-===============================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1326,7 +1148,7 @@ Compute an access for one point
 .. _ComputeAccessAdvancedSettings:
 
 Compute an access with advanced settings
-========================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1343,7 +1165,7 @@ Compute an access with advanced settings
 .. _ComputeAccessPaths:
 
 Compute an access between two STK objects (using object path)
-=============================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1358,7 +1180,7 @@ Compute an access between two STK objects (using object path)
 .. _ComputeAccess:
 
 Compute an access between two STK objects (using istkobject interface)
-======================================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1374,7 +1196,7 @@ Compute an access between two STK objects (using istkobject interface)
 .. _RemoveAllConstraints:
 
 Remove all access constraints except for line of sight
-======================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1399,7 +1221,7 @@ Remove all access constraints except for line of sight
 .. _AddExclusionZoneConstraint:
 
 Add an exclusion zone access constraint
-=======================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1413,7 +1235,7 @@ Add an exclusion zone access constraint
 .. _AddMultipleConstraint:
 
 Add multiple access constraints of the same type to an STK object
-=================================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1429,7 +1251,7 @@ Add multiple access constraints of the same type to an STK object
 .. _AddAltitudeConstraint:
 
 Add and configure an altitude access constraint
-===============================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1444,7 +1266,7 @@ Add and configure an altitude access constraint
 .. _AddCbObstructionConstraint:
 
 Add and configure a central body obstruction access constraint
-==============================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1472,7 +1294,7 @@ Add and configure a central body obstruction access constraint
 .. _AddSunElevationAngleConstraint:
 
 Add and configure a sun elevation angle access constraint
-=========================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1488,7 +1310,7 @@ Add and configure a sun elevation angle access constraint
 .. _AddLunarElevationAngleConstraint:
 
 Add and configure a lunar elevation angle access constraint
-===========================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1504,7 +1326,7 @@ Add and configure a lunar elevation angle access constraint
 .. _AddSunExclusionConstraint:
 
 Add and configure a line of sight sun exclusion access constraint
-=================================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1517,7 +1339,7 @@ Add and configure a line of sight sun exclusion access constraint
 .. _AddLightingConstraint:
 
 Add and configure a lighting condition access constraint
-========================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1530,7 +1352,7 @@ Add and configure a lighting condition access constraint
 .. _AvailableAccessConstraints:
 
 Return a list of available constraints
-======================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1544,27 +1366,33 @@ Return a list of available constraints
 .. _AccessConstraints:
 
 Get a handle to the object access constraints
-=============================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
     # Satellite satellite: Satellite object
     accessConstraints = satellite.access_constraints
 
+AdvCAT
+~~~~~~
+
 .. _CreateCAT:
 
 Create a new AdvCat object
-==========================
+^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
     # Scenario scenario: Scenario object
     advCAT = scenario.children.new(STKObjectType.ADVCAT, "MyAdvCAT")
 
+Aircraft
+~~~~~~~~
+
 .. _AircraftAttitude:
 
 Set the attitude of the aircraft
-================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1574,7 +1402,7 @@ Set the attitude of the aircraft
 .. _AddAircraftArrayPoints:
 
 Add array of waypoints to aircraft
-==================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1588,7 +1416,7 @@ Add array of waypoints to aircraft
 .. _AddAircraftPoints:
 
 Set the great arc propagator and add individual waypoints to an aircraft
-========================================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1616,17 +1444,20 @@ Set the great arc propagator and add individual waypoints to an aircraft
 .. _CreateAircraft:
 
 Create a new aircraft (on the current scenario central body)
-============================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
     # STKObjectRoot root: STK Object Model root
     aircraft = root.current_scenario.children.new(STKObjectType.AIRCRAFT, "MyAircraft")
 
+Area Target
+~~~~~~~~~~~
+
 .. _ListAreaTargetPoints:
 
 List all points in an area target
-=================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1645,7 +1476,7 @@ List all points in an area target
 .. _CreateBoundaryAreaTargetList:
 
 Define an area target boundary and position from a list of lat/lon/alt (using common tasks)
-===========================================================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1663,7 +1494,7 @@ Define an area target boundary and position from a list of lat/lon/alt (using co
 .. _CreateBoundaryAreaTarget:
 
 Define an area target boundary and position from a list of lat/lon/alt
-======================================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1684,7 +1515,7 @@ Define an area target boundary and position from a list of lat/lon/alt
 .. _CreateAreaTargetCommon:
 
 Set an elliptical area target (using common tasks)
-==================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1697,7 +1528,7 @@ Set an elliptical area target (using common tasks)
 .. _CreateEllipticalAreaTarget:
 
 Set an elliptical area target
-=============================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1717,7 +1548,7 @@ Set an elliptical area target
 .. _CreateAreaTarget:
 
 Create an area target (on the current scenario central body)
-============================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1727,10 +1558,13 @@ Create an area target (on the current scenario central body)
     # NewOnCentralBody to specify explicitly the central body)
     areaTarget = root.current_scenario.children.new(STKObjectType.AREA_TARGET, "MyAreaTarget")
 
+Chain
+~~~~~
+
 .. _ChainStrandIntervals:
 
 Print the strand intervals of the chain object
-==============================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1765,7 +1599,7 @@ Print the strand intervals of the chain object
 .. _CreateChainAdvanced:
 
 Define and compute a chain (advanced)
-=====================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1801,7 +1635,7 @@ Define and compute a chain (advanced)
 .. _ComputeChain:
 
 Define and compute a chain (basic)
-==================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1817,7 +1651,7 @@ Define and compute a chain (basic)
 .. _CreateChain:
 
 Create a chain (on the current scenario central body)
-=====================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1826,10 +1660,13 @@ Create a chain (on the current scenario central body)
     # NewOnCentralBody to specify explicitly the central body)
     chain = root.current_scenario.children.new(STKObjectType.CHAIN, "MyChain")
 
+Constellation
+~~~~~~~~~~~~~
+
 .. _CreateConstellation:
 
 Define a constellation
-======================
+^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1839,10 +1676,13 @@ Define a constellation
     constellation.objects.add_object(satellite)
     constellation.objects.add("*/Facility/MyFacility")
 
+Coverage Definition
+~~~~~~~~~~~~~~~~~~~
+
 .. _CoverageCompute:
 
 Compute coverage
-================
+^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1852,7 +1692,7 @@ Compute coverage
 .. _CoverageAdvanced:
 
 Set advanced settings for coverage
-==================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1865,7 +1705,7 @@ Set advanced settings for coverage
 .. _SetCoverageIntervalToAvailability:
 
 Set the coverage interval to an object's availability analysis interval
-=======================================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1879,7 +1719,7 @@ Set the coverage interval to an object's availability analysis interval
 .. _CreateCoverage:
 
 Create a new coverage definition (on the current scenario central body)
-=======================================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1899,10 +1739,13 @@ Create a new coverage definition (on the current scenario central body)
     # Turn off Show Grid Points
     coverage.graphics.static.show_points = False
 
+Data Providers
+~~~~~~~~~~~~~~
+
 .. _SingleTimesDataProvider:
 
 Get data for specific points and elements
-=========================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1919,7 +1762,7 @@ Get data for specific points and elements
 .. _SingleTimeDataProvider:
 
 Get data for a single point in time
-===================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1934,7 +1777,7 @@ Get data for a single point in time
 .. _DataProviderPreData:
 
 Extract elements from data providers with pre-data
-==================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1959,7 +1802,7 @@ Extract elements from data providers with pre-data
 .. _GroupsDataProvider:
 
 Extract elements from data providers with groups
-================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -1993,7 +1836,7 @@ Extract elements from data providers with groups
 .. _TimeDependentDataProviderElements:
 
 Use a time-dependent data provider and request only specified elements
-======================================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2018,7 +1861,7 @@ Use a time-dependent data provider and request only specified elements
 .. _IntervalDataProvider:
 
 Use an interval data provider
-=============================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2040,26 +1883,13 @@ Use an interval data provider
     accessStartTimes = accessDP.data_sets.get_data_set_by_name("Start Time").get_values()
     accessStopTimes = accessDP.data_sets.get_data_set_by_name("Stop Time").get_values()
 
-.. _FacilityAzElMaskDisplay:
-
-Display the AzEl mask in 2D/3D
-==============================
-
-.. code-block:: python
-
-    # Facility facility: Facility Object
-    azelMask = facility.graphics.az_el_mask
-    azelMask.show_mask_over_range = True
-    azelMask.number_of_range_steps = 10
-    azelMask.display_range_minimum = 0  # km
-    azelMask.display_range_maximum = 100  # km
-    azelMask.show_color_at_range = True
-    azelMask.range_color = Colors.Cyan
+Facility
+~~~~~~~~
 
 .. _AzElMaskFacility:
 
 Add an AzEl mask to a facility
-==============================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2069,7 +1899,7 @@ Add an AzEl mask to a facility
 .. _GetPositionFacility:
 
 Get the Cartesian position of a facility
-========================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2079,7 +1909,7 @@ Get the Cartesian position of a facility
 .. _SetPositionFacility:
 
 Set the geodetic position of a facility
-=======================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2095,7 +1925,7 @@ Set the geodetic position of a facility
 .. _SetHeightFacility:
 
 Create a facility and set its height relative to ground level
-=============================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2108,7 +1938,7 @@ Create a facility and set its height relative to ground level
 .. _GetValidFacility:
 
 Get a valid reference to a facility
-===================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2129,17 +1959,39 @@ Get a valid reference to a facility
 .. _CreateFacility:
 
 Create a facility (on the current scenario central body)
-========================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
     # STKObjectRoot root: STK Object Model Root
     facility = root.current_scenario.children.new(STKObjectType.FACILITY, "MyFacility")
 
+Graphics
+^^^^^^^^
+
+.. _FacilityAzElMaskDisplay:
+
+Display the AzEl mask in 2D/3D
+""""""""""""""""""""""""""""""
+
+.. code-block:: python
+
+    # Facility facility: Facility Object
+    azelMask = facility.graphics.az_el_mask
+    azelMask.show_mask_over_range = True
+    azelMask.number_of_range_steps = 10
+    azelMask.display_range_minimum = 0  # km
+    azelMask.display_range_maximum = 100  # km
+    azelMask.show_color_at_range = True
+    azelMask.range_color = Colors.Cyan
+
+Figure Of Merit
+~~~~~~~~~~~~~~~
+
 .. _FOMContoursColorRamp:
 
 Configure the contours of the figure of merit (fom) and define a color ramp
-===========================================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2164,7 +2016,7 @@ Configure the contours of the figure of merit (fom) and define a color ramp
 .. _CreateFOM:
 
 Create a new figure of merit of type access duration
-====================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2173,10 +2025,13 @@ Create a new figure of merit of type access duration
     fom.set_definition_type(FigureOfMeritDefinitionType.ACCESS_DURATION)
     fom.definition.set_compute_type(FigureOfMeritCompute.MAXIMUM)
 
+Ground Vehicle
+~~~~~~~~~~~~~~
+
 .. _AddGroundVehicleArrayPoints:
 
 Add array of waypoints to a ground vehicle and interpolate over terrain
-=======================================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2197,7 +2052,7 @@ Add array of waypoints to a ground vehicle and interpolate over terrain
 .. _AddGroundVehiclePoints:
 
 Set the great arc propagator and add individual waypoints to a ground vehicle
-=============================================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2225,7 +2080,7 @@ Set the great arc propagator and add individual waypoints to a ground vehicle
 .. _CreateVehicle:
 
 Create a new ground vehicle (on the current scenario central body)
-==================================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2233,10 +2088,13 @@ Create a new ground vehicle (on the current scenario central body)
     grndVehicle = scenario.children.new(STKObjectType.GROUND_VEHICLE, "MyVehicle")
     grndVehicle.set_route_type(PropagatorType.GREAT_ARC)
 
+Line Target
+~~~~~~~~~~~
+
 .. _CreateLineTarget:
 
 Create a new line target (on the current scenario central body)
-===============================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2245,10 +2103,13 @@ Create a new line target (on the current scenario central body)
     point1 = lineTarget.points.add(34.72, -118.34)
     point2 = lineTarget.points.add(30.83, -82.67)
 
+Missile
+~~~~~~~
+
 .. _CreateMissile:
 
 Create a new missile (on the current scenario central body)
-===========================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2266,10 +2127,13 @@ Create a new missile (on the current scenario central body)
     trajectory.impact_location.launch_control.apogee_altitude = 1200  # km
     trajectory.propagate()
 
+MTO
+~~~
+
 .. _MTOLoadTrack:
 
 Load multi-track object (MTO) track points from a file
-======================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2285,7 +2149,7 @@ Load multi-track object (MTO) track points from a file
 .. _CreateMTO:
 
 Create a new MTO (on the current scenario central body)
-=======================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2304,10 +2168,13 @@ Create a new MTO (on the current scenario central body)
     # Change the color of the track
     mto.graphics.tracks.get_track_from_identifier(1).color = Colors.Red
 
+Object Coverage
+~~~~~~~~~~~~~~~
+
 .. _ComputeObjectCoverage:
 
 Compute object coverage
-=======================
+^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2322,10 +2189,27 @@ Compute object coverage
     objCoverageFOM.set_definition_type(FigureOfMeritDefinitionType.COVERAGE_TIME)
     objCoverageFOM.definition.set_compute_type(FigureOfMeritCompute.TOTAL)
 
+Planet
+~~~~~~
+
+.. _CreatePlanet:
+
+Create a new planet
+^^^^^^^^^^^^^^^^^^^
+
+.. code-block:: python
+
+    # Scenario scenario: Scenario object
+    planet = scenario.children.new(STKObjectType.PLANET, "Mars")
+    planet.common_tasks.set_position_source_central_body("Mars", EphemSourceType.JPL_DEVELOPMENTAL_EPHEMERIS)
+
+Graphics
+^^^^^^^^
+
 .. _ModifyPlanet2DGraphics:
 
 Modify a planet's 2D properties
-===============================
+"""""""""""""""""""""""""""""""
 
 .. code-block:: python
 
@@ -2337,291 +2221,13 @@ Modify a planet's 2D properties
     planet2D.show_sub_planet_point = False
     planet2D.show_sub_planet_label = False
 
-.. _CreatePlanet:
-
-Create a new planet
-===================
-
-.. code-block:: python
-
-    # Scenario scenario: Scenario object
-    planet = scenario.children.new(STKObjectType.PLANET, "Mars")
-    planet.common_tasks.set_position_source_central_body("Mars", EphemSourceType.JPL_DEVELOPMENTAL_EPHEMERIS)
-
-.. _AddGraphicsVector:
-
-Add a vector to display in 3D
-=============================
-
-.. code-block:: python
-
-    # Satellite satellite: Satellite object
-    vector = satellite.graphics_3d.vector
-    angVel = vector.vector_geometry_tool_components.add(0, "Satellite/MySatellite AngVelocity")
-    angVel.show_label = True
-
-.. _GraphicsOrbitSystem:
-
-Add fixed orbit system in 3D display
-====================================
-
-.. code-block:: python
-
-    # Satellite satellite: Satellite object
-    orbitsystems = satellite.graphics_3d.orbit_systems
-    orbitsystems.fixed_by_window.show_graphics = True
-    orbitsystems.fixed_by_window.inherit = False
-    orbitsystems.fixed_by_window.color = Colors.Yellow
-
-.. _GraphicsDetails:
-
-Modify the detail threshold levels
-==================================
-
-.. code-block:: python
-
-    # Satellite satellite: Satellite object
-    details = satellite.graphics_3d.model.detail_threshold
-    details.enable_detail_threshold = True
-    details.all = 1  # km
-    details.model_label = 2  # km
-    details.marker_label = 40000  # km
-    details.marker = 500000  # km
-    details.point = 500000  # km
-
-.. _GraphicsModel:
-
-Change the 3D model and marker properties
-=========================================
-
-.. code-block:: python
-
-    # Satellite satellite: Satellite object
-    model = satellite.graphics_3d.model
-    model.model_data.filename = r"STKData\VO\Models\Space\dsp.glb"
-    orbitmarker = model.orbit_marker
-    if os.name == "nt":
-        installPath = r"C:\Program Files\AGI\STK_ODTK 13"
-    else:
-        installPath = os.environ["STK_INSTALL_DIR"]
-    orbitmarker.set_marker_image_filename(os.path.join(installPath, "STKData", "VO", "Markers", "Satellite.ppm"))
-    orbitmarker.marker_data.is_transparent = True
-    orbitmarker.pixel_size = 18
-    orbitmarker.orientation_mode = Graphics3DMarkerOrientation.FOLLOW_DIRECTION
-
-.. _GraphicsDropline:
-
-Display drop lines in 3D window
-===============================
-
-.. code-block:: python
-
-    # Satellite satellite: Satellite object
-    orbitDroplines = satellite.graphics_3d.drop_lines.orbit
-    wgs84 = orbitDroplines.item(0)  # Droplines to WGS84 surface
-    wgs84.show_graphics = True
-    wgs84.line_width = LineWidth.WIDTH2
-    wgs84.use_2d_color = False
-    wgs84.color = Colors.Red
-
-.. _GraphicsDataDisplay:
-
-Add a data display to the 3D window
-===================================
-
-.. code-block:: python
-
-    # Satellite satellite: Satellite object
-    # Remove all data displays so you can easily pick one that may already be in
-    # the list
-    satellite.graphics_3d.data_display.remove_all()
-    # Add LLA data display and change size/title
-    datadisplay = satellite.graphics_3d.data_display.add("LLA Position")
-    datadisplay.show_graphics = True
-    datadisplay.font_size = Graphics3DFontSize.MEDIUM
-    datadisplay.title_text = "My Data Display"
-    datadisplay.show_name = False
-
-.. _GraphicsLabel:
-
-Change the display label of the vehicle
-=======================================
-
-.. code-block:: python
-
-    # Satellite satellite: Satellite object
-    satellite.graphics.use_instance_name_label = False
-    satellite.graphics.label_name = "Python Satellite"
-
-.. _GraphicsPass:
-
-Set 2D/3D pass display properties
-=================================
-
-.. code-block:: python
-
-    # Satellite satellite: Satellite object
-    # Display one pass for ground track and orbit on 2D
-    passdata = satellite.graphics.pass_data
-    groundTrack = passdata.ground_track
-    groundTrack.set_lead_data_type(LeadTrailData.ONE_PASS)
-    groundTrack.set_trail_same_as_lead
-    orbit = passdata.orbit
-    orbit.set_lead_data_type(LeadTrailData.ONE_PASS)
-    orbit.set_trail_same_as_lead
-    # Display one orbit pass and no ground track on 3D
-    passdata3D = satellite.graphics_3d.satellite_pass.track_data.pass_data
-    groundTrack3D = passdata3D.ground_track
-    groundTrack3D.set_lead_data_type(LeadTrailData.NONE)
-    groundTrack3D.set_trail_same_as_lead
-    orbit3D = passdata3D.orbit
-    orbit3D.set_lead_data_type(LeadTrailData.ONE_PASS)
-    orbit3D.set_trail_same_as_lead
-
-.. _GraphicsLighting:
-
-Set vehicle lighting properties
-===============================
-
-.. code-block:: python
-
-    # Satellite satellite: Satellite object
-    lighting = satellite.graphics.lighting
-    # Settings for vehicle in sunlight
-    sunlight = lighting.sunlight
-    sunlight.visible = True
-    sunlight.color = Colors.Yellow
-    sunlight.line_width = LineWidth.WIDTH4
-    # Settings for vehicle in penumbra
-    penumbra = lighting.penumbra
-    penumbra.visible = True
-    penumbra.color = Colors.Orange
-    penumbra.line_width = LineWidth.WIDTH3
-    # Settings for vehicle in umbra
-    umbra = lighting.umbra
-    umbra.visible = True
-    umbra.color = Colors.Red
-    umbra.line_width = LineWidth.WIDTH2
-
-.. _GraphicsSwath:
-
-Set 2D swath
-============
-
-.. code-block:: python
-
-    # Satellite satellite: Satellite object
-    # Set swath in the 2D properties
-    swath = satellite.graphics.swath
-    swath.set_elevation_type(VehicleGraphics2DElevation.ELEVATION_GROUND_ELEVATION)
-    swath.elevation.angle = 30  # deg
-    satellite.graphics.swath.options = VehicleGraphics2DOptionType.OPTIONS_EDGE_LIMITS
-
-.. _GraphicsRangeContours:
-
-Set 2D/3D range contours
-========================
-
-.. code-block:: python
-
-    # Satellite satellite: Satellite object
-    # Set a contour level in the 2D properties
-    rangeContours = satellite.graphics.range_contours
-    rangeContours.show_graphics = True
-    rangeLevel = rangeContours.level_attributes.add_level(2000)  # km
-    rangeLevel.color = Colors.Fuchsia
-    rangeLevel.line_width = LineWidth.WIDTH5
-    rangeLevel.label_angle = 90
-    rangeLevel.show_user_text_visible = True
-    rangeLevel.user_text = "Range"
-    # Turn the contours on in the 3D properties
-    satellite.graphics_3d.range_contours.show_graphics = True
-
-.. _GraphicsElevationContours:
-
-Set 2D/3D elevation contours
-============================
-
-.. code-block:: python
-
-    # Satellite satellite: Satellite object
-    # Set the contours in the 2D properties
-    contours = satellite.graphics.elevation_contours
-    contours.show_graphics = True
-    contours.number_of_decimal_digits = 0
-    contours.elevations.add_level_range(0, 90, 10)  # Min, Max, Step
-    # Turn the contours on in the 3D properties
-    satellite.graphics_3d.elevation_contours.show_graphics = True
-
-.. _CustomGraphics2D:
-
-Set 2D display times to custom and add intervals
-================================================
-
-.. code-block:: python
-
-    # STKObjectRoot root: STK Object Model root
-    # Satellite satellite: Satellite object
-    root.units_preferences.item("DateFormat").set_current_unit("EpSec")
-    graphics = satellite.graphics
-    graphics.set_attributes_type(VehicleGraphics2DAttributeType.CUSTOM)
-    graphics.attributes.default.show_graphics = False
-
-    interval1 = graphics.attributes.intervals.add(0, 3600)
-    interval1.graphics_2d_attributes.show_graphics = True
-    interval1.graphics_2d_attributes.inherit = False
-    interval1.graphics_2d_attributes.line.width = LineWidth.WIDTH2
-    interval1.graphics_2d_attributes.line.style = LineStyle.LONG_DASH
-    interval1.graphics_2d_attributes.color = Colors.Fuchsia
-    interval1.graphics_2d_attributes.marker_style = "X"
-
-    interval2 = satellite.graphics.attributes.intervals.add(7200, 86400)
-    interval2.graphics_2d_attributes.show_graphics = True
-    interval2.graphics_2d_attributes.inherit = False
-    interval2.graphics_2d_attributes.line.width = LineWidth.WIDTH2
-    interval2.graphics_2d_attributes.line.style = LineStyle.DASHED
-    interval2.graphics_2d_attributes.color = Colors.Lime
-    interval2.graphics_2d_attributes.marker_style = "Point"
-
-.. _BasicGraphics2D:
-
-Set 2D graphics display properties
-==================================
-
-.. code-block:: python
-
-    # STKObjectRoot root: STK Object Model root
-    # Satellite satellite: Satellite object
-    # Change the line width, style, color and marker
-
-    graphics = satellite.graphics
-    graphics.set_attributes_type(VehicleGraphics2DAttributeType.BASIC)
-    attributes = graphics.attributes
-    attributes.inherit = False
-    attributes.line.width = LineWidth.WIDTH4
-    attributes.line.style = LineStyle.LONG_DASH
-    attributes.color = Colors.Lime
-    if os.name == "nt":
-        installPath = r"C:\Program Files\AGI\STK_ODTK 13"
-    else:
-        installPath = os.environ["STK_INSTALL_DIR"]
-    attributes.marker_style = os.path.join(installPath, "STKData", "Pixmaps", "MarkersWin", "m010Satellite.bmp")
-
-.. _SatelliteGraphicsResolution:
-
-Change the graphics resolution of the orbit for a smooth path
-=============================================================
-
-.. code-block:: python
-
-    # Satellite satellite: Satellite object
-    resolution = satellite.graphics.resolution
-    resolution.orbit = 60
+Satellite
+~~~~~~~~~
 
 .. _SatelliteAttitudeExternal:
 
 Set satellite attitude external
-===============================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2637,7 +2243,7 @@ Set satellite attitude external
 .. _SatelliteAttitudeTarget:
 
 Set satellite attitude targeting
-================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2651,7 +2257,7 @@ Set satellite attitude targeting
 .. _SatelliteAttitudeSpinning:
 
 Set satellite attitude basic spinning
-=====================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2665,7 +2271,7 @@ Set satellite attitude basic spinning
 .. _ExportEphemerisFile:
 
 Export an ephemeris file to a scenario folder
-=============================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2679,7 +2285,7 @@ Export an ephemeris file to a scenario folder
 .. _SGP4Satellite:
 
 Set satellite propagator to sgp4 and propagate
-==============================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2696,7 +2302,7 @@ Set satellite propagator to sgp4 and propagate
 .. _SPICESatellite:
 
 Set satellite propagator to spice and propagate
-===============================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2720,7 +2326,7 @@ Set satellite propagator to spice and propagate
 .. _AstrogatorSatellite:
 
 Set satellite propagator to Astrogator and clear segments
-=========================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2733,7 +2339,7 @@ Set satellite propagator to Astrogator and clear segments
 .. _HPOPSatellite:
 
 Set satellite propagator to HPOP and set force model properties
-===============================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2773,7 +2379,7 @@ Set satellite propagator to HPOP and set force model properties
 .. _J4Satellite:
 
 Set satellite propagator to j4 and assign Cartesian position
-============================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2787,7 +2393,7 @@ Set satellite propagator to j4 and assign Cartesian position
 .. _SatelliteInitialState:
 
 Set the initial state of a satellite and propagate
-==================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2814,32 +2420,306 @@ Set the initial state of a satellite and propagate
 .. _CreateSatellite:
 
 Create a satellite (on the current scenario central body)
-=========================================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
     # STKObjectRoot root: STK Object Model Root
     satellite = root.current_scenario.children.new(STKObjectType.SATELLITE, "MySatellite")
 
-.. _SensorPersistence:
+Graphics
+^^^^^^^^
 
-Sensor persistence
-==================
+.. _AddGraphicsVector:
+
+Add a vector to display in 3D
+"""""""""""""""""""""""""""""
 
 .. code-block:: python
 
-    # Sensor sensor: Sensor object
-    projection = sensor.graphics.projection
-    projection.persistence = 7200  # sec
-    projection.forward_persistence = True
-    projection.fill_persistence = True
-    sensor.graphics.show_fill = True
-    sensor.graphics.percent_translucency = 50
+    # Satellite satellite: Satellite object
+    vector = satellite.graphics_3d.vector
+    angVel = vector.vector_geometry_tool_components.add(0, "Satellite/MySatellite AngVelocity")
+    angVel.show_label = True
+
+.. _GraphicsOrbitSystem:
+
+Add fixed orbit system in 3D display
+""""""""""""""""""""""""""""""""""""
+
+.. code-block:: python
+
+    # Satellite satellite: Satellite object
+    orbitsystems = satellite.graphics_3d.orbit_systems
+    orbitsystems.fixed_by_window.show_graphics = True
+    orbitsystems.fixed_by_window.inherit = False
+    orbitsystems.fixed_by_window.color = Colors.Yellow
+
+.. _GraphicsDetails:
+
+Modify the detail threshold levels
+""""""""""""""""""""""""""""""""""
+
+.. code-block:: python
+
+    # Satellite satellite: Satellite object
+    details = satellite.graphics_3d.model.detail_threshold
+    details.enable_detail_threshold = True
+    details.all = 1  # km
+    details.model_label = 2  # km
+    details.marker_label = 40000  # km
+    details.marker = 500000  # km
+    details.point = 500000  # km
+
+.. _GraphicsModel:
+
+Change the 3D model and marker properties
+"""""""""""""""""""""""""""""""""""""""""
+
+.. code-block:: python
+
+    # Satellite satellite: Satellite object
+    model = satellite.graphics_3d.model
+    model.model_data.filename = r"STKData\VO\Models\Space\dsp.glb"
+    orbitmarker = model.orbit_marker
+    if os.name == "nt":
+        installPath = r"C:\Program Files\AGI\STK_ODTK 13"
+    else:
+        installPath = os.environ["STK_INSTALL_DIR"]
+    orbitmarker.set_marker_image_filename(os.path.join(installPath, "STKData", "VO", "Markers", "Satellite.ppm"))
+    orbitmarker.marker_data.is_transparent = True
+    orbitmarker.pixel_size = 18
+    orbitmarker.orientation_mode = Graphics3DMarkerOrientation.FOLLOW_DIRECTION
+
+.. _GraphicsDropline:
+
+Display drop lines in 3D window
+"""""""""""""""""""""""""""""""
+
+.. code-block:: python
+
+    # Satellite satellite: Satellite object
+    orbitDroplines = satellite.graphics_3d.drop_lines.orbit
+    wgs84 = orbitDroplines.item(0)  # Droplines to WGS84 surface
+    wgs84.show_graphics = True
+    wgs84.line_width = LineWidth.WIDTH2
+    wgs84.use_2d_color = False
+    wgs84.color = Colors.Red
+
+.. _GraphicsDataDisplay:
+
+Add a data display to the 3D window
+"""""""""""""""""""""""""""""""""""
+
+.. code-block:: python
+
+    # Satellite satellite: Satellite object
+    # Remove all data displays so you can easily pick one that may already be in
+    # the list
+    satellite.graphics_3d.data_display.remove_all()
+    # Add LLA data display and change size/title
+    datadisplay = satellite.graphics_3d.data_display.add("LLA Position")
+    datadisplay.show_graphics = True
+    datadisplay.font_size = Graphics3DFontSize.MEDIUM
+    datadisplay.title_text = "My Data Display"
+    datadisplay.show_name = False
+
+.. _GraphicsLabel:
+
+Change the display label of the vehicle
+"""""""""""""""""""""""""""""""""""""""
+
+.. code-block:: python
+
+    # Satellite satellite: Satellite object
+    satellite.graphics.use_instance_name_label = False
+    satellite.graphics.label_name = "Python Satellite"
+
+.. _GraphicsPass:
+
+Set 2D/3D pass display properties
+"""""""""""""""""""""""""""""""""
+
+.. code-block:: python
+
+    # Satellite satellite: Satellite object
+    # Display one pass for ground track and orbit on 2D
+    passdata = satellite.graphics.pass_data
+    groundTrack = passdata.ground_track
+    groundTrack.set_lead_data_type(LeadTrailData.ONE_PASS)
+    groundTrack.set_trail_same_as_lead
+    orbit = passdata.orbit
+    orbit.set_lead_data_type(LeadTrailData.ONE_PASS)
+    orbit.set_trail_same_as_lead
+    # Display one orbit pass and no ground track on 3D
+    passdata3D = satellite.graphics_3d.satellite_pass.track_data.pass_data
+    groundTrack3D = passdata3D.ground_track
+    groundTrack3D.set_lead_data_type(LeadTrailData.NONE)
+    groundTrack3D.set_trail_same_as_lead
+    orbit3D = passdata3D.orbit
+    orbit3D.set_lead_data_type(LeadTrailData.ONE_PASS)
+    orbit3D.set_trail_same_as_lead
+
+.. _GraphicsLighting:
+
+Set vehicle lighting properties
+"""""""""""""""""""""""""""""""
+
+.. code-block:: python
+
+    # Satellite satellite: Satellite object
+    lighting = satellite.graphics.lighting
+    # Settings for vehicle in sunlight
+    sunlight = lighting.sunlight
+    sunlight.visible = True
+    sunlight.color = Colors.Yellow
+    sunlight.line_width = LineWidth.WIDTH4
+    # Settings for vehicle in penumbra
+    penumbra = lighting.penumbra
+    penumbra.visible = True
+    penumbra.color = Colors.Orange
+    penumbra.line_width = LineWidth.WIDTH3
+    # Settings for vehicle in umbra
+    umbra = lighting.umbra
+    umbra.visible = True
+    umbra.color = Colors.Red
+    umbra.line_width = LineWidth.WIDTH2
+
+.. _GraphicsSwath:
+
+Set 2D swath
+""""""""""""
+
+.. code-block:: python
+
+    # Satellite satellite: Satellite object
+    # Set swath in the 2D properties
+    swath = satellite.graphics.swath
+    swath.set_elevation_type(VehicleGraphics2DElevation.ELEVATION_GROUND_ELEVATION)
+    swath.elevation.angle = 30  # deg
+    satellite.graphics.swath.options = VehicleGraphics2DOptionType.OPTIONS_EDGE_LIMITS
+
+.. _GraphicsRangeContours:
+
+Set 2D/3D range contours
+""""""""""""""""""""""""
+
+.. code-block:: python
+
+    # Satellite satellite: Satellite object
+    # Set a contour level in the 2D properties
+    rangeContours = satellite.graphics.range_contours
+    rangeContours.show_graphics = True
+    rangeLevel = rangeContours.level_attributes.add_level(2000)  # km
+    rangeLevel.color = Colors.Fuchsia
+    rangeLevel.line_width = LineWidth.WIDTH5
+    rangeLevel.label_angle = 90
+    rangeLevel.show_user_text_visible = True
+    rangeLevel.user_text = "Range"
+    # Turn the contours on in the 3D properties
+    satellite.graphics_3d.range_contours.show_graphics = True
+
+.. _GraphicsElevationContours:
+
+Set 2D/3D elevation contours
+""""""""""""""""""""""""""""
+
+.. code-block:: python
+
+    # Satellite satellite: Satellite object
+    # Set the contours in the 2D properties
+    contours = satellite.graphics.elevation_contours
+    contours.show_graphics = True
+    contours.number_of_decimal_digits = 0
+    contours.elevations.add_level_range(0, 90, 10)  # Min, Max, Step
+    # Turn the contours on in the 3D properties
+    satellite.graphics_3d.elevation_contours.show_graphics = True
+
+.. _CustomGraphics2D:
+
+Set 2D display times to custom and add intervals
+""""""""""""""""""""""""""""""""""""""""""""""""
+
+.. code-block:: python
+
+    # STKObjectRoot root: STK Object Model root
+    # Satellite satellite: Satellite object
+    root.units_preferences.item("DateFormat").set_current_unit("EpSec")
+    graphics = satellite.graphics
+    graphics.set_attributes_type(VehicleGraphics2DAttributeType.CUSTOM)
+    graphics.attributes.default.show_graphics = False
+
+    interval1 = graphics.attributes.intervals.add(0, 3600)
+    interval1.graphics_2d_attributes.show_graphics = True
+    interval1.graphics_2d_attributes.inherit = False
+    interval1.graphics_2d_attributes.line.width = LineWidth.WIDTH2
+    interval1.graphics_2d_attributes.line.style = LineStyle.LONG_DASH
+    interval1.graphics_2d_attributes.color = Colors.Fuchsia
+    interval1.graphics_2d_attributes.marker_style = "X"
+
+    interval2 = satellite.graphics.attributes.intervals.add(7200, 86400)
+    interval2.graphics_2d_attributes.show_graphics = True
+    interval2.graphics_2d_attributes.inherit = False
+    interval2.graphics_2d_attributes.line.width = LineWidth.WIDTH2
+    interval2.graphics_2d_attributes.line.style = LineStyle.DASHED
+    interval2.graphics_2d_attributes.color = Colors.Lime
+    interval2.graphics_2d_attributes.marker_style = "Point"
+
+.. _BasicGraphics2D:
+
+Set 2D graphics display properties
+""""""""""""""""""""""""""""""""""
+
+.. code-block:: python
+
+    # STKObjectRoot root: STK Object Model root
+    # Satellite satellite: Satellite object
+    # Change the line width, style, color and marker
+
+    graphics = satellite.graphics
+    graphics.set_attributes_type(VehicleGraphics2DAttributeType.BASIC)
+    attributes = graphics.attributes
+    attributes.inherit = False
+    attributes.line.width = LineWidth.WIDTH4
+    attributes.line.style = LineStyle.LONG_DASH
+    attributes.color = Colors.Lime
+    if os.name == "nt":
+        installPath = r"C:\Program Files\AGI\STK_ODTK 13"
+    else:
+        installPath = os.environ["STK_INSTALL_DIR"]
+    attributes.marker_style = os.path.join(installPath, "STKData", "Pixmaps", "MarkersWin", "m010Satellite.bmp")
+
+.. _SatelliteGraphicsResolution:
+
+Change the graphics resolution of the orbit for a smooth path
+"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
+
+.. code-block:: python
+
+    # Satellite satellite: Satellite object
+    resolution = satellite.graphics.resolution
+    resolution.orbit = 60
+
+Astrogator
+^^^^^^^^^^
+
+.. _AstrogatorRunMCS:
+
+Run the Astrogator® mission control sequence (MCS)
+""""""""""""""""""""""""""""""""""""""""""""""""""
+
+.. code-block:: python
+
+    # MCSDriver driver: MCS driver interface
+    driver.run_mcs()
+
+Sensor
+~~~~~~
 
 .. _SensorBodyMask:
 
 Sensor body mask
-================
+^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2854,7 +2734,7 @@ Sensor body mask
 .. _DefineSensorPointingFixedAxesYPR:
 
 Define sensor pointing fixed axes YPR
-=====================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2865,7 +2745,7 @@ Define sensor pointing fixed axes YPR
 .. _DefineSensorPointingFixedYPR:
 
 Define sensor pointing fixed YPR
-================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2876,7 +2756,7 @@ Define sensor pointing fixed YPR
 .. _DefineSensorPointingFixedAxesQuaternion:
 
 Define sensor pointing fixed axes quaternion
-============================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2887,7 +2767,7 @@ Define sensor pointing fixed axes quaternion
 .. _DefineSensorPointingFixedQuaternion:
 
 Define sensor pointing fixed quaternion
-=======================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2898,7 +2778,7 @@ Define sensor pointing fixed quaternion
 .. _DefineSensorPointingFixedAxesEuler:
 
 Define sensor pointing fixed axes Euler
-=======================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2911,7 +2791,7 @@ Define sensor pointing fixed axes Euler
 .. _DefineSensorPointingFixedEuler:
 
 Define sensor pointing fixed Euler
-==================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2922,7 +2802,7 @@ Define sensor pointing fixed Euler
 .. _DefineSensorPointingFixedAxesAzEl:
 
 Define sensor pointing fixed axes AzEl
-======================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2933,7 +2813,7 @@ Define sensor pointing fixed axes AzEl
 .. _DefineSensorPointingFixedAzEl:
 
 Define sensor pointing fixed AzEl
-=================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2944,7 +2824,7 @@ Define sensor pointing fixed AzEl
 .. _SensorProperties:
 
 Set sensor properties
-=====================
+^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -2960,17 +2840,47 @@ Set sensor properties
 .. _CreateSensor:
 
 Attach a sensor object to a vehicle
-===================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
     # Satellite satellite: Satellite object
     sensor = satellite.children.new(STKObjectType.SENSOR, "MySensor")
 
+Graphics
+^^^^^^^^
+
+.. _SensorPersistence:
+
+Sensor persistence
+""""""""""""""""""
+
+.. code-block:: python
+
+    # Sensor sensor: Sensor object
+    projection = sensor.graphics.projection
+    projection.persistence = 7200  # sec
+    projection.forward_persistence = True
+    projection.fill_persistence = True
+    sensor.graphics.show_fill = True
+    sensor.graphics.percent_translucency = 50
+
+Vehicles
+~~~~~~~~
+
+Common
+^^^^^^
+
+Propagators
+"""""""""""
+
+Aviator
+'''''''
+
 .. _SetupAdvancedFixedWingTool:
 
 Configure the advanced fixed wing tool and set the aircraft to use the resulting performance models
-===================================================================================================
+```````````````````````````````````````````````````````````````````````````````````````````````````
 
 .. code-block:: python
 
@@ -3011,7 +2921,7 @@ Configure the advanced fixed wing tool and set the aircraft to use the resulting
 .. _SetTheConfiguration:
 
 Set the configuration used for the mission
-==========================================
+``````````````````````````````````````````
 
 .. code-block:: python
 
@@ -3048,7 +2958,7 @@ Set the configuration used for the mission
 .. _SetAviatorVehicle:
 
 Set the aircraft used for the mission to an aircraft found in the aviator catalog
-=================================================================================
+`````````````````````````````````````````````````````````````````````````````````
 
 .. code-block:: python
 
@@ -3069,7 +2979,7 @@ Set the aircraft used for the mission to an aircraft found in the aviator catalo
 .. _CreatePerformanceModel:
 
 Create a new performance model for an aircraft
-==============================================
+``````````````````````````````````````````````
 
 .. code-block:: python
 
@@ -3090,7 +3000,7 @@ Create a new performance model for an aircraft
 .. _ConfigureWeatherAtmosphere:
 
 Configure the weather and atmosphere of the mission
-===================================================
+```````````````````````````````````````````````````
 
 .. code-block:: python
 
@@ -3124,7 +3034,7 @@ Configure the weather and atmosphere of the mission
 .. _ConfigureRunwaySite:
 
 Configure a runway site
-=======================
+```````````````````````
 
 .. code-block:: python
 
@@ -3153,7 +3063,7 @@ Configure a runway site
 .. _ConfigureRunwayFromCatalog:
 
 Configure a runway site from a runway in the aviator catalog
-============================================================
+````````````````````````````````````````````````````````````
 
 .. code-block:: python
 
@@ -3171,7 +3081,7 @@ Configure a runway site from a runway in the aviator catalog
 .. _ConfigureProcedureWindAtmos:
 
 Configure the wind and atmosphere for a procedure
-=================================================
+`````````````````````````````````````````````````
 
 .. code-block:: python
 
@@ -3201,7 +3111,7 @@ Configure the wind and atmosphere for a procedure
 .. _ConfigureProcedureTimeOptions:
 
 Configure a procedure's time options
-====================================
+````````````````````````````````````
 
 .. code-block:: python
 
@@ -3218,7 +3128,7 @@ Configure a procedure's time options
 .. _ConfigureProcedure:
 
 Rename a procedure and its site
-===============================
+```````````````````````````````
 
 .. code-block:: python
 
@@ -3233,7 +3143,7 @@ Rename a procedure and its site
 .. _ConfigurePhasePerformanceModels:
 
 Configure the performance models to be used in the phase
-========================================================
+````````````````````````````````````````````````````````
 
 .. code-block:: python
 
@@ -3255,7 +3165,7 @@ Configure the performance models to be used in the phase
 .. _ConfigureBasicCruisePerfModel:
 
 Configure the basic cruise performance model of an aircraft
-===========================================================
+```````````````````````````````````````````````````````````
 
 .. code-block:: python
 
@@ -3296,7 +3206,7 @@ Configure the basic cruise performance model of an aircraft
 .. _ConfigureBasicAccelerationPerfModel:
 
 Configure the basic acceleration performance model of an aircraft
-=================================================================
+`````````````````````````````````````````````````````````````````
 
 .. code-block:: python
 
@@ -3345,7 +3255,7 @@ Configure the basic acceleration performance model of an aircraft
 .. _ConfigureAviatorPropagator:
 
 Configure the aviator propagator
-================================
+````````````````````````````````
 
 .. code-block:: python
 
@@ -3368,7 +3278,7 @@ Configure the aviator propagator
 .. _AddTakeoffProcedure:
 
 Add a takeoff procedure from a runway
-=====================================
+`````````````````````````````````````
 
 .. code-block:: python
 
@@ -3397,7 +3307,7 @@ Add a takeoff procedure from a runway
 .. _AddPhase:
 
 Add a new phase and use the same performance models as the first phase
-======================================================================
+``````````````````````````````````````````````````````````````````````
 
 .. code-block:: python
 
@@ -3413,7 +3323,7 @@ Add a new phase and use the same performance models as the first phase
 .. _AddLandingProcedure:
 
 Add and configure a landing procedure
-=====================================
+`````````````````````````````````````
 
 .. code-block:: python
 
@@ -3442,7 +3352,7 @@ Add and configure a landing procedure
 .. _AddEnrouteProcedure:
 
 Add and configure an en-route procedure
-=======================================
+```````````````````````````````````````
 
 .. code-block:: python
 
@@ -3477,7 +3387,7 @@ Add and configure an en-route procedure
 .. _AddBasicManeuverProcedure:
 
 Add and configure a basic maneuver procedure
-============================================
+````````````````````````````````````````````
 
 .. code-block:: python
 
@@ -3519,7 +3429,7 @@ Add and configure a basic maneuver procedure
 .. _AddAndRemoveProcedures:
 
 Add and remove procedures
-=========================
+`````````````````````````
 
 .. code-block:: python
 
@@ -3547,20 +3457,16 @@ Add and remove procedures
     # Propagate the mission
     propagator.propagate()
 
-.. _AstrogatorRunMCS:
+Communications
+~~~~~~~~~~~~~~
 
-Run the Astrogator® mission control sequence (MCS)
-==================================================
-
-.. code-block:: python
-
-    # MCSDriver driver: MCS driver interface
-    driver.run_mcs()
+Antenna
+^^^^^^^
 
 .. _ModifyAntennaGraphics:
 
 Modify antenna graphics
-=======================
+"""""""""""""""""""""""
 
 .. code-block:: python
 
@@ -3576,7 +3482,7 @@ Modify antenna graphics
 .. _ModifyAntennaOrientation:
 
 Modify antenna orientation and position
-=======================================
+"""""""""""""""""""""""""""""""""""""""
 
 .. code-block:: python
 
@@ -3590,7 +3496,7 @@ Modify antenna orientation and position
 .. _ModifyAntennaRefraction:
 
 Modify antenna refraction
-=========================
+"""""""""""""""""""""""""
 
 .. code-block:: python
 
@@ -3605,7 +3511,7 @@ Modify antenna refraction
 .. _ModifyAntenna:
 
 Modify antenna model type
-=========================
+"""""""""""""""""""""""""
 
 .. code-block:: python
 
@@ -3620,17 +3526,20 @@ Modify antenna model type
 .. _CreateAntenna:
 
 Create a new antenna object
-===========================
+"""""""""""""""""""""""""""
 
 .. code-block:: python
 
     # ISTKObject satellite: STK object
     antenna = satellite.children.new(STKObjectType.ANTENNA, "MyAntenna")
 
+Receiver
+^^^^^^^^
+
 .. _ReceiverAdditionalGain:
 
 Receiver additional gain
-========================
+""""""""""""""""""""""""
 
 .. code-block:: python
 
@@ -3642,7 +3551,7 @@ Receiver additional gain
 .. _ModifyReceiverFilter:
 
 Modify receiver filter properties
-=================================
+"""""""""""""""""""""""""""""""""
 
 .. code-block:: python
 
@@ -3658,7 +3567,7 @@ Modify receiver filter properties
 .. _ModifyReceiverDemodulator:
 
 Modify receiver demodulator properties
-======================================
+""""""""""""""""""""""""""""""""""""""
 
 .. code-block:: python
 
@@ -3670,7 +3579,7 @@ Modify receiver demodulator properties
 .. _ModifyReceiverSysNoiseTemp:
 
 Modify receiver system noise temperature
-========================================
+""""""""""""""""""""""""""""""""""""""""
 
 .. code-block:: python
 
@@ -3682,7 +3591,7 @@ Modify receiver system noise temperature
 .. _ModifyReceiverOrientation:
 
 Modify orientation of the receiver antenna
-==========================================
+""""""""""""""""""""""""""""""""""""""""""
 
 .. code-block:: python
 
@@ -3700,7 +3609,7 @@ Modify orientation of the receiver antenna
 .. _ModifyReceiverPolarization:
 
 Modify receiver polarization properties
-=======================================
+"""""""""""""""""""""""""""""""""""""""
 
 .. code-block:: python
 
@@ -3715,7 +3624,7 @@ Modify receiver polarization properties
 .. _ModifyReceiverAntenna:
 
 Modify receiver embedded antenna
-================================
+""""""""""""""""""""""""""""""""
 
 .. code-block:: python
 
@@ -3729,7 +3638,7 @@ Modify receiver embedded antenna
 .. _ModifyReceiverModel:
 
 Modify receiver model type
-==========================
+""""""""""""""""""""""""""
 
 .. code-block:: python
 
@@ -3742,17 +3651,20 @@ Modify receiver model type
 .. _CreateReceiver:
 
 Create a new receiver object
-============================
+""""""""""""""""""""""""""""
 
 .. code-block:: python
 
     # ISTKObject satellite: STK object
     receiver = satellite.children.new(STKObjectType.RECEIVER, "MyReceiver")
 
+Transmitter
+^^^^^^^^^^^
+
 .. _TransmitteradditionalGain:
 
 Transmitter additional gain
-===========================
+"""""""""""""""""""""""""""
 
 .. code-block:: python
 
@@ -3764,7 +3676,7 @@ Transmitter additional gain
 .. _ModifyTransmitterFilter:
 
 Modify a transmitter filter
-===========================
+"""""""""""""""""""""""""""
 
 .. code-block:: python
 
@@ -3780,7 +3692,7 @@ Modify a transmitter filter
 .. _ModifyTransmitterModulator:
 
 Modify a transmitter's modulator properties
-===========================================
+"""""""""""""""""""""""""""""""""""""""""""
 
 .. code-block:: python
 
@@ -3792,7 +3704,7 @@ Modify a transmitter's modulator properties
 .. _ModifyTransmitterPolarizationOrientationAndPosition:
 
 Modify a transmitter's orientation and position
-===============================================
+"""""""""""""""""""""""""""""""""""""""""""""""
 
 .. code-block:: python
 
@@ -3809,7 +3721,7 @@ Modify a transmitter's orientation and position
 .. _ModifyTransmitterPolarizationProperties:
 
 Modify a transmitter's polarization properties
-==============================================
+""""""""""""""""""""""""""""""""""""""""""""""
 
 .. code-block:: python
 
@@ -3825,7 +3737,7 @@ Modify a transmitter's polarization properties
 .. _ModifyTransmitterAntenna:
 
 Modify a transmitter's embedded antenna
-=======================================
+"""""""""""""""""""""""""""""""""""""""
 
 .. code-block:: python
 
@@ -3839,7 +3751,7 @@ Modify a transmitter's embedded antenna
 .. _ModifyTransmitter:
 
 Modify a transmitter's model type
-=================================
+"""""""""""""""""""""""""""""""""
 
 .. code-block:: python
 
@@ -3853,17 +3765,23 @@ Modify a transmitter's model type
 .. _CreateTransmitter:
 
 Create a new transmitter object
-===============================
+"""""""""""""""""""""""""""""""
 
 .. code-block:: python
 
     # ISTKObject satellite: STK object
     transmitter = satellite.children.new(STKObjectType.TRANSMITTER, "MyTransmitter")
 
+Scenario
+--------
+
+Scenario Management
+~~~~~~~~~~~~~~~~~~~
+
 .. _SaveAnOpenScenario:
 
 Save the current scenario
-=========================
+^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -3880,7 +3798,7 @@ Save the current scenario
 .. _SaveScenarioAsVdf:
 
 Save the current scenario as a vdf
-==================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -3891,7 +3809,7 @@ Save the current scenario as a vdf
 .. _ScenarioFont:
 
 Change the scenario font
-========================
+^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -3905,7 +3823,7 @@ Change the scenario font
 .. _ScenarioReset:
 
 Reset the scenario time
-=======================
+^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -3915,7 +3833,7 @@ Reset the scenario time
 .. _ScenarioAnimationMode:
 
 Change animation mode
-=====================
+^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -3929,7 +3847,7 @@ Change animation mode
 .. _SetScenarioTimePeriod:
 
 Set the current scenario's time period
-======================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -3940,7 +3858,7 @@ Set the current scenario's time period
 .. _SetUnitPreferences:
 
 Set unit preferences for the object model
-=========================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -3951,7 +3869,7 @@ Set unit preferences for the object model
 .. _CreateScenario:
 
 Create a new scenario
-=====================
+^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -3961,7 +3879,7 @@ Create a new scenario
 .. _CloseSTK:
 
 Close the STK desktop application
-=================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -3971,17 +3889,15 @@ Close the STK desktop application
 .. _STKDesktopEvents:
 
 Manage STK desktop application events
-=====================================
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
     from ansys.stk.core.stkdesktop import STKDesktop
     from ansys.stk.core.stkobjects import STKObjectType
 
-
     def on_stk_object_added_custom_callback(path: str):
         print(f"{path} has been added.")
-
 
     stk = STKDesktop.start_application(visible=True)
     root = stk.root
@@ -4005,14 +3921,13 @@ Manage STK desktop application events
 .. _STKEngineEvents:
 
 Manage STK Engine events
-========================
+^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
     # STKObjectRoot root: STK Object Model Root
     def on_scenario_new_custom_callback(path: str):
         print(f"Scenario {path} has been created.")
-
 
     stk_object_root_events = root.subscribe()
     stk_object_root_events.on_scenario_new += on_scenario_new_custom_callback
@@ -4029,7 +3944,7 @@ Manage STK Engine events
 .. _CloseScenario:
 
 Close an open scenario
-======================
+^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -4039,7 +3954,7 @@ Close an open scenario
 .. _OpenVdfSTK:
 
 Open a viewer data file
-=======================
+^^^^^^^^^^^^^^^^^^^^^^^
 
 .. code-block:: python
 
@@ -4051,60 +3966,3 @@ Open a viewer data file
     vdfPath = "Data", "ExampleScenarios", "Intro_STK_Space_Systems.vdf"
     root.load_vdf(os.path.join(installPath, *vdfPath), "")
 
-.. _SceneLighting:
-
-Control the lighting of the 3D scene
-====================================
-
-.. code-block:: python
-
-    # Scenario scenario: Scenario object
-    # Modify the lighting levels
-    manager = scenario.scene_manager
-    lighting = manager.scenes.item(0).lighting
-    lighting.ambient_intensity = 0.20  # Percent
-    lighting.diffuse_intensity = 4  # Percent
-    lighting.night_lights_intensity = 5  # Percent
-
-.. _DisplayStarsWater:
-
-Control the display of stars and water texture
-==============================================
-
-.. code-block:: python
-
-    # Scenario scenario: Scenario object
-    # Turn off the stars and water texture
-    manager = scenario.scene_manager
-    manager.scenes.item(0).show_stars = False
-    manager.scenes.item(0).show_water_surface = False
-
-.. _AddTerrainImagery:
-
-Add imagery and terrain to the scene
-====================================
-
-.. code-block:: python
-
-    # Scenario scenario: Scenario object
-    # Retrieve the boundaries of the imported files
-    manager = scenario.scene_manager
-    # Add Terrain
-    installPath = r"C:\Program Files\AGI\STK_ODTK 13" if os.name == "nt" else os.environ["STK_INSTALL_DIR"]
-    terrainTile = manager.scenes.item(0).central_bodies.earth.terrain.add_uri_string(
-        os.path.join(installPath, "Data", "Resources", "stktraining", "samples", "SRTM_Skopje.pdtt")
-    )
-    extentTerrain = terrainTile.extent
-    print(
-        "Terrain boundaries: LatMin: %s LatMax: %s LonMin: %s LonMax: %s"
-        % (str(extentTerrain[0]), str(extentTerrain[2]), str(extentTerrain[1]), str(extentTerrain[3]))
-    )
-    # Add Imagery
-    imageryTile = manager.scenes.item(0).central_bodies.earth.imagery.add_uri_string(
-        os.path.join(installPath, "Data", "Resources", "stktraining", "imagery", "NPS_OrganPipeCactus_Map.pdttx")
-    )
-    extentImagery = imageryTile.extent
-    print(
-        "Imagery boundaries: LatMin: %s LatMax: %s LonMin: %s LonMax: %s"
-        % (str(extentImagery[0]), str(extentImagery[2]), str(extentImagery[1]), str(extentImagery[3]))
-    )

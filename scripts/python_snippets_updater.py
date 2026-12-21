@@ -77,6 +77,8 @@ class SnippetsParser(object):
 class SnippetsRSTGenerator(object):
     """A utility for generating an rST documentation file with all of the PySTK code snippets."""
 
+    SECTION_ADORNMENTS = ("-", "~", "^", '"', "'", "`", "+", "*")
+
     def __init__(self, all_snippets, destination):
         self.all_snippets = all_snippets
         self.destination = destination
@@ -90,7 +92,7 @@ class SnippetsRSTGenerator(object):
                 if category_part not in current_level["sub_cats"]:
                     current_level["sub_cats"][category_part] = {"sub_cats": {}, "snippets": []}
                 current_level = current_level["sub_cats"][category_part]
-            current_level["snippets"].append({"description": snip["description"], "name": snip["name"]})
+            current_level["snippets"].append(snip)
         return snippet_tree
 
     def _capitalize_description(self, description):
@@ -118,72 +120,52 @@ class SnippetsRSTGenerator(object):
         ored_substitutions = "|".join(vale_substitutions)
         return re.sub(rf"\b({ored_substitutions})\b", lambda s: vale_substitutions[s[1]], description)
 
-    def _write_snippet_tree(self, out_file, tree, indentation):
-        sub_cats = tree["sub_cats"].keys()
-        for node_name in sub_cats:
-            out_file.write(indentation * " " + node_name + "\n")
-            self._write_snippet_tree(out_file, tree["sub_cats"][node_name], indentation + 2)
-        if len(sub_cats) and len(tree["snippets"]) > 0:
-            out_file.write(
-                "\n"
-            )  # Required by Sphinx to avoid warning: Block quote ends without a blank line; unexpected unindent.
+    def _write_heading(self, out_file, title, adornment):
+        out_file.write(f"{title}\n")
+        out_file.write(f"{adornment * len(title)}\n\n")
+
+    def _write_snippet(self, out_file, snippet, heading_adornment):
+        description = self._capitalize_description(snippet["description"])
+
+        out_file.write(f".. _{snippet['name']}:\n\n")
+        self._write_heading(out_file, description, heading_adornment)
+        out_file.write(".. code-block:: python\n\n")
+        out_file.write(textwrap.indent(snippet["body"], "    "))
+        out_file.write("\n\n")
+
+    def _write_category(self, out_file, name, tree, depth):
+        if depth + 1 >= len(self.SECTION_ADORNMENTS):
+            raise ValueError(f"Category {name!r} exceeds the supported section depth")
+
+        self._write_heading(out_file, name, self.SECTION_ADORNMENTS[depth])
+
+        snippet_adornment = self.SECTION_ADORNMENTS[depth + 1]
         for snippet in tree["snippets"]:
-            out_file.write(
-                "{}- :ref:`{} <{}>`\n".format(
-                    indentation * " ", self._capitalize_description(snippet["description"]), snippet["name"]
-                )
-            )
+            self._write_snippet(out_file, snippet, snippet_adornment)
+
+        for child_name, child_tree in tree["sub_cats"].items():
+            self._write_category(out_file, child_name, child_tree, depth + 1)
 
     def write_rst(self):
         """Output the rST file for this generator's representation of the PySTK code snippets."""
-        if not Path.exists(Path(self.destination).parent):
-            Path.mkdir(Path(self.destination).parent, parents=True)
+        destination = Path(self.destination)
+        destination.parent.mkdir(parents=True, exist_ok=True)
 
-        Path.chmod(self.destination, stat.S_IREAD | stat.S_IWRITE)
-        with Path.open(self.destination, "w", encoding="utf-8") as out_file:
+        with destination.open("w", encoding="utf-8") as out_file:
             rst_header = textwrap.dedent(
                 """
-            PySTK code snippets
-            ###################
+                PySTK code snippets
+                ###################
 
-            The following code snippets demonstrate tasks that are commonly encountered when working with the PySTK API.
+                The following code snippets demonstrate tasks that are commonly encountered when working with the PySTK API.
 
-            How do I
-            ========
-
-            """
+                """
             )
             out_file.write(rst_header.lstrip())
 
             snippet_tree = self._build_snippet_tree()
-            for top_level in snippet_tree["sub_cats"].keys():
-                out_file.write(top_level + "\n")
-                self._write_snippet_tree(out_file, snippet_tree["sub_cats"][top_level], 2)
-
-            out_file.write("\n")
-
-            for snippet in self.all_snippets:
-                description = self._capitalize_description(snippet["description"])
-
-                snippet_format = """
-                .. _{}:
-
-                {}
-                {}
-
-                .. code-block:: python
-
-                {}
-                """
-                out_file.write(
-                    textwrap.dedent(snippet_format).format(
-                        snippet["name"],
-                        description,
-                        len(snippet["description"]) * "=",
-                        textwrap.indent(snippet["body"], "    "),
-                    )
-                )
-
+            for category_name, category_tree in snippet_tree["sub_cats"].items():
+                self._write_category(out_file, category_name, category_tree, depth=0)
 
 class SnippetsRSTInjector(object):
     """A utility for making changes to docstrings in .rst files based on the state of the doc_snippets_tests directory."""
