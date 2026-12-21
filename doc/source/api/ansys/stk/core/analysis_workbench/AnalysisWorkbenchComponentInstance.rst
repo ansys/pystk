@@ -26,7 +26,6 @@ Overview
               - Return a template object the VGT component was created from or null if the VGT component was not created from a template.
 
 
-
 Import detail
 -------------
 

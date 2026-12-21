@@ -5,7 +5,6 @@ RadarSarRangeResolutionMode
 
    IntEnum
 
-
 .. py:currentmodule:: RadarSarRangeResolutionMode
 
 Overview

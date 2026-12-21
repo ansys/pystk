@@ -24,7 +24,6 @@ Overview
               - Use the scenario time period as the coverage interval.
 
 
-
 Import detail
 -------------
 

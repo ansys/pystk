@@ -3,7 +3,7 @@ AntennaModelDipole
 
 .. py:class:: ansys.stk.core.stkobjects.AntennaModelDipole
 
-   Bases: :py:class:`~ansys.stk.core.stkobjects.IAntennaModel`, :py:class:`~ansys.stk.core.stkobjects.IComponentInfo`, :py:class:`~ansys.stk.core.stkobjects.ICloneable`
+   Bases: :py:class:`~ansys.stk.core.stkobjects.IAntennaModel`, :py:class:`~ansys.stk.core.stkobjects.IAntennaFarFieldDataPatternSource`, :py:class:`~ansys.stk.core.stkobjects.IComponentInfo`, :py:class:`~ansys.stk.core.stkobjects.ICloneable`
 
    Class defining a dipole antenna model.
 
@@ -26,7 +26,6 @@ Overview
               - Get or set the length.
             * - :py:attr:`~ansys.stk.core.stkobjects.AntennaModelDipole.length_to_wavelength_ratio`
               - Get or set the length-to-wavelength ratio.
-
 
 
 Import detail

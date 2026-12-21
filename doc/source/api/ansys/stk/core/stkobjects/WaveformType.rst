@@ -5,7 +5,6 @@ WaveformType
 
    IntEnum
 
-
 .. py:currentmodule:: WaveformType
 
 Overview

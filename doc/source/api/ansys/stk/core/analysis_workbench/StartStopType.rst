@@ -5,7 +5,6 @@ StartStopType
 
    IntEnum
 
-
 .. py:currentmodule:: StartStopType
 
 Overview

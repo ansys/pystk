@@ -3,7 +3,7 @@ AntennaModelITUBO1213CrossPolar
 
 .. py:class:: ansys.stk.core.stkobjects.AntennaModelITUBO1213CrossPolar
 
-   Bases: :py:class:`~ansys.stk.core.stkobjects.IAntennaModel`, :py:class:`~ansys.stk.core.stkobjects.IComponentInfo`, :py:class:`~ansys.stk.core.stkobjects.ICloneable`
+   Bases: :py:class:`~ansys.stk.core.stkobjects.IAntennaModel`, :py:class:`~ansys.stk.core.stkobjects.IAntennaFarFieldDataPatternSource`, :py:class:`~ansys.stk.core.stkobjects.IComponentInfo`, :py:class:`~ansys.stk.core.stkobjects.ICloneable`
 
    Class defining a ITU-R BO1213 cross-polar antenna model.
 
@@ -26,7 +26,6 @@ Overview
               - Get or set the efficiency.
             * - :py:attr:`~ansys.stk.core.stkobjects.AntennaModelITUBO1213CrossPolar.mainlobe_gain`
               - Get or set the main-lobe gain.
-
 
 
 Import detail

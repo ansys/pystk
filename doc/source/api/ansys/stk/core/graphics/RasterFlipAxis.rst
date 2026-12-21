@@ -5,7 +5,6 @@ RasterFlipAxis
 
    IntEnum
 
-
 .. py:currentmodule:: RasterFlipAxis
 
 Overview

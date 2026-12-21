@@ -31,8 +31,6 @@ Import detail
 
     from ansys.stk.core.graphics import DurationPathPrimitiveUpdatePolicyFactory
 
-
-
 Method detail
 -------------
 
@@ -60,4 +58,5 @@ Method detail
     :Returns:
 
         :obj:`~DurationPathPrimitiveUpdatePolicy`
+
 

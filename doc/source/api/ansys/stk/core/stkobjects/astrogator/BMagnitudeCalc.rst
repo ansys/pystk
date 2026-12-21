@@ -24,7 +24,6 @@ Overview
               - Get or set the target body for B-plane computation.
 
 
-
 Import detail
 -------------
 

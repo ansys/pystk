@@ -35,7 +35,6 @@ Overview
               - Return the number of elements in the collection.
 
 
-
 Import detail
 -------------
 
@@ -59,10 +58,8 @@ Property detail
 
     Return the number of elements in the collection.
 
-
 Method detail
 -------------
-
 
 .. py:method:: item(self, index: int) -> BeerBouguerLambertLawLayer
     :canonical: ansys.stk.core.stkobjects.BeerBouguerLambertLawLayerCollection.item

@@ -41,7 +41,6 @@ Overview
               - Use end of enroute segment as the epoch.
 
 
-
 Import detail
 -------------
 
@@ -89,16 +88,8 @@ Property detail
 
     Use end of enroute segment as the epoch.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
 
 .. py:method:: set_refuel_dump_mode(self, mode: RefuelDumpMode, value: float) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.RefuelDumpProperties.set_refuel_dump_mode
@@ -115,6 +106,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

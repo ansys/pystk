@@ -24,7 +24,6 @@ Overview
               - Get the time step used for numerical evaluation of derivatives using central differencing.
 
 
-
 Import detail
 -------------
 

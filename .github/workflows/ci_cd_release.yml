@@ -12,7 +12,7 @@ env:
   MINIMUM_PYTHON_VERSION: '3.11'
   PYSTK_DIR: '/home/stk/pystk'
   QUARTO_VERSION: '1.5.55'
-  STK_DOCKER_IMAGE: 'ansys/stk-13.1:ubuntu22.04'
+  STK_DOCKER_IMAGE: 'ansys/stk-13.2:ubuntu22.04'
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -33,7 +33,7 @@ jobs:
       contents: write # Write new content to the changelog file
       pull-requests: write # Write access to add or remove new tags
     steps:
-      - uses: ansys/actions/doc-deploy-changelog@f5e1481b9c128197a30d1dc1dfc52b8cd6865555 # v11.1.5
+      - uses: ansys/actions/doc-deploy-changelog@0d6b85c113763118d54066303e7fb187249b582a # v11.2.2
         with:
           token: ${{ secrets.PYANSYS_CI_BOT_TOKEN }}
           bot-user: ${{ secrets.PYANSYS_CI_BOT_USERNAME }}
@@ -46,7 +46,7 @@ jobs:
       contents: read # Read source code of the project to evaluate code style
     steps:
       - name: "Run code style checks"
-        uses: ansys/actions/code-style@f5e1481b9c128197a30d1dc1dfc52b8cd6865555 # v11.1.5
+        uses: ansys/actions/code-style@0d6b85c113763118d54066303e7fb187249b582a # v11.2.2
         with:
           python-version: ${{ env.MAIN_PYTHON_VERSION }}
 
@@ -79,7 +79,7 @@ jobs:
           vale_files=$(echo -e "${rst_files}\n${python_files}" | jq -R . | jq -s .)
           echo "files=$(jq -c <<< "${vale_files}")" >> "${GITHUB_OUTPUT}"
 
-      - uses: ansys/actions/doc-style@f5e1481b9c128197a30d1dc1dfc52b8cd6865555 # v11.1.5
+      - uses: ansys/actions/doc-style@0d6b85c113763118d54066303e7fb187249b582a # v11.2.2
         with:
           checkout: false
           files: '${{ steps.vale.outputs.files }}'
@@ -102,7 +102,11 @@ jobs:
         python-version: ['3.11', '3.12', '3.13', '3.14']
         target: ['all']
     steps:
-      - uses: ansys/actions/build-wheelhouse@f5e1481b9c128197a30d1dc1dfc52b8cd6865555 # v11.1.5
+      - name: "Install unzip on Windows"
+        # make sure unzip is available on Windows to be able to install syft
+        if: runner.os == 'Windows'
+        run: choco install unzip -y --no-progress
+      - uses: ansys/actions/build-wheelhouse@0d6b85c113763118d54066303e7fb187249b582a # v11.2.2
         with:
           library-name: ${{ env.ANSYS_STK }}
           operating-system: ${{ matrix.os }}
@@ -402,7 +406,7 @@ jobs:
       contents: read # Read the source code of the project
       id-token: write # Write access to a temporary token for signing attestations
     steps:
-      - uses: ansys/actions/build-library@f5e1481b9c128197a30d1dc1dfc52b8cd6865555 # v11.1.5
+      - uses: ansys/actions/build-library@0d6b85c113763118d54066303e7fb187249b582a # v11.2.2
         with:
           library-name: ${{ env.ANSYS_STK }}
           attest-provenance: true
@@ -441,7 +445,7 @@ jobs:
       contents: write # Write a new release in the GitHub repository
       id-token: write # Write access to a temporary token for signing attestations
     steps:
-      - uses: ansys/actions/release-github@f5e1481b9c128197a30d1dc1dfc52b8cd6865555 # v11.1.5
+      - uses: ansys/actions/release-github@0d6b85c113763118d54066303e7fb187249b582a # v11.2.2
         with:
           library-name: ${{ env.ANSYS_STK }}
           token: ${{ secrets.GITHUB_TOKEN }}
@@ -457,7 +461,7 @@ jobs:
     permissions:
       contents: write # Write to the gh-pages branch of the repository
     steps:
-      - uses: ansys/actions/doc-deploy-stable@f5e1481b9c128197a30d1dc1dfc52b8cd6865555 # v11.1.5
+      - uses: ansys/actions/doc-deploy-stable@0d6b85c113763118d54066303e7fb187249b582a # v11.2.2
         with:
           cname: ${{ env.DOCUMENTATION_CNAME }}
           token: ${{ secrets.GITHUB_TOKEN }}

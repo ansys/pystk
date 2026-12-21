@@ -5,7 +5,6 @@ RootFindingAlgorithm
 
    IntEnum
 
-
 .. py:currentmodule:: RootFindingAlgorithm
 
 Overview

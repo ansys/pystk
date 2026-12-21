@@ -32,7 +32,6 @@ Overview
               - Whether the point that is shown at certain viewing distances to represent an object, is visible.
 
 
-
 Import detail
 -------------
 

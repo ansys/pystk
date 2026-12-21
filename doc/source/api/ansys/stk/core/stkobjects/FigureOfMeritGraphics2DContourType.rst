@@ -5,7 +5,6 @@ FigureOfMeritGraphics2DContourType
 
    IntEnum
 
-
 .. py:currentmodule:: FigureOfMeritGraphics2DContourType
 
 Overview

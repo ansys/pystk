@@ -53,7 +53,6 @@ Overview
               - Get or set the time at which the object's position will be used as a waypoint.
 
 
-
 Import detail
 -------------
 
@@ -131,11 +130,8 @@ Property detail
 
     Get or set the time at which the object's position will be used as a waypoint.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: get_as_site(self) -> ISite
     :canonical: ansys.stk.core.stkobjects.aviator.SiteSTKObjectWaypoint.get_as_site
@@ -145,21 +141,5 @@ Method detail
     :Returns:
 
         :obj:`~ISite`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 

@@ -5,7 +5,6 @@ VehiclePassNumbering
 
    IntEnum
 
-
 .. py:currentmodule:: VehiclePassNumbering
 
 Overview

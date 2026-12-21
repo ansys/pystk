@@ -50,7 +50,6 @@ Overview
               - Get or set the factor by which the constraint error is to be multiplied. This is used to emphasize/de-emphasize the importance of one constraint relative to the others. Dimensionless.
 
 
-
 Import detail
 -------------
 

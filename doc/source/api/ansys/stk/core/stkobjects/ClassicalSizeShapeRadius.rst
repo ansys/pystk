@@ -35,7 +35,6 @@ Overview
               - Measured from the center of the Earth to the point of minimum radius in the orbit. You can set it together with ApogeeRadius using the SetSizeShapeRadius(ApogeeRadius, PerigeeRadius) method. Uses Distance Dimension.
 
 
-
 Import detail
 -------------
 
@@ -59,13 +58,8 @@ Property detail
 
     Measured from the center of the Earth to the point of minimum radius in the orbit. You can set it together with ApogeeRadius using the SetSizeShapeRadius(ApogeeRadius, PerigeeRadius) method. Uses Distance Dimension.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: set_size_shape_radius(self, apogee_radius: float, perigee_radius: float) -> None
     :canonical: ansys.stk.core.stkobjects.ClassicalSizeShapeRadius.set_size_shape_radius
@@ -82,4 +76,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

@@ -5,7 +5,6 @@ ControlEngineIon
 
    IntEnum
 
-
 .. py:currentmodule:: ControlEngineIon
 
 Overview

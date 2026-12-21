@@ -28,7 +28,6 @@ Overview
               - Get or set the source for the reference radius.
 
 
-
 Import detail
 -------------
 

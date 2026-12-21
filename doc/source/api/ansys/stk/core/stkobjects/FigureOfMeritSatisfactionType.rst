@@ -5,7 +5,6 @@ FigureOfMeritSatisfactionType
 
    IntEnum
 
-
 .. py:currentmodule:: FigureOfMeritSatisfactionType
 
 Overview

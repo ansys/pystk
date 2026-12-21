@@ -19,17 +19,17 @@ Overview
             :widths: auto
 
             * - :py:attr:`~ansys.stk.core.stkutil.UnitPreferencesDimensionCollection.get_current_unit_abbrv`
-              - Return the Current Unit for a Dimension.
+              - Return the current unit for a dimension.
             * - :py:attr:`~ansys.stk.core.stkutil.UnitPreferencesDimensionCollection.get_item_by_index`
               - Retrieve a dimension from the collection by index.
             * - :py:attr:`~ansys.stk.core.stkutil.UnitPreferencesDimensionCollection.get_item_by_name`
               - Retrieve a dimension from the collection by name.
             * - :py:attr:`~ansys.stk.core.stkutil.UnitPreferencesDimensionCollection.item`
-              - Return an UnitPreferencesDimension given a Dimension name or an index.
+              - Return an UnitPreferencesDimension given a dimension name or an index.
             * - :py:attr:`~ansys.stk.core.stkutil.UnitPreferencesDimensionCollection.reset_units`
-              - Reset the unitpreferences to the Default units.
+              - Reset the unit preferences to the default units.
             * - :py:attr:`~ansys.stk.core.stkutil.UnitPreferencesDimensionCollection.set_current_unit`
-              - Return the Current unit for a Dimension.
+              - Set the current unit for a dimension.
 
     .. tab-item:: Properties
 
@@ -45,7 +45,6 @@ Overview
               - The JulianDateOffset.
             * - :py:attr:`~ansys.stk.core.stkutil.UnitPreferencesDimensionCollection.mission_elapsed_time`
               - The MissionElapsedTime.
-
 
 
 Import detail
@@ -83,15 +82,13 @@ Property detail
 
     The MissionElapsedTime.
 
-
 Method detail
 -------------
-
 
 .. py:method:: get_current_unit_abbrv(self, index_or_dim_name: typing.Any) -> str
     :canonical: ansys.stk.core.stkutil.UnitPreferencesDimensionCollection.get_current_unit_abbrv
 
-    Return the Current Unit for a Dimension.
+    Return the current unit for a dimension.
 
     :Parameters:
 
@@ -133,7 +130,7 @@ Method detail
 .. py:method:: item(self, index_or_name: typing.Any) -> UnitPreferencesDimension
     :canonical: ansys.stk.core.stkutil.UnitPreferencesDimensionCollection.item
 
-    Return an UnitPreferencesDimension given a Dimension name or an index.
+    Return an UnitPreferencesDimension given a dimension name or an index.
 
     :Parameters:
 
@@ -144,14 +141,10 @@ Method detail
 
         :obj:`~UnitPreferencesDimension`
 
-
-
-
-
 .. py:method:: reset_units(self) -> None
     :canonical: ansys.stk.core.stkutil.UnitPreferencesDimensionCollection.reset_units
 
-    Reset the unitpreferences to the Default units.
+    Reset the unit preferences to the default units.
 
     :Returns:
 
@@ -160,7 +153,7 @@ Method detail
 .. py:method:: set_current_unit(self, dimension: str, unit_abbrv: str) -> None
     :canonical: ansys.stk.core.stkutil.UnitPreferencesDimensionCollection.set_current_unit
 
-    Return the Current unit for a Dimension.
+    Set the current unit for a dimension.
 
     :Parameters:
 

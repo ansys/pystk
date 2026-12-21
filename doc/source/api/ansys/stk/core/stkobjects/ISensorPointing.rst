@@ -7,12 +7,12 @@ ISensorPointing
 
 .. py:currentmodule:: ISensorPointing
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects import ISensorPointing
-
 
 

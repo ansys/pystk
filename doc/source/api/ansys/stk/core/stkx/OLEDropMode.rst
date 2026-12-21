@@ -5,7 +5,6 @@ OLEDropMode
 
    IntEnum
 
-
 .. py:currentmodule:: OLEDropMode
 
 Overview

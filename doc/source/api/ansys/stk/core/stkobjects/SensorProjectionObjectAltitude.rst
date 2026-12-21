@@ -24,7 +24,6 @@ Overview
               - Specify whether to exclude horizon arcs.
 
 
-
 Import detail
 -------------
 

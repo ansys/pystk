@@ -5,7 +5,6 @@ RadarSNRContourType
 
    IntEnum
 
-
 .. py:currentmodule:: RadarSNRContourType
 
 Overview

@@ -5,7 +5,6 @@ ChainCoverageAssetMode
 
    IntEnum
 
-
 .. py:currentmodule:: ChainCoverageAssetMode
 
 Overview

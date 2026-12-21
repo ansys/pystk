@@ -49,7 +49,6 @@ Overview
               - Interface used to modify user variables for the update segment.
 
 
-
 Import detail
 -------------
 
@@ -73,10 +72,8 @@ Property detail
 
     Interface used to modify user variables for the update segment.
 
-
 Method detail
 -------------
-
 
 .. py:method:: disable_control_parameter(self, param: ControlUpdate) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSUpdate.disable_control_parameter

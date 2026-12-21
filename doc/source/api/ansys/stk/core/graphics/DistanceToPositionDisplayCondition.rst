@@ -34,7 +34,6 @@ Overview
               - Get or set the reference frame that position is defined in.
 
 
-
 Import detail
 -------------
 

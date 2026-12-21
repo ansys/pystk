@@ -20,14 +20,14 @@ Overview
 
             * - :py:attr:`~ansys.stk.core.analysis_workbench.TimeToolTimeIntervalListFactory.create`
               - Create and register an interval list using specified name, description, and type.
-            * - :py:attr:`~ansys.stk.core.analysis_workbench.TimeToolTimeIntervalListFactory.create_from_condition`
-              - Create an interval list containing intervals during which specified condition is satisfied.
-            * - :py:attr:`~ansys.stk.core.analysis_workbench.TimeToolTimeIntervalListFactory.create_from_file`
-              - Create an interval list based on specified interval file.
             * - :py:attr:`~ansys.stk.core.analysis_workbench.TimeToolTimeIntervalListFactory.create_filtered`
               - Create an interval list by filtering intervals from original interval list using specified filtering method.
             * - :py:attr:`~ansys.stk.core.analysis_workbench.TimeToolTimeIntervalListFactory.create_fixed`
               - Interval list defined by time ordered non-overlapping intervals each explicitly specified by its start and stop times. Stop date/time is required to be at or after start for each interval.
+            * - :py:attr:`~ansys.stk.core.analysis_workbench.TimeToolTimeIntervalListFactory.create_from_condition`
+              - Create an interval list containing intervals during which specified condition is satisfied.
+            * - :py:attr:`~ansys.stk.core.analysis_workbench.TimeToolTimeIntervalListFactory.create_from_file`
+              - Create an interval list based on specified interval file.
             * - :py:attr:`~ansys.stk.core.analysis_workbench.TimeToolTimeIntervalListFactory.create_merged`
               - Create an interval list by merging two constituent interval lists using specified logical operation.
             * - :py:attr:`~ansys.stk.core.analysis_workbench.TimeToolTimeIntervalListFactory.create_scaled`
@@ -47,8 +47,6 @@ Import detail
 
     from ansys.stk.core.analysis_workbench import TimeToolTimeIntervalListFactory
 
-
-
 Method detail
 -------------
 
@@ -64,6 +62,38 @@ Method detail
         **description** : :obj:`~str`
 
         **type** : :obj:`~EventIntervalListType`
+
+
+    :Returns:
+
+        :obj:`~ITimeToolTimeIntervalList`
+
+.. py:method:: create_filtered(self, name: str, description: str) -> ITimeToolTimeIntervalList
+    :canonical: ansys.stk.core.analysis_workbench.TimeToolTimeIntervalListFactory.create_filtered
+
+    Create an interval list by filtering intervals from original interval list using specified filtering method.
+
+    :Parameters:
+
+        **name** : :obj:`~str`
+
+        **description** : :obj:`~str`
+
+
+    :Returns:
+
+        :obj:`~ITimeToolTimeIntervalList`
+
+.. py:method:: create_fixed(self, name: str, description: str) -> ITimeToolTimeIntervalList
+    :canonical: ansys.stk.core.analysis_workbench.TimeToolTimeIntervalListFactory.create_fixed
+
+    Interval list defined by time ordered non-overlapping intervals each explicitly specified by its start and stop times. Stop date/time is required to be at or after start for each interval.
+
+    :Parameters:
+
+        **name** : :obj:`~str`
+
+        **description** : :obj:`~str`
 
 
     :Returns:
@@ -98,38 +128,6 @@ Method detail
         **description** : :obj:`~str`
 
         **file_path** : :obj:`~str`
-
-
-    :Returns:
-
-        :obj:`~ITimeToolTimeIntervalList`
-
-.. py:method:: create_filtered(self, name: str, description: str) -> ITimeToolTimeIntervalList
-    :canonical: ansys.stk.core.analysis_workbench.TimeToolTimeIntervalListFactory.create_filtered
-
-    Create an interval list by filtering intervals from original interval list using specified filtering method.
-
-    :Parameters:
-
-        **name** : :obj:`~str`
-
-        **description** : :obj:`~str`
-
-
-    :Returns:
-
-        :obj:`~ITimeToolTimeIntervalList`
-
-.. py:method:: create_fixed(self, name: str, description: str) -> ITimeToolTimeIntervalList
-    :canonical: ansys.stk.core.analysis_workbench.TimeToolTimeIntervalListFactory.create_fixed
-
-    Interval list defined by time ordered non-overlapping intervals each explicitly specified by its start and stop times. Stop date/time is required to be at or after start for each interval.
-
-    :Parameters:
-
-        **name** : :obj:`~str`
-
-        **description** : :obj:`~str`
 
 
     :Returns:
@@ -213,4 +211,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
+
 

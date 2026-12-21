@@ -28,7 +28,6 @@ Overview
               - Get or set the vertical beamwidth
 
 
-
 Import detail
 -------------
 

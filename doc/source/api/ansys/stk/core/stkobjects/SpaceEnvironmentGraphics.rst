@@ -22,7 +22,6 @@ Overview
               - Graphics settings for showing magnetic field lines.
 
 
-
 Import detail
 -------------
 

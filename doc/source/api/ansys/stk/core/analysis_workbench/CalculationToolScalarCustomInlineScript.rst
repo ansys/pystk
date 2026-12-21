@@ -41,7 +41,6 @@ Overview
               - The Value function to be evaluated.
 
 
-
 Import detail
 -------------
 
@@ -77,13 +76,8 @@ Property detail
 
     The Value function to be evaluated.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: get_all_arguments(self) -> list
     :canonical: ansys.stk.core.analysis_workbench.CalculationToolScalarCustomInlineScript.get_all_arguments
@@ -93,8 +87,6 @@ Method detail
     :Returns:
 
         :obj:`~list`
-
-
 
 .. py:method:: set_all_arguments(self, calc_list: list) -> None
     :canonical: ansys.stk.core.analysis_workbench.CalculationToolScalarCustomInlineScript.set_all_arguments
@@ -109,6 +101,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

@@ -22,6 +22,8 @@ Overview
               - Get or set the color in which valid strand lines are to be displayed during animation.
             * - :py:attr:`~ansys.stk.core.stkobjects.ChainGraphics2DAnimation.hide_animation_graphics_2d_if_more_than_n_strands_number`
               - Get or set the maximum number of animation strand lines to show. If there are more than the specified number of valid strands, the animation lines are not displayed.
+            * - :py:attr:`~ansys.stk.core.stkobjects.ChainGraphics2DAnimation.line_translucency`
+              - Get or set the translucency of the valid strand lines used in animation graphics.
             * - :py:attr:`~ansys.stk.core.stkobjects.ChainGraphics2DAnimation.line_width`
               - Get or set the width of the valid strand lines used in animation graphics.
             * - :py:attr:`~ansys.stk.core.stkobjects.ChainGraphics2DAnimation.network_throughput_end_nodes_color`
@@ -32,6 +34,8 @@ Overview
               - The data mode for displaying link labels and lines for network throughput graphics.
             * - :py:attr:`~ansys.stk.core.stkobjects.ChainGraphics2DAnimation.network_throughput_link_labels_include_num_strands`
               - Include the number of strands in the link labels for Network Throughput graphics.
+            * - :py:attr:`~ansys.stk.core.stkobjects.ChainGraphics2DAnimation.network_throughput_link_line_translucency`
+              - Line translucency of links when network throughput graphics are displayed.
             * - :py:attr:`~ansys.stk.core.stkobjects.ChainGraphics2DAnimation.network_throughput_link_line_width`
               - Line width of links when network throughput graphics are displayed.
             * - :py:attr:`~ansys.stk.core.stkobjects.ChainGraphics2DAnimation.network_throughput_node_data_mode`
@@ -48,6 +52,8 @@ Overview
               - The end color for the color ramp in which the optimal strands lines are to be displayed during animation.
             * - :py:attr:`~ansys.stk.core.stkobjects.ChainGraphics2DAnimation.optimal_path_color_ramp_start_color`
               - The start color for the color ramp in which the optimal strands lines are to be displayed during animation.
+            * - :py:attr:`~ansys.stk.core.stkobjects.ChainGraphics2DAnimation.optimal_path_line_translucency`
+              - Get or set the translucency of the optimal strands lines used in animation graphics.
             * - :py:attr:`~ansys.stk.core.stkobjects.ChainGraphics2DAnimation.optimal_path_line_width`
               - Get or set the width of the optimal strands lines used in animation graphics.
             * - :py:attr:`~ansys.stk.core.stkobjects.ChainGraphics2DAnimation.show_highlight`
@@ -72,7 +78,6 @@ Overview
               - Use the maximum number of animation strand lines to show. If there are more than the specified number of valid strands, the animation lines are not displayed.
 
 
-
 Import detail
 -------------
 
@@ -95,6 +100,12 @@ Property detail
     :type: int
 
     Get or set the maximum number of animation strand lines to show. If there are more than the specified number of valid strands, the animation lines are not displayed.
+
+.. py:property:: line_translucency
+    :canonical: ansys.stk.core.stkobjects.ChainGraphics2DAnimation.line_translucency
+    :type: float
+
+    Get or set the translucency of the valid strand lines used in animation graphics.
 
 .. py:property:: line_width
     :canonical: ansys.stk.core.stkobjects.ChainGraphics2DAnimation.line_width
@@ -125,6 +136,12 @@ Property detail
     :type: bool
 
     Include the number of strands in the link labels for Network Throughput graphics.
+
+.. py:property:: network_throughput_link_line_translucency
+    :canonical: ansys.stk.core.stkobjects.ChainGraphics2DAnimation.network_throughput_link_line_translucency
+    :type: float
+
+    Line translucency of links when network throughput graphics are displayed.
 
 .. py:property:: network_throughput_link_line_width
     :canonical: ansys.stk.core.stkobjects.ChainGraphics2DAnimation.network_throughput_link_line_width
@@ -173,6 +190,12 @@ Property detail
     :type: Color
 
     The start color for the color ramp in which the optimal strands lines are to be displayed during animation.
+
+.. py:property:: optimal_path_line_translucency
+    :canonical: ansys.stk.core.stkobjects.ChainGraphics2DAnimation.optimal_path_line_translucency
+    :type: float
+
+    Get or set the translucency of the optimal strands lines used in animation graphics.
 
 .. py:property:: optimal_path_line_width
     :canonical: ansys.stk.core.stkobjects.ChainGraphics2DAnimation.optimal_path_line_width

@@ -64,10 +64,8 @@ Property detail
 
     Get the transceiver unique identifier.
 
-
 Method detail
 -------------
-
 
 .. py:method:: set_antenna_type(self, antenna_type: str) -> None
     :canonical: ansys.stk.core.stkrfchannelmodeler.ITransceiverModel.set_antenna_type
@@ -82,6 +80,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

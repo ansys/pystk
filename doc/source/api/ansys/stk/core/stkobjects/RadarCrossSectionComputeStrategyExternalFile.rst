@@ -24,7 +24,6 @@ Overview
               - Get or set the external rcs data filename.
 
 
-
 Import detail
 -------------
 

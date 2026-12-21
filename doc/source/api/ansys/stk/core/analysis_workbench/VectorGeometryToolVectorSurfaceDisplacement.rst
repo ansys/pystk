@@ -30,7 +30,6 @@ Overview
               - Get or set the surface central body property.
 
 
-
 Import detail
 -------------
 

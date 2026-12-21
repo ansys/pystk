@@ -53,7 +53,6 @@ Overview
               - Get the vertical plane options.
 
 
-
 Import detail
 -------------
 
@@ -119,16 +118,8 @@ Property detail
 
     Get the vertical plane options.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
 
 .. py:method:: get_as_procedure(self) -> IProcedure
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureTransitionToHover.get_as_procedure
@@ -163,9 +154,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
 
 

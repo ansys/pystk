@@ -26,7 +26,6 @@ Overview
               - Half the length of the major (longest) axis of the orbital ellipse. Uses Distance Dimension.
 
 
-
 Import detail
 -------------
 

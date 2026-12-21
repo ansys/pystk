@@ -39,7 +39,6 @@ Overview
               - Get the navigation options.
 
 
-
 Examples
 --------
 
@@ -111,12 +110,8 @@ Property detail
 
     Get the navigation options.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: get_as_procedure(self) -> IProcedure
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureEnroute.get_as_procedure

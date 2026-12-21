@@ -5,7 +5,6 @@ VehicleAttitude
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleAttitude
 
 Overview

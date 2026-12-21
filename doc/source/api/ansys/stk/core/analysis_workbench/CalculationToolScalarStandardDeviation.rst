@@ -55,7 +55,6 @@ Overview
               - Specify whether to use custom interval list (CustomTimeLimits).
 
 
-
 Import detail
 -------------
 
@@ -139,27 +138,8 @@ Property detail
 
     Specify whether to use custom interval list (CustomTimeLimits).
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_offsets(self, start_offset: float, stop_offset: float) -> None
     :canonical: ansys.stk.core.analysis_workbench.CalculationToolScalarStandardDeviation.set_offsets
@@ -176,10 +156,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
 
 

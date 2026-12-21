@@ -24,7 +24,6 @@ Overview
               - Return the 3D BPlane templates collection.
 
 
-
 Import detail
 -------------
 

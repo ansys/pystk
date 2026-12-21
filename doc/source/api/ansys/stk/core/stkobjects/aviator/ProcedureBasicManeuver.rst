@@ -55,8 +55,16 @@ Overview
               - Get the profile strategy type.
             * - :py:attr:`~ansys.stk.core.stkobjects.aviator.ProcedureBasicManeuver.scale_fuel_flow`
               - Opt whether to scale the fuel flow based on the aircraft's actual attitude.
+            * - :py:attr:`~ansys.stk.core.stkobjects.aviator.ProcedureBasicManeuver.stop_climb_altitude`
+              - Get the min climb altitude change to stop at.
+            * - :py:attr:`~ansys.stk.core.stkobjects.aviator.ProcedureBasicManeuver.stop_descent_altitude`
+              - Get the min descent altitude change to stop at.
             * - :py:attr:`~ansys.stk.core.stkobjects.aviator.ProcedureBasicManeuver.stop_fuel_state`
               - Get the stop fuel state value.
+            * - :py:attr:`~ansys.stk.core.stkobjects.aviator.ProcedureBasicManeuver.stop_max_altitude`
+              - Get the max altitude to stop at.
+            * - :py:attr:`~ansys.stk.core.stkobjects.aviator.ProcedureBasicManeuver.stop_min_altitude`
+              - Get the min altitude to stop at.
             * - :py:attr:`~ansys.stk.core.stkobjects.aviator.ProcedureBasicManeuver.terrain_impact_mode`
               - Get the terrain impact mode.
             * - :py:attr:`~ansys.stk.core.stkobjects.aviator.ProcedureBasicManeuver.terrain_impact_time_offset`
@@ -65,9 +73,16 @@ Overview
               - Get whether to use max down range.
             * - :py:attr:`~ansys.stk.core.stkobjects.aviator.ProcedureBasicManeuver.use_max_time_of_flight`
               - Get whether to use max time of flight.
+            * - :py:attr:`~ansys.stk.core.stkobjects.aviator.ProcedureBasicManeuver.use_stop_climb_altitude`
+              - Get whether to use the min climb stop condition.
+            * - :py:attr:`~ansys.stk.core.stkobjects.aviator.ProcedureBasicManeuver.use_stop_descent_altitude`
+              - Get whether to use the min descent stop condition.
             * - :py:attr:`~ansys.stk.core.stkobjects.aviator.ProcedureBasicManeuver.use_stop_fuel_state`
               - Get whether to use stop fuel state.
-
+            * - :py:attr:`~ansys.stk.core.stkobjects.aviator.ProcedureBasicManeuver.use_stop_max_altitude`
+              - Get whether to use the max alt stop condition.
+            * - :py:attr:`~ansys.stk.core.stkobjects.aviator.ProcedureBasicManeuver.use_stop_min_altitude`
+              - Get whether to use the min alt stop condition.
 
 
 Examples
@@ -88,7 +103,7 @@ Add and configure a basic maneuver procedure
     # Opt to maintain course (as opposed to maintain heading)
     straightAhead.reference_frame = StraightAheadReferenceFrame.MAINTAIN_COURSE
 
-    # Set the profile to use a Autopilot - Vertical Plane strategy
+    # Set the profile to use an Autopilot - Vertical Plane strategy
     basicManeuver.profile_strategy_type = "Autopilot - Vertical Plane"
     # Get the options for the profile strategy
     autopilot = basicManeuver.profile
@@ -202,11 +217,35 @@ Property detail
 
     Opt whether to scale the fuel flow based on the aircraft's actual attitude.
 
+.. py:property:: stop_climb_altitude
+    :canonical: ansys.stk.core.stkobjects.aviator.ProcedureBasicManeuver.stop_climb_altitude
+    :type: typing.Any
+
+    Get the min climb altitude change to stop at.
+
+.. py:property:: stop_descent_altitude
+    :canonical: ansys.stk.core.stkobjects.aviator.ProcedureBasicManeuver.stop_descent_altitude
+    :type: typing.Any
+
+    Get the min descent altitude change to stop at.
+
 .. py:property:: stop_fuel_state
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureBasicManeuver.stop_fuel_state
     :type: float
 
     Get the stop fuel state value.
+
+.. py:property:: stop_max_altitude
+    :canonical: ansys.stk.core.stkobjects.aviator.ProcedureBasicManeuver.stop_max_altitude
+    :type: typing.Any
+
+    Get the max altitude to stop at.
+
+.. py:property:: stop_min_altitude
+    :canonical: ansys.stk.core.stkobjects.aviator.ProcedureBasicManeuver.stop_min_altitude
+    :type: typing.Any
+
+    Get the min altitude to stop at.
 
 .. py:property:: terrain_impact_mode
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureBasicManeuver.terrain_impact_mode
@@ -232,25 +271,38 @@ Property detail
 
     Get whether to use max time of flight.
 
+.. py:property:: use_stop_climb_altitude
+    :canonical: ansys.stk.core.stkobjects.aviator.ProcedureBasicManeuver.use_stop_climb_altitude
+    :type: bool
+
+    Get whether to use the min climb stop condition.
+
+.. py:property:: use_stop_descent_altitude
+    :canonical: ansys.stk.core.stkobjects.aviator.ProcedureBasicManeuver.use_stop_descent_altitude
+    :type: bool
+
+    Get whether to use the min descent stop condition.
+
 .. py:property:: use_stop_fuel_state
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureBasicManeuver.use_stop_fuel_state
     :type: bool
 
     Get whether to use stop fuel state.
 
+.. py:property:: use_stop_max_altitude
+    :canonical: ansys.stk.core.stkobjects.aviator.ProcedureBasicManeuver.use_stop_max_altitude
+    :type: bool
+
+    Get whether to use the max alt stop condition.
+
+.. py:property:: use_stop_min_altitude
+    :canonical: ansys.stk.core.stkobjects.aviator.ProcedureBasicManeuver.use_stop_min_altitude
+    :type: bool
+
+    Get whether to use the min alt stop condition.
 
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: get_as_procedure(self) -> IProcedure
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureBasicManeuver.get_as_procedure
@@ -260,30 +312,5 @@ Method detail
     :Returns:
 
         :obj:`~IProcedure`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 

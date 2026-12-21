@@ -5,7 +5,6 @@ VolumetricSaveComputedDataType
 
    IntEnum
 
-
 .. py:currentmodule:: VolumetricSaveComputedDataType
 
 Overview

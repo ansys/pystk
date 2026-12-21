@@ -28,7 +28,6 @@ Overview
               - Get or set the time convergence value for Access. Uses Time Dimension.
 
 
-
 Import detail
 -------------
 

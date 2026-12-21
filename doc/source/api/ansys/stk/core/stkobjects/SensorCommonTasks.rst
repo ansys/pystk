@@ -30,6 +30,8 @@ Overview
               - Define the sensor using a rectangular pattern.
             * - :py:attr:`~ansys.stk.core.stkobjects.SensorCommonTasks.set_pattern_sar`
               - Define the sensor using a SAR pattern.
+            * - :py:attr:`~ansys.stk.core.stkobjects.SensorCommonTasks.set_pattern_sar_projection`
+              - Define the sensor using a SAR Projection pattern.
             * - :py:attr:`~ansys.stk.core.stkobjects.SensorCommonTasks.set_pattern_simple_conic`
               - Define the sensor using a simple conic pattern.
             * - :py:attr:`~ansys.stk.core.stkobjects.SensorCommonTasks.set_pointing_3d_model`
@@ -144,8 +146,6 @@ Import detail
 
     from ansys.stk.core.stkobjects import SensorCommonTasks
 
-
-
 Method detail
 -------------
 
@@ -254,6 +254,32 @@ Method detail
     :Returns:
 
         :obj:`~SensorSARPattern`
+
+.. py:method:: set_pattern_sar_projection(self, side_enabled: SensorSARProjectionSideEnabled, min_elevation_angle: typing.Any, max_elevation_angle: typing.Any, forward_exclusion_angle: typing.Any, aft_exclusion_angle: typing.Any, direction: SensorSARProjectionReferenceDirection, offset_azimuth: typing.Any) -> SensorSARProjectionPattern
+    :canonical: ansys.stk.core.stkobjects.SensorCommonTasks.set_pattern_sar_projection
+
+    Define the sensor using a SAR Projection pattern.
+
+    :Parameters:
+
+        **side_enabled** : :obj:`~SensorSARProjectionSideEnabled`
+
+        **min_elevation_angle** : :obj:`~typing.Any`
+
+        **max_elevation_angle** : :obj:`~typing.Any`
+
+        **forward_exclusion_angle** : :obj:`~typing.Any`
+
+        **aft_exclusion_angle** : :obj:`~typing.Any`
+
+        **direction** : :obj:`~SensorSARProjectionReferenceDirection`
+
+        **offset_azimuth** : :obj:`~typing.Any`
+
+
+    :Returns:
+
+        :obj:`~SensorSARProjectionPattern`
 
 .. py:method:: set_pattern_simple_conic(self, cone_angle: typing.Any, angular_resolution: typing.Any) -> SensorSimpleConicPattern
     :canonical: ansys.stk.core.stkobjects.SensorCommonTasks.set_pattern_simple_conic
@@ -626,4 +652,5 @@ Method detail
     :Returns:
 
         :obj:`~SensorPointingTargeted`
+
 

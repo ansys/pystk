@@ -5,7 +5,6 @@ ControlThrusters
 
    IntEnum
 
-
 .. py:currentmodule:: ControlThrusters
 
 Overview

@@ -24,7 +24,6 @@ Overview
               - Return an error message, if an error occurred while loading the KML; otherwise an empty string.
 
 
-
 Import detail
 -------------
 

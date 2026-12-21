@@ -33,7 +33,6 @@ Overview
               - The path of an external file that contains the volume calc data.
 
 
-
 Import detail
 -------------
 
@@ -51,11 +50,8 @@ Property detail
 
     The path of an external file that contains the volume calc data.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: reload(self) -> None
     :canonical: ansys.stk.core.analysis_workbench.SpatialAnalysisToolCalculationFile.reload
@@ -65,4 +61,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

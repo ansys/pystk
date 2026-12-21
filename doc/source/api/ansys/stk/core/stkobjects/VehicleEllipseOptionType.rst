@@ -5,7 +5,6 @@ VehicleEllipseOptionType
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleEllipseOptionType
 
 Overview

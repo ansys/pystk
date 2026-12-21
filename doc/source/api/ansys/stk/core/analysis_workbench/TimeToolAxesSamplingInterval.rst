@@ -30,7 +30,6 @@ Overview
               - An array of angular velocities.
 
 
-
 Import detail
 -------------
 

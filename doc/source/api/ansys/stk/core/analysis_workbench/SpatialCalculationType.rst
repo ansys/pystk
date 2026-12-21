@@ -5,7 +5,6 @@ SpatialCalculationType
 
    IntEnum
 
-
 .. py:currentmodule:: SpatialCalculationType
 
 Overview

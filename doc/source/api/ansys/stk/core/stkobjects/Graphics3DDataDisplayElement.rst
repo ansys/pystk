@@ -26,6 +26,8 @@ Overview
               - Opt whether to show the data display in the selected location.
             * - :py:attr:`~ansys.stk.core.stkobjects.Graphics3DDataDisplayElement.remove_from_window`
               - Remove the data display from a 3D window.
+            * - :py:attr:`~ansys.stk.core.stkobjects.Graphics3DDataDisplayElement.set_graphics_3d_windows`
+              - Add the data display to multiple 3D windows.
 
     .. tab-item:: Properties
 
@@ -61,7 +63,7 @@ Overview
               - Opt whether to show the data display element.
             * - :py:attr:`~ansys.stk.core.stkobjects.Graphics3DDataDisplayElement.show_name`
               - Opt whether to show an objects name in the data display title.
-            * - :py:attr:`~ansys.stk.core.stkobjects.Graphics3DDataDisplayElement.title`
+            * - :py:attr:`~ansys.stk.core.stkobjects.Graphics3DDataDisplayElement.show_title`
               - Opt whether to show the title of the data display.
             * - :py:attr:`~ansys.stk.core.stkobjects.Graphics3DDataDisplayElement.title_text`
               - Get or set the title of the data display.
@@ -85,7 +87,6 @@ Overview
               - Amount of Y offset from the origin. Dimensionless.
             * - :py:attr:`~ansys.stk.core.stkobjects.Graphics3DDataDisplayElement.y_origin`
               - Get or set the vertical point of origin for the marker (top, center or bottom.).
-
 
 
 Examples
@@ -202,8 +203,8 @@ Property detail
 
     Opt whether to show an objects name in the data display title.
 
-.. py:property:: title
-    :canonical: ansys.stk.core.stkobjects.Graphics3DDataDisplayElement.title
+.. py:property:: show_title
+    :canonical: ansys.stk.core.stkobjects.Graphics3DDataDisplayElement.show_title
     :type: bool
 
     Opt whether to show the title of the data display.
@@ -274,7 +275,6 @@ Property detail
 
     Get or set the vertical point of origin for the marker (top, center or bottom.).
 
-
 Method detail
 -------------
 
@@ -301,25 +301,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 .. py:method:: is_displayed_in_window(self, title: str) -> bool
     :canonical: ansys.stk.core.stkobjects.Graphics3DDataDisplayElement.is_displayed_in_window
 
@@ -333,13 +314,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
-
-
-
-
 
 .. py:method:: remove_from_window(self, title: str) -> None
     :canonical: ansys.stk.core.stkobjects.Graphics3DDataDisplayElement.remove_from_window
@@ -355,27 +329,18 @@ Method detail
 
         :obj:`~None`
 
+.. py:method:: set_graphics_3d_windows(self, vo_windows: list) -> None
+    :canonical: ansys.stk.core.stkobjects.Graphics3DDataDisplayElement.set_graphics_3d_windows
+
+    Add the data display to multiple 3D windows.
+
+    :Parameters:
+
+        **vo_windows** : :obj:`~list`
 
 
+    :Returns:
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+        :obj:`~None`
 
 

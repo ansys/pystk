@@ -26,7 +26,6 @@ Overview
               - The stop time instant of the interval.
 
 
-
 Import detail
 -------------
 

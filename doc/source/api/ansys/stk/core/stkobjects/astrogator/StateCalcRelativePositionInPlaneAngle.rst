@@ -38,7 +38,6 @@ Overview
               - Get or set the type of the relative position.
 
 
-
 Import detail
 -------------
 

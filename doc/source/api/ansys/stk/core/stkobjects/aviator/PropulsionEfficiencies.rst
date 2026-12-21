@@ -28,7 +28,6 @@ Overview
               - Get or set the jet engine turbine type.
 
 
-
 Import detail
 -------------
 

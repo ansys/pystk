@@ -5,7 +5,6 @@ FigureOfMeritGraphics2DAccumulation
 
    IntEnum
 
-
 .. py:currentmodule:: FigureOfMeritGraphics2DAccumulation
 
 Overview

@@ -5,7 +5,6 @@ MarkerBatchRenderPass
 
    IntEnum
 
-
 .. py:currentmodule:: MarkerBatchRenderPass
 
 Overview

@@ -5,7 +5,6 @@ NotificationFilterMask
 
    IntFlag
 
-
 .. py:currentmodule:: NotificationFilterMask
 
 Overview

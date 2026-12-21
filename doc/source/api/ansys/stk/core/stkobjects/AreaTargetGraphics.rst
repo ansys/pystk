@@ -58,7 +58,6 @@ Overview
               - Specify whether to use the name of the area target (as shown in the Object Browser) as its label.
 
 
-
 Import detail
 -------------
 

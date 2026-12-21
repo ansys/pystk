@@ -28,7 +28,6 @@ Overview
               - Semiminor axis, i.e. half the length of the ellipse's short axis. Uses Distance Dimension.
 
 
-
 Import detail
 -------------
 

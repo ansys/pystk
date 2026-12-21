@@ -32,7 +32,6 @@ Overview
               - Use custom color for lines if true, otherwise use the vehicle color for the line color.
 
 
-
 Import detail
 -------------
 

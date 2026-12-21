@@ -5,7 +5,6 @@ GravityCoefficientType
 
    IntEnum
 
-
 .. py:currentmodule:: GravityCoefficientType
 
 Overview

@@ -43,7 +43,6 @@ Overview
               - Get the minimum width, in pixels, supported by the video card.
 
 
-
 Import detail
 -------------
 
@@ -66,7 +65,6 @@ Property detail
     :type: float
 
     Get the minimum width, in pixels, supported by the video card.
-
 
 Method detail
 -------------
@@ -153,6 +151,5 @@ Method detail
     :Returns:
 
         :obj:`~PolylinePrimitive`
-
 
 

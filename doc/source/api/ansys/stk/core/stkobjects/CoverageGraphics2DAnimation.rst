@@ -26,7 +26,6 @@ Overview
               - Show Satisfaction: display graphics for regions of the grid that satisfy multiple figure of merit satisfaction criteria simultaneously during animation.
 
 
-
 Import detail
 -------------
 

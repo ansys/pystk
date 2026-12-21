@@ -31,8 +31,6 @@ Import detail
 
     from ansys.stk.core.stkobjects.aviator import SiteReferenceState
 
-
-
 Method detail
 -------------
 
@@ -44,4 +42,5 @@ Method detail
     :Returns:
 
         :obj:`~ISite`
+
 

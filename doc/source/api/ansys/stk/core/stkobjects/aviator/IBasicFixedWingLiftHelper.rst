@@ -7,12 +7,12 @@ IBasicFixedWingLiftHelper
 
 .. py:currentmodule:: IBasicFixedWingLiftHelper
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects.aviator import IBasicFixedWingLiftHelper
-
 
 

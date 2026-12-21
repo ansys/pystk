@@ -5,7 +5,6 @@ ControlOrbitStateValue
 
    IntEnum
 
-
 .. py:currentmodule:: ControlOrbitStateValue
 
 Overview

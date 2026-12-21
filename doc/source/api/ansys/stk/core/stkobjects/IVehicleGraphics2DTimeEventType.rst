@@ -7,12 +7,12 @@ IVehicleGraphics2DTimeEventType
 
 .. py:currentmodule:: IVehicleGraphics2DTimeEventType
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects import IVehicleGraphics2DTimeEventType
-
 
 

@@ -43,7 +43,6 @@ Overview
               - Save the articulations to the articulation file when MTO object is saved.
 
 
-
 Import detail
 -------------
 
@@ -79,11 +78,8 @@ Property detail
 
     Save the articulations to the articulation file when MTO object is saved.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: get_available_articulations(self, level_of_detail: int) -> list
     :canonical: ansys.stk.core.stkobjects.MTOGraphics3DModelArticulation.get_available_articulations
@@ -133,11 +129,6 @@ Method detail
 
         :obj:`~float`
 
-
-
-
-
-
 .. py:method:: set_transformation_value(self, level_of_detail: int, articulation: str, trans: str, transformation_value: float) -> None
     :canonical: ansys.stk.core.stkobjects.MTOGraphics3DModelArticulation.set_transformation_value
 
@@ -157,4 +148,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

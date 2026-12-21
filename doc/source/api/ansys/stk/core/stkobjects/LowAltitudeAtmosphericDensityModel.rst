@@ -5,7 +5,6 @@ LowAltitudeAtmosphericDensityModel
 
    IntEnum
 
-
 .. py:currentmodule:: LowAltitudeAtmosphericDensityModel
 
 Overview

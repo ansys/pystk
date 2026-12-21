@@ -3,7 +3,7 @@ AccessConstraintGrazingAltitude
 
 .. py:class:: ansys.stk.core.stkobjects.AccessConstraintGrazingAltitude
 
-   Bases: :py:class:`~ansys.stk.core.stkobjects.IAccessConstraintMinMaxBase`, :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`
+   Bases: :py:class:`~ansys.stk.core.stkobjects.IAccessConstraintMinMaxBase`, :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`, :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint2`
 
    Class defining the Grazing Altidude constraint.
 
@@ -22,7 +22,6 @@ Overview
 
             * - :py:attr:`~ansys.stk.core.stkobjects.AccessConstraintGrazingAltitude.compute_beyond_target`
               - Determine if positions beyond target object are considered in grazing altitude calculation.
-
 
 
 Import detail

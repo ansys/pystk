@@ -26,7 +26,6 @@ Overview
               - Set the strength of the vignette effect, values between [0.001 and 5.0], with larger values resulting in more pronounced darkening around the perimeter of the 3D window.
 
 
-
 Import detail
 -------------
 

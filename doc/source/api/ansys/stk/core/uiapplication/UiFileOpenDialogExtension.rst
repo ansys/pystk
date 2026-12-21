@@ -26,7 +26,6 @@ Overview
               - Get or set the file open dialog filter pattern.
 
 
-
 Import detail
 -------------
 

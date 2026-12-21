@@ -5,7 +5,6 @@ VolumeFromGridEdgeType
 
    IntEnum
 
-
 .. py:currentmodule:: VolumeFromGridEdgeType
 
 Overview

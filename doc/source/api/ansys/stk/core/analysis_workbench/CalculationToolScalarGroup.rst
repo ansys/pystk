@@ -47,7 +47,6 @@ Overview
               - Return a factory object used to create calc scalar components.
 
 
-
 Import detail
 -------------
 
@@ -89,10 +88,8 @@ Property detail
 
     Return a factory object used to create calc scalar components.
 
-
 Method detail
 -------------
-
 
 .. py:method:: contains(self, name: str) -> bool
     :canonical: ansys.stk.core.analysis_workbench.CalculationToolScalarGroup.contains
@@ -107,9 +104,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
 
 .. py:method:: get_item_by_index(self, index: int) -> ICalculationToolScalar
     :canonical: ansys.stk.core.analysis_workbench.CalculationToolScalarGroup.get_item_by_index

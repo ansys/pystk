@@ -36,7 +36,6 @@ Overview
               - Specify whether the object should automatically be renamed to have the same name as the selected central body.
 
 
-
 Import detail
 -------------
 

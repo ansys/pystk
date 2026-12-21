@@ -36,10 +36,11 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkobjects.VolumetricAnalysisInterval.evaluation_of_spatial_calculation_type`
               - Get evaluation of spatial calculation type. A member of the VolumetricSpatialCalculationEvaluationType enumeration.
             * - :py:attr:`~ansys.stk.core.stkobjects.VolumetricAnalysisInterval.step_size`
-              - Get or set the step size.
+              - Do not use this property, as it is deprecated. Gets or sets the step size. Value is in seconds.
+            * - :py:attr:`~ansys.stk.core.stkobjects.VolumetricAnalysisInterval.step_size2`
+              - Get or set the step size. Uses Time Dimension.
             * - :py:attr:`~ansys.stk.core.stkobjects.VolumetricAnalysisInterval.time_array`
               - The time array when Evaluation of spatial calculation at times from time array is used.
-
 
 
 Import detail
@@ -81,7 +82,13 @@ Property detail
     :canonical: ansys.stk.core.stkobjects.VolumetricAnalysisInterval.step_size
     :type: float
 
-    Get or set the step size.
+    Do not use this property, as it is deprecated. Gets or sets the step size. Value is in seconds.
+
+.. py:property:: step_size2
+    :canonical: ansys.stk.core.stkobjects.VolumetricAnalysisInterval.step_size2
+    :type: float
+
+    Get or set the step size. Uses Time Dimension.
 
 .. py:property:: time_array
     :canonical: ansys.stk.core.stkobjects.VolumetricAnalysisInterval.time_array
@@ -89,14 +96,8 @@ Property detail
 
     The time array when Evaluation of spatial calculation at times from time array is used.
 
-
 Method detail
 -------------
-
-
-
-
-
 
 .. py:method:: set_spatial_calcuation_evaluation_type(self, spatial_calc_eval_type: VolumetricSpatialCalculationEvaluationType) -> None
     :canonical: ansys.stk.core.stkobjects.VolumetricAnalysisInterval.set_spatial_calcuation_evaluation_type
@@ -111,8 +112,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 

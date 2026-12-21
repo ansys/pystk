@@ -5,7 +5,6 @@ DrawPerturbation
 
    IntEnum
 
-
 .. py:currentmodule:: DrawPerturbation
 
 Overview

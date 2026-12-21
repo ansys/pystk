@@ -26,7 +26,6 @@ Overview
               - Opt whether to have the 2D graphics window display complete chain access for objects in the chain, based on applicable time and object constraints. Accesses among chain objects are displayed as thick lines that overlay ground tracks.
 
 
-
 Import detail
 -------------
 

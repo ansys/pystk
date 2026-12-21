@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -68,6 +68,9 @@ class GfxAttributesBasicHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
             oBasic.line.width = LineWidth.WIDTH5
 
+        with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
+            oBasic.line.translucency = 33.123
+
         # IsVisible (true)
         oBasic.show_graphics = True
         self.m_logger.WriteLine4("\tThe new IsVisible flag is: {0}", oBasic.show_graphics)
@@ -92,6 +95,11 @@ class GfxAttributesBasicHelper(object):
         oBasic.line.width = LineWidth.WIDTH5
         self.m_logger.WriteLine6("\t\tNew Line.Width is: {0}", oBasic.line.width)
         Assert.assertEqual(LineWidth.WIDTH5, oBasic.line.width)
+        # Line.Width
+        self.m_logger.WriteLine6("\t\tCurrent Line.Translucency is: {0}", oBasic.line.translucency)
+        oBasic.line.translucency = 33.123
+        self.m_logger.WriteLine6("\t\tNew Line.Translucency is: {0}", oBasic.line.translucency)
+        Assert.assertEqual(33.123, oBasic.line.translucency)
         # Inherit (true)
         self.m_logger.WriteLine4("\t\tCurrent Inherit flag is: {0}", oBasic.inherit)
         oBasic.inherit = True

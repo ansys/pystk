@@ -26,7 +26,6 @@ Overview
               - Get the precomputed (external) attitude properties.
 
 
-
 Import detail
 -------------
 

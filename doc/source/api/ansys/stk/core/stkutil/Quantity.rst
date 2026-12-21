@@ -38,10 +38,9 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkutil.Quantity.dimension`
               - Get the name of the dimension.
             * - :py:attr:`~ansys.stk.core.stkutil.Quantity.unit`
-              - Get the current Unit abbreviation.
+              - Get the current unit abbreviation.
             * - :py:attr:`~ansys.stk.core.stkutil.Quantity.value`
               - Get or set the current value.
-
 
 
 Import detail
@@ -65,14 +64,13 @@ Property detail
     :canonical: ansys.stk.core.stkutil.Quantity.unit
     :type: str
 
-    Get the current Unit abbreviation.
+    Get the current unit abbreviation.
 
 .. py:property:: value
     :canonical: ansys.stk.core.stkutil.Quantity.value
     :type: float
 
     Get or set the current value.
-
 
 Method detail
 -------------
@@ -104,7 +102,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: divide_qty(self, quantity: Quantity) -> Quantity
     :canonical: ansys.stk.core.stkutil.Quantity.divide_qty
@@ -147,7 +144,5 @@ Method detail
     :Returns:
 
         :obj:`~Quantity`
-
-
 
 

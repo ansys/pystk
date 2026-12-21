@@ -24,7 +24,6 @@ Overview
               - Get or set the  raised cosine-squared roll-off factor.
 
 
-
 Import detail
 -------------
 

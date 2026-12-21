@@ -28,7 +28,6 @@ Overview
               - Get or set the event epoch. Uses DateFormat Dimension.
 
 
-
 Import detail
 -------------
 

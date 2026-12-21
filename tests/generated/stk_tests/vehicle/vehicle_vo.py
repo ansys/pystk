@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -1058,14 +1058,7 @@ class VORouteModelHelper(object):
 
         # GLTF
 
-        (clr.CastAs(oModel.model_data, Graphics3DModelFile)).filename = Path.Combine(
-            TestBase.ModelDirectory, "scaling_sphere.mdl"
-        )  # need a model that does not support GLTF settings
-        with pytest.raises(Exception, match=RegexSubstringMatch("glTF settings are not available")):
-            oModel.gltf_reflection_map_type = ModelGltfReflectionMapType.PROCEDURAL_ENVIRONMENT
-        (clr.CastAs(oModel.model_data, Graphics3DModelFile)).filename = (
-            r"STKData\VO\Models\Land\facility.glb"  # need a model that supports GLTF settings
-        )
+        (clr.CastAs(oModel.model_data, Graphics3DModelFile)).filename = r"STKData\VO\Models\Land\facility.glb"
         oModel.gltf_reflection_map_type = ModelGltfReflectionMapType.PROCEDURAL_ENVIRONMENT
         Assert.assertEqual(ModelGltfReflectionMapType.PROCEDURAL_ENVIRONMENT, oModel.gltf_reflection_map_type)
 
@@ -1138,16 +1131,17 @@ class VOMarkerHelper(object):
         Assert.assertFalse(oMarker.visible)
 
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
-            oMarker.angle = 1.23
-        with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             oMarker.marker_type = MarkerType.IMAGE_FILE
+        with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
+            oMarker.pixel_size = 1
+        with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
+            oMarker.angle = 1.23
         with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
             oMarker.orientation_mode = Graphics3DMarkerOrientation.ANGLE
         with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
-            oMarker.pixel_size = 1
+            oMarker.x_origin = Graphics3DMarkerOriginType.LEFT
         with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
-            oMarker.x_origin = 0
-        # BUG86168 TryCatchAssertBlock.ExpectedException("read-only", delegate() { oMarker.YOrigin = 0; }); "Value does not fall within the expected range"
+            oMarker.y_origin = Graphics3DMarkerOriginType.TOP
 
         oMarker.visible = True
         Assert.assertTrue(oMarker.visible)
@@ -1170,54 +1164,76 @@ class VOMarkerHelper(object):
         oMarker.set_marker_image_filename(
             TestBase.PathCombine("STKData", "VO", "Markers", "Ship.ppm")
         )  # This will set the MarkerType to IMAGE_FILE
-
         Assert.assertEqual(MarkerType.IMAGE_FILE, oMarker.marker_type)
+
         oFile: "Graphics3DMarkerFile" = clr.CastAs(oMarker.marker_data, Graphics3DMarkerFile)
         Assert.assertIsNotNone(oFile)
         self.Test_IAgVOMarkerFile(oFile)
         with pytest.raises(RuntimeError):
             oShape = Graphics3DMarkerShape(oMarker.marker_data)
 
-        oMarker.pixel_size = 12
-        Assert.assertEqual(12, oMarker.pixel_size)
+        oMarker.pixel_size = 1
+        Assert.assertEqual(1, oMarker.pixel_size)
+        oMarker.pixel_size = 1024
+        Assert.assertEqual(1024, oMarker.pixel_size)
         with pytest.raises(Exception, match=RegexSubstringMatch("invalid")):
-            oMarker.pixel_size = 1234
-
-        oMarker.x_origin = Graphics3DMarkerOriginType.RIGHT
-        Assert.assertEqual(Graphics3DMarkerOriginType.RIGHT, oMarker.x_origin)
-        with pytest.raises(Exception, match=RegexSubstringMatch("One or more arguments are invalid")):
-            oMarker.x_origin = Graphics3DMarkerOriginType.TOP
-
-        oMarker.y_origin = Graphics3DMarkerOriginType.BOTTOM
-        Assert.assertEqual(Graphics3DMarkerOriginType.BOTTOM, oMarker.y_origin)
-        with pytest.raises(Exception, match=RegexSubstringMatch("One or more arguments are invalid")):
-            oMarker.y_origin = Graphics3DMarkerOriginType.LEFT
-
-        oMarker.orientation_mode = Graphics3DMarkerOrientation.NONE
-        Assert.assertEqual(Graphics3DMarkerOrientation.NONE, oMarker.orientation_mode)
+            oMarker.pixel_size = 0
+        with pytest.raises(Exception, match=RegexSubstringMatch("invalid")):
+            oMarker.pixel_size = 1025
 
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
-            oMarker.angle = 1.23
-        if bIsVehicle:
-            oMarker.orientation_mode = Graphics3DMarkerOrientation.FOLLOW_DIRECTION
-            Assert.assertEqual(Graphics3DMarkerOrientation.FOLLOW_DIRECTION, oMarker.orientation_mode)
+            oMarker.angle = 180
 
-            oMarker.angle = 1.23456
-            Assert.assertEqual(1.23456, oMarker.angle)
-            with pytest.raises(Exception, match=RegexSubstringMatch("invalid")):
-                oMarker.angle = 361
+        holdOrientationMode: "Graphics3DMarkerOrientation" = oMarker.orientation_mode
+
+        oMarker.orientation_mode = Graphics3DMarkerOrientation.NONE  # uncheck both checkboxes
+        Assert.assertEqual(Graphics3DMarkerOrientation.NONE, oMarker.orientation_mode)
+        # System.Windows.Forms.MessageBox.Show("none");
+
+        oMarker.orientation_mode = Graphics3DMarkerOrientation.ANGLE  # check just the Rotate checkbox
+        Assert.assertEqual(Graphics3DMarkerOrientation.ANGLE, oMarker.orientation_mode)
+        # System.Windows.Forms.MessageBox.Show("angle");
+
+        oMarker.angle = -360
+        Assert.assertEqual(-360, oMarker.angle)
+        oMarker.angle = 360
+        Assert.assertEqual(360, oMarker.angle)
+        with pytest.raises(Exception, match=RegexSubstringMatch("invalid")):
+            oMarker.angle = -361
+        with pytest.raises(Exception, match=RegexSubstringMatch("invalid")):
+            oMarker.angle = 361
+        if bIsVehicle:
+            oMarker.orientation_mode = Graphics3DMarkerOrientation.FOLLOW_DIRECTION  # check both checkboxes
+            Assert.assertEqual(Graphics3DMarkerOrientation.FOLLOW_DIRECTION, oMarker.orientation_mode)
 
         else:
             with pytest.raises(Exception, match=RegexSubstringMatch("Only supported for vehicle")):
                 oMarker.orientation_mode = Graphics3DMarkerOrientation.FOLLOW_DIRECTION
 
-        oMarker.orientation_mode = Graphics3DMarkerOrientation.ANGLE
-        Assert.assertEqual(Graphics3DMarkerOrientation.ANGLE, oMarker.orientation_mode)
+        oMarker.orientation_mode = holdOrientationMode
 
-        oMarker.angle = 1.23456
-        Assert.assertEqual(1.23456, oMarker.angle)
-        with pytest.raises(Exception, match=RegexSubstringMatch("invalid")):
-            oMarker.angle = 361
+        oMarker.x_origin = Graphics3DMarkerOriginType.LEFT
+        Assert.assertEqual(Graphics3DMarkerOriginType.LEFT, oMarker.x_origin)
+        oMarker.x_origin = Graphics3DMarkerOriginType.CENTER
+        Assert.assertEqual(Graphics3DMarkerOriginType.CENTER, oMarker.x_origin)
+        oMarker.x_origin = Graphics3DMarkerOriginType.RIGHT
+        Assert.assertEqual(Graphics3DMarkerOriginType.RIGHT, oMarker.x_origin)
+        with pytest.raises(Exception, match=RegexSubstringMatch("One or more arguments are invalid")):
+            oMarker.x_origin = Graphics3DMarkerOriginType.TOP
+
+        with pytest.raises(Exception, match=RegexSubstringMatch("One or more arguments are invalid")):
+            oMarker.x_origin = Graphics3DMarkerOriginType.BOTTOM
+        oMarker.y_origin = Graphics3DMarkerOriginType.TOP
+        Assert.assertEqual(Graphics3DMarkerOriginType.TOP, oMarker.y_origin)
+        oMarker.y_origin = Graphics3DMarkerOriginType.CENTER
+        Assert.assertEqual(Graphics3DMarkerOriginType.CENTER, oMarker.y_origin)
+        oMarker.y_origin = Graphics3DMarkerOriginType.BOTTOM
+        Assert.assertEqual(Graphics3DMarkerOriginType.BOTTOM, oMarker.y_origin)
+        with pytest.raises(Exception, match=RegexSubstringMatch("One or more arguments are invalid")):
+            oMarker.y_origin = Graphics3DMarkerOriginType.LEFT
+
+        with pytest.raises(Exception, match=RegexSubstringMatch("One or more arguments are invalid")):
+            oMarker.y_origin = Graphics3DMarkerOriginType.RIGHT
 
 
 # endregion
@@ -1722,11 +1738,6 @@ class VOTargetModelHelper(object):
 
         # GLTF
 
-        (clr.CastAs(oModel.model_data, Graphics3DModelFile)).filename = Path.Combine(
-            TestBase.ModelDirectory, "scaling_sphere.mdl"
-        )  # need a model that does not support GLTF settings
-        with pytest.raises(Exception, match=RegexSubstringMatch("glTF settings are not available")):
-            oModel.gltf_reflection_map_type = ModelGltfReflectionMapType.PROCEDURAL_ENVIRONMENT
         (clr.CastAs(oModel.model_data, Graphics3DModelFile)).filename = (
             r"STKData\VO\Models\Land\facility.glb"  # need a model that supports GLTF settings
         )
@@ -1795,11 +1806,6 @@ class VOTrajectoryModelHelper(object):
 
         # GLTF
 
-        (clr.CastAs(oModel.model_data, Graphics3DModelFile)).filename = Path.Combine(
-            TestBase.ModelDirectory, "scaling_sphere.mdl"
-        )  # need a model that does not support GLTF settings
-        with pytest.raises(Exception, match=RegexSubstringMatch("glTF settings are not available")):
-            oModel.gltf_reflection_map_type = ModelGltfReflectionMapType.PROCEDURAL_ENVIRONMENT
         (clr.CastAs(oModel.model_data, Graphics3DModelFile)).filename = (
             r"STKData\VO\Models\Land\facility.glb"  # need a model that supports GLTF settings
         )
@@ -1825,13 +1831,6 @@ class VOTrajectoryModelHelper(object):
         # Base class properties test
         oModelHelper = VOModelHelper(self._root, self.m_oUnits)
         oModelHelper.Run(oModel)
-
-        # TrajectoryMarker test
-        oMarkerHelper = VOMarkerHelper(self.m_oUnits)
-        oMarkerHelper.Run(oModel.trajectory_marker, True)
-
-        # GroundMarker test
-        oMarkerHelper.Run(oModel.ground_marker, True)
 
         self.m_logger.WriteLine("----- THE VO MODEL TEST ----- END -----")
 
@@ -1878,11 +1877,6 @@ class VOSatelliteModelHelper(object):
 
         # GLTF
 
-        (clr.CastAs(oModel.model_data, Graphics3DModelFile)).filename = Path.Combine(
-            TestBase.ModelDirectory, "scaling_sphere.mdl"
-        )  # need a model that does not support GLTF settings
-        with pytest.raises(Exception, match=RegexSubstringMatch("glTF settings are not available")):
-            oModel.gltf_reflection_map_type = ModelGltfReflectionMapType.PROCEDURAL_ENVIRONMENT
         (clr.CastAs(oModel.model_data, Graphics3DModelFile)).filename = (
             r"STKData\VO\Models\Land\facility.glb"  # need a model that supports GLTF settings
         )
@@ -1908,13 +1902,6 @@ class VOSatelliteModelHelper(object):
         # Base class properties test
         oModelHelper = VOModelHelper(self._root, self.m_oUnits)
         oModelHelper.Run(oModel)
-
-        # OrbitMarker test
-        oMarkerHelper = VOMarkerHelper(self.m_oUnits)
-        oMarkerHelper.Run(oModel.orbit_marker, True)
-
-        # GroundMarker test
-        oMarkerHelper.Run(oModel.ground_marker, True)
 
         # SolarPanelPointAtSun test
         self.m_logger.WriteLine4("The current SolarPanelsPointAtSun flag is: {0}", oModel.solar_panels_point_at_sun)

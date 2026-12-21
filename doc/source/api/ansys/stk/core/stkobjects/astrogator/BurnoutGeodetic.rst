@@ -28,7 +28,6 @@ Overview
               - Get or set the longitude of the spacecraft burnout. Uses Angle Dimension.
 
 
-
 Import detail
 -------------
 

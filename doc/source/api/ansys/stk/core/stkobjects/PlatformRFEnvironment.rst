@@ -28,7 +28,6 @@ Overview
               - Get the propagation channel.
 
 
-
 Import detail
 -------------
 

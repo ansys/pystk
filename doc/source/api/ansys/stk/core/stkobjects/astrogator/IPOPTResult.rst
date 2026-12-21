@@ -3,7 +3,7 @@ IPOPTResult
 
 .. py:class:: ansys.stk.core.stkobjects.astrogator.IPOPTResult
 
-   Properties for objecvtive and constraints of a IPOPT profile.
+   Properties for objective and constraints of a IPOPT profile.
 
 .. py:currentmodule:: IPOPTResult
 
@@ -40,7 +40,6 @@ Overview
               - If true, allows display of values in another unit.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.IPOPTResult.weight`
               - Get or set the factor by which the constraint error is to be multiplied.
-
 
 
 Import detail

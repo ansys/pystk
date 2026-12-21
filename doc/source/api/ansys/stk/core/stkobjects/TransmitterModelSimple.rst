@@ -53,7 +53,6 @@ Overview
               - Get an array of supported modulator model names.
 
 
-
 Import detail
 -------------
 
@@ -125,23 +124,8 @@ Property detail
 
     Get an array of supported modulator model names.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_modulator(self, name: str) -> None
     :canonical: ansys.stk.core.stkobjects.TransmitterModelSimple.set_modulator

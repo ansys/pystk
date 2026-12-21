@@ -52,10 +52,8 @@ Property detail
 
     Return the child names.
 
-
 Method detail
 -------------
-
 
 .. py:method:: contains(self, aircraft_name: str) -> bool
     :canonical: ansys.stk.core.stkobjects.aviator.ICatalogSource.contains
@@ -93,4 +91,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

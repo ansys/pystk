@@ -32,7 +32,6 @@ Overview
               - Show/hide grid points in 3D Graphics window.
 
 
-
 Import detail
 -------------
 

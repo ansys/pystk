@@ -24,7 +24,6 @@ Overview
               - Get or set the ephemeris file name.
 
 
-
 Import detail
 -------------
 

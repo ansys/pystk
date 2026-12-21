@@ -22,7 +22,6 @@ Overview
               - Get the link/embed controller for managing the radar cross section model component.
 
 
-
 Import detail
 -------------
 

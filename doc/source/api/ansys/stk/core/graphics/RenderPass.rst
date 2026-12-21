@@ -5,7 +5,6 @@ RenderPass
 
    IntFlag
 
-
 .. py:currentmodule:: RenderPass
 
 Overview

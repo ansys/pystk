@@ -42,7 +42,6 @@ Overview
               - Get or set the offset of the tail rotor.
 
 
-
 Import detail
 -------------
 

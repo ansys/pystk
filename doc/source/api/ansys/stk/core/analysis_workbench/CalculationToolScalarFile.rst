@@ -41,7 +41,6 @@ Overview
               - Flag indicating whether the interpolation method and order settings specified within the file, if any, will be honored.
 
 
-
 Import detail
 -------------
 
@@ -77,15 +76,8 @@ Property detail
 
     Flag indicating whether the interpolation method and order settings specified within the file, if any, will be honored.
 
-
 Method detail
 -------------
-
-
-
-
-
-
 
 .. py:method:: get_file_span(self) -> TimeToolTimeIntervalResult
     :canonical: ansys.stk.core.analysis_workbench.CalculationToolScalarFile.get_file_span
@@ -104,6 +96,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

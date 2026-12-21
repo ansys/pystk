@@ -30,7 +30,6 @@ Overview
               - Get or set the padding surrounding the overlays that are contained within this manager. The array contains the components of the padding arranged in the order left, top, right, bottom.
 
 
-
 Import detail
 -------------
 

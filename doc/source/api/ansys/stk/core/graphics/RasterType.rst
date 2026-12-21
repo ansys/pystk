@@ -5,7 +5,6 @@ RasterType
 
    IntEnum
 
-
 .. py:currentmodule:: RasterType
 
 Overview

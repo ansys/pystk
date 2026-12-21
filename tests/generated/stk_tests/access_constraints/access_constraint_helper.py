@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -62,6 +62,20 @@ class AccessConstraintHelper(object):
         Assert.assertEqual(30, oConstraint.maximum_time_step)
         oConstraint.maximum_time_step = 60
         Assert.assertEqual(60, oConstraint.maximum_time_step)
+
+        ac2: "IAccessConstraint2" = clr.CastAs(oConstraint, IAccessConstraint2)
+
+        holdUnit: str = self.m_oUnits.get_current_unit_abbrv("TimeUnit")
+        self.m_oUnits.set_current_unit("TimeUnit", "min")
+        ac2.max_time_step2 = 2
+        Assert.assertEqual(2, ac2.max_time_step2)
+        self.m_oUnits.set_current_unit("TimeUnit", holdUnit)
+
+        holdUnit = self.m_oUnits.get_current_unit_abbrv("AngleUnit")
+        self.m_oUnits.set_current_unit("AngleUnit", "deg")
+        ac2.max_relative_motion2 = 90
+        Assert.assertEqual(90, ac2.max_relative_motion2)
+        self.m_oUnits.set_current_unit("AngleUnit", holdUnit)
         if (
             (oConstraint.constraint_type != AccessConstraintType.OBJECT_EXCLUSION_ANGLE)
             and (oConstraint.constraint_type != AccessConstraintType.EXCLUSION_ZONE)
@@ -154,6 +168,7 @@ class AccessConstraintHelper(object):
         typesMinMaxUnitLess.append(AccessConstraintType.SAR_AREA_RATE)
         typesMinMaxUnitLess.append(AccessConstraintType.AZIMUTH_RATE)
         typesMinMaxUnitLess.append(AccessConstraintType.ELEVATION_RATE)
+        typesMinMaxUnitLess.append(AccessConstraintType.DETIC_ELEVATION_ANGLE_RATE)
         typesMinMaxUnitLess.append(AccessConstraintType.ANGLE_OFF_BORESIGHT_RATE)
         typesMinMaxUnitLess.append(AccessConstraintType.EOIR_SNR)
 
@@ -465,6 +480,11 @@ class AccessConstraintHelper(object):
                 oAngle: "AccessConstraintAngle" = clr.CastAs(oConstraint, AccessConstraintAngle)
                 Assert.assertIsNotNone(oAngle)
                 self.TestConstraintAngle(oConstraint, "LatitudeUnit")
+
+        elif eType == AccessConstraintType.DETIC_ELEVATION_ANGLE:
+            oMinMax: "IAccessConstraintMinMaxBase" = clr.CastAs(oConstraint, IAccessConstraintMinMaxBase)
+            if oMinMax != None:
+                self.TestConstraintMinMaxAngle(oMinMax)
 
         elif eType == AccessConstraintType.CENTRAL_BODY_OBSTRUCTION:
             oCb: "AccessConstraintCentralBodyObstruction" = AccessConstraintCentralBodyObstruction(oConstraint)
@@ -1690,14 +1710,14 @@ class AccessConstraintHelper(object):
             oNoiseTemp.method = NoiseTemperatureMethod.USE_TOTAL_SYSTEM_TEMPERATURE
             Assert.assertEqual(NoiseTemperatureMethod.USE_TOTAL_SYSTEM_TEMPERATURE, oNoiseTemp.method)
 
-            # Same as below
             with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
                 oNoiseTemp.earth = True
             with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
                 oNoiseTemp.sun = True
             with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
                 oNoiseTemp.atmosphere = True
-            # TryCatchAssertBlock.ExpectedException("read-only", delegate () { oNoiseTemp.UrbanTerrestrial = true; });  // Missing property (and should be read-only here)
+            with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
+                oNoiseTemp.urban_terrestrial = True
             with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
                 oNoiseTemp.rain = True
             with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
@@ -1712,22 +1732,11 @@ class AccessConstraintHelper(object):
                 oNoiseTemp.ionospheric_fading = True
             with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
                 oNoiseTemp.plugin = True
-            # TryCatchAssertBlock.ExpectedException("read-only", delegate () { oNoiseTemp.ExclIntvl = true; });         // Should be read-only
-            # TryCatchAssertBlock.ExpectedException("read-only", delegate () { oNoiseTemp.UseMaxTimeStep = true; });    // Missing property (and should be read-only here)
-            # TryCatchAssertBlock.ExpectedException("read-only", delegate () { oNoiseTemp.MaxTimeStep = 11; });         // Should be read-only
 
             oNoiseTemp.exclusion_interval = False
             Assert.assertFalse(oNoiseTemp.exclusion_interval)
             oNoiseTemp.exclusion_interval = True
             Assert.assertTrue(oNoiseTemp.exclusion_interval)
-
-            # oNoiseTemp.UseMaxTimeStep = false;
-            # Assert.IsFalse(oNoiseTemp.UseMaxTimeStep);
-
-            # TryCatchAssertBlock.ExpectedException("read-only", delegate () { oNoiseTemp.MaxTimeStep = 11; });
-
-            # oNoiseTemp.UseMaxTimeStep = true;
-            # Assert.IsTrue(oNoiseTemp.UseMaxTimeStep);
 
             oNoiseTemp.maximum_time_step = 0
             Assert.assertEqual(0, oNoiseTemp.maximum_time_step)
@@ -1756,7 +1765,10 @@ class AccessConstraintHelper(object):
             oNoiseTemp.atmosphere = True
             Assert.assertTrue(oNoiseTemp.atmosphere)
 
-            # Urban Terrestrial
+            oNoiseTemp.urban_terrestrial = False
+            Assert.assertFalse(oNoiseTemp.urban_terrestrial)
+            oNoiseTemp.urban_terrestrial = True
+            Assert.assertTrue(oNoiseTemp.urban_terrestrial)
 
             oNoiseTemp.rain = False
             Assert.assertFalse(oNoiseTemp.rain)
@@ -1798,14 +1810,6 @@ class AccessConstraintHelper(object):
             oNoiseTemp.exclusion_interval = True
             Assert.assertTrue(oNoiseTemp.exclusion_interval)
 
-            # oNoiseTemp.UseMaxTimeStep = false;
-            # Assert.IsFalse(oNoiseTemp.UseMaxTimeStep);
-
-            # TryCatchAssertBlock.ExpectedException("read-only", delegate () { oNoiseTemp.MaxTimeStep = 11; });
-
-            # oNoiseTemp.UseMaxTimeStep = true;
-            # Assert.IsTrue(oNoiseTemp.UseMaxTimeStep);
-
             oNoiseTemp.maximum_time_step = 0
             Assert.assertEqual(0, oNoiseTemp.maximum_time_step)
             oNoiseTemp.maximum_time_step = 36525
@@ -1824,7 +1828,8 @@ class AccessConstraintHelper(object):
                 oNoiseTemp.sun = True
             with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
                 oNoiseTemp.atmosphere = True
-            # TryCatchAssertBlock.ExpectedException("read-only", delegate () { oNoiseTemp.UrbanTerrestrial = true; });  // Missing property (and should be read-only here)
+            with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
+                oNoiseTemp.urban_terrestrial = True
             with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
                 oNoiseTemp.rain = True
             with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
@@ -2632,6 +2637,19 @@ class AccessConstraintHelper(object):
         Assert.assertEqual(origCount, collection.count)
         with pytest.raises(Exception, match=RegexSubstringMatch("was not found")):
             collection.remove_named_constraint("Bogus")
+
+        collection.add_named_constraint("Duration")
+        collection.add_named_constraint("Latitude")
+        Assert.assertEqual((origCount + 2), collection.count)
+
+        collection.remove_by_index(2)
+        Assert.assertEqual((origCount + 1), collection.count)
+
+        collection.remove_all()
+        Assert.assertEqual(0, collection.count)
+
+        collection.add_named_constraint("Line Of Sight")
+        Assert.assertEqual(origCount, collection.count)
 
         with pytest.raises(Exception, match=RegexSubstringMatch("One or more arguments are invalid.")):
             activeConstraint = collection.get_active_named_constraint("Altitude")

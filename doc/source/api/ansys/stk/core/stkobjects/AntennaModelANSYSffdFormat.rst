@@ -3,7 +3,7 @@ AntennaModelANSYSffdFormat
 
 .. py:class:: ansys.stk.core.stkobjects.AntennaModelANSYSffdFormat
 
-   Bases: :py:class:`~ansys.stk.core.stkobjects.IAntennaModel`, :py:class:`~ansys.stk.core.stkobjects.IComponentInfo`, :py:class:`~ansys.stk.core.stkobjects.ICloneable`
+   Bases: :py:class:`~ansys.stk.core.stkobjects.IAntennaModel`, :py:class:`~ansys.stk.core.stkobjects.IAntennaFarFieldDataPatternSource`, :py:class:`~ansys.stk.core.stkobjects.IComponentInfo`, :py:class:`~ansys.stk.core.stkobjects.ICloneable`
 
    Class defining an antenna pattern ANSYS ffd model.
 
@@ -32,7 +32,6 @@ Overview
               - Get or set the polarization reference axis.
             * - :py:attr:`~ansys.stk.core.stkobjects.AntennaModelANSYSffdFormat.user_gain_factor`
               - Get or set the User Gain Factor.
-
 
 
 Import detail

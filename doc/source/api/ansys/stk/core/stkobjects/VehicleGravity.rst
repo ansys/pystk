@@ -24,7 +24,6 @@ Overview
               - Maximum order to use in the gravity field when propagating the state error covariance matrix. Dimensionless.
 
 
-
 Import detail
 -------------
 

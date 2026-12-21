@@ -53,8 +53,7 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkobjects.PreferencesConnect.verbose`
               - Get or set the initial connect Verbose mode state.
             * - :py:attr:`~ansys.stk.core.stkobjects.PreferencesConnect.wildcard_ignore_nack`
-              - Ignore Backs when Wildcards used.
-
+              - Ignore NACKS when Wildcards used.
 
 
 Import detail
@@ -174,6 +173,6 @@ Property detail
     :canonical: ansys.stk.core.stkobjects.PreferencesConnect.wildcard_ignore_nack
     :type: bool
 
-    Ignore Backs when Wildcards used.
+    Ignore NACKS when Wildcards used.
 
 

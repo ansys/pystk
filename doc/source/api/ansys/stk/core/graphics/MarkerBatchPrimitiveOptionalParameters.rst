@@ -47,8 +47,6 @@ Import detail
 
     from ansys.stk.core.graphics import MarkerBatchPrimitiveOptionalParameters
 
-
-
 Method detail
 -------------
 
@@ -191,4 +189,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

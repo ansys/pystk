@@ -42,7 +42,6 @@ Overview
               - Get or set the turn mode for the smooth turn.
 
 
-
 Import detail
 -------------
 

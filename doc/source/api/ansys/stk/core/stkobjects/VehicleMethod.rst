@@ -5,7 +5,6 @@ VehicleMethod
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleMethod
 
 Overview

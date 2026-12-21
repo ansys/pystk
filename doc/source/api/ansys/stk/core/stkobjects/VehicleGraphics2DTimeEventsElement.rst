@@ -39,7 +39,6 @@ Overview
               - Return an array of valid choices.
 
 
-
 Import detail
 -------------
 
@@ -75,7 +74,6 @@ Property detail
 
     Return an array of valid choices.
 
-
 Method detail
 -------------
 
@@ -93,8 +91,6 @@ Method detail
 
         :obj:`~bool`
 
-
-
 .. py:method:: set_time_event_type(self, time_event_type: VehicleGraphics2DTimeEventType) -> None
     :canonical: ansys.stk.core.stkobjects.VehicleGraphics2DTimeEventsElement.set_time_event_type
 
@@ -108,7 +104,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 

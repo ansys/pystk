@@ -5,7 +5,6 @@ AviatorNumericalIntegrator
 
    IntEnum
 
-
 .. py:currentmodule:: AviatorNumericalIntegrator
 
 Overview

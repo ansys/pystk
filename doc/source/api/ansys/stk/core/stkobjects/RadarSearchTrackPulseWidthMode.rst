@@ -5,7 +5,6 @@ RadarSearchTrackPulseWidthMode
 
    IntEnum
 
-
 .. py:currentmodule:: RadarSearchTrackPulseWidthMode
 
 Overview

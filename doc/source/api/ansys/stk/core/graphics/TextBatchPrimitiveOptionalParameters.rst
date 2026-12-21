@@ -45,7 +45,6 @@ Overview
               - Get or set a flag that informs the CTextBatchPrimitive to use rendering optimized for screen space text.
 
 
-
 Import detail
 -------------
 
@@ -87,19 +86,8 @@ Property detail
 
     Get or set a flag that informs the CTextBatchPrimitive to use rendering optimized for screen space text.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_colors(self, colors: list) -> None
     :canonical: ansys.stk.core.graphics.TextBatchPrimitiveOptionalParameters.set_colors
@@ -156,4 +144,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

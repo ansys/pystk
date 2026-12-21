@@ -24,7 +24,6 @@ Overview
               - Get the coordinate system being used.
 
 
-
 Import detail
 -------------
 

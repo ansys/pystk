@@ -5,7 +5,6 @@ MTOObjectInterval
 
    IntEnum
 
-
 .. py:currentmodule:: MTOObjectInterval
 
 Overview

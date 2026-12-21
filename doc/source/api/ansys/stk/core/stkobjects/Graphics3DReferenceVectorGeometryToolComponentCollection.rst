@@ -45,7 +45,6 @@ Overview
               - Return a number of elements in the collection.
 
 
-
 Import detail
 -------------
 
@@ -75,7 +74,6 @@ Property detail
 
     Return a number of elements in the collection.
 
-
 Method detail
 -------------
 
@@ -94,8 +92,6 @@ Method detail
     :Returns:
 
         :obj:`~IGraphics3DReferenceAnalysisWorkbenchComponent`
-
-
 
 .. py:method:: get_component_by_name(self, type: GeometricElementType, name: str) -> IGraphics3DReferenceAnalysisWorkbenchComponent
     :canonical: ansys.stk.core.stkobjects.Graphics3DReferenceVectorGeometryToolComponentCollection.get_component_by_name

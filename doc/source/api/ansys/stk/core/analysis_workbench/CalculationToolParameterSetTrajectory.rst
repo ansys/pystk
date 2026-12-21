@@ -26,7 +26,6 @@ Overview
               - Get the reference system relative to which trajectory representations are computed.
 
 
-
 Import detail
 -------------
 

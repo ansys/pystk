@@ -35,7 +35,6 @@ Overview
               - Get the Aviator mission.
 
 
-
 Examples
 --------
 
@@ -44,7 +43,7 @@ Configure the Aviator propagator
 .. code-block:: python
 
     # Aircraft aircraft: Aircraft object
-    # Set to Propagator to Aviator
+    # Set Propagator to Aviator
     aircraft.set_route_type(PropagatorType.AVIATOR)
     # Get the aircraft's route
     aircraftRoute = aircraft.route
@@ -89,13 +88,8 @@ Property detail
 
     Get the Aviator mission.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: propagate(self) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.AviatorPropagator.propagate
@@ -105,4 +99,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

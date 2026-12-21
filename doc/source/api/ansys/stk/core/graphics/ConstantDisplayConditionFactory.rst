@@ -31,8 +31,6 @@ Import detail
 
     from ansys.stk.core.graphics import ConstantDisplayConditionFactory
 
-
-
 Method detail
 -------------
 
@@ -58,4 +56,5 @@ Method detail
     :Returns:
 
         :obj:`~ConstantDisplayCondition`
+
 

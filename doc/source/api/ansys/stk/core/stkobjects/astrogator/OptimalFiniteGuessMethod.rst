@@ -5,7 +5,6 @@ OptimalFiniteGuessMethod
 
    IntEnum
 
-
 .. py:currentmodule:: OptimalFiniteGuessMethod
 
 Overview

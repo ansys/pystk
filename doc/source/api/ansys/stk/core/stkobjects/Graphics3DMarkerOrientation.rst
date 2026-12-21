@@ -5,7 +5,6 @@ Graphics3DMarkerOrientation
 
    IntEnum
 
-
 .. py:currentmodule:: Graphics3DMarkerOrientation
 
 Overview

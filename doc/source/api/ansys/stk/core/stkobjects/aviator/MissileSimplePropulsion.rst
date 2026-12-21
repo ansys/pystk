@@ -26,7 +26,6 @@ Overview
               - Opt to have no thrust if the fuel is empty.
 
 
-
 Import detail
 -------------
 

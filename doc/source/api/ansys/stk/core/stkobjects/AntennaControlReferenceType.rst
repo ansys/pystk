@@ -5,7 +5,6 @@ AntennaControlReferenceType
 
    IntEnum
 
-
 .. py:currentmodule:: AntennaControlReferenceType
 
 Overview

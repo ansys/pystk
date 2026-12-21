@@ -5,7 +5,6 @@ PushPull
 
    IntEnum
 
-
 .. py:currentmodule:: PushPull
 
 Overview

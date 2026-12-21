@@ -5,7 +5,6 @@ SensorProjectionDistanceType
 
    IntEnum
 
-
 .. py:currentmodule:: SensorProjectionDistanceType
 
 Overview

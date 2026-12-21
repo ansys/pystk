@@ -5,7 +5,6 @@ FrequencySpecificationType
 
    IntEnum
 
-
 .. py:currentmodule:: FrequencySpecificationType
 
 Overview

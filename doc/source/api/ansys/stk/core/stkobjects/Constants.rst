@@ -5,7 +5,6 @@ Constants
 
    IntEnum
 
-
 .. py:currentmodule:: Constants
 
 Overview

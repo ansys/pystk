@@ -26,7 +26,6 @@ Overview
               - Return Light Time Delay options parameters.
 
 
-
 Import detail
 -------------
 

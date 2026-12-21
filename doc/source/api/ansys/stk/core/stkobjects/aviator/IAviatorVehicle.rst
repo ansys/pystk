@@ -21,14 +21,13 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkobjects.aviator.IAviatorVehicle.get_as_catalog_item`
               - Get the catalog item interface for this object.
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects.aviator import IAviatorVehicle
-
-
 
 Method detail
 -------------
@@ -41,4 +40,5 @@ Method detail
     :Returns:
 
         :obj:`~ICatalogItem`
+
 

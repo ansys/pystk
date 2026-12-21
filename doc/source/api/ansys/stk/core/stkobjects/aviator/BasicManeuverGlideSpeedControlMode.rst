@@ -5,7 +5,6 @@ BasicManeuverGlideSpeedControlMode
 
    IntEnum
 
-
 .. py:currentmodule:: BasicManeuverGlideSpeedControlMode
 
 Overview

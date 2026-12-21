@@ -47,7 +47,6 @@ Overview
               - Opt to limit the airspeed below a specified altitude.
 
 
-
 Import detail
 -------------
 
@@ -101,17 +100,8 @@ Property detail
 
     Opt to limit the airspeed below a specified altitude.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
 
 .. py:method:: get_as_catalog_item(self) -> ICatalogItem
     :canonical: ansys.stk.core.stkobjects.aviator.AircraftAdvancedCruiseModel.get_as_catalog_item
@@ -121,8 +111,6 @@ Method detail
     :Returns:
 
         :obj:`~ICatalogItem`
-
-
 
 .. py:method:: set_airspeed_limit(self, airspeed_type: AirspeedType, airspeed: float) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.AircraftAdvancedCruiseModel.set_airspeed_limit
@@ -139,6 +127,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

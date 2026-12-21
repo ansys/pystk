@@ -5,7 +5,6 @@ SmoothAccelerationStopConditions
 
    IntEnum
 
-
 .. py:currentmodule:: SmoothAccelerationStopConditions
 
 Overview

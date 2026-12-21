@@ -5,7 +5,6 @@ PointingStrategyType
 
    IntEnum
 
-
 .. py:currentmodule:: PointingStrategyType
 
 Overview

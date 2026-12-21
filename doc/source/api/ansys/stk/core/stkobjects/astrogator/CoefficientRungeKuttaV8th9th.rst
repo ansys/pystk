@@ -5,7 +5,6 @@ CoefficientRungeKuttaV8th9th
 
    IntEnum
 
-
 .. py:currentmodule:: CoefficientRungeKuttaV8th9th
 
 Overview

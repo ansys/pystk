@@ -5,7 +5,6 @@ EulerOrientationSequenceType
 
    IntEnum
 
-
 .. py:currentmodule:: EulerOrientationSequenceType
 
 Overview

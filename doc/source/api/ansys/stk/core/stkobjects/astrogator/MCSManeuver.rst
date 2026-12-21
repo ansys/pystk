@@ -43,7 +43,6 @@ Overview
               - Get the maneuver type.
 
 
-
 Import detail
 -------------
 
@@ -73,10 +72,8 @@ Property detail
 
     Get the maneuver type.
 
-
 Method detail
 -------------
-
 
 .. py:method:: disable_control_parameter(self, param: ControlManeuver) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSManeuver.disable_control_parameter
@@ -120,8 +117,6 @@ Method detail
 
         :obj:`~bool`
 
-
-
 .. py:method:: set_maneuver_type(self, maneuver_type: ManeuverType) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSManeuver.set_maneuver_type
 
@@ -135,4 +130,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

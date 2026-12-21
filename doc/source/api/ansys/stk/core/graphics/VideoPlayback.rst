@@ -5,7 +5,6 @@ VideoPlayback
 
    IntEnum
 
-
 .. py:currentmodule:: VideoPlayback
 
 Overview

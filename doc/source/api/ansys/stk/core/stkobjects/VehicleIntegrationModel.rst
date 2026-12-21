@@ -5,7 +5,6 @@ VehicleIntegrationModel
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleIntegrationModel
 
 Overview

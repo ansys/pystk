@@ -32,7 +32,6 @@ Overview
               - Get or set the pulse number.
 
 
-
 Import detail
 -------------
 

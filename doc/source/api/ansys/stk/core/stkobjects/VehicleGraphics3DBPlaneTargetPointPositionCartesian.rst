@@ -24,7 +24,6 @@ Overview
               - Get or set the value of a dot product of vector B and unit vector T. Uses Distance Dimension.
 
 
-
 Import detail
 -------------
 

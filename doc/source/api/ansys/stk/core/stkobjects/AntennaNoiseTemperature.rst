@@ -52,7 +52,6 @@ Overview
               - Get or set the flag to use noise due to the urban/terrestrial.
 
 
-
 Import detail
 -------------
 

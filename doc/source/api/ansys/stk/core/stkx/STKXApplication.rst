@@ -45,7 +45,7 @@ Overview
 
             * - :py:attr:`~ansys.stk.core.stkx.STKXApplication.allow_external_connect`
               - Allow external connections.
-            * - :py:attr:`~ansys.stk.core.stkx.STKXApplication.connect_auth_mode`
+            * - :py:attr:`~ansys.stk.core.stkx.STKXApplication.connect_authentication_mode`
               - Get or set the authentication mode for connect.
             * - :py:attr:`~ansys.stk.core.stkx.STKXApplication.connect_max_connections`
               - Specify the maximum number of Connect connections to allow.
@@ -81,7 +81,6 @@ Overview
               - Return the version number.
 
 
-
 Import detail
 -------------
 
@@ -99,8 +98,8 @@ Property detail
 
     Allow external connections.
 
-.. py:property:: connect_auth_mode
-    :canonical: ansys.stk.core.stkx.STKXApplication.connect_auth_mode
+.. py:property:: connect_authentication_mode
+    :canonical: ansys.stk.core.stkx.STKXApplication.connect_authentication_mode
     :type: STKXConnectAuthenticationMode
 
     Get or set the authentication mode for connect.
@@ -201,29 +200,8 @@ Property detail
 
     Return the version number.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: execute_command(self, command: str) -> ExecuteCommandResult
     :canonical: ansys.stk.core.stkx.STKXApplication.execute_command
@@ -264,7 +242,6 @@ Method detail
 
         :obj:`~typing.Tuple[bool, str, int, str, bool]`
 
-
 .. py:method:: is_feature_available(self, feature_code: FeatureCodes) -> bool
     :canonical: ansys.stk.core.stkx.STKXApplication.is_feature_available
 
@@ -278,12 +255,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
-
-
-
 
 .. py:method:: set_connect_handler(self, command_id: str, prog_id: str) -> None
     :canonical: ansys.stk.core.stkx.STKXApplication.set_connect_handler
@@ -325,8 +296,6 @@ Method detail
 
         :obj:`~bool`
 
-
-
 .. py:method:: terminate(self) -> None
     :canonical: ansys.stk.core.stkx.STKXApplication.terminate
 
@@ -335,8 +304,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 .. py:method:: use_software_renderer(self) -> None
     :canonical: ansys.stk.core.stkx.STKXApplication.use_software_renderer

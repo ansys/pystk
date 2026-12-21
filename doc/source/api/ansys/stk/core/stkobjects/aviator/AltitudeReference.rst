@@ -5,7 +5,6 @@ AltitudeReference
 
    IntEnum
 
-
 .. py:currentmodule:: AltitudeReference
 
 Overview

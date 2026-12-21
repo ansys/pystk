@@ -5,7 +5,6 @@ TransitionToHoverMode
 
    IntEnum
 
-
 .. py:currentmodule:: TransitionToHoverMode
 
 Overview

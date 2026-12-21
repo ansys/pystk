@@ -65,7 +65,6 @@ Overview
               - Target object used in the access.
 
 
-
 Examples
 --------
 
@@ -241,14 +240,8 @@ Property detail
 
     Target object used in the access.
 
-
 Method detail
 -------------
-
-
-
-
-
 
 .. py:method:: clear_access(self) -> None
     :canonical: ansys.stk.core.stkobjects.Access.clear_access
@@ -268,11 +261,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
-
 .. py:method:: remove_access(self) -> None
     :canonical: ansys.stk.core.stkobjects.Access.remove_access
 
@@ -281,8 +269,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 .. py:method:: specify_access_event_intervals(self, event_interval_list: ITimeToolTimeIntervalList) -> None
     :canonical: ansys.stk.core.stkobjects.Access.specify_access_event_intervals
@@ -327,6 +313,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

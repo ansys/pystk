@@ -49,7 +49,6 @@ Overview
               - Get the collection of transceiver objects.
 
 
-
 Import detail
 -------------
 
@@ -97,11 +96,8 @@ Property detail
 
     Get the collection of transceiver objects.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: construct_analysis(self, analysis_configuration_name: str) -> Analysis
     :canonical: ansys.stk.core.stkrfchannelmodeler.STKRFChannelModeler.construct_analysis
@@ -116,7 +112,6 @@ Method detail
     :Returns:
 
         :obj:`~Analysis`
-
 
 .. py:method:: duplicate_analysis_configuration(self, analysis_configuration: AnalysisConfiguration) -> AnalysisConfiguration
     :canonical: ansys.stk.core.stkrfchannelmodeler.STKRFChannelModeler.duplicate_analysis_configuration
@@ -160,9 +155,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
 .. py:method:: validate_analysis(self, analysis_configuration_name: str) -> ValidationResponse
     :canonical: ansys.stk.core.stkrfchannelmodeler.STKRFChannelModeler.validate_analysis
 
@@ -176,4 +168,5 @@ Method detail
     :Returns:
 
         :obj:`~ValidationResponse`
+
 

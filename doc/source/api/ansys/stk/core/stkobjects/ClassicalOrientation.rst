@@ -28,7 +28,6 @@ Overview
               - Get or set the angle between the angular momentum vector (perpendicular to the plane of the orbit) and the inertial Z axis. Uses Angle Dimension.
 
 
-
 Import detail
 -------------
 

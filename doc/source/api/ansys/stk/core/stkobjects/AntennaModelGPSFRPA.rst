@@ -3,7 +3,7 @@ AntennaModelGPSFRPA
 
 .. py:class:: ansys.stk.core.stkobjects.AntennaModelGPSFRPA
 
-   Bases: :py:class:`~ansys.stk.core.stkobjects.IAntennaModel`, :py:class:`~ansys.stk.core.stkobjects.IComponentInfo`, :py:class:`~ansys.stk.core.stkobjects.ICloneable`
+   Bases: :py:class:`~ansys.stk.core.stkobjects.IAntennaModel`, :py:class:`~ansys.stk.core.stkobjects.IAntennaFarFieldDataPatternSource`, :py:class:`~ansys.stk.core.stkobjects.IComponentInfo`, :py:class:`~ansys.stk.core.stkobjects.ICloneable`
 
    Class defining a GPS FRPA antenna model.
 
@@ -22,7 +22,6 @@ Overview
 
             * - :py:attr:`~ansys.stk.core.stkobjects.AntennaModelGPSFRPA.efficiency`
               - Get or set the efficiency.
-
 
 
 Import detail

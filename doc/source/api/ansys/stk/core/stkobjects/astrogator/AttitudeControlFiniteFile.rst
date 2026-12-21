@@ -28,7 +28,6 @@ Overview
               - Get the full path and name of the attitude file to use.
 
 
-
 Import detail
 -------------
 

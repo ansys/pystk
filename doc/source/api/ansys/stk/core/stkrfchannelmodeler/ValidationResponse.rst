@@ -24,7 +24,6 @@ Overview
               - Get the validation indicator.
 
 
-
 Import detail
 -------------
 

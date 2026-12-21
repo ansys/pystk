@@ -5,7 +5,6 @@ CCSDSTimeSystem
 
    IntEnum
 
-
 .. py:currentmodule:: CCSDSTimeSystem
 
 Overview

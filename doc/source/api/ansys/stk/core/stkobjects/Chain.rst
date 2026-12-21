@@ -41,6 +41,8 @@ Overview
               - Name of the .int file containing the strand access intervals.
             * - :py:attr:`~ansys.stk.core.stkobjects.Chain.allow_duplicate_objects_in_strands`
               - Allow a strand to contain an object more than once.
+            * - :py:attr:`~ansys.stk.core.stkobjects.Chain.allow_platform_revisiting`
+              - Allow revisiting of platforms in a strand.
             * - :py:attr:`~ansys.stk.core.stkobjects.Chain.connections`
               - Get the collection of connections in the chain.
             * - :py:attr:`~ansys.stk.core.stkobjects.Chain.const_constraints_mode`
@@ -65,8 +67,12 @@ Overview
               - Get the 3D graphics properties of the chain.
             * - :py:attr:`~ansys.stk.core.stkobjects.Chain.keep_empty_strands`
               - Allow strands with no access intervals to included in reports.
+            * - :py:attr:`~ansys.stk.core.stkobjects.Chain.limit_number_of_sequential_platform_links`
+              - Limit number of consecutive same platform links in a strand.
             * - :py:attr:`~ansys.stk.core.stkobjects.Chain.max_strand_depth`
               - Maximum number of objects in all strands for the Chain.
+            * - :py:attr:`~ansys.stk.core.stkobjects.Chain.maximum_number_of_sequential_platform_links`
+              - Get or set the maximum number of sequential platform links in a strand.
             * - :py:attr:`~ansys.stk.core.stkobjects.Chain.maximum_time_step`
               - Get or set the maximum sampling step size used when computing the chain. The maximum step size limits the amount of time that is allowed to elapse between sampling of the constraint functions during access computations. Uses Time Dimension.
             * - :py:attr:`~ansys.stk.core.stkobjects.Chain.optimal_strand_opts`
@@ -87,11 +93,10 @@ Overview
               - Get the option used to specify the time period for the chain.
 
 
-
 Examples
 --------
 
-Print the strand intervals of chain object
+Print the strand intervals of the chain object
 
 .. code-block:: python
 
@@ -205,6 +210,12 @@ Property detail
 
     Allow a strand to contain an object more than once.
 
+.. py:property:: allow_platform_revisiting
+    :canonical: ansys.stk.core.stkobjects.Chain.allow_platform_revisiting
+    :type: bool
+
+    Allow revisiting of platforms in a strand.
+
 .. py:property:: connections
     :canonical: ansys.stk.core.stkobjects.Chain.connections
     :type: ChainConnectionCollection
@@ -277,11 +288,23 @@ Property detail
 
     Allow strands with no access intervals to included in reports.
 
+.. py:property:: limit_number_of_sequential_platform_links
+    :canonical: ansys.stk.core.stkobjects.Chain.limit_number_of_sequential_platform_links
+    :type: bool
+
+    Limit number of consecutive same platform links in a strand.
+
 .. py:property:: max_strand_depth
     :canonical: ansys.stk.core.stkobjects.Chain.max_strand_depth
     :type: int
 
     Maximum number of objects in all strands for the Chain.
+
+.. py:property:: maximum_number_of_sequential_platform_links
+    :canonical: ansys.stk.core.stkobjects.Chain.maximum_number_of_sequential_platform_links
+    :type: int
+
+    Get or set the maximum number of sequential platform links in a strand.
 
 .. py:property:: maximum_time_step
     :canonical: ansys.stk.core.stkobjects.Chain.maximum_time_step
@@ -337,14 +360,8 @@ Property detail
 
     Get the option used to specify the time period for the chain.
 
-
 Method detail
 -------------
-
-
-
-
-
 
 .. py:method:: clear_access(self) -> None
     :canonical: ansys.stk.core.stkobjects.Chain.clear_access
@@ -364,29 +381,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 .. py:method:: reset_access_intervals_file(self) -> None
     :canonical: ansys.stk.core.stkobjects.Chain.reset_access_intervals_file
 
@@ -395,7 +389,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: set_access_intervals_file(self, filename: str) -> None
     :canonical: ansys.stk.core.stkobjects.Chain.set_access_intervals_file
@@ -424,12 +417,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
 
 

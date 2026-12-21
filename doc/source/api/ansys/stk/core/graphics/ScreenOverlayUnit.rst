@@ -5,7 +5,6 @@ ScreenOverlayUnit
 
    IntEnum
 
-
 .. py:currentmodule:: ScreenOverlayUnit
 
 Overview

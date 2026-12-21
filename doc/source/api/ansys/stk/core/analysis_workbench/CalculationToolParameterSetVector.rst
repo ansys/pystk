@@ -26,7 +26,6 @@ Overview
               - Get the vector for which representations are computed.
 
 
-
 Import detail
 -------------
 

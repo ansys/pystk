@@ -45,7 +45,6 @@ Overview
               - Get the waveform selection strategy.
 
 
-
 Import detail
 -------------
 
@@ -93,17 +92,8 @@ Property detail
 
     Get the waveform selection strategy.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
 
 .. py:method:: set_activity_type(self, activity_type: RadarActivityType) -> None
     :canonical: ansys.stk.core.stkobjects.RadarAntennaBeam.set_activity_type

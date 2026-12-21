@@ -5,7 +5,6 @@ PRSequence
 
    IntEnum
 
-
 .. py:currentmodule:: PRSequence
 
 Overview

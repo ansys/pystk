@@ -5,7 +5,6 @@ CalculationScalarType
 
    IntEnum
 
-
 .. py:currentmodule:: CalculationScalarType
 
 Overview

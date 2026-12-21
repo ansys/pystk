@@ -5,7 +5,6 @@ ThresholdConvergenceSenseType
 
    IntEnum
 
-
 .. py:currentmodule:: ThresholdConvergenceSenseType
 
 Overview

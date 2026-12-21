@@ -76,7 +76,6 @@ Property detail
 
     Get the width of the raster in pixels.
 
-
 Method detail
 -------------
 
@@ -107,7 +106,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: copy_from_raster(self, raster: IRaster) -> None
     :canonical: ansys.stk.core.graphics.IRaster.copy_from_raster
@@ -164,7 +162,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: rotate(self, angle: float) -> None
     :canonical: ansys.stk.core.graphics.IRaster.rotate

@@ -5,7 +5,6 @@ GeoStationaryDriftRateModel
 
    IntEnum
 
-
 .. py:currentmodule:: GeoStationaryDriftRateModel
 
 Overview

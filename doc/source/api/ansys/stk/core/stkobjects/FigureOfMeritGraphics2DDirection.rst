@@ -5,7 +5,6 @@ FigureOfMeritGraphics2DDirection
 
    IntEnum
 
-
 .. py:currentmodule:: FigureOfMeritGraphics2DDirection
 
 Overview

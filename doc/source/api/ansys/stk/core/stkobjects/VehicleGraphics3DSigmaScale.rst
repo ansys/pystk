@@ -5,7 +5,6 @@ VehicleGraphics3DSigmaScale
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleGraphics3DSigmaScale
 
 Overview

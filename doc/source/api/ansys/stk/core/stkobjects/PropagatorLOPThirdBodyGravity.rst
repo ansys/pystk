@@ -24,7 +24,6 @@ Overview
               - Opt whether to use solar gravity.
 
 
-
 Import detail
 -------------
 

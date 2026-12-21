@@ -42,7 +42,6 @@ Overview
               - Get or set the ultra long range default waveform.
 
 
-
 Import detail
 -------------
 

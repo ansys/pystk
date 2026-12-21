@@ -30,7 +30,6 @@ Overview
               - Specify a reference point which will serve as the starting location for the line along which the grazing point will be computed.
 
 
-
 Import detail
 -------------
 

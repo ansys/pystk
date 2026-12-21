@@ -30,7 +30,6 @@ Overview
               - Opt whether to display South Atlantic Anomaly contours at the satellite's altitude.
 
 
-
 Import detail
 -------------
 

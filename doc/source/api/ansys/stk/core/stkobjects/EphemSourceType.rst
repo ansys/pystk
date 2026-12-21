@@ -5,7 +5,6 @@ EphemSourceType
 
    IntEnum
 
-
 .. py:currentmodule:: EphemSourceType
 
 Overview
@@ -28,7 +27,7 @@ Overview
             * - :py:attr:`~SPICE`
               - SPICE: use the SPICE toolkit to generate ephemeris. Available only if a SPICE ephemeris file (.bsp) has been loaded for the selected planet.
 
-            * - :py:attr:`~JPL_DEVELOPMENTAL_EPHEMERIS`
+            * - :py:attr:`~JPLDE`
               - Default JPL DE file.
 
 

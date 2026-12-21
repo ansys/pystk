@@ -35,7 +35,6 @@ Overview
               - Return the number of points in the selection.
 
 
-
 Import detail
 -------------
 
@@ -59,10 +58,8 @@ Property detail
 
     Return the number of points in the selection.
 
-
 Method detail
 -------------
-
 
 .. py:method:: item(self, index: int) -> CoverageSelectedGridPoint
     :canonical: ansys.stk.core.stkobjects.CoverageGridPointSelection.item

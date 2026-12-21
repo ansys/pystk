@@ -23,7 +23,9 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.StochasticModelParameters.error_threshold`
               - Covariance floor for long term mean used in the Vasicek model.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.StochasticModelParameters.half_life`
-              - Half life value for Gauss Markov stochastic process.
+              - Do not use this property, as it is deprecated. Half-life value for Gauss Markov stochastic process. Value is in seconds.
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.StochasticModelParameters.half_life2`
+              - Half-life value for Gauss Markov stochastic process. Uses Time Dimension.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.StochasticModelParameters.model_type`
               - Type of stochastic model used for SRP correction.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.StochasticModelParameters.process_noise_step`
@@ -32,7 +34,6 @@ Overview
               - Root variance of the initial error in the nominal value.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.StochasticModelParameters.sigma_long_term`
               - Root variance of the initial error in the long term constant value used in the Vasicek model.
-
 
 
 Import detail
@@ -62,7 +63,13 @@ Property detail
     :canonical: ansys.stk.core.stkobjects.astrogator.StochasticModelParameters.half_life
     :type: float
 
-    Half life value for Gauss Markov stochastic process.
+    Do not use this property, as it is deprecated. Half-life value for Gauss Markov stochastic process. Value is in seconds.
+
+.. py:property:: half_life2
+    :canonical: ansys.stk.core.stkobjects.astrogator.StochasticModelParameters.half_life2
+    :type: float
+
+    Half-life value for Gauss Markov stochastic process. Uses Time Dimension.
 
 .. py:property:: model_type
     :canonical: ansys.stk.core.stkobjects.astrogator.StochasticModelParameters.model_type

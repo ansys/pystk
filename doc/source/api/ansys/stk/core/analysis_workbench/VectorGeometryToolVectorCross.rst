@@ -30,7 +30,6 @@ Overview
               - Specify the second of the two vectors which define the vector cross product.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ HoldingDirection
 
    IntEnum
 
-
 .. py:currentmodule:: HoldingDirection
 
 Overview

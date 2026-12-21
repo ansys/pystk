@@ -39,7 +39,6 @@ Overview
               - Represents the time instant if the state is set to explicit.
 
 
-
 Import detail
 -------------
 
@@ -69,10 +68,8 @@ Property detail
 
     Represents the time instant if the state is set to explicit.
 
-
 Method detail
 -------------
-
 
 .. py:method:: set_explicit_time(self, epoch: typing.Any) -> None
     :canonical: ansys.stk.core.analysis_workbench.TimeToolInstantSmartEpoch.set_explicit_time
@@ -101,7 +98,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 

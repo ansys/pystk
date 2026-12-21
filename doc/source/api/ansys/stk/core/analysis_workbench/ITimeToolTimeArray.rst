@@ -48,7 +48,6 @@ Property detail
 
     Return the type of time array.
 
-
 Method detail
 -------------
 

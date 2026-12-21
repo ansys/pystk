@@ -7,12 +7,12 @@ ICatalogRunway
 
 .. py:currentmodule:: ICatalogRunway
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects.aviator import ICatalogRunway
-
 
 

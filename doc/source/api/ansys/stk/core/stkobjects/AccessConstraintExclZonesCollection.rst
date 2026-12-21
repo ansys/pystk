@@ -3,7 +3,7 @@ AccessConstraintExclZonesCollection
 
 .. py:class:: ansys.stk.core.stkobjects.AccessConstraintExclZonesCollection
 
-   Bases: :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`
+   Bases: :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`, :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint2`
 
    Collection of Exclusion Zones used in Exclusion Zone constraint.
 
@@ -55,11 +55,14 @@ Overview
               - Get or set the ExclInterval.
             * - :py:attr:`~ansys.stk.core.stkobjects.AccessConstraintExclZonesCollection.is_plugin`
               - Return true if the access constraint is a plugin.
+            * - :py:attr:`~ansys.stk.core.stkobjects.AccessConstraintExclZonesCollection.max_relative_motion2`
+              - Maximum relative motion used in adaptive sampling. Uses Angle Dimension.
+            * - :py:attr:`~ansys.stk.core.stkobjects.AccessConstraintExclZonesCollection.max_time_step2`
+              - Maximum time step used in adaptive sampling. Uses Time Dimension.
             * - :py:attr:`~ansys.stk.core.stkobjects.AccessConstraintExclZonesCollection.maximum_relative_motion`
-              - Maximum relative motion used in adaptive sampling.
+              - Do not use this property, as it is deprecated. Maximum relative motion used in adaptive sampling. Value is in radians.
             * - :py:attr:`~ansys.stk.core.stkobjects.AccessConstraintExclZonesCollection.maximum_time_step`
-              - Maximum time step used in adaptive sampling.
-
+              - Do not use this property, as it is deprecated. Maximum time step used in adaptive sampling. Value is in seconds.
 
 
 Import detail
@@ -115,18 +118,29 @@ Property detail
 
     Return true if the access constraint is a plugin.
 
+.. py:property:: max_relative_motion2
+    :canonical: ansys.stk.core.stkobjects.AccessConstraintExclZonesCollection.max_relative_motion2
+    :type: float
+
+    Maximum relative motion used in adaptive sampling. Uses Angle Dimension.
+
+.. py:property:: max_time_step2
+    :canonical: ansys.stk.core.stkobjects.AccessConstraintExclZonesCollection.max_time_step2
+    :type: float
+
+    Maximum time step used in adaptive sampling. Uses Time Dimension.
+
 .. py:property:: maximum_relative_motion
     :canonical: ansys.stk.core.stkobjects.AccessConstraintExclZonesCollection.maximum_relative_motion
     :type: float
 
-    Maximum relative motion used in adaptive sampling.
+    Do not use this property, as it is deprecated. Maximum relative motion used in adaptive sampling. Value is in radians.
 
 .. py:property:: maximum_time_step
     :canonical: ansys.stk.core.stkobjects.AccessConstraintExclZonesCollection.maximum_time_step
     :type: float
 
-    Maximum time step used in adaptive sampling.
-
+    Do not use this property, as it is deprecated. Maximum time step used in adaptive sampling. Value is in seconds.
 
 Method detail
 -------------
@@ -153,13 +167,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
-
-
-
 .. py:method:: get_exclusion_zone(self, index: int) -> typing.Tuple[typing.Any, typing.Any, typing.Any, typing.Any]
     :canonical: ansys.stk.core.stkobjects.AccessConstraintExclZonesCollection.get_exclusion_zone
 
@@ -174,7 +181,6 @@ Method detail
 
         :obj:`~typing.Tuple[typing.Any, typing.Any, typing.Any, typing.Any]`
 
-
 .. py:method:: item(self, index: int) -> AccessConstraintLatitudeLongitudeZone
     :canonical: ansys.stk.core.stkobjects.AccessConstraintExclZonesCollection.item
 
@@ -188,10 +194,6 @@ Method detail
     :Returns:
 
         :obj:`~AccessConstraintLatitudeLongitudeZone`
-
-
-
-
 
 .. py:method:: remove_all(self) -> None
     :canonical: ansys.stk.core.stkobjects.AccessConstraintExclZonesCollection.remove_all

@@ -43,7 +43,6 @@ Overview
               - Get or set the thrust for this engine. Uses Force Dimension.
 
 
-
 Import detail
 -------------
 
@@ -79,10 +78,8 @@ Property detail
 
     Get or set the thrust for this engine. Uses Force Dimension.
 
-
 Method detail
 -------------
-
 
 .. py:method:: disable_control_parameter(self, param: ControlEngineConstant) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.EngineConstant.disable_control_parameter
@@ -125,10 +122,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
-
-
 
 

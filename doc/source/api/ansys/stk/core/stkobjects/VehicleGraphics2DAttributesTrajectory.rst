@@ -32,7 +32,6 @@ Overview
               - Opt whether to show the vehicle's trajectory marker.
 
 
-
 Import detail
 -------------
 

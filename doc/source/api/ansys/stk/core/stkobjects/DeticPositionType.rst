@@ -5,7 +5,6 @@ DeticPositionType
 
    IntEnum
 
-
 .. py:currentmodule:: DeticPositionType
 
 Overview

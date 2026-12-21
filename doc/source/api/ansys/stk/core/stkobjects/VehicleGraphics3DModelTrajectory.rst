@@ -34,7 +34,6 @@ Overview
               - Represents the vehicle while traveling along its actual trajectory.
 
 
-
 Import detail
 -------------
 

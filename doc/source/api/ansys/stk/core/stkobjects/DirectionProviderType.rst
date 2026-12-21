@@ -5,7 +5,6 @@ DirectionProviderType
 
    IntEnum
 
-
 .. py:currentmodule:: DirectionProviderType
 
 Overview

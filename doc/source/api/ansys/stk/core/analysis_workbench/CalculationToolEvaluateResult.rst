@@ -24,7 +24,6 @@ Overview
               - The scalar value.
 
 
-
 Import detail
 -------------
 

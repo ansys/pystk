@@ -50,7 +50,6 @@ Property detail
 
     Return a type of the vector object.
 
-
 Method detail
 -------------
 

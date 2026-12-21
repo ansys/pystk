@@ -7,12 +7,12 @@ IVehicleGraphics2DElevation
 
 .. py:currentmodule:: IVehicleGraphics2DElevation
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects import IVehicleGraphics2DElevation
-
 
 

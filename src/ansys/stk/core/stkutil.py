@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -316,6 +316,8 @@ class CoordinateSystem(IntEnum):
     """TrueOfDateRotating: Like the Fixed system, but ignores pole wander. The XY plane is the same as the XY plane of the TrueOfDate system, and the system rotates about the TrueOfDate Z-axis."""
     ECLIPTIC_J2000ICRF = 24
     """EclipticJ2000ICRF: An ecliptic system that is a fixed offset of the ICRF system, found by rotating the ICRF system about its X-axis by the mean obliquity at the J2000 epoch (i.e., 84381.448 arcSecs). The ecliptic plane is the XY-plane of this system."""
+    PRINCIPAL_AXES440 = 25
+    """PrincipalAxes_440."""
 
 CoordinateSystem.UNKNOWN.__doc__ = "Represents coordinate system not supported by the Object Model."
 CoordinateSystem.ALIGNMENT_AT_EPOCH.__doc__ = "Alignment at Epoch: an inertial system coincident with ECF at the Coord Epoch. Often used to specify launch trajectories."
@@ -341,6 +343,7 @@ CoordinateSystem.TRUE_ECLIPTIC_OF_DATE.__doc__ = "The true ecliptic system, eval
 CoordinateSystem.PRINCIPAL_AXES430.__doc__ = "PrincipalAxes_430."
 CoordinateSystem.TRUE_OF_DATE_ROTATING.__doc__ = "TrueOfDateRotating: Like the Fixed system, but ignores pole wander. The XY plane is the same as the XY plane of the TrueOfDate system, and the system rotates about the TrueOfDate Z-axis."
 CoordinateSystem.ECLIPTIC_J2000ICRF.__doc__ = "EclipticJ2000ICRF: An ecliptic system that is a fixed offset of the ICRF system, found by rotating the ICRF system about its X-axis by the mean obliquity at the J2000 epoch (i.e., 84381.448 arcSecs). The ecliptic plane is the XY-plane of this system."
+CoordinateSystem.PRINCIPAL_AXES440.__doc__ = "PrincipalAxes_440."
 
 agcls.AgTypeNameMap["CoordinateSystem"] = CoordinateSystem
 
@@ -1991,7 +1994,7 @@ class UnitPreferencesUnit(SupportsDeleteCallback):
             "marshallers" : (agmarshall.InterfaceOutArg,) }
     @property
     def dimension(self) -> "UnitPreferencesDimension":
-        """Return the Dimension for this unit."""
+        """Return the dimension for this unit."""
         return self._intf.get_property(UnitPreferencesUnit._metadata, UnitPreferencesUnit._get_dimension_metadata)
 
     _property_names[full_name] = "full_name"
@@ -2136,7 +2139,7 @@ class UnitPreferencesDimension(SupportsDeleteCallback):
             "marshallers" : (agmarshall.BStrArg,) }
     @property
     def name(self) -> str:
-        """Return the current Dimension's full name."""
+        """Return the current dimension's full name."""
         return self._intf.get_property(UnitPreferencesDimension._metadata, UnitPreferencesDimension._get_name_metadata)
 
     _get_available_units_metadata = { "offset" : _get_available_units_method_offset,
@@ -2144,7 +2147,7 @@ class UnitPreferencesDimension(SupportsDeleteCallback):
             "marshallers" : (agmarshall.InterfaceOutArg,) }
     @property
     def available_units(self) -> "UnitPreferencesUnitCollection":
-        """Return collection of Units."""
+        """Return collection of units."""
         return self._intf.get_property(UnitPreferencesDimension._metadata, UnitPreferencesDimension._get_available_units_metadata)
 
     _get_current_unit_metadata = { "offset" : _get_current_unit_method_offset,
@@ -2159,7 +2162,7 @@ class UnitPreferencesDimension(SupportsDeleteCallback):
             "arg_types" : (agcom.BSTR,),
             "marshallers" : (agmarshall.BStrArg,) }
     def set_current_unit(self, unit_abbrv:str) -> None:
-        """Set the Unit for this simple dimension."""
+        """Set the unit for this simple dimension."""
         return self._intf.invoke(UnitPreferencesDimension._metadata, UnitPreferencesDimension._set_current_unit_metadata, unit_abbrv)
 
     _property_names[identifier] = "identifier"
@@ -2225,7 +2228,7 @@ class UnitPreferencesDimensionCollection(SupportsDeleteCallback):
             "arg_types" : (agcom.Variant, POINTER(agcom.PVOID),),
             "marshallers" : (agmarshall.VariantArg, agmarshall.InterfaceOutArg,) }
     def item(self, index_or_name:typing.Any) -> "UnitPreferencesDimension":
-        """Return an UnitPreferencesDimension given a Dimension name or an index."""
+        """Return an UnitPreferencesDimension given a dimension name or an index."""
         return self._intf.invoke(UnitPreferencesDimensionCollection._metadata, UnitPreferencesDimensionCollection._item_metadata, index_or_name, OutArg())
 
     _get_count_metadata = { "offset" : _get_count_method_offset,
@@ -2240,14 +2243,14 @@ class UnitPreferencesDimensionCollection(SupportsDeleteCallback):
             "arg_types" : (agcom.BSTR, agcom.BSTR,),
             "marshallers" : (agmarshall.BStrArg, agmarshall.BStrArg,) }
     def set_current_unit(self, dimension:str, unit_abbrv:str) -> None:
-        """Return the Current unit for a Dimension."""
+        """Set the current unit for a dimension."""
         return self._intf.invoke(UnitPreferencesDimensionCollection._metadata, UnitPreferencesDimensionCollection._set_current_unit_metadata, dimension, unit_abbrv)
 
     _get_current_unit_abbrv_metadata = { "offset" : _get_current_unit_abbrv_method_offset,
             "arg_types" : (agcom.Variant, POINTER(agcom.BSTR),),
             "marshallers" : (agmarshall.VariantArg, agmarshall.BStrArg,) }
     def get_current_unit_abbrv(self, index_or_dim_name:typing.Any) -> str:
-        """Return the Current Unit for a Dimension."""
+        """Return the current unit for a dimension."""
         return self._intf.invoke(UnitPreferencesDimensionCollection._metadata, UnitPreferencesDimensionCollection._get_current_unit_abbrv_metadata, index_or_dim_name, OutArg())
 
     _get_mission_elapsed_time_metadata = { "offset" : _get_mission_elapsed_time_method_offset,
@@ -2292,7 +2295,7 @@ class UnitPreferencesDimensionCollection(SupportsDeleteCallback):
             "arg_types" : (),
             "marshallers" : () }
     def reset_units(self) -> None:
-        """Reset the unitpreferences to the Default units."""
+        """Reset the unit preferences to the default units."""
         return self._intf.invoke(UnitPreferencesDimensionCollection._metadata, UnitPreferencesDimensionCollection._reset_units_metadata, )
 
     _get_item_by_index_metadata = { "offset" : _get_item_by_index_method_offset,
@@ -2544,7 +2547,7 @@ class Quantity(SupportsDeleteCallback):
             "marshallers" : (agmarshall.BStrArg,) }
     @property
     def unit(self) -> str:
-        """Get the current Unit abbreviation."""
+        """Get the current unit abbreviation."""
         return self._intf.get_property(Quantity._metadata, Quantity._get_unit_metadata)
 
     _convert_to_unit_metadata = { "offset" : _convert_to_unit_method_offset,
@@ -2752,7 +2755,7 @@ class Date(SupportsDeleteCallback):
             "arg_types" : (agcom.PVOID, POINTER(agcom.PVOID),),
             "marshallers" : (agmarshall.InterfaceInArg("Date"), agmarshall.InterfaceOutArg,) }
     def span(self, date:"Date") -> "Quantity":
-        """Subtracts the value from the Date interface and returns an IAgQuantity."""
+        """Subtracts the value from the Date interface and returns an Quantity."""
         return self._intf.invoke(Date._metadata, Date._span_metadata, date, OutArg())
 
     _property_names[ole_date] = "ole_date"

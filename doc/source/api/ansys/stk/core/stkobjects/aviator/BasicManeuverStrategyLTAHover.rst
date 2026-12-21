@@ -46,7 +46,6 @@ Overview
               - Get or set the option to use a magentic heading for the absolute heading mode.
 
 
-
 Import detail
 -------------
 

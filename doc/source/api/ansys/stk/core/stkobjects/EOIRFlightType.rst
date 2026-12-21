@@ -5,7 +5,6 @@ EOIRFlightType
 
    IntEnum
 
-
 .. py:currentmodule:: EOIRFlightType
 
 Overview

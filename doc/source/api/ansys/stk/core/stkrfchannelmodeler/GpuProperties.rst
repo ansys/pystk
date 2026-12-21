@@ -32,7 +32,6 @@ Overview
               - Get the GPU speed in MHz.
 
 
-
 Import detail
 -------------
 

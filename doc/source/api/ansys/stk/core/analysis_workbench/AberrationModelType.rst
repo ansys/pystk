@@ -5,7 +5,6 @@ AberrationModelType
 
    IntEnum
 
-
 .. py:currentmodule:: AberrationModelType
 
 Overview

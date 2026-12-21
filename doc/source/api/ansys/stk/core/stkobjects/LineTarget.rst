@@ -34,7 +34,6 @@ Overview
               - Get the points table, which displays a summary of the latitude and longitude values for each point, and indicates which point is currently defined as the anchor point.
 
 
-
 Examples
 --------
 

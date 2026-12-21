@@ -5,7 +5,6 @@ TIREMPolarizationType
 
    IntEnum
 
-
 .. py:currentmodule:: TIREMPolarizationType
 
 Overview

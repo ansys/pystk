@@ -35,7 +35,6 @@ Overview
               - Get the list of pointable model elements.
 
 
-
 Import detail
 -------------
 
@@ -52,7 +51,6 @@ Property detail
     :type: Graphics3DPointableElementsCollection
 
     Get the list of pointable model elements.
-
 
 Method detail
 -------------
@@ -93,7 +91,6 @@ Method detail
 
         :obj:`~None`
 
-
 .. py:method:: remove_interval(self, attach_point_name: str, target_name: str) -> None
     :canonical: ansys.stk.core.stkobjects.Graphics3DModelPointing.remove_interval
 
@@ -109,4 +106,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

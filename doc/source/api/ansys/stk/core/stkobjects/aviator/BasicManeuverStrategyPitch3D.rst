@@ -34,7 +34,6 @@ Overview
               - Get or set the vehicle's wind force effective area.
 
 
-
 Import detail
 -------------
 

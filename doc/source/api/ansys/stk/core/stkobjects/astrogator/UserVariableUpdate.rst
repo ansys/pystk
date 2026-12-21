@@ -43,7 +43,6 @@ Overview
               - Update value of the user variable.
 
 
-
 Import detail
 -------------
 
@@ -85,10 +84,8 @@ Property detail
 
     Update value of the user variable.
 
-
 Method detail
 -------------
-
 
 .. py:method:: disable_control_parameter(self) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.UserVariableUpdate.disable_control_parameter
@@ -116,10 +113,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
-
-
 
 

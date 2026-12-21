@@ -39,7 +39,6 @@ Overview
               - Return the number of elements in a collection.
 
 
-
 Import detail
 -------------
 
@@ -63,7 +62,6 @@ Property detail
 
     Return the number of elements in a collection.
 
-
 Method detail
 -------------
 
@@ -82,7 +80,6 @@ Method detail
     :Returns:
 
         :obj:`~AttitudeScheduleTimesElement`
-
 
 .. py:method:: item(self, index: int) -> AttitudeScheduleTimesElement
     :canonical: ansys.stk.core.stkobjects.VehicleTargetPointingIntervalCollection.item

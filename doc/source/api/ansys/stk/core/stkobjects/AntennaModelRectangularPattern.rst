@@ -3,7 +3,7 @@ AntennaModelRectangularPattern
 
 .. py:class:: ansys.stk.core.stkobjects.AntennaModelRectangularPattern
 
-   Bases: :py:class:`~ansys.stk.core.stkobjects.IAntennaModel`, :py:class:`~ansys.stk.core.stkobjects.IComponentInfo`, :py:class:`~ansys.stk.core.stkobjects.ICloneable`
+   Bases: :py:class:`~ansys.stk.core.stkobjects.IAntennaModel`, :py:class:`~ansys.stk.core.stkobjects.IAntennaFarFieldDataPatternSource`, :py:class:`~ansys.stk.core.stkobjects.IComponentInfo`, :py:class:`~ansys.stk.core.stkobjects.ICloneable`
 
    Class defining a rectangular pattern antenna model.
 
@@ -28,7 +28,6 @@ Overview
               - Get or set the side-lobe gain.
             * - :py:attr:`~ansys.stk.core.stkobjects.AntennaModelRectangularPattern.theta_angle`
               - Get or set the theta angle.
-
 
 
 Import detail

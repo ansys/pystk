@@ -32,7 +32,6 @@ Overview
               - Set the offset with respect to current time to define the stop of the sliding window, used when over time volume is set to Sliding Window.
 
 
-
 Import detail
 -------------
 

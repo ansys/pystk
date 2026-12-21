@@ -5,7 +5,6 @@ ResultVectorRequestType
 
    IntEnum
 
-
 .. py:currentmodule:: ResultVectorRequestType
 
 Overview

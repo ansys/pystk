@@ -7,12 +7,12 @@ IConstellationConstraintRestriction
 
 .. py:currentmodule:: IConstellationConstraintRestriction
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects import IConstellationConstraintRestriction
-
 
 

@@ -30,7 +30,6 @@ Overview
               - Get the facet tileset uri.
 
 
-
 Import detail
 -------------
 

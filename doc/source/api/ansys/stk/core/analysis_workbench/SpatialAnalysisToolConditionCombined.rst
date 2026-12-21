@@ -43,7 +43,6 @@ Overview
               - Return the spatial condition vector size.
 
 
-
 Import detail
 -------------
 
@@ -67,12 +66,8 @@ Property detail
 
     Return the spatial condition vector size.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: get_all_conditions(self) -> list
     :canonical: ansys.stk.core.analysis_workbench.SpatialAnalysisToolConditionCombined.get_all_conditions
@@ -140,4 +135,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

@@ -48,7 +48,6 @@ Overview
               - Get the Z component of the velocity vector.
 
 
-
 Import detail
 -------------
 

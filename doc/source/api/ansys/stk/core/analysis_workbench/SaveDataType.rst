@@ -5,7 +5,6 @@ SaveDataType
 
    IntEnum
 
-
 .. py:currentmodule:: SaveDataType
 
 Overview

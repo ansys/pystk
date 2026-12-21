@@ -5,7 +5,6 @@ Formulation
 
    IntEnum
 
-
 .. py:currentmodule:: Formulation
 
 Overview

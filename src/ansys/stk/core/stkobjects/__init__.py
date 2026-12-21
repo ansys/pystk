@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -43,30 +43,32 @@ __all__ = ["AberrationType", "Access", "AccessAdvancedSettings", "AccessAllowedT
 "AntennaContourGain", "AntennaContourGraphics", "AntennaContourLevel", "AntennaContourLevelCollection",
 "AntennaContourRIP", "AntennaContourSpectralFluxDensity", "AntennaContourType", "AntennaControl",
 "AntennaControlReferenceType", "AntennaGraphics", "AntennaGraphics3D", "AntennaGraphicsCoordinateSystem",
-"AntennaHFSSDesign", "AntennaHFSSDesignHelixQuadrifilarShort", "AntennaHFSSDesignHelixTurnDirection",
-"AntennaHFSSDesignSlotGap", "AntennaHFSSDesignStatus", "AntennaHFSSDesignType", "AntennaHFSSDesignWireDipole",
-"AntennaHFSSDesignWireMonopole", "AntennaModel", "AntennaModelANSYSffdFormat", "AntennaModelApertureCircularBessel",
-"AntennaModelApertureCircularBesselEnvelope", "AntennaModelApertureCircularCosine",
-"AntennaModelApertureCircularCosinePedestal", "AntennaModelApertureCircularCosineSquared",
-"AntennaModelApertureCircularCosineSquaredPedestal", "AntennaModelApertureCircularSincIntegerPower",
-"AntennaModelApertureCircularSincRealPower", "AntennaModelApertureCircularUniform",
-"AntennaModelApertureRectangularCosine", "AntennaModelApertureRectangularCosinePedestal",
-"AntennaModelApertureRectangularCosineSquared", "AntennaModelApertureRectangularCosineSquaredPedestal",
-"AntennaModelApertureRectangularSincIntegerPower", "AntennaModelApertureRectangularSincRealPower",
-"AntennaModelApertureRectangularUniform", "AntennaModelCosecantSquared", "AntennaModelCosecantSquaredSidelobeType",
-"AntennaModelDipole", "AntennaModelElevationAzimuthCuts", "AntennaModelExternal", "AntennaModelGIMROC",
-"AntennaModelGPSFRPA", "AntennaModelGPSGlobal", "AntennaModelGaussian", "AntennaModelHFSSDesign", "AntennaModelHelix",
-"AntennaModelHemispherical", "AntennaModelHfssEepArray", "AntennaModelIEEE1979", "AntennaModelITUBO1213CoPolar",
-"AntennaModelITUBO1213CrossPolar", "AntennaModelITUF1245", "AntennaModelITUS1528R12Circular",
-"AntennaModelITUS1528R12Rectangular", "AntennaModelITUS1528R13", "AntennaModelITUS465", "AntennaModelITUS580",
-"AntennaModelITUS672Circular", "AntennaModelITUS672Rectangular", "AntennaModelITUS731", "AntennaModelInputType",
-"AntennaModelIntelSat", "AntennaModelIsotropic", "AntennaModelOpticalGaussian", "AntennaModelOpticalSimple",
-"AntennaModelParabolic", "AntennaModelPencilBeam", "AntennaModelPhasedArray", "AntennaModelRectangularPattern",
-"AntennaModelRemcomUanFormat", "AntennaModelScriptPlugin", "AntennaModelSquareHorn", "AntennaModelTicraGRASPFormat",
-"AntennaModelType", "AntennaNoiseTemperature", "AntennaSystem", "AntennaVolumeGraphics", "AntennaVolumeLevel",
-"AntennaVolumeLevelCollection", "AreaTarget", "AreaTargetCommonTasks", "AreaTargetGraphics", "AreaTargetGraphics3D",
-"AreaType", "AreaTypeEllipse", "AreaTypePattern", "AreaTypePatternCollection", "AtmosphericAbsorptionModel",
-"AtmosphericAbsorptionModelCOMPlugin", "AtmosphericAbsorptionModelGraphics3DACAP",
+"AntennaHFSSDesign", "AntennaHFSSDesignBladeMonopole", "AntennaHFSSDesignHelixQuadrifilarShort",
+"AntennaHFSSDesignHelixTurnDirection", "AntennaHFSSDesignSlotGap", "AntennaHFSSDesignStatus", "AntennaHFSSDesignType",
+"AntennaHFSSDesignWireDipole", "AntennaHFSSDesignWireMonopole", "AntennaModel", "AntennaModelANSYSffdFormat",
+"AntennaModelApertureCircularBessel", "AntennaModelApertureCircularBesselEnvelope",
+"AntennaModelApertureCircularCosine", "AntennaModelApertureCircularCosinePedestal",
+"AntennaModelApertureCircularCosineSquared", "AntennaModelApertureCircularCosineSquaredPedestal",
+"AntennaModelApertureCircularSincIntegerPower", "AntennaModelApertureCircularSincRealPower",
+"AntennaModelApertureCircularUniform", "AntennaModelApertureRectangularCosine",
+"AntennaModelApertureRectangularCosinePedestal", "AntennaModelApertureRectangularCosineSquared",
+"AntennaModelApertureRectangularCosineSquaredPedestal", "AntennaModelApertureRectangularSincIntegerPower",
+"AntennaModelApertureRectangularSincRealPower", "AntennaModelApertureRectangularUniform", "AntennaModelCosecantSquared",
+"AntennaModelCosecantSquaredSidelobeType", "AntennaModelDipole", "AntennaModelElevationAzimuthCuts",
+"AntennaModelExternal", "AntennaModelGIMROC", "AntennaModelGPSFRPA", "AntennaModelGPSGlobal", "AntennaModelGaussian",
+"AntennaModelHFSSDesign", "AntennaModelHelix", "AntennaModelHemispherical", "AntennaModelHfssEepArray",
+"AntennaModelIEEE1979", "AntennaModelITUBO1213CoPolar", "AntennaModelITUBO1213CrossPolar", "AntennaModelITUF1245",
+"AntennaModelITUS1528R12Circular", "AntennaModelITUS1528R12Rectangular", "AntennaModelITUS1528R13",
+"AntennaModelITUS465", "AntennaModelITUS580", "AntennaModelITUS672Circular", "AntennaModelITUS672Rectangular",
+"AntennaModelITUS731", "AntennaModelInputType", "AntennaModelIntelSat", "AntennaModelIsotropic",
+"AntennaModelOpticalGaussian", "AntennaModelOpticalSimple", "AntennaModelParabolic", "AntennaModelPencilBeam",
+"AntennaModelPhasedArray", "AntennaModelRectangularPattern", "AntennaModelRemcomUanFormat", "AntennaModelScriptPlugin",
+"AntennaModelSquareHorn", "AntennaModelTicraGRASPFormat", "AntennaModelType", "AntennaNoiseTemperature",
+"AntennaSystem", "AntennaVolumeColoringMethodColorRamp", "AntennaVolumeColoringMethodType", "AntennaVolumeGenerator",
+"AntennaVolumeGraphics", "AntennaVolumeGridDefinitionMethodPolar", "AntennaVolumeGridDefinitionMethodType",
+"AntennaVolumeLevel", "AntennaVolumeLevelCollection", "AreaTarget", "AreaTargetCommonTasks", "AreaTargetGraphics",
+"AreaTargetGraphics3D", "AreaType", "AreaTypeEllipse", "AreaTypePattern", "AreaTypePatternCollection",
+"AtmosphericAbsorptionModel", "AtmosphericAbsorptionModelCOMPlugin", "AtmosphericAbsorptionModelGraphics3DACAP",
 "AtmosphericAbsorptionModelITURP676Version13", "AtmosphericAbsorptionModelITURP676Version9",
 "AtmosphericAbsorptionModelScriptPlugin", "AtmosphericAbsorptionModelSimpleSatcom",
 "AtmosphericAbsorptionModelTIREM550", "AtmosphericAbsorptionModelTIREM630", "AtmosphericAbsorptionModelType",
@@ -83,23 +85,24 @@ __all__ = ["AberrationType", "Access", "AccessAdvancedSettings", "AccessAllowedT
 "BeamformerDolphChebyshev", "BeamformerHamming", "BeamformerHann", "BeamformerMVDR", "BeamformerRaisedCosine",
 "BeamformerRaisedCosineSquared", "BeamformerScript", "BeamformerTaylor", "BeamformerType", "BeamformerUniform",
 "BeerBouguerLambertLawLayer", "BeerBouguerLambertLawLayerCollection", "BorderWallUpperLowerEdgeAltitudeReference",
-"BoresightType", "BuildHeightReferenceMethod", "BuildingHeightUnit", "CCSDSDateFormat", "CCSDSEphemerisFormatType",
-"CCSDSReferenceFrame", "CCSDSTimeSystem", "CentralBody", "CentralBodyCollection", "CentralBodyEllipsoid",
-"CentralBodyTerrainCollection", "CentralBodyTerrainCollectionElement", "Chain", "ChainAnalysisOptions",
-"ChainConnection", "ChainConnectionCollection", "ChainConstellationConstraintsMode", "ChainConstraints",
-"ChainCoverageAssetMode", "ChainGraphics", "ChainGraphics2DAnimation", "ChainGraphics2DNetworkDataMode",
-"ChainGraphics2DStatic", "ChainGraphics3D", "ChainOptimalStrandCalculationScalarMetricType",
-"ChainOptimalStrandCompareStrandsType", "ChainOptimalStrandLinkCompareType", "ChainOptimalStrandMetricType",
-"ChainOptimalStrandOpts", "ChainParentPlatformRestriction", "ChainStrandAnalysisComputeType", "ChainStrandAnalysisOpts",
-"ChainTimePeriod", "ChainTimePeriodType", "ChainUserSpecifiedTimePeriod", "CircularApertureInputType",
-"ClassicalLocation", "ClassicalLocationArgumentOfLatitude", "ClassicalLocationEccentricAnomaly",
-"ClassicalLocationMeanAnomaly", "ClassicalLocationTimePastAscendingNode", "ClassicalLocationTimePastPerigee",
-"ClassicalLocationTrueAnomaly", "ClassicalOrientation", "ClassicalSizeShape", "ClassicalSizeShapeAltitude",
-"ClassicalSizeShapeMeanMotion", "ClassicalSizeShapePeriod", "ClassicalSizeShapeRadius",
-"ClassicalSizeShapeSemimajorAxis", "CloudsAndFogFadingLossModel", "CloudsAndFogFadingLossModelP840Version6",
-"CloudsAndFogFadingLossModelP840Version7", "CloudsAndFogFadingLossModelType", "CloudsAndFogLiquidWaterChoiceType",
-"CommRadCartesianLocation", "CommRadComplexNumber", "CommRadComplexNumberCollection", "CommRadPluginConfiguration",
-"CommSystem", "CommSystemAccessEventDetection", "CommSystemAccessEventDetectionSamplesOnly",
+"BoresightGraphics", "BoresightType", "BuildHeightReferenceMethod", "BuildingHeightUnit", "CCSDSDateFormat",
+"CCSDSEphemerisFormatType", "CCSDSReferenceFrame", "CCSDSTimeSystem", "CentralBody", "CentralBodyCollection",
+"CentralBodyEllipsoid", "CentralBodyTerrainCollection", "CentralBodyTerrainCollectionElement", "Chain",
+"ChainAnalysisOptions", "ChainConnection", "ChainConnectionCollection", "ChainConstellationConstraintsMode",
+"ChainConstraints", "ChainCoverageAssetMode", "ChainGraphics", "ChainGraphics2DAnimation",
+"ChainGraphics2DNetworkDataMode", "ChainGraphics2DStatic", "ChainGraphics3D", "ChainNetworkThroughputType",
+"ChainOptimalStrandCalculationScalarMetricType", "ChainOptimalStrandCompareStrandsType",
+"ChainOptimalStrandLinkCompareType", "ChainOptimalStrandMetricType", "ChainOptimalStrandOpts",
+"ChainParentPlatformRestriction", "ChainStrandAnalysisComputeType", "ChainStrandAnalysisOpts", "ChainTimePeriod",
+"ChainTimePeriodType", "ChainUserSpecifiedTimePeriod", "CircularApertureInputType", "ClassicalLocation",
+"ClassicalLocationArgumentOfLatitude", "ClassicalLocationEccentricAnomaly", "ClassicalLocationMeanAnomaly",
+"ClassicalLocationTimePastAscendingNode", "ClassicalLocationTimePastPerigee", "ClassicalLocationTrueAnomaly",
+"ClassicalOrientation", "ClassicalSizeShape", "ClassicalSizeShapeAltitude", "ClassicalSizeShapeMeanMotion",
+"ClassicalSizeShapePeriod", "ClassicalSizeShapeRadius", "ClassicalSizeShapeSemimajorAxis",
+"CloudsAndFogFadingLossModel", "CloudsAndFogFadingLossModelP840Version6", "CloudsAndFogFadingLossModelP840Version7",
+"CloudsAndFogFadingLossModelType", "CloudsAndFogLiquidWaterChoiceType", "CommRadCartesianLocation",
+"CommRadComplexNumber", "CommRadComplexNumberCollection", "CommRadPluginConfiguration", "CommSystem",
+"CommSystemAccessEventDetection", "CommSystemAccessEventDetectionSamplesOnly",
 "CommSystemAccessEventDetectionSubsample", "CommSystemAccessEventDetectionType", "CommSystemAccessOptions",
 "CommSystemAccessSamplingMethod", "CommSystemAccessSamplingMethodAdaptive", "CommSystemAccessSamplingMethodFixed",
 "CommSystemAccessSamplingMethodType", "CommSystemConstrainingRole", "CommSystemGraphics", "CommSystemGraphics3D",
@@ -174,42 +177,45 @@ __all__ = ["AberrationType", "Access", "AccessAdvancedSettings", "AccessAllowedT
 "FigureOfMeritMethod", "FigureOfMeritNavigationAccuracyMethod", "FigureOfMeritNavigationAccuracyMethodConstant",
 "FigureOfMeritNavigationAccuracyMethodElevationAngle", "FigureOfMeritNavigationComputeType",
 "FigureOfMeritSatisfaction", "FigureOfMeritSatisfactionType", "FigureOfMeritUncertainties",
-"FrequencySpecificationType", "GPSAttitudeModelType", "GPSReferenceWeek", "GeodeticSize", "GeometricElementType",
-"Graphics2DRangeContours", "Graphics3DACAPCoefficientDataType", "Graphics3DACAPSolarActivityConfigurationType",
-"Graphics3DArticulationFile", "Graphics3DAzElMask", "Graphics3DBorderWall", "Graphics3DDataDisplayCollection",
-"Graphics3DDataDisplayElement", "Graphics3DDetailThreshold", "Graphics3DFontSize", "Graphics3DFormat",
-"Graphics3DLabelSwapDistance", "Graphics3DLabelSwapDistanceType", "Graphics3DLocation", "Graphics3DMarker",
-"Graphics3DMarkerFile", "Graphics3DMarkerOrientation", "Graphics3DMarkerOriginType", "Graphics3DMarkerShape",
-"Graphics3DModelArticulation", "Graphics3DModelCollection", "Graphics3DModelFile", "Graphics3DModelItem",
-"Graphics3DModelPointing", "Graphics3DModelTransformation", "Graphics3DModelTransformationCollection",
-"Graphics3DModelglTFImageBased", "Graphics3DOffset", "Graphics3DOffsetAttachment", "Graphics3DOffsetLabel",
-"Graphics3DOffsetRotate", "Graphics3DOffsetTransformation", "Graphics3DPointableElementsCollection",
-"Graphics3DPointableElementsElement", "Graphics3DRangeContours", "Graphics3DReferenceAngle", "Graphics3DReferenceAxes",
-"Graphics3DReferencePlane", "Graphics3DReferencePoint", "Graphics3DReferenceVector",
-"Graphics3DReferenceVectorGeometryToolComponentCollection", "Graphics3DVaporTrail", "Graphics3DVector",
-"Graphics3DXOrigin", "Graphics3DYOrigin", "GroundVehicle", "GroundVehicleExportTools", "GroundVehicleGraphics",
-"GroundVehicleGraphics3D", "HFSSFarFieldDataGainType", "HelpContextIdentifierType", "IAccessAdvanced",
-"IAccessConstraint", "IAccessConstraintMinMaxBase", "IAccessInterval", "IAnimation", "IAntennaBeam",
-"IAntennaBeamSelectionStrategy", "IAntennaContour", "IAntennaHFSSDesign", "IAntennaModel", "IAntennaModelOpticalSimple",
-"IAreaTypeData", "IAtmosphericAbsorptionModel", "IAtmosphericAbsorptionModelTIREM", "IAtmosphericTurbulenceModel",
-"IAzElMaskData", "IBeamformer", "ICelestialBodyInformation", "ICelestialBodyInformationCollection", "IChainTimePeriod",
-"IClassicalLocation", "IClassicalSizeShape", "ICloneable", "ICloudsAndFogFadingLossModel",
-"ICommSystemAccessEventDetection", "ICommSystemAccessSamplingMethod", "ICommSystemLinkSelectionCriteria",
-"IComponentInfo", "IComponentLinkEmbedControl", "IConstellationConstraintRestriction", "ICoverageBounds",
-"ICoverageResolution", "IDataProvider", "IDataProviderInfo", "IDelaunayActionVariable", "IDemodulatorModel",
-"IDirectionProvider", "IDisplayDistance", "IDisplayTime", "IDisplayTimesData", "IEOIR", "IEOIRShapeObject",
-"IElementConfiguration", "IElementConfigurationPolygon", "IEventDetectionStrategy", "IFigureOfMeritDefinition",
-"IFigureOfMeritDefinitionCompute", "IFigureOfMeritDefinitionData", "IFigureOfMeritDefinitionDilutionOfPrecision",
-"IFigureOfMeritDefinitionResponseTime", "IFigureOfMeritGraphics2DAttributes", "IFigureOfMeritGraphics2DContours",
-"IFigureOfMeritNavigationAccuracyMethod", "IFlightPathAngle", "IGeodeticSize", "IGraphics3DMarkerData",
-"IGraphics3DModel", "IGraphics3DModelData", "IGraphics3DReferenceAnalysisWorkbenchComponent", "IGreatArcGraphics",
-"IGreatArcGraphics3D", "IGreatArcVehicle", "IGroundLocation", "IGroundLocationGraphics", "IGroundLocationGraphics3D",
-"IIonosphericFadingLossModel", "ILaserAtmosphericLossModel", "ILaserTroposphericScintillationLossModel",
-"ILatitudeLongitudeAltitudePosition", "ILifetimeInformation", "IModulatorModel", "IModulatorModelScriptPlugin",
-"IOrbitDisplayData", "IOrientationAscNode", "IPointingStrategy", "IPolarization", "IPolarizationCrossPolLeakage",
-"IPolarizationElliptical", "IPolarizationHorizontal", "IPolarizationLinear", "IPolarizationVertical",
-"IPositionSourceData", "IPropagator", "IPropagatorSGP4LoadData", "IProvideSpatialInfo", "IRFFilterModel",
-"IRadarActivity", "IRadarContinuousWaveAnalysisMode", "IRadarCrossSectionComputeStrategy", "IRadarModeBistaticReceiver",
+"FrequencySpecificationType", "GPSAttitudeModelType", "GPSAttitudeModelType2", "GPSReferenceWeek", "GeodeticSize",
+"GeometricElementType", "Graphics2DRangeContours", "Graphics3DACAPCoefficientDataType",
+"Graphics3DACAPSolarActivityConfigurationType", "Graphics3DArticulationFile", "Graphics3DAzElMask",
+"Graphics3DBorderWall", "Graphics3DDataDisplayCollection", "Graphics3DDataDisplayElement", "Graphics3DDetailThreshold",
+"Graphics3DFontSize", "Graphics3DFormat", "Graphics3DLabelSwapDistance", "Graphics3DLabelSwapDistanceType",
+"Graphics3DLocation", "Graphics3DMarker", "Graphics3DMarkerFile", "Graphics3DMarkerOrientation",
+"Graphics3DMarkerOriginType", "Graphics3DMarkerShape", "Graphics3DModelArticulation", "Graphics3DModelCollection",
+"Graphics3DModelFile", "Graphics3DModelItem", "Graphics3DModelPointing", "Graphics3DModelTransformation",
+"Graphics3DModelTransformationCollection", "Graphics3DModelglTFImageBased", "Graphics3DOffset",
+"Graphics3DOffsetAttachment", "Graphics3DOffsetLabel", "Graphics3DOffsetRotate", "Graphics3DOffsetTransformation",
+"Graphics3DPointableElementsCollection", "Graphics3DPointableElementsElement", "Graphics3DRangeContours",
+"Graphics3DReferenceAngle", "Graphics3DReferenceAxes", "Graphics3DReferencePlane", "Graphics3DReferencePoint",
+"Graphics3DReferenceVector", "Graphics3DReferenceVectorGeometryToolComponentCollection", "Graphics3DVaporTrail",
+"Graphics3DVector", "Graphics3DXOrigin", "Graphics3DYOrigin", "GroundVehicle", "GroundVehicleExportTools",
+"GroundVehicleGraphics", "GroundVehicleGraphics3D", "HFSSFarFieldDataGainType", "HelpContextIdentifierType",
+"IAccessAdvanced", "IAccessConstraint", "IAccessConstraint2", "IAccessConstraintMinMaxBase", "IAccessInterval",
+"IAnimation", "IAntennaBeam", "IAntennaBeamSelectionStrategy", "IAntennaContour", "IAntennaFarFieldDataPatternSource",
+"IAntennaHFSSDesign", "IAntennaModel", "IAntennaModelOpticalSimple", "IAntennaVolumeColoringMethod",
+"IAntennaVolumeGeneratorFactory", "IAntennaVolumeGridDefinitionMethod", "IAreaTypeData", "IAtmosphericAbsorptionModel",
+"IAtmosphericAbsorptionModelTIREM", "IAtmosphericTurbulenceModel", "IAzElMaskData", "IBeamformer",
+"ICelestialBodyInformation", "ICelestialBodyInformationCollection", "IChainTimePeriod", "IClassicalLocation",
+"IClassicalSizeShape", "ICloneable", "ICloudsAndFogFadingLossModel", "ICommSystemAccessEventDetection",
+"ICommSystemAccessSamplingMethod", "ICommSystemLinkSelectionCriteria", "IComponentInfo", "IComponentLinkEmbedControl",
+"IConstellationConstraintRestriction", "ICoverageBounds", "ICoverageResolution", "IDataProvider", "IDataProviderInfo",
+"IDelaunayActionVariable", "IDemodulatorModel", "IDirectionProvider", "IDisplayDistance", "IDisplayTime",
+"IDisplayTimesData", "IEOIR", "IEOIRShapeObject", "IElementConfiguration", "IElementConfigurationPolygon",
+"IEventDetectionStrategy", "IFigureOfMeritDefinition", "IFigureOfMeritDefinitionCompute",
+"IFigureOfMeritDefinitionData", "IFigureOfMeritDefinitionDilutionOfPrecision",
+"IFigureOfMeritDefinitionDilutionOfPrecision2", "IFigureOfMeritDefinitionResponseTime",
+"IFigureOfMeritGraphics2DAttributes", "IFigureOfMeritGraphics2DContours", "IFigureOfMeritNavigationAccuracyMethod",
+"IFlightPathAngle", "IGeodeticSize", "IGraphics3DMarkerData", "IGraphics3DModel", "IGraphics3DModelData",
+"IGraphics3DReferenceAnalysisWorkbenchComponent", "IGreatArcGraphics", "IGreatArcGraphics3D", "IGreatArcVehicle",
+"IGroundLocation", "IGroundLocationGraphics", "IGroundLocationGraphics3D", "IIonosphericFadingLossModel",
+"ILaserAtmosphericLossModel", "ILaserTroposphericScintillationLossModel", "ILatitudeLongitudeAltitudePosition",
+"ILifetimeInformation", "IModulatorModel", "IModulatorModelScriptPlugin", "IOrbitDisplayData", "IOrientationAscNode",
+"IPointingStrategy", "IPolarization", "IPolarizationCrossPolLeakage", "IPolarizationElliptical",
+"IPolarizationHorizontal", "IPolarizationLinear", "IPolarizationVertical", "IPositionSourceData", "IPropagator",
+"IPropagatorSGP4LoadData", "IProvideSpatialInfo", "IRFFilterModel", "IRadarActivity",
+"IRadarContinuousWaveAnalysisMode", "IRadarCrossSectionComputeStrategy", "IRadarModeBistaticReceiver",
 "IRadarModeBistaticTransmitter", "IRadarModeMonostatic", "IRadarModel", "IRadarProbabilityOfDetection",
 "IRadarProbabilityOfDetectionCFAR", "IRadarPulseIntegration", "IRadarSTCAttenuation", "IRadarSTCAttenuationMap",
 "IRadarWaveformSearchTrack", "IRainLossModel", "IReTransmitterModel", "IReceiverModel", "IReceiverModelScriptPlugin",
@@ -260,55 +266,56 @@ __all__ = ["AberrationType", "Access", "AccessAdvancedSettings", "AccessAllowedT
 "ModulatorModelNarrowbandUniform", "ModulatorModelOQPSK", "ModulatorModelPulsedSignal", "ModulatorModelQAM1024",
 "ModulatorModelQAM128", "ModulatorModelQAM16", "ModulatorModelQAM256", "ModulatorModelQAM32", "ModulatorModelQAM64",
 "ModulatorModelQPSK", "ModulatorModelScriptPluginCustomPSD", "ModulatorModelScriptPluginIdealPSD", "ModulatorModelType",
-"ModulatorModelWidebandGaussian", "ModulatorModelWidebandUniform", "NoiseTemperatureComputeType",
-"NoiseTemperatureMethod", "NoteShowType", "NotificationFilterMask", "ObjectCoverage", "ObjectCoverageFigureOfMerit",
-"ObjectLaserEnvironment", "ObjectLink", "ObjectLinkCollection", "ObjectRFEnvironment", "OceanTides", "OffsetFrameType",
-"OnePointAccess", "OnePointAccessConstraint", "OnePointAccessConstraintCollection", "OnePointAccessResult",
-"OnePointAccessResultCollection", "OnePointAccessStatus", "OnePointAccessSummary", "OrbitState", "OrbitStateCartesian",
-"OrbitStateClassical", "OrbitStateCoordinateSystem", "OrbitStateDelaunay", "OrbitStateDetic", "OrbitStateEquinoctial",
-"OrbitStateMixedSpherical", "OrbitStateSpherical", "OrientationAscNode", "OrientationLongitudeOfAscending",
-"OrientationRightAscensionOfAscendingNode", "PRFMode", "PassBreak", "PassBreakNumberingDateOfFirstPass",
-"PassBreakNumberingFirstPassNumber", "PathCollection", "Place", "PlaceGraphics", "PlaceGraphics3D", "Planet",
-"PlanetCommonTasks", "PlanetGraphics", "PlanetGraphics3D", "PlanetOrbitDisplayTime", "PlanetOrbitDisplayType",
-"PlanetPositionCentralBody", "PlanetPositionFile", "PlanetPositionSourceType", "PlatformLaserEnvironment",
-"PlatformRFEnvironment", "PointTargetGraphics3DModel", "PointingStrategy", "PointingStrategyFixed",
-"PointingStrategySpinning", "PointingStrategyTargeted", "PointingStrategyType", "Polarization",
+"ModulatorModelWidebandGaussian", "ModulatorModelWidebandUniform", "MultipathBoundingBoxMode",
+"NoiseTemperatureComputeType", "NoiseTemperatureMethod", "NoteShowType", "NotificationFilterMask", "ObjectCoverage",
+"ObjectCoverageFigureOfMerit", "ObjectLaserEnvironment", "ObjectLink", "ObjectLinkCollection", "ObjectRFEnvironment",
+"OceanTides", "OffsetFrameType", "OnePointAccess", "OnePointAccessConstraint", "OnePointAccessConstraintCollection",
+"OnePointAccessResult", "OnePointAccessResultCollection", "OnePointAccessStatus", "OnePointAccessSummary", "OrbitState",
+"OrbitStateCartesian", "OrbitStateClassical", "OrbitStateCoordinateSystem", "OrbitStateDelaunay", "OrbitStateDetic",
+"OrbitStateEquinoctial", "OrbitStateMixedSpherical", "OrbitStateSpherical", "OrientationAscNode",
+"OrientationLongitudeOfAscending", "OrientationRightAscensionOfAscendingNode", "PRFMode", "PassBreak",
+"PassBreakNumberingDateOfFirstPass", "PassBreakNumberingFirstPassNumber", "PathCollection", "Place", "PlaceGraphics",
+"PlaceGraphics3D", "Planet", "PlanetCommonTasks", "PlanetGraphics", "PlanetGraphics3D", "PlanetOrbitDisplayTime",
+"PlanetOrbitDisplayType", "PlanetPositionCentralBody", "PlanetPositionFile", "PlanetPositionSourceType",
+"PlatformLaserEnvironment", "PlatformRFEnvironment", "PointTargetGraphics3DModel", "PointingStrategy",
+"PointingStrategyFixed", "PointingStrategySpinning", "PointingStrategyTargeted", "PointingStrategyType", "Polarization",
 "PolarizationElliptical", "PolarizationHorizontal", "PolarizationLeftHandCircular", "PolarizationLinear",
 "PolarizationReferenceAxis", "PolarizationRightHandCircular", "PolarizationType", "PolarizationVertical", "Preferences",
 "PreferencesConnect", "PreferencesPythonPlugins", "PreferencesVDF", "Priority", "PriorityCollection",
 "ProgressBarEventArguments", "ProjectionHorizontalDatumType", "PropagationChannel", "Propagator11Parameters",
 "Propagator11ParametersDescriptor", "Propagator11ParametersDescriptorCollection", "PropagatorAviator",
 "PropagatorBallistic", "PropagatorDefinitionExportTool", "PropagatorDisplayCoordinateType", "PropagatorGPS",
-"PropagatorGreatArc", "PropagatorHPOP", "PropagatorHPOPStaticForceModelSettings",
+"PropagatorGPSRetrieveMode", "PropagatorGreatArc", "PropagatorHPOP", "PropagatorHPOPStaticForceModelSettings",
 "PropagatorHPOPThirdBodyGravityCollection", "PropagatorHPOPThirdBodyGravityElement", "PropagatorJ2Perturbation",
 "PropagatorJ4Perturbation", "PropagatorLOP", "PropagatorLOPThirdBodyGravity", "PropagatorRealtime",
 "PropagatorRealtimeCartesianPoints", "PropagatorRealtimeDeticPoints", "PropagatorRealtimeHeadingPitch",
 "PropagatorRealtimePointBuilder", "PropagatorRealtimeUTMPoints", "PropagatorSGP4", "PropagatorSGP4AutoUpdate",
 "PropagatorSGP4AutoUpdateFileSource", "PropagatorSGP4AutoUpdateOnlineSource", "PropagatorSGP4AutoUpdateProperties",
 "PropagatorSGP4CommonTasks", "PropagatorSGP4LoadFile", "PropagatorSGP4OnlineLoad", "PropagatorSGP4PropagatorSettings",
-"PropagatorSGP4Segment", "PropagatorSGP4SegmentCollection", "PropagatorSGP4SwitchMethod", "PropagatorSP3",
-"PropagatorSP3File", "PropagatorSP3FileCollection", "PropagatorSPICE", "PropagatorSPICESegment",
-"PropagatorSPICESegmentsCollection", "PropagatorSTKExternal", "PropagatorSimpleAscent", "PropagatorTwoBody",
-"PropagatorType", "PropagatorUserExternal", "PulseWidthMode", "RCSComputeStrategy", "RFEnvironment", "RFFilterModel",
-"RFFilterModelBessel", "RFFilterModelButterworth", "RFFilterModelChebyshev", "RFFilterModelCosineWindow",
-"RFFilterModelElliptic", "RFFilterModelExternal", "RFFilterModelFIR", "RFFilterModelFIRBoxCar",
-"RFFilterModelGaussianWindow", "RFFilterModelHammingWindow", "RFFilterModelIIR", "RFFilterModelRCLowPass",
-"RFFilterModelRaisedCosine", "RFFilterModelRectangular", "RFFilterModelRootRaisedCosine", "RFFilterModelScriptPlugin",
-"RFFilterModelSinc", "RFFilterModelSincEnvelopeSinc", "RFFilterModelType", "RFInterference", "Radar",
-"RadarAccessGraphics", "RadarActivity", "RadarActivityAlwaysActive", "RadarActivityAlwaysInactive",
-"RadarActivityTimeComponentList", "RadarActivityTimeComponentListCollection", "RadarActivityTimeComponentListElement",
-"RadarActivityTimeIntervalList", "RadarActivityTimeIntervalListCollection", "RadarActivityTimeIntervalListElement",
-"RadarActivityType", "RadarAntennaBeam", "RadarAntennaBeamCollection", "RadarClutter",
-"RadarContinuousWaveAnalysisMode", "RadarContinuousWaveAnalysisModeFixedTime", "RadarContinuousWaveAnalysisModeGoalSNR",
-"RadarCrossSection", "RadarCrossSectionComputeStrategy", "RadarCrossSectionComputeStrategyAnsysCSVFile",
-"RadarCrossSectionComputeStrategyConstantValue", "RadarCrossSectionComputeStrategyExternalFile",
-"RadarCrossSectionComputeStrategyPlugin", "RadarCrossSectionComputeStrategyScriptPlugin",
-"RadarCrossSectionContourGraphicsPolarization", "RadarCrossSectionContourLevel",
-"RadarCrossSectionContourLevelCollection", "RadarCrossSectionFrequencyBand", "RadarCrossSectionFrequencyBandCollection",
-"RadarCrossSectionGraphics", "RadarCrossSectionGraphics3D", "RadarCrossSectionInheritable", "RadarCrossSectionModel",
-"RadarCrossSectionVolumeGraphics", "RadarCrossSectionVolumeLevel", "RadarCrossSectionVolumeLevelCollection",
-"RadarDopplerClutterFilters", "RadarFrequencySpecificationType", "RadarGraphics", "RadarGraphics3D", "RadarJamming",
-"RadarMode", "RadarModeBistaticReceiver", "RadarModeBistaticReceiverSAR", "RadarModeBistaticReceiverSearchTrack",
+"PropagatorSGP4RetrieveMode", "PropagatorSGP4Segment", "PropagatorSGP4SegmentCollection", "PropagatorSGP4SwitchMethod",
+"PropagatorSP3", "PropagatorSP3File", "PropagatorSP3FileCollection", "PropagatorSPICE", "PropagatorSPICESegment",
+"PropagatorSPICESegmentsCollection", "PropagatorSTKExternal", "PropagatorSimpleAscent", "PropagatorSwitchMode",
+"PropagatorTwoBody", "PropagatorType", "PropagatorUpdateMode", "PropagatorUserExternal", "PulseWidthMode",
+"RCSComputeStrategy", "RFEnvironment", "RFFilterModel", "RFFilterModelBessel", "RFFilterModelButterworth",
+"RFFilterModelChebyshev", "RFFilterModelCosineWindow", "RFFilterModelElliptic", "RFFilterModelExternal",
+"RFFilterModelFIR", "RFFilterModelFIRBoxCar", "RFFilterModelGaussianWindow", "RFFilterModelHammingWindow",
+"RFFilterModelIIR", "RFFilterModelRCLowPass", "RFFilterModelRaisedCosine", "RFFilterModelRectangular",
+"RFFilterModelRootRaisedCosine", "RFFilterModelScriptPlugin", "RFFilterModelSinc", "RFFilterModelSincEnvelopeSinc",
+"RFFilterModelType", "RFInterference", "Radar", "RadarAccessGraphics", "RadarActivity", "RadarActivityAlwaysActive",
+"RadarActivityAlwaysInactive", "RadarActivityTimeComponentList", "RadarActivityTimeComponentListCollection",
+"RadarActivityTimeComponentListElement", "RadarActivityTimeIntervalList", "RadarActivityTimeIntervalListCollection",
+"RadarActivityTimeIntervalListElement", "RadarActivityType", "RadarAntennaBeam", "RadarAntennaBeamCollection",
+"RadarClutter", "RadarContinuousWaveAnalysisMode", "RadarContinuousWaveAnalysisModeFixedTime",
+"RadarContinuousWaveAnalysisModeGoalSNR", "RadarCrossSection", "RadarCrossSectionComputeStrategy",
+"RadarCrossSectionComputeStrategyAnsysCSVFile", "RadarCrossSectionComputeStrategyConstantValue",
+"RadarCrossSectionComputeStrategyExternalFile", "RadarCrossSectionComputeStrategyPlugin",
+"RadarCrossSectionComputeStrategyScriptPlugin", "RadarCrossSectionContourGraphicsPolarization",
+"RadarCrossSectionContourLevel", "RadarCrossSectionContourLevelCollection", "RadarCrossSectionFrequencyBand",
+"RadarCrossSectionFrequencyBandCollection", "RadarCrossSectionGraphics", "RadarCrossSectionGraphics3D",
+"RadarCrossSectionInheritable", "RadarCrossSectionModel", "RadarCrossSectionVolumeGraphics",
+"RadarCrossSectionVolumeLevel", "RadarCrossSectionVolumeLevelCollection", "RadarDopplerClutterFilters",
+"RadarFrequencySpecificationType", "RadarGraphics", "RadarGraphics3D", "RadarJamming", "RadarMode",
+"RadarModeBistaticReceiver", "RadarModeBistaticReceiverSAR", "RadarModeBistaticReceiverSearchTrack",
 "RadarModeBistaticTransmitter", "RadarModeBistaticTransmitterSAR", "RadarModeBistaticTransmitterSearchTrack",
 "RadarModeMonostatic", "RadarModeMonostaticSAR", "RadarModeMonostaticSearchTrack", "RadarModel",
 "RadarModelBistaticReceiver", "RadarModelBistaticTransmitter", "RadarModelMonostatic", "RadarModelMultifunction",
@@ -337,30 +344,36 @@ __all__ = ["AberrationType", "Access", "AccessAdvancedSettings", "AccessAllowedT
 "ReceiverModelMedium", "ReceiverModelMultibeam", "ReceiverModelScriptPluginLaser", "ReceiverModelScriptPluginRF",
 "ReceiverModelSimple", "ReceiverModelType", "RectangularApertureInputType", "RefractionCoefficients",
 "RefractionModelEffectiveRadiusMethod", "RefractionModelITURP8344", "RefractionModelSCFMethod",
-"RepeatGroundTrackNumbering", "RotationRateAndOffset", "RouteGraphics3DMarkerType", "STKObject",
-"STKObjectChangedEventArguments", "STKObjectCutCopyPasteEventArguments", "STKObjectModelContext",
-"STKObjectPreDeleteEventArguments", "STKObjectRoot", "STKObjectType", "SamplingMethod", "SamplingMethodAdaptive",
-"SamplingMethodFixedStep", "Satellite", "SatelliteCollection", "SatelliteExportTools", "SatelliteGraphics",
-"SatelliteGraphics3D", "SatelliteGraphics3DModel", "ScatteringPointCollection", "ScatteringPointCollectionElement",
-"ScatteringPointModel", "ScatteringPointModelConstantCoefficient", "ScatteringPointModelPlugin",
-"ScatteringPointModelType", "ScatteringPointModelWindTurbine", "ScatteringPointProvider",
+"RepeatGroundTrackNumbering", "RotationRateAndOffset", "RouteGraphics3DMarkerType", "STKGrpcAuthenticationMode",
+"STKObject", "STKObjectChangedEventArguments", "STKObjectCutCopyPasteEventArguments", "STKObjectModelContext",
+"STKObjectPreDeleteEventArguments", "STKObjectRoot", "STKObjectType", "STKPreferencesCesiumIonAccessToken",
+"STKPreferencesCesiumIonAccessTokensCollection", "STKPreferencesCesiumIonConfiguration",
+"STKPreferencesCesiumIonConfigurationsCollection", "STKPreferencesDataServices", "STKPreferencesGPSPropagator",
+"STKPreferencesGoogleMaps", "STKPreferencesGrpcServer", "STKPreferencesMinerva", "STKPreferencesPropagatorDefaults",
+"STKPreferencesSGP4Propagator", "STKPreferencesStandardObjectDataService",
+"STKPreferencesStandardObjectDataServicesCollection", "STKPreferencesTerrainServer", "SamplingMethod",
+"SamplingMethodAdaptive", "SamplingMethodFixedStep", "Satellite", "SatelliteCollection", "SatelliteExportTools",
+"SatelliteGraphics", "SatelliteGraphics3D", "SatelliteGraphics3DModel", "ScatteringPointCollection",
+"ScatteringPointCollectionElement", "ScatteringPointModel", "ScatteringPointModelConstantCoefficient",
+"ScatteringPointModelPlugin", "ScatteringPointModelType", "ScatteringPointModelWindTurbine", "ScatteringPointProvider",
 "ScatteringPointProviderCollection", "ScatteringPointProviderCollectionElement", "ScatteringPointProviderList",
 "ScatteringPointProviderListType", "ScatteringPointProviderPlugin", "ScatteringPointProviderPointsFile",
 "ScatteringPointProviderRangeOverCFARCells", "ScatteringPointProviderSinglePoint",
 "ScatteringPointProviderSmoothOblateEarth", "ScatteringPointProviderType", "Scenario", "Scenario3dFont",
 "Scenario3dPointSize", "ScenarioAnimation", "ScenarioAnimationTimePeriod", "ScenarioBeforeSaveEventArguments",
-"ScenarioDatabase", "ScenarioDatabaseCollection", "ScenarioEarthData", "ScenarioEndLoopType", "ScenarioGraphics",
-"ScenarioGraphics3D", "ScenarioRefreshDeltaType", "ScenarioSpaceEnvironment", "ScenarioTimeStepType", "ScheduleTime",
-"ScheduleTimeCollection", "Sensor", "SensorAccessAdvancedSettings", "SensorAltitudeCrossingDirection",
-"SensorAltitudeCrossingSideType", "SensorAzElBoresightAxisType", "SensorAzElMaskFile", "SensorCommonTasks",
-"SensorComplexConicPattern", "SensorCustomPattern", "SensorEOIRBand", "SensorEOIRBandCollection",
-"SensorEOIRBandImageQuality", "SensorEOIRBandOpticalInputMode", "SensorEOIRBandOpticalTransmissionMode",
-"SensorEOIRBandQuantizationMode", "SensorEOIRBandQuantumEfficiencyMode", "SensorEOIRBandRadiometricParameterLevelType",
-"SensorEOIRBandSaturationMode", "SensorEOIRBandSpatialInputMode",
-"SensorEOIRBandSpectralRelativeSystemResponseUnitsType", "SensorEOIRBandSpectralShape", "SensorEOIRBandWavelengthType",
-"SensorEOIRJitterType", "SensorEOIRPattern", "SensorEOIRProcessingLevelType", "SensorEOIRRadiometricPair",
-"SensorEOIRSaturationCollection", "SensorEOIRScanMode", "SensorEOIRSensitivityCollection", "SensorGraphics",
-"SensorGraphics3D", "SensorGraphics3DInheritFrom2D", "SensorGraphics3DOffset", "SensorGraphics3DProjectionElement",
+"ScenarioDatabase", "ScenarioDatabaseCollection", "ScenarioEarthData", "ScenarioEndLoopType", "ScenarioFont",
+"ScenarioFonts", "ScenarioGraphics", "ScenarioGraphics3D", "ScenarioPointSize", "ScenarioRefreshDeltaType",
+"ScenarioSpaceEnvironment", "ScenarioTimeStepType", "ScheduleTime", "ScheduleTimeCollection", "Sensor",
+"SensorAccessAdvancedSettings", "SensorAltitudeCrossingDirection", "SensorAltitudeCrossingSideType",
+"SensorAzElBoresightAxisType", "SensorAzElMaskFile", "SensorCommonTasks", "SensorComplexConicPattern",
+"SensorCustomPattern", "SensorEOIRBand", "SensorEOIRBandCollection", "SensorEOIRBandImageQuality",
+"SensorEOIRBandOpticalInputMode", "SensorEOIRBandOpticalTransmissionMode", "SensorEOIRBandQuantizationMode",
+"SensorEOIRBandQuantumEfficiencyMode", "SensorEOIRBandRadiometricParameterLevelType", "SensorEOIRBandSaturationMode",
+"SensorEOIRBandSpatialInputMode", "SensorEOIRBandSpectralRelativeSystemResponseUnitsType",
+"SensorEOIRBandSpectralShape", "SensorEOIRBandWavelengthType", "SensorEOIRJitterType", "SensorEOIROverSampleFactor",
+"SensorEOIRPattern", "SensorEOIRProcessingLevelType", "SensorEOIRRadiometricPair", "SensorEOIRSaturationCollection",
+"SensorEOIRScanMode", "SensorEOIRSensitivityCollection", "SensorGraphics", "SensorGraphics3D",
+"SensorGraphics3DInheritFrom2D", "SensorGraphics3DOffset", "SensorGraphics3DProjectionElement",
 "SensorGraphics3DProjectionTimeDependencyType", "SensorGraphics3DProjectionType", "SensorGraphics3DPulse",
 "SensorGraphics3DPulseFrequencyPreset", "SensorGraphics3DPulseStyle", "SensorGraphics3DSpaceProjectionCollection",
 "SensorGraphics3DTargetProjectionCollection", "SensorGraphics3DVisualAppearance", "SensorHalfPowerPattern",
@@ -370,14 +383,16 @@ __all__ = ["AberrationType", "Access", "AccessAdvancedSettings", "AccessAllowedT
 "SensorPointingTargetedBoresightTrack", "SensorPointingTargetedBoresightType", "SensorProjection",
 "SensorProjectionConstantAltitude", "SensorProjectionDisplayDistance", "SensorProjectionDistanceType",
 "SensorProjectionObjectAltitude", "SensorRectangularPattern", "SensorRefractionType", "SensorSARPattern",
-"SensorScanMode", "SensorSimpleConicPattern", "SensorTarget", "SensorTargetCollection", "SensorUnknownPattern", "Ship",
-"ShipExportTools", "ShipGraphics", "ShipGraphics3D", "SolarActivityConfiguration",
-"SolarActivityConfigurationSolarFlux", "SolarActivityConfigurationSunspotNumber", "SolarFluxGeoMagneticFileSettings",
-"SolarFluxGeoMagneticValueSettings", "SolarRadiationPressureModelGPS", "SolarRadiationPressureModelPlugin",
-"SolarRadiationPressureModelPluginSettings", "SolarRadiationPressureModelSpherical", "SolarRadiationPressureModelType",
-"SolarRadiationPressureShadowModelType", "SolidTide", "SolidTides", "SpaceEnvironment",
-"SpaceEnvironmentCrresProtonActivity", "SpaceEnvironmentCrresRadiationActivity", "SpaceEnvironmentGraphics",
-"SpaceEnvironmentMagneticExternalField", "SpaceEnvironmentMagneticField", "SpaceEnvironmentMagneticFieldColorMode",
+"SensorSARProjectionPattern", "SensorSARProjectionReferenceDirection", "SensorSARProjectionSide",
+"SensorSARProjectionSideEnabled", "SensorScanMode", "SensorSimpleConicPattern", "SensorTarget",
+"SensorTargetCollection", "SensorUnknownPattern", "Ship", "ShipExportTools", "ShipGraphics", "ShipGraphics3D",
+"SolarActivityConfiguration", "SolarActivityConfigurationSolarFlux", "SolarActivityConfigurationSunspotNumber",
+"SolarFluxGeoMagneticFileSettings", "SolarFluxGeoMagneticValueSettings", "SolarRadiationPressureModelGPS",
+"SolarRadiationPressureModelPlugin", "SolarRadiationPressureModelPluginSettings",
+"SolarRadiationPressureModelSpherical", "SolarRadiationPressureModelType", "SolarRadiationPressureShadowModelType",
+"SolidTide", "SolidTides", "SpaceEnvironment", "SpaceEnvironmentCrresProtonActivity",
+"SpaceEnvironmentCrresRadiationActivity", "SpaceEnvironmentGraphics", "SpaceEnvironmentMagneticExternalField",
+"SpaceEnvironmentMagneticField", "SpaceEnvironmentMagneticFieldColorMode",
 "SpaceEnvironmentMagneticFieldColorScaleType", "SpaceEnvironmentMagneticMainField",
 "SpaceEnvironmentMagnitudeFieldGraphics2D", "SpaceEnvironmentMagnitudeFieldLine", "SpaceEnvironmentNasaModelsActivity",
 "SpaceEnvironmentParticleFlux", "SpaceEnvironmentRadiation", "SpaceEnvironmentRadiationDoseRateCollection",
@@ -389,8 +404,8 @@ __all__ = ["AberrationType", "Access", "AccessAdvancedSettings", "AccessAllowedT
 "StarGraphics", "StarGraphics3D", "StarInformation", "StarReferenceFrame", "StatisticType", "Subset",
 "SurfaceLinesTerrain", "SurfaceReference", "Swath", "SwathComputationalMethod", "SystemNoiseTemperature",
 "TIREMPolarizationType", "Target", "TargetGraphics", "TargetGraphics3D", "TargetSelectionMethod",
-"TargetSelectionMethod", "TargetSelectionMethodClosingVelocity", "TargetSelectionMethodPriority",
-"TargetSelectionMethodRange", "Terrain", "TerrainCollection", "TerrainFileType", "TerrainNormalSlopeAzimuth",
+"TargetSelectionMethodClosingVelocity", "TargetSelectionMethodPriority", "TargetSelectionMethodRange",
+"TargetSelectionMethodType", "Terrain", "TerrainCollection", "TerrainFileType", "TerrainNormalSlopeAzimuth",
 "TerrainNormalType", "TextOutlineStyle", "ThirdBodyGravitySourceType", "TickData", "Tileset3D", "Tileset3DCollection",
 "Tileset3DSourceType", "TimeIntervalCollection", "TimeIntervalCollectionReadOnly", "TimePeriod", "TimePeriodValue",
 "TimePeriodValueType", "TimeVaryingExtremum", "TrackMode", "TrajectoryType",
@@ -510,6 +525,7 @@ from ..analysis_workbench import (
     ITimeToolTimeArray,
     ITimeToolTimeIntervalList,
     IVectorGeometryToolAxes,
+    IVectorGeometryToolSystem,
 )
 from ..internal import coclassutil as agcls, comutil as agcom, dataanalysisutil as agdata, marshall as agmarshall
 from ..internal.apiutil import (
@@ -1062,6 +1078,61 @@ Scenario3dPointSize.FONT_SIZE_72.__doc__ = "Font size: 72 points."
 
 agcls.AgTypeNameMap["Scenario3dPointSize"] = Scenario3dPointSize
 
+class ScenarioPointSize(IntEnum):
+    """Font size in points."""
+
+    FONT_SIZE_8 = 8
+    """Font size: 8 points."""
+    FONT_SIZE_9 = 9
+    """Font size: 9 points."""
+    FONT_SIZE_10 = 10
+    """Font size: 10 points."""
+    FONT_SIZE_11 = 11
+    """Font size: 11 points."""
+    FONT_SIZE_12 = 12
+    """Font size: 12 points."""
+    FONT_SIZE_14 = 14
+    """Font size: 14 points."""
+    FONT_SIZE_16 = 16
+    """Font size: 16 points."""
+    FONT_SIZE_18 = 18
+    """Font size: 18 points."""
+    FONT_SIZE_20 = 20
+    """Font size: 20 points."""
+    FONT_SIZE_22 = 22
+    """Font size: 22 points."""
+    FONT_SIZE_24 = 24
+    """Font size: 24 points."""
+    FONT_SIZE_26 = 26
+    """Font size: 26 points."""
+    FONT_SIZE_28 = 28
+    """Font size: 28 points."""
+    FONT_SIZE_36 = 36
+    """Font size: 36 points."""
+    FONT_SIZE_48 = 48
+    """Font size: 48 points."""
+    FONT_SIZE_72 = 72
+    """Font size: 72 points."""
+
+ScenarioPointSize.FONT_SIZE_8.__doc__ = "Font size: 8 points."
+ScenarioPointSize.FONT_SIZE_9.__doc__ = "Font size: 9 points."
+ScenarioPointSize.FONT_SIZE_10.__doc__ = "Font size: 10 points."
+ScenarioPointSize.FONT_SIZE_11.__doc__ = "Font size: 11 points."
+ScenarioPointSize.FONT_SIZE_12.__doc__ = "Font size: 12 points."
+ScenarioPointSize.FONT_SIZE_14.__doc__ = "Font size: 14 points."
+ScenarioPointSize.FONT_SIZE_16.__doc__ = "Font size: 16 points."
+ScenarioPointSize.FONT_SIZE_18.__doc__ = "Font size: 18 points."
+ScenarioPointSize.FONT_SIZE_20.__doc__ = "Font size: 20 points."
+ScenarioPointSize.FONT_SIZE_22.__doc__ = "Font size: 22 points."
+ScenarioPointSize.FONT_SIZE_24.__doc__ = "Font size: 24 points."
+ScenarioPointSize.FONT_SIZE_26.__doc__ = "Font size: 26 points."
+ScenarioPointSize.FONT_SIZE_28.__doc__ = "Font size: 28 points."
+ScenarioPointSize.FONT_SIZE_36.__doc__ = "Font size: 36 points."
+ScenarioPointSize.FONT_SIZE_48.__doc__ = "Font size: 48 points."
+ScenarioPointSize.FONT_SIZE_72.__doc__ = "Font size: 72 points."
+
+agcls.AgTypeNameMap["ScenarioPointSize"] = ScenarioPointSize
+
 class TerrainFileType(IntEnum):
     """Terrain file type options."""
 
@@ -1246,13 +1317,13 @@ class EphemSourceType(IntEnum):
     """Default: use STK's internal definition of the Central Body to generate ephemeris. By default, STK's internal definition uses the DE file if available."""
     SPICE = 0x3
     """SPICE: use the SPICE toolkit to generate ephemeris. Available only if a SPICE ephemeris file (.bsp) has been loaded for the selected planet."""
-    JPL_DEVELOPMENTAL_EPHEMERIS = 0x4
+    JPLDE = 0x4
     """Default JPL DE file."""
 
 EphemSourceType.ANALYTIC.__doc__ = "Analytic ephemeris: use an analytic propagator. Available when orbital elements are known for the Central Body about its parent."
 EphemSourceType.DEFAULT.__doc__ = "Default: use STK's internal definition of the Central Body to generate ephemeris. By default, STK's internal definition uses the DE file if available."
 EphemSourceType.SPICE.__doc__ = "SPICE: use the SPICE toolkit to generate ephemeris. Available only if a SPICE ephemeris file (.bsp) has been loaded for the selected planet."
-EphemSourceType.JPL_DEVELOPMENTAL_EPHEMERIS.__doc__ = "Default JPL DE file."
+EphemSourceType.JPLDE.__doc__ = "Default JPL DE file."
 
 agcls.AgTypeNameMap["EphemSourceType"] = EphemSourceType
 
@@ -1312,6 +1383,8 @@ class SensorPattern(IntEnum):
     """Simple conic: defined by a specified cone angle."""
     EOIR = 0x6
     """EOIR: defined by Band Properties."""
+    SAR_PROJECTION = 0x7
+    """SAR projection: synthesizes the aperture of a larger antenna than is actually present. The pattern is defined by points on the ground meeting min and max ground elevation angle criteria and thus varies with time."""
     UNKNOWN = 0xff
     """Unknown/unsupported sensor pattern."""
 
@@ -1322,6 +1395,7 @@ SensorPattern.RECTANGULAR.__doc__ = "Rectangular: specify vertical and horizonta
 SensorPattern.SAR.__doc__ = "SAR: synthesizes the aperture of a larger antenna than is actually present, using SAR pattern definitions designed to model the field of regard of a SAR sensor onto the surface of the earth."
 SensorPattern.SIMPLE_CONIC.__doc__ = "Simple conic: defined by a specified cone angle."
 SensorPattern.EOIR.__doc__ = "EOIR: defined by Band Properties."
+SensorPattern.SAR_PROJECTION.__doc__ = "SAR projection: synthesizes the aperture of a larger antenna than is actually present. The pattern is defined by points on the ground meeting min and max ground elevation angle criteria and thus varies with time."
 SensorPattern.UNKNOWN.__doc__ = "Unknown/unsupported sensor pattern."
 
 agcls.AgTypeNameMap["SensorPattern"] = SensorPattern
@@ -2268,6 +2342,10 @@ class AccessConstraintType(IntEnum):
     """Scalar Calculation (Calc Scalar). Use interface AccessConstraintAnalysisWorkbenchComponent."""
     ELEVATION_RISE_SET = 226
     """Elevation Rise-Set. Use interface AccessConstraintElevationRiseSet."""
+    DETIC_ELEVATION_ANGLE = 227
+    """Detic elevation angle. Use interface IAccessConstraintMinMaxBase."""
+    DETIC_ELEVATION_ANGLE_RATE = 228
+    """Detic elevation angle rate. Use interface IAccessConstraintMinMaxBase."""
 
 AccessConstraintType.NONE.__doc__ = "None. Use interface IAccessConstraint."
 AccessConstraintType.IMAGE_QUALITY.__doc__ = "Image quality. Use interface IAccessConstraintMinMaxBase."
@@ -2485,6 +2563,8 @@ AccessConstraintType.CENTRAL_DISTANCE.__doc__ = "Central distance. Use interface
 AccessConstraintType.DISTANCE_FROM_AREA_TARGET_BOUNDARY.__doc__ = "Distance from AreaTarget boundary. Measured along the surface from subPoint to closest point of the boundary. The value is signed: if subPoint is inside the boundary, value is negative else positive. Use interface IAccessConstraintMinMaxBase."
 AccessConstraintType.CALCULATION_SCALAR.__doc__ = "Scalar Calculation (Calc Scalar). Use interface AccessConstraintAnalysisWorkbenchComponent."
 AccessConstraintType.ELEVATION_RISE_SET.__doc__ = "Elevation Rise-Set. Use interface AccessConstraintElevationRiseSet."
+AccessConstraintType.DETIC_ELEVATION_ANGLE.__doc__ = "Detic elevation angle. Use interface IAccessConstraintMinMaxBase."
+AccessConstraintType.DETIC_ELEVATION_ANGLE_RATE.__doc__ = "Detic elevation angle rate. Use interface IAccessConstraintMinMaxBase."
 
 agcls.AgTypeNameMap["AccessConstraintType"] = AccessConstraintType
 
@@ -3056,13 +3136,13 @@ class ThirdBodyGravitySourceType(IntEnum):
 
     CENTRAL_BODY_FILE = 0
     """Central body file (all bodies): gravitational value from editable central body file shipped with STK."""
-    JPL_DEVELOPMENTAL_EPHEMERIS = 1
+    JPLDE = 1
     """JPL DE (Sun, Moon and planets): DE 405 ephemerides, covering a time span from 1960 to 2060."""
     USER_SPECIFIED = 2
     """User-specified: enter the value directly."""
 
 ThirdBodyGravitySourceType.CENTRAL_BODY_FILE.__doc__ = "Central body file (all bodies): gravitational value from editable central body file shipped with STK."
-ThirdBodyGravitySourceType.JPL_DEVELOPMENTAL_EPHEMERIS.__doc__ = "JPL DE (Sun, Moon and planets): DE 405 ephemerides, covering a time span from 1960 to 2060."
+ThirdBodyGravitySourceType.JPLDE.__doc__ = "JPL DE (Sun, Moon and planets): DE 405 ephemerides, covering a time span from 1960 to 2060."
 ThirdBodyGravitySourceType.USER_SPECIFIED.__doc__ = "User-specified: enter the value directly."
 
 agcls.AgTypeNameMap["ThirdBodyGravitySourceType"] = ThirdBodyGravitySourceType
@@ -3463,9 +3543,12 @@ class Graphics3DXOrigin(IntEnum):
     """X position offset from the left."""
     X_ORIGIN_RIGHT = 1
     """X position offset from the right."""
+    X_ORIGIN_CENTER = 2
+    """Center position offset."""
 
 Graphics3DXOrigin.X_ORIGIN_LEFT.__doc__ = "X position offset from the left."
 Graphics3DXOrigin.X_ORIGIN_RIGHT.__doc__ = "X position offset from the right."
+Graphics3DXOrigin.X_ORIGIN_CENTER.__doc__ = "Center position offset."
 
 agcls.AgTypeNameMap["Graphics3DXOrigin"] = Graphics3DXOrigin
 
@@ -3476,9 +3559,12 @@ class Graphics3DYOrigin(IntEnum):
     """Y position offset from the bottom."""
     Y_ORIGIN_TOP = 1
     """Y position offset from the top."""
+    Y_ORIGIN_CENTER = 2
+    """Center position offset."""
 
 Graphics3DYOrigin.Y_ORIGIN_BOTTOM.__doc__ = "Y position offset from the bottom."
 Graphics3DYOrigin.Y_ORIGIN_TOP.__doc__ = "Y position offset from the top."
+Graphics3DYOrigin.Y_ORIGIN_CENTER.__doc__ = "Center position offset."
 
 agcls.AgTypeNameMap["Graphics3DYOrigin"] = Graphics3DYOrigin
 
@@ -3743,6 +3829,41 @@ SensorAltitudeCrossingDirection.OUTSIDE_IN.__doc__ = "Outside In - Crossing occu
 
 agcls.AgTypeNameMap["SensorAltitudeCrossingDirection"] = SensorAltitudeCrossingDirection
 
+class SensorSARProjectionReferenceDirection(IntEnum):
+    """Options for specifying the forward direction for the SAR Projection sensor field of view pattern."""
+
+    UNKNOWN = -1
+    """Unknown."""
+    SAR_PROJECTION_REFERENCE_DIRECTION_SUB_POINT_VELOCITY = 0
+    """Along the subpoint velocity (i.e., tangent to the ground track)."""
+    SAR_PROJECTION_REFERENCE_DIRECTION_LOCAL_HORIZONTAL_VELOCITY = 1
+    """Along the local horizontal velocity (i.e., the CBF velocity minus its component along detic zenith)."""
+
+SensorSARProjectionReferenceDirection.UNKNOWN.__doc__ = "Unknown."
+SensorSARProjectionReferenceDirection.SAR_PROJECTION_REFERENCE_DIRECTION_SUB_POINT_VELOCITY.__doc__ = "Along the subpoint velocity (i.e., tangent to the ground track)."
+SensorSARProjectionReferenceDirection.SAR_PROJECTION_REFERENCE_DIRECTION_LOCAL_HORIZONTAL_VELOCITY.__doc__ = "Along the local horizontal velocity (i.e., the CBF velocity minus its component along detic zenith)."
+
+agcls.AgTypeNameMap["SensorSARProjectionReferenceDirection"] = SensorSARProjectionReferenceDirection
+
+class SensorSARProjectionSideEnabled(IntEnum):
+    """Options for specifying the sides that are enabled in the SAR Projection sensor field of view pattern."""
+
+    UNKNOWN = -1
+    """Unknown."""
+    SAR_PROJECTION_SIDE_ENABLED_LEFT_ONLY = 0
+    """Left side enabled."""
+    SAR_PROJECTION_SIDE_ENABLED_RIGHT_ONLY = 1
+    """Right side enabled."""
+    SAR_PROJECTION_SIDE_ENABLED_LEFT_AND_RIGHT = 2
+    """Both left and right sides enabled."""
+
+SensorSARProjectionSideEnabled.UNKNOWN.__doc__ = "Unknown."
+SensorSARProjectionSideEnabled.SAR_PROJECTION_SIDE_ENABLED_LEFT_ONLY.__doc__ = "Left side enabled."
+SensorSARProjectionSideEnabled.SAR_PROJECTION_SIDE_ENABLED_RIGHT_ONLY.__doc__ = "Right side enabled."
+SensorSARProjectionSideEnabled.SAR_PROJECTION_SIDE_ENABLED_LEFT_AND_RIGHT.__doc__ = "Both left and right sides enabled."
+
+agcls.AgTypeNameMap["SensorSARProjectionSideEnabled"] = SensorSARProjectionSideEnabled
+
 class SensorGraphics3DInheritFrom2D(IntEnum):
     """Options for how projection distances that are computed based on 2D Graphics projection settings are displayed in the 3D Graphics window."""
 
@@ -3866,6 +3987,22 @@ ChainStrandAnalysisComputeType.OPT_STRANDS.__doc__ = "Compute Chain optimal stra
 ChainStrandAnalysisComputeType.NETWORK_THROUGHPUT.__doc__ = "Compute Chain network throughput."
 
 agcls.AgTypeNameMap["ChainStrandAnalysisComputeType"] = ChainStrandAnalysisComputeType
+
+class ChainNetworkThroughputType(IntEnum):
+    """Chain network throughput type."""
+
+    UNKNOWN = -1
+    """Unsupported Chain network throughput type."""
+    BEST_STRANDS = 0
+    """Chain network throughput by best strands."""
+    MAX_TOTAL_THROUGHPUT = 1
+    """Chain network throughput by max throughput."""
+
+ChainNetworkThroughputType.UNKNOWN.__doc__ = "Unsupported Chain network throughput type."
+ChainNetworkThroughputType.BEST_STRANDS.__doc__ = "Chain network throughput by best strands."
+ChainNetworkThroughputType.MAX_TOTAL_THROUGHPUT.__doc__ = "Chain network throughput by max throughput."
+
+agcls.AgTypeNameMap["ChainNetworkThroughputType"] = ChainNetworkThroughputType
 
 class ChainOptimalStrandMetricType(IntEnum):
     """Chain optimal strand metric type."""
@@ -5156,7 +5293,7 @@ IvColorMode.OBJECT_COLORS.__doc__ = "Object colors."
 agcls.AgTypeNameMap["IvColorMode"] = IvColorMode
 
 class GPSAttitudeModelType(IntEnum):
-    """GPS attitude profile model types."""
+    """Do not use this enumeration, as it is deprecated. Use GPSAttitudeModelType2 instead. GPS attitude profile model types."""
 
     UNKNOWN = -1
     """Unknown GPS attitude model."""
@@ -5173,6 +5310,46 @@ GPSAttitudeModelType.BLOCK_IIA_NOMINAL.__doc__ = "IIA Nominal model."
 GPSAttitudeModelType.BLOCK_IIR_NOMINAL.__doc__ = "IIR Nominal model."
 
 agcls.AgTypeNameMap["GPSAttitudeModelType"] = GPSAttitudeModelType
+
+class GPSAttitudeModelType2(IntEnum):
+    """GPS attitude profile model types."""
+
+    UNKNOWN = -1
+    """Unknown GPS attitude model."""
+    MODEL_BLOCK_IIA = 0
+    """Block IIA model."""
+    MODEL_BLOCK_IIA_NOMINAL = 1
+    """IIA Nominal model."""
+    BLOCK_IIR_NOMINAL = 2
+    """IIR Nominal model."""
+    BLOCK_IIF_NOMINAL = 3
+    """IIF Nominal model."""
+    BLOCK_IIR = 4
+    """Block IIR model."""
+    BLOCK_IIF = 5
+    """Block IIF model."""
+    GALILEO_NOMINAL = 6
+    """Galileo Nominal model."""
+    GALILEO_IOV = 7
+    """Galileo IOV model."""
+    GALILEO_FOC = 8
+    """Galileo FOC model."""
+    QZSS = 9
+    """QZSS model."""
+
+GPSAttitudeModelType2.UNKNOWN.__doc__ = "Unknown GPS attitude model."
+GPSAttitudeModelType2.MODEL_BLOCK_IIA.__doc__ = "Block IIA model."
+GPSAttitudeModelType2.MODEL_BLOCK_IIA_NOMINAL.__doc__ = "IIA Nominal model."
+GPSAttitudeModelType2.BLOCK_IIR_NOMINAL.__doc__ = "IIR Nominal model."
+GPSAttitudeModelType2.BLOCK_IIF_NOMINAL.__doc__ = "IIF Nominal model."
+GPSAttitudeModelType2.BLOCK_IIR.__doc__ = "Block IIR model."
+GPSAttitudeModelType2.BLOCK_IIF.__doc__ = "Block IIF model."
+GPSAttitudeModelType2.GALILEO_NOMINAL.__doc__ = "Galileo Nominal model."
+GPSAttitudeModelType2.GALILEO_IOV.__doc__ = "Galileo IOV model."
+GPSAttitudeModelType2.GALILEO_FOC.__doc__ = "Galileo FOC model."
+GPSAttitudeModelType2.QZSS.__doc__ = "QZSS model."
+
+agcls.AgTypeNameMap["GPSAttitudeModelType2"] = GPSAttitudeModelType2
 
 class ConstellationConstraintRestrictionType(IntEnum):
     """The values of the enumeration are used to define constellation constraints that allow you to specify the criteria to be used when constellations are combined with other objects in a chain."""
@@ -6820,6 +6997,117 @@ ConnectAuthenticationMode.INSECURE.__doc__ = "Allow connections without user aut
 
 agcls.AgTypeNameMap["ConnectAuthenticationMode"] = ConnectAuthenticationMode
 
+class STKGrpcAuthenticationMode(IntEnum):
+    """Determine the authentication mode for the gRPC server."""
+
+    SINGLE_USER_LOCAL = 0
+    """Enforce local single user authentication."""
+    MUTUAL_TLS = 1
+    """Use MutualTLS for authentication."""
+    INSECURE = 2
+    """Allow connections without user authentication. Not recommended."""
+
+STKGrpcAuthenticationMode.SINGLE_USER_LOCAL.__doc__ = "Enforce local single user authentication."
+STKGrpcAuthenticationMode.MUTUAL_TLS.__doc__ = "Use MutualTLS for authentication."
+STKGrpcAuthenticationMode.INSECURE.__doc__ = "Allow connections without user authentication. Not recommended."
+
+agcls.AgTypeNameMap["STKGrpcAuthenticationMode"] = STKGrpcAuthenticationMode
+
+class SensorEOIROverSampleFactor(IntEnum):
+    """EOIR : over sample factor settings."""
+
+    SAMPLING_32X = 0
+    """Over sample factor Setting : 0 - 32x"""
+    SAMPLING_16X = 1
+    """Over sample factor Setting : 1 - 16x"""
+    SAMPLING_8X = 2
+    """Over sample factor Setting : 2 - 8x"""
+    SAMPLING_4X = 3
+    """Over sample factor Setting : 3 - 4x"""
+    SAMPLING_2X = 4
+    """Over sample factor Setting : 4 - 2x"""
+    SAMPLING_1X = 5
+    """Over sample factor Setting : 5 - 1x"""
+    SAMPLING_1_DIV_2X = 6
+    """Over sample factor Setting : 6 - 1/2x under sampling"""
+    SAMPLING_1_DIV_3X = 7
+    """Over sample factor Setting : 7 - 1/3x under sampling"""
+    SAMPLING_1_DIV_4X = 8
+    """Over sample factor Setting : 8 - 1/4x under sampling"""
+    SAMPLING_1_DIV_5X = 9
+    """Over sample factor Setting : 9 - 1/5x under sampling"""
+
+SensorEOIROverSampleFactor.SAMPLING_32X.__doc__ = "Over sample factor Setting : 0 - 32x"
+SensorEOIROverSampleFactor.SAMPLING_16X.__doc__ = "Over sample factor Setting : 1 - 16x"
+SensorEOIROverSampleFactor.SAMPLING_8X.__doc__ = "Over sample factor Setting : 2 - 8x"
+SensorEOIROverSampleFactor.SAMPLING_4X.__doc__ = "Over sample factor Setting : 3 - 4x"
+SensorEOIROverSampleFactor.SAMPLING_2X.__doc__ = "Over sample factor Setting : 4 - 2x"
+SensorEOIROverSampleFactor.SAMPLING_1X.__doc__ = "Over sample factor Setting : 5 - 1x"
+SensorEOIROverSampleFactor.SAMPLING_1_DIV_2X.__doc__ = "Over sample factor Setting : 6 - 1/2x under sampling"
+SensorEOIROverSampleFactor.SAMPLING_1_DIV_3X.__doc__ = "Over sample factor Setting : 7 - 1/3x under sampling"
+SensorEOIROverSampleFactor.SAMPLING_1_DIV_4X.__doc__ = "Over sample factor Setting : 8 - 1/4x under sampling"
+SensorEOIROverSampleFactor.SAMPLING_1_DIV_5X.__doc__ = "Over sample factor Setting : 9 - 1/5x under sampling"
+
+agcls.AgTypeNameMap["SensorEOIROverSampleFactor"] = SensorEOIROverSampleFactor
+
+class PropagatorUpdateMode(IntEnum):
+    """Determine the update mode for propagator."""
+
+    NONE = 0
+    """Propagator update mode : None."""
+    ONLINE_AGI = 1
+    """Propagator update mode : OnlineAGI."""
+    FROM_FILES = 2
+    """Propagator update mode : FromFiles."""
+
+PropagatorUpdateMode.NONE.__doc__ = "Propagator update mode : None."
+PropagatorUpdateMode.ONLINE_AGI.__doc__ = "Propagator update mode : OnlineAGI."
+PropagatorUpdateMode.FROM_FILES.__doc__ = "Propagator update mode : FromFiles."
+
+agcls.AgTypeNameMap["PropagatorUpdateMode"] = PropagatorUpdateMode
+
+class PropagatorSGP4RetrieveMode(IntEnum):
+    """Determine the SGP4 retrieve mode for propagator."""
+
+    ALL_TLES = 0
+    """SGP4 Propagator retrieve mode : AllTLEs."""
+    FIRST = 1
+    """SGP4 Propagator retrieve mode : First."""
+
+PropagatorSGP4RetrieveMode.ALL_TLES.__doc__ = "SGP4 Propagator retrieve mode : AllTLEs."
+PropagatorSGP4RetrieveMode.FIRST.__doc__ = "SGP4 Propagator retrieve mode : First."
+
+agcls.AgTypeNameMap["PropagatorSGP4RetrieveMode"] = PropagatorSGP4RetrieveMode
+
+class PropagatorSwitchMode(IntEnum):
+    """Determine the switch mode for propagator."""
+
+    UPDATE_MODE_EPOCH = 0
+    """Propagator switch mode : Epoch."""
+    MIDPOINT = 1
+    """Propagator switch mode : Midpoint."""
+    TCA = 2
+    """Propagator switch mode : TCA."""
+
+PropagatorSwitchMode.UPDATE_MODE_EPOCH.__doc__ = "Propagator switch mode : Epoch."
+PropagatorSwitchMode.MIDPOINT.__doc__ = "Propagator switch mode : Midpoint."
+PropagatorSwitchMode.TCA.__doc__ = "Propagator switch mode : TCA."
+
+agcls.AgTypeNameMap["PropagatorSwitchMode"] = PropagatorSwitchMode
+
+class PropagatorGPSRetrieveMode(IntEnum):
+    """Determine the GPS retrieve mode for propagator."""
+
+    ALL_ELEMENTS = 0
+    """GPS Propagator retrieve mode : AllElements."""
+    FIRST = 1
+    """GPS Propagator retrieve mode : First."""
+
+PropagatorGPSRetrieveMode.ALL_ELEMENTS.__doc__ = "GPS Propagator retrieve mode : AllElements."
+PropagatorGPSRetrieveMode.FIRST.__doc__ = "GPS Propagator retrieve mode : First."
+
+agcls.AgTypeNameMap["PropagatorGPSRetrieveMode"] = PropagatorGPSRetrieveMode
+
 class ComponentLinkEmbedControlReferenceType(IntEnum):
     """Component link/embed control reference type."""
 
@@ -7439,12 +7727,15 @@ class AntennaHFSSDesignType(IntEnum):
     """HFSS wire monopole design."""
     HELIX_QUADRIFILAR_SHORT = 3
     """HFSS helix quadrifilar short design."""
+    BLADE_MONOPOLE = 4
+    """HFSS blade monopole design."""
 
 AntennaHFSSDesignType.UNKNOWN.__doc__ = "Unknown HFSS design type."
 AntennaHFSSDesignType.WIRE_DIPOLE.__doc__ = "HFSS wire dipole design."
 AntennaHFSSDesignType.SLOT_GAP.__doc__ = "HFSS slot gap design."
 AntennaHFSSDesignType.WIRE_MONOPOLE.__doc__ = "HFSS wire monopole design."
 AntennaHFSSDesignType.HELIX_QUADRIFILAR_SHORT.__doc__ = "HFSS helix quadrifilar short design."
+AntennaHFSSDesignType.BLADE_MONOPOLE.__doc__ = "HFSS blade monopole design."
 
 agcls.AgTypeNameMap["AntennaHFSSDesignType"] = AntennaHFSSDesignType
 
@@ -7669,7 +7960,7 @@ LimitsExceededBehaviorType.IGNORE_OBJECT.__doc__ = "Ignore Object limits exceede
 
 agcls.AgTypeNameMap["LimitsExceededBehaviorType"] = LimitsExceededBehaviorType
 
-class TargetSelectionMethod(IntEnum):
+class TargetSelectionMethodType(IntEnum):
     """Target Selection Method types."""
 
     RANGE = 0
@@ -7679,11 +7970,11 @@ class TargetSelectionMethod(IntEnum):
     PRIORITY = 2
     """Select an target based a user defined priority."""
 
-TargetSelectionMethod.RANGE.__doc__ = "Select a target based on the minimum range."
-TargetSelectionMethod.CLOSING_VELOCITY.__doc__ = "Select a target based on the maximum closing velocity."
-TargetSelectionMethod.PRIORITY.__doc__ = "Select an target based a user defined priority."
+TargetSelectionMethodType.RANGE.__doc__ = "Select a target based on the minimum range."
+TargetSelectionMethodType.CLOSING_VELOCITY.__doc__ = "Select a target based on the maximum closing velocity."
+TargetSelectionMethodType.PRIORITY.__doc__ = "Select an target based a user defined priority."
 
-agcls.AgTypeNameMap["TargetSelectionMethod"] = TargetSelectionMethod
+agcls.AgTypeNameMap["TargetSelectionMethodType"] = TargetSelectionMethodType
 
 class AntennaGraphicsCoordinateSystem(IntEnum):
     """Coordinate system for defining antenna graphics resolution."""
@@ -7700,6 +7991,26 @@ AntennaGraphicsCoordinateSystem.RECTANGULAR.__doc__ = "Rectangular."
 AntennaGraphicsCoordinateSystem.SPHERICAL_AZ_EL.__doc__ = "Spherical Az/El."
 
 agcls.AgTypeNameMap["AntennaGraphicsCoordinateSystem"] = AntennaGraphicsCoordinateSystem
+
+class AntennaVolumeColoringMethodType(IntEnum):
+    """Antenna Volume coloring method."""
+
+    COLOR_RAMP = 0
+    """Color Ramp."""
+
+AntennaVolumeColoringMethodType.COLOR_RAMP.__doc__ = "Color Ramp."
+
+agcls.AgTypeNameMap["AntennaVolumeColoringMethodType"] = AntennaVolumeColoringMethodType
+
+class AntennaVolumeGridDefinitionMethodType(IntEnum):
+    """Antenna Volume grid definition method."""
+
+    POLAR = 0
+    """Polar coordinate system."""
+
+AntennaVolumeGridDefinitionMethodType.POLAR.__doc__ = "Polar coordinate system."
+
+agcls.AgTypeNameMap["AntennaVolumeGridDefinitionMethodType"] = AntennaVolumeGridDefinitionMethodType
 
 class AntennaModelInputType(IntEnum):
     """Diameter computation input type."""
@@ -8740,6 +9051,25 @@ Graphics3DACAPCoefficientDataType.CCIR.__doc__ = "CCIR."
 Graphics3DACAPCoefficientDataType.URSI.__doc__ = "URSI."
 
 agcls.AgTypeNameMap["Graphics3DACAPCoefficientDataType"] = Graphics3DACAPCoefficientDataType
+
+class MultipathBoundingBoxMode(IntEnum):
+    """Multi-path's bounding box mode."""
+
+    UNKNOWN = -1
+    """Unknown Multi-path bounding box mode."""
+    DEFAULT = 0
+    """Default bounding box mode."""
+    FULL_SCENE = 1
+    """Full scene bounding box mode."""
+    CUSTOM = 2
+    """Custom bounding box mode."""
+
+MultipathBoundingBoxMode.UNKNOWN.__doc__ = "Unknown Multi-path bounding box mode."
+MultipathBoundingBoxMode.DEFAULT.__doc__ = "Default bounding box mode."
+MultipathBoundingBoxMode.FULL_SCENE.__doc__ = "Full scene bounding box mode."
+MultipathBoundingBoxMode.CUSTOM.__doc__ = "Custom bounding box mode."
+
+agcls.AgTypeNameMap["MultipathBoundingBoxMode"] = MultipathBoundingBoxMode
 
 class LaserPropagationLossModelType(IntEnum):
     """Laser propagation loss model types."""
@@ -11024,7 +11354,7 @@ class IAccessConstraint(object):
     >>>
     >>> access = scenario.get_access_between_objects_by_path(object1, object2)
 
-    Configure the access interval to the availability time span of the object where access is being computed to:
+    Configure the access interval to the availability time span of the object for which access is being computed:
     >>> # STKObjectRoot root: STK Object Model root
     >>>
     >>> satellite = root.get_object_from_path("Satellite/MySatellite")
@@ -11079,7 +11409,7 @@ class IAccessConstraint(object):
     >>> # AccessConstraintCollection accessConstraints: Access Constraint collection
     >>>
     >>> # To make this more efficient, wrap this method between calls to root.BeginUpdate() and root.EndUpdate()
-    >>> # Attitude constraint
+    >>> # Altitude constraint
     >>> altitude = accessConstraints.add_constraint(AccessConstraintType.ALTITUDE)
     >>> altitude.enable_minimum = True
     >>> altitude.minimum = 20.5  # km
@@ -11225,7 +11555,7 @@ class IAccessConstraint(object):
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def maximum_time_step(self) -> float:
-        """Maximum time step used in adaptive sampling."""
+        """Do not use this property, as it is deprecated. Maximum time step used in adaptive sampling. Value is in seconds."""
         return self._intf.get_property(IAccessConstraint._metadata, IAccessConstraint._get_maximum_time_step_metadata)
 
     _set_maximum_time_step_metadata = { "offset" : _set_maximum_time_step_method_offset,
@@ -11240,7 +11570,7 @@ class IAccessConstraint(object):
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def maximum_relative_motion(self) -> float:
-        """Maximum relative motion used in adaptive sampling."""
+        """Do not use this property, as it is deprecated. Maximum relative motion used in adaptive sampling. Value is in radians."""
         return self._intf.get_property(IAccessConstraint._metadata, IAccessConstraint._get_maximum_relative_motion_metadata)
 
     _set_maximum_relative_motion_metadata = { "offset" : _set_maximum_relative_motion_method_offset,
@@ -11276,6 +11606,71 @@ class IAccessConstraint(object):
 
 agcls.AgClassCatalog.add_catalog_entry((5356460035165129413, 6864256527081832098), IAccessConstraint)
 agcls.AgTypeNameMap["IAccessConstraint"] = IAccessConstraint
+
+class IAccessConstraint2(object):
+    """Extend the AccessConstraint attributes."""
+
+    _num_methods = 4
+    _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
+    _get_max_time_step2_method_offset = 1
+    _set_max_time_step2_method_offset = 2
+    _get_max_relative_motion2_method_offset = 3
+    _set_max_relative_motion2_method_offset = 4
+    _metadata = {
+        "iid_data" : (5217853486798489017, 5548030278123759285),
+        "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
+    }
+    _property_names = {}
+    def __init__(self, source_object=None):
+        """Construct an object of type IAccessConstraint2."""
+        initialize_from_source_object(self, source_object, IAccessConstraint2)
+    def _private_init(self, intf:InterfaceProxy):
+        self.__dict__["_intf"] = intf
+    def __eq__(self, other):
+        """Check equality of the underlying STK references."""
+        return agcls.compare_com_objects(self, other)
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, IAccessConstraint2)
+    def __setattr__(self, attrname, value):
+        """Attempt to assign an attribute."""
+        set_interface_attribute(self, attrname, value, IAccessConstraint2, None)
+
+    _get_max_time_step2_metadata = { "offset" : _get_max_time_step2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def max_time_step2(self) -> float:
+        """Maximum time step used in adaptive sampling. Uses Time Dimension."""
+        return self._intf.get_property(IAccessConstraint2._metadata, IAccessConstraint2._get_max_time_step2_metadata)
+
+    _set_max_time_step2_metadata = { "offset" : _set_max_time_step2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @max_time_step2.setter
+    def max_time_step2(self, value:float) -> None:
+        return self._intf.set_property(IAccessConstraint2._metadata, IAccessConstraint2._set_max_time_step2_metadata, value)
+
+    _get_max_relative_motion2_metadata = { "offset" : _get_max_relative_motion2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def max_relative_motion2(self) -> float:
+        """Maximum relative motion used in adaptive sampling. Uses Angle Dimension."""
+        return self._intf.get_property(IAccessConstraint2._metadata, IAccessConstraint2._get_max_relative_motion2_metadata)
+
+    _set_max_relative_motion2_metadata = { "offset" : _set_max_relative_motion2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @max_relative_motion2.setter
+    def max_relative_motion2(self, value:float) -> None:
+        return self._intf.set_property(IAccessConstraint2._metadata, IAccessConstraint2._set_max_relative_motion2_metadata, value)
+
+    _property_names[max_time_step2] = "max_time_step2"
+    _property_names[max_relative_motion2] = "max_relative_motion2"
+
+
+agcls.AgClassCatalog.add_catalog_entry((5217853486798489017, 5548030278123759285), IAccessConstraint2)
+agcls.AgTypeNameMap["IAccessConstraint2"] = IAccessConstraint2
 
 class IAccessConstraintMinMaxBase(IAccessConstraint):
     """Access Constraint used for min/max constraints."""
@@ -12512,7 +12907,7 @@ agcls.AgClassCatalog.add_catalog_entry((5115786807676647009, 4220004496603296394
 agcls.AgTypeNameMap["ISensorProjectionDisplayDistance"] = ISensorProjectionDisplayDistance
 
 class ISensorPattern(object):
-    """Base interface ISensorPattern. SensorComplexConicPattern, SensorCustomPattern, SensorHalfPowerPattern, SensorRectangularPattern, SensorSARPattern, SensorEOIRPattern and ISensorSimpleConicPattern implement this interface."""
+    """Base interface ISensorPattern. SensorComplexConicPattern, SensorCustomPattern, SensorHalfPowerPattern, SensorRectangularPattern, SensorSARPattern, SensorSARProjectionPattern, SensorEOIRPattern and ISensorSimpleConicPattern implement this interface."""
 
     _num_methods = 0
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
@@ -12570,7 +12965,7 @@ agcls.AgClassCatalog.add_catalog_entry((5666957665585525357, 1810300235911712935
 agcls.AgTypeNameMap["ISensorPointingTargetedBoresight"] = ISensorPointingTargetedBoresight
 
 class ISensorPointing(object):
-    """Base interface ISensorPointing. SensorPointing3DModel, IAgSnPtExternal, SensorPointingFixed, SensorPointingFixedInAxes, SensorPointingGrazingAltitude, IAgSnPtTargeted, SensorPointingAlongVector and IAgSnPtSchedule implement this interface."""
+    """Base interface ISensorPointing. ISensorPointing3DModel, SensorPointingExternal, ISensorPointingFixed, SensorPointingFixedInAxes, SensorPointingGrazingAltitude, IAgSnPtTargeted, SensorPointingAlongVector and IAgSnPtSchedule implement this interface."""
 
     _num_methods = 0
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
@@ -12630,7 +13025,7 @@ agcls.AgTypeNameMap["IAzElMaskData"] = IAzElMaskData
 class IGroundLocationGraphics(object):
     """IGroundLocationGraphics used to access the 2-d graphics properties for a ground location."""
 
-    _num_methods = 22
+    _num_methods = 24
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_inherit_from_scenario_method_offset = 1
     _set_inherit_from_scenario_method_offset = 2
@@ -12654,6 +13049,8 @@ class IGroundLocationGraphics(object):
     _get_show_graphics_method_offset = 20
     _set_show_graphics_method_offset = 21
     _get_radar_cross_section_method_offset = 22
+    _get_marker_visible_method_offset = 23
+    _set_marker_visible_method_offset = 24
     _metadata = {
         "iid_data" : (5669109198723927115, 638501253483809976),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -12840,6 +13237,21 @@ class IGroundLocationGraphics(object):
         """Get the radar cross section graphics interface."""
         return self._intf.get_property(IGroundLocationGraphics._metadata, IGroundLocationGraphics._get_radar_cross_section_metadata)
 
+    _get_marker_visible_metadata = { "offset" : _get_marker_visible_method_offset,
+            "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @property
+    def marker_visible(self) -> bool:
+        """Specify whether marker of the ground location is visible in 2D and 3D windows."""
+        return self._intf.get_property(IGroundLocationGraphics._metadata, IGroundLocationGraphics._get_marker_visible_metadata)
+
+    _set_marker_visible_metadata = { "offset" : _set_marker_visible_method_offset,
+            "arg_types" : (agcom.VARIANT_BOOL,),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @marker_visible.setter
+    def marker_visible(self, value:bool) -> None:
+        return self._intf.set_property(IGroundLocationGraphics._metadata, IGroundLocationGraphics._set_marker_visible_metadata, value)
+
     _property_names[inherit_from_scenario] = "inherit_from_scenario"
     _property_names[color] = "color"
     _property_names[marker_style] = "marker_style"
@@ -12853,6 +13265,7 @@ class IGroundLocationGraphics(object):
     _property_names[label_color] = "label_color"
     _property_names[show_graphics] = "show_graphics"
     _property_names[radar_cross_section] = "radar_cross_section"
+    _property_names[marker_visible] = "marker_visible"
 
 
 agcls.AgClassCatalog.add_catalog_entry((5669109198723927115, 638501253483809976), IGroundLocationGraphics)
@@ -13109,7 +13522,7 @@ class IGroundLocation(object):
             "marshallers" : (agmarshall.EnumArg(TerrainNormalType),) }
     @property
     def terrain_norm(self) -> "TerrainNormalType":
-        """Get the normal to the local terrain."""
+        """Get or set the normal to the local terrain."""
         return self._intf.get_property(IGroundLocation._metadata, IGroundLocation._get_terrain_norm_metadata)
 
     _set_terrain_norm_metadata = { "offset" : _set_terrain_norm_method_offset,
@@ -13117,7 +13530,7 @@ class IGroundLocation(object):
             "marshallers" : (agmarshall.EnumArg(TerrainNormalType),) }
     @terrain_norm.setter
     def terrain_norm(self, type:"TerrainNormalType") -> None:
-        """Set the normal to the local terrain."""
+        """Get or set the normal to the local terrain."""
         return self._intf.set_property(IGroundLocation._metadata, IGroundLocation._set_terrain_norm_metadata, type)
 
     _get_terrain_norm_data_metadata = { "offset" : _get_terrain_norm_data_method_offset,
@@ -13162,7 +13575,7 @@ class IGroundLocation(object):
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def height_above_ground(self) -> float:
-        """Height of ground above its model of the ground. Height is measured along the normal to surface defined by reference ellipsoid of the central body. Models the ground as an ellipsoid passing through the ground position. Uses Distance Dimension."""
+        """Height of ground location above its model of the ground. Height is measured along the normal to surface defined by reference ellipsoid of the central body. Models the ground as an ellipsoid passing through the ground position. Uses Distance Dimension."""
         return self._intf.get_property(IGroundLocation._metadata, IGroundLocation._get_height_above_ground_metadata)
 
     _set_height_above_ground_metadata = { "offset" : _set_height_above_ground_method_offset,
@@ -13194,7 +13607,7 @@ class IGroundLocation(object):
             "marshallers" : (agmarshall.InterfaceOutArg,) }
     @property
     def radar_cross_section(self) -> "RadarCrossSectionInheritable":
-        """Return the radar cross sectoin."""
+        """Return the radar cross section."""
         return self._intf.get_property(IGroundLocation._metadata, IGroundLocation._get_radar_cross_section_metadata)
 
     _get_save_terrain_mask_data_in_binary_metadata = { "offset" : _get_save_terrain_mask_data_in_binary_method_offset,
@@ -14469,9 +14882,9 @@ class ITargetSelectionMethod(object):
 
     _get_type_metadata = { "offset" : _get_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
-            "marshallers" : (agmarshall.EnumArg(TargetSelectionMethod),) }
+            "marshallers" : (agmarshall.EnumArg(TargetSelectionMethodType),) }
     @property
-    def type(self) -> "TargetSelectionMethod":
+    def type(self) -> "TargetSelectionMethodType":
         """Get the target selection method type enumeration."""
         return self._intf.get_property(ITargetSelectionMethod._metadata, ITargetSelectionMethod._get_type_metadata)
 
@@ -14831,6 +15244,158 @@ class IAntennaContour(object):
 
 agcls.AgClassCatalog.add_catalog_entry((4826131888792215230, 3814414451033615032), IAntennaContour)
 agcls.AgTypeNameMap["IAntennaContour"] = IAntennaContour
+
+class IAntennaVolumeColoringMethod(object):
+    """Provide access to the properties of the antenna volume coloring method."""
+
+    _num_methods = 1
+    _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
+    _get_type_method_offset = 1
+    _metadata = {
+        "iid_data" : (5259672791886652152, 12406091027222222496),
+        "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
+    }
+    _property_names = {}
+    def __init__(self, source_object=None):
+        """Construct an object of type IAntennaVolumeColoringMethod."""
+        initialize_from_source_object(self, source_object, IAntennaVolumeColoringMethod)
+    def _private_init(self, intf:InterfaceProxy):
+        self.__dict__["_intf"] = intf
+    def __eq__(self, other):
+        """Check equality of the underlying STK references."""
+        return agcls.compare_com_objects(self, other)
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, IAntennaVolumeColoringMethod)
+    def __setattr__(self, attrname, value):
+        """Attempt to assign an attribute."""
+        set_interface_attribute(self, attrname, value, IAntennaVolumeColoringMethod, None)
+
+    _get_type_metadata = { "offset" : _get_type_method_offset,
+            "arg_types" : (POINTER(agcom.LONG),),
+            "marshallers" : (agmarshall.EnumArg(AntennaVolumeColoringMethodType),) }
+    @property
+    def type(self) -> "AntennaVolumeColoringMethodType":
+        """Get the coloring method type."""
+        return self._intf.get_property(IAntennaVolumeColoringMethod._metadata, IAntennaVolumeColoringMethod._get_type_metadata)
+
+    _property_names[type] = "type"
+
+
+agcls.AgClassCatalog.add_catalog_entry((5259672791886652152, 12406091027222222496), IAntennaVolumeColoringMethod)
+agcls.AgTypeNameMap["IAntennaVolumeColoringMethod"] = IAntennaVolumeColoringMethod
+
+class IAntennaVolumeGridDefinitionMethod(object):
+    """Provide access to the properties of the antenna volume grid definition method."""
+
+    _num_methods = 1
+    _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
+    _get_type_method_offset = 1
+    _metadata = {
+        "iid_data" : (4625577035957596717, 16518050896510322066),
+        "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
+    }
+    _property_names = {}
+    def __init__(self, source_object=None):
+        """Construct an object of type IAntennaVolumeGridDefinitionMethod."""
+        initialize_from_source_object(self, source_object, IAntennaVolumeGridDefinitionMethod)
+    def _private_init(self, intf:InterfaceProxy):
+        self.__dict__["_intf"] = intf
+    def __eq__(self, other):
+        """Check equality of the underlying STK references."""
+        return agcls.compare_com_objects(self, other)
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, IAntennaVolumeGridDefinitionMethod)
+    def __setattr__(self, attrname, value):
+        """Attempt to assign an attribute."""
+        set_interface_attribute(self, attrname, value, IAntennaVolumeGridDefinitionMethod, None)
+
+    _get_type_metadata = { "offset" : _get_type_method_offset,
+            "arg_types" : (POINTER(agcom.LONG),),
+            "marshallers" : (agmarshall.EnumArg(AntennaVolumeGridDefinitionMethodType),) }
+    @property
+    def type(self) -> "AntennaVolumeGridDefinitionMethodType":
+        """Get the coloring method type."""
+        return self._intf.get_property(IAntennaVolumeGridDefinitionMethod._metadata, IAntennaVolumeGridDefinitionMethod._get_type_metadata)
+
+    _property_names[type] = "type"
+
+
+agcls.AgClassCatalog.add_catalog_entry((4625577035957596717, 16518050896510322066), IAntennaVolumeGridDefinitionMethod)
+agcls.AgTypeNameMap["IAntennaVolumeGridDefinitionMethod"] = IAntennaVolumeGridDefinitionMethod
+
+class IAntennaVolumeGeneratorFactory(object):
+    """Provide an interface for constructing antenna volume generators."""
+
+    _num_methods = 1
+    _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
+    _construct_generator_method_offset = 1
+    _metadata = {
+        "iid_data" : (4657873279046525564, 8015109720730994611),
+        "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
+    }
+    _property_names = {}
+    def __init__(self, source_object=None):
+        """Construct an object of type IAntennaVolumeGeneratorFactory."""
+        initialize_from_source_object(self, source_object, IAntennaVolumeGeneratorFactory)
+    def _private_init(self, intf:InterfaceProxy):
+        self.__dict__["_intf"] = intf
+    def __eq__(self, other):
+        """Check equality of the underlying STK references."""
+        return agcls.compare_com_objects(self, other)
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, IAntennaVolumeGeneratorFactory)
+    def __setattr__(self, attrname, value):
+        """Attempt to assign an attribute."""
+        set_interface_attribute(self, attrname, value, IAntennaVolumeGeneratorFactory, None)
+
+    _construct_generator_metadata = { "offset" : _construct_generator_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceOutArg,) }
+    def construct_generator(self) -> "AntennaVolumeGenerator":
+        """Construct a new antenna volume generator instance."""
+        return self._intf.invoke(IAntennaVolumeGeneratorFactory._metadata, IAntennaVolumeGeneratorFactory._construct_generator_metadata, OutArg())
+
+
+
+agcls.AgClassCatalog.add_catalog_entry((4657873279046525564, 8015109720730994611), IAntennaVolumeGeneratorFactory)
+agcls.AgTypeNameMap["IAntennaVolumeGeneratorFactory"] = IAntennaVolumeGeneratorFactory
+
+class IAntennaFarFieldDataPatternSource(object):
+    """Provide access to the properties for exporting antenna far field pattern data to an Ansys FFD formatted text file."""
+
+    _num_methods = 1
+    _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
+    _export_far_field_data_to_file_method_offset = 1
+    _metadata = {
+        "iid_data" : (4838741204544598329, 17506549352185586327),
+        "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
+    }
+    _property_names = {}
+    def __init__(self, source_object=None):
+        """Construct an object of type IAntennaFarFieldDataPatternSource."""
+        initialize_from_source_object(self, source_object, IAntennaFarFieldDataPatternSource)
+    def _private_init(self, intf:InterfaceProxy):
+        self.__dict__["_intf"] = intf
+    def __eq__(self, other):
+        """Check equality of the underlying STK references."""
+        return agcls.compare_com_objects(self, other)
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, IAntennaFarFieldDataPatternSource)
+    def __setattr__(self, attrname, value):
+        """Attempt to assign an attribute."""
+        set_interface_attribute(self, attrname, value, IAntennaFarFieldDataPatternSource, None)
+
+    _export_far_field_data_to_file_metadata = { "offset" : _export_far_field_data_to_file_method_offset,
+            "arg_types" : (agcom.DOUBLE, agcom.DOUBLE, agcom.DOUBLE, agcom.DOUBLE, agcom.INT, agcom.INT, agcom.BSTR,),
+            "marshallers" : (agmarshall.DoubleArg, agmarshall.DoubleArg, agmarshall.DoubleArg, agmarshall.DoubleArg, agmarshall.IntArg, agmarshall.IntArg, agmarshall.BStrArg,) }
+    def export_far_field_data_to_file(self, time:float, frequency:float, polarization_tilt_angle:float, polarization_axial_ratio:float, clock_angle_count:int, cone_angle_count:int, file_path:str) -> None:
+        """Write the antenna far field pattern data to a file."""
+        return self._intf.invoke(IAntennaFarFieldDataPatternSource._metadata, IAntennaFarFieldDataPatternSource._export_far_field_data_to_file_metadata, time, frequency, polarization_tilt_angle, polarization_axial_ratio, clock_angle_count, cone_angle_count, file_path)
+
+
+
+agcls.AgClassCatalog.add_catalog_entry((4838741204544598329, 17506549352185586327), IAntennaFarFieldDataPatternSource)
+agcls.AgTypeNameMap["IAntennaFarFieldDataPatternSource"] = IAntennaFarFieldDataPatternSource
 
 class IAntennaBeamSelectionStrategy(object):
     """Provide access to a beam selection strategy."""
@@ -19219,7 +19784,7 @@ agcls.AgClassCatalog.add_catalog_entry((4879721223002769882, 1052014019947408015
 agcls.AgTypeNameMap["IChainTimePeriod"] = IChainTimePeriod
 
 class ICoverageBounds(object):
-    """Base interface for ICoverageBoundsCustom, CoverageBoundsGlobal, CoverageBoundsLatitude, CoverageBoundsLatitudeLines, ICoverageBoundsLongitudeLines, CoverageBoundsCustomBoundary."""
+    """Base interface for ICoverageBoundsCustom, CoverageBoundsGlobal, CoverageBoundsLatitude, CoverageBoundsLatitudeLines, IAgCvBoundsLonLines, CoverageBoundsCustomBoundary."""
 
     _num_methods = 0
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
@@ -19279,7 +19844,7 @@ agcls.AgTypeNameMap["ICoverageResolution"] = ICoverageResolution
 class IFigureOfMeritGraphics2DContours(object):
     """Coverage contours."""
 
-    _num_methods = 19
+    _num_methods = 21
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_show_graphics_method_offset = 1
     _set_show_graphics_method_offset = 2
@@ -19300,6 +19865,8 @@ class IFigureOfMeritGraphics2DContours(object):
     _set_use_static_contours_method_offset = 17
     _get_line_style_method_offset = 18
     _set_line_style_method_offset = 19
+    _get_line_translucency_method_offset = 20
+    _set_line_translucency_method_offset = 21
     _metadata = {
         "iid_data" : (5409397165760400404, 17704073610829886630),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -19463,6 +20030,21 @@ class IFigureOfMeritGraphics2DContours(object):
     def line_style(self, value:"LineStyle") -> None:
         return self._intf.set_property(IFigureOfMeritGraphics2DContours._metadata, IFigureOfMeritGraphics2DContours._set_line_style_metadata, value)
 
+    _get_line_translucency_metadata = { "offset" : _get_line_translucency_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def line_translucency(self) -> float:
+        """Contour lines translucency."""
+        return self._intf.get_property(IFigureOfMeritGraphics2DContours._metadata, IFigureOfMeritGraphics2DContours._get_line_translucency_metadata)
+
+    _set_line_translucency_metadata = { "offset" : _set_line_translucency_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @line_translucency.setter
+    def line_translucency(self, value:float) -> None:
+        return self._intf.set_property(IFigureOfMeritGraphics2DContours._metadata, IFigureOfMeritGraphics2DContours._set_line_translucency_metadata, value)
+
     _property_names[show_graphics] = "show_graphics"
     _property_names[contour_type] = "contour_type"
     _property_names[color_method] = "color_method"
@@ -19474,6 +20056,7 @@ class IFigureOfMeritGraphics2DContours(object):
     _property_names[line_width] = "line_width"
     _property_names[use_static_contours] = "use_static_contours"
     _property_names[line_style] = "line_style"
+    _property_names[line_translucency] = "line_translucency"
 
 
 agcls.AgClassCatalog.add_catalog_entry((5409397165760400404, 17704073610829886630), IFigureOfMeritGraphics2DContours)
@@ -19817,7 +20400,7 @@ class IFigureOfMeritDefinitionDilutionOfPrecision(IFigureOfMeritDefinitionComput
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def time_step(self) -> float:
-        """Get or set the value to be used during the sampling of the dynamic definition for use in the static definition."""
+        """Do not use this property, as it is deprecated. The value to be used during the sampling of the dynamic definition for use in the static definition. Value is in seconds."""
         return self._intf.get_property(IFigureOfMeritDefinitionDilutionOfPrecision._metadata, IFigureOfMeritDefinitionDilutionOfPrecision._get_time_step_metadata)
 
     _set_time_step_metadata = { "offset" : _set_time_step_method_offset,
@@ -19861,6 +20444,53 @@ class IFigureOfMeritDefinitionDilutionOfPrecision(IFigureOfMeritDefinitionComput
 
 agcls.AgClassCatalog.add_catalog_entry((5710631175691896836, 1944885061653096351), IFigureOfMeritDefinitionDilutionOfPrecision)
 agcls.AgTypeNameMap["IFigureOfMeritDefinitionDilutionOfPrecision"] = IFigureOfMeritDefinitionDilutionOfPrecision
+
+class IFigureOfMeritDefinitionDilutionOfPrecision2(object):
+    """Dilution Of Precision Figure of Merit."""
+
+    _num_methods = 2
+    _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
+    _get_time_step2_method_offset = 1
+    _set_time_step2_method_offset = 2
+    _metadata = {
+        "iid_data" : (4633911407224218679, 10299939731639402673),
+        "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
+    }
+    _property_names = {}
+    def __init__(self, source_object=None):
+        """Construct an object of type IFigureOfMeritDefinitionDilutionOfPrecision2."""
+        initialize_from_source_object(self, source_object, IFigureOfMeritDefinitionDilutionOfPrecision2)
+    def _private_init(self, intf:InterfaceProxy):
+        self.__dict__["_intf"] = intf
+    def __eq__(self, other):
+        """Check equality of the underlying STK references."""
+        return agcls.compare_com_objects(self, other)
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, IFigureOfMeritDefinitionDilutionOfPrecision2)
+    def __setattr__(self, attrname, value):
+        """Attempt to assign an attribute."""
+        set_interface_attribute(self, attrname, value, IFigureOfMeritDefinitionDilutionOfPrecision2, None)
+
+    _get_time_step2_metadata = { "offset" : _get_time_step2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def time_step2(self) -> float:
+        """The value to be used during the sampling of the dynamic definition for use in the static definition. Uses Time Dimension."""
+        return self._intf.get_property(IFigureOfMeritDefinitionDilutionOfPrecision2._metadata, IFigureOfMeritDefinitionDilutionOfPrecision2._get_time_step2_metadata)
+
+    _set_time_step2_metadata = { "offset" : _set_time_step2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @time_step2.setter
+    def time_step2(self, time_step:float) -> None:
+        return self._intf.set_property(IFigureOfMeritDefinitionDilutionOfPrecision2._metadata, IFigureOfMeritDefinitionDilutionOfPrecision2._set_time_step2_metadata, time_step)
+
+    _property_names[time_step2] = "time_step2"
+
+
+agcls.AgClassCatalog.add_catalog_entry((4633911407224218679, 10299939731639402673), IFigureOfMeritDefinitionDilutionOfPrecision2)
+agcls.AgTypeNameMap["IFigureOfMeritDefinitionDilutionOfPrecision2"] = IFigureOfMeritDefinitionDilutionOfPrecision2
 
 class IConstellationConstraintRestriction(object):
     """A base interface for all interfaces returned by the Restriction property of the ConstellationConstraints interface. It can be cast to ConstellationConstraintObjectRestriction."""
@@ -20199,7 +20829,7 @@ class STKObjectRoot(ISTKObject, ILifetimeInformation, IAnimation, SupportsDelete
     >>> # Now switch control to the desktop application and create another facility.
     >>> # The user interface becomes unresponsive.
     >>>
-    >>> # Now open a tkinter window that processing Windows messages.
+    >>> # Now open a tkinter window that processes Windows messages.
     >>> from tkinter import Tk
     >>>
     >>> window = Tk()
@@ -21147,7 +21777,7 @@ agcls.AgTypeNameMap["BasicAzElMask"] = BasicAzElMask
 class FacilityGraphics(IGroundLocationGraphics, SupportsDeleteCallback):
     """FacilityGraphics used to access the 2D graphics for a Facility object interface."""
 
-    _num_methods = 22
+    _num_methods = 24
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_inherit_from_scenario_method_offset = 1
     _set_inherit_from_scenario_method_offset = 2
@@ -21171,6 +21801,8 @@ class FacilityGraphics(IGroundLocationGraphics, SupportsDeleteCallback):
     _get_show_graphics_method_offset = 20
     _set_show_graphics_method_offset = 21
     _get_radar_cross_section_method_offset = 22
+    _get_marker_visible_method_offset = 23
+    _set_marker_visible_method_offset = 24
     _metadata = {
         "iid_data" : (5741404733014704481, 5803856934804029603),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -21346,6 +21978,21 @@ class FacilityGraphics(IGroundLocationGraphics, SupportsDeleteCallback):
         """Get the radar cross section graphics interface."""
         return self._intf.get_property(FacilityGraphics._metadata, FacilityGraphics._get_radar_cross_section_metadata)
 
+    _get_marker_visible_metadata = { "offset" : _get_marker_visible_method_offset,
+            "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @property
+    def marker_visible(self) -> bool:
+        """Specify whether marker of the facility is visible in 2D and 3D windows."""
+        return self._intf.get_property(FacilityGraphics._metadata, FacilityGraphics._get_marker_visible_metadata)
+
+    _set_marker_visible_metadata = { "offset" : _set_marker_visible_method_offset,
+            "arg_types" : (agcom.VARIANT_BOOL,),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @marker_visible.setter
+    def marker_visible(self, value:bool) -> None:
+        return self._intf.set_property(FacilityGraphics._metadata, FacilityGraphics._set_marker_visible_metadata, value)
+
     _property_names[inherit_from_scenario] = "inherit_from_scenario"
     _property_names[color] = "color"
     _property_names[marker_style] = "marker_style"
@@ -21359,6 +22006,7 @@ class FacilityGraphics(IGroundLocationGraphics, SupportsDeleteCallback):
     _property_names[label_color] = "label_color"
     _property_names[show_graphics] = "show_graphics"
     _property_names[radar_cross_section] = "radar_cross_section"
+    _property_names[marker_visible] = "marker_visible"
 
     def __init__(self, source_object=None):
         """Construct an object of type FacilityGraphics."""
@@ -21381,7 +22029,7 @@ agcls.AgTypeNameMap["FacilityGraphics"] = FacilityGraphics
 class PlaceGraphics(IGroundLocationGraphics, SupportsDeleteCallback):
     """PlaceGraphics used to access the 2-d graphics properties for a Place object."""
 
-    _num_methods = 22
+    _num_methods = 24
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_inherit_from_scenario_method_offset = 1
     _set_inherit_from_scenario_method_offset = 2
@@ -21405,6 +22053,8 @@ class PlaceGraphics(IGroundLocationGraphics, SupportsDeleteCallback):
     _get_show_graphics_method_offset = 20
     _set_show_graphics_method_offset = 21
     _get_radar_cross_section_method_offset = 22
+    _get_marker_visible_method_offset = 23
+    _set_marker_visible_method_offset = 24
     _metadata = {
         "iid_data" : (5614350200248416693, 5529128843035321278),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -21580,6 +22230,21 @@ class PlaceGraphics(IGroundLocationGraphics, SupportsDeleteCallback):
         """Get the radar cross section graphics interface."""
         return self._intf.get_property(PlaceGraphics._metadata, PlaceGraphics._get_radar_cross_section_metadata)
 
+    _get_marker_visible_metadata = { "offset" : _get_marker_visible_method_offset,
+            "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @property
+    def marker_visible(self) -> bool:
+        """Specify whether marker of the place is visible in 2D and 3D windows."""
+        return self._intf.get_property(PlaceGraphics._metadata, PlaceGraphics._get_marker_visible_metadata)
+
+    _set_marker_visible_metadata = { "offset" : _set_marker_visible_method_offset,
+            "arg_types" : (agcom.VARIANT_BOOL,),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @marker_visible.setter
+    def marker_visible(self, value:bool) -> None:
+        return self._intf.set_property(PlaceGraphics._metadata, PlaceGraphics._set_marker_visible_metadata, value)
+
     _property_names[inherit_from_scenario] = "inherit_from_scenario"
     _property_names[color] = "color"
     _property_names[marker_style] = "marker_style"
@@ -21593,6 +22258,7 @@ class PlaceGraphics(IGroundLocationGraphics, SupportsDeleteCallback):
     _property_names[label_color] = "label_color"
     _property_names[show_graphics] = "show_graphics"
     _property_names[radar_cross_section] = "radar_cross_section"
+    _property_names[marker_visible] = "marker_visible"
 
     def __init__(self, source_object=None):
         """Construct an object of type PlaceGraphics."""
@@ -21788,21 +22454,23 @@ class Graphics2DRangeContours(SupportsDeleteCallback):
 agcls.AgClassCatalog.add_catalog_entry((5422475749224746459, 11922165445673371538), Graphics2DRangeContours)
 agcls.AgTypeNameMap["Graphics2DRangeContours"] = Graphics2DRangeContours
 
-class AccessConstraint(IAccessConstraint, SupportsDeleteCallback):
+class AccessConstraint(IAccessConstraint, IAccessConstraint2, SupportsDeleteCallback):
     """Class defining access constraints."""
     def __init__(self, source_object=None):
         """Construct an object of type AccessConstraint."""
         SupportsDeleteCallback.__init__(self)
         IAccessConstraint.__init__(self, source_object)
+        IAccessConstraint2.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAccessConstraint._private_init(self, intf)
+        IAccessConstraint2._private_init(self, intf)
     def __eq__(self, other):
         """Check equality of the underlying STK references."""
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AccessConstraint, [IAccessConstraint])
+        set_class_attribute(self, attrname, value, AccessConstraint, [IAccessConstraint, IAccessConstraint2])
 
 agcls.AgClassCatalog.add_catalog_entry((4866380139520335133, 16939247610733427626), AccessConstraint)
 agcls.AgTypeNameMap["AccessConstraint"] = AccessConstraint
@@ -21813,12 +22481,12 @@ class AccessConstraintCollection(SupportsDeleteCallback):
 
     Examples
     --------
-    Get handle to the object access constraints:
+    Get a handle to the object access constraints:
     >>> # Satellite satellite: Satellite object
     >>> accessConstraints = satellite.access_constraints
     """
 
-    _num_methods = 19
+    _num_methods = 21
     _vtable_offset = IDispatch._vtable_offset + IDispatch._num_methods
     _get_count_method_offset = 1
     _item_method_offset = 2
@@ -21839,6 +22507,8 @@ class AccessConstraintCollection(SupportsDeleteCallback):
     _set_use_preferred_maximum_time_step_method_offset = 17
     _get_preferred_maximum_time_step_method_offset = 18
     _set_preferred_maximum_time_step_method_offset = 19
+    _remove_by_index_method_offset = 20
+    _remove_all_method_offset = 21
     _metadata = {
         "iid_data" : (5654927580409144511, 5834108841588947135),
         "vtable_reference" : IDispatch._vtable_offset + IDispatch._num_methods - 1,
@@ -21997,6 +22667,20 @@ class AccessConstraintCollection(SupportsDeleteCallback):
     @preferred_maximum_time_step.setter
     def preferred_maximum_time_step(self, value:float) -> None:
         return self._intf.set_property(AccessConstraintCollection._metadata, AccessConstraintCollection._set_preferred_maximum_time_step_metadata, value)
+
+    _remove_by_index_metadata = { "offset" : _remove_by_index_method_offset,
+            "arg_types" : (agcom.LONG,),
+            "marshallers" : (agmarshall.LongArg,) }
+    def remove_by_index(self, index:int) -> None:
+        """Remove an item given an index."""
+        return self._intf.invoke(AccessConstraintCollection._metadata, AccessConstraintCollection._remove_by_index_metadata, index)
+
+    _remove_all_metadata = { "offset" : _remove_all_method_offset,
+            "arg_types" : (),
+            "marshallers" : () }
+    def remove_all(self) -> None:
+        """Remove all items from the collection."""
+        return self._intf.invoke(AccessConstraintCollection._metadata, AccessConstraintCollection._remove_all_metadata, )
 
     __getitem__ = item
 
@@ -22807,7 +23491,7 @@ class Graphics3DMarker(SupportsDeleteCallback):
             "marshallers" : (agmarshall.EnumArg(MarkerType),) }
     @property
     def marker_type(self) -> "MarkerType":
-        """Specify a 3D marker type to represent the object at the specified threshold. Setting the type with the enum eImageFile is invalid, use SetMarkerImageFile instead."""
+        """Please set MarkerType property to eImageFile and use MarkerData property to get Graphics3DMarkerFile interface to set image file."""
         return self._intf.get_property(Graphics3DMarker._metadata, Graphics3DMarker._get_marker_type_metadata)
 
     _set_marker_type_metadata = { "offset" : _set_marker_type_method_offset,
@@ -22874,7 +23558,7 @@ class Graphics3DMarker(SupportsDeleteCallback):
             "arg_types" : (agcom.BSTR,),
             "marshallers" : (agmarshall.BStrArg,) }
     def set_marker_image_filename(self, image_file:str) -> None:
-        """Set the marker image file."""
+        """Do not use this method, as it is deprecated. Please use MarkerType property to set marker image file."""
         return self._intf.invoke(Graphics3DMarker._metadata, Graphics3DMarker._set_marker_image_filename_metadata, image_file)
 
     _get_orientation_mode_metadata = { "offset" : _get_orientation_mode_method_offset,
@@ -22923,7 +23607,7 @@ class Graphics3DDetailThreshold(SupportsDeleteCallback):
 
     Examples
     --------
-    Modify the Detail Thresholds Levels:
+    Modify the Detail Threshold Levels:
     >>> # Satellite satellite: Satellite object
     >>> details = satellite.graphics_3d.model.detail_threshold
     >>> details.enable_detail_threshold = True
@@ -27127,7 +27811,7 @@ agcls.AgTypeNameMap["ScenarioEarthData"] = ScenarioEarthData
 class ScenarioGraphics(SupportsDeleteCallback):
     """ScenarioGraphics Interface for Scenario-level 2D Graphics attributes."""
 
-    _num_methods = 46
+    _num_methods = 47
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_show_label_method_offset = 1
     _set_show_label_method_offset = 2
@@ -27175,6 +27859,7 @@ class ScenarioGraphics(SupportsDeleteCallback):
     _set_access_lines_width_method_offset = 44
     _get_access_line_style_method_offset = 45
     _set_access_line_style_method_offset = 46
+    _get_fonts_method_offset = 47
     _metadata = {
         "iid_data" : (5536466030873847223, 16551162385171922568),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -27526,6 +28211,14 @@ class ScenarioGraphics(SupportsDeleteCallback):
     def access_line_style(self, value:str) -> None:
         return self._intf.set_property(ScenarioGraphics._metadata, ScenarioGraphics._set_access_line_style_metadata, value)
 
+    _get_fonts_metadata = { "offset" : _get_fonts_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceOutArg,) }
+    @property
+    def fonts(self) -> "ScenarioFonts":
+        """Retrieve font metrics."""
+        return self._intf.get_property(ScenarioGraphics._metadata, ScenarioGraphics._get_fonts_metadata)
+
     _property_names[show_label] = "show_label"
     _property_names[show_sensors] = "show_sensors"
     _property_names[access_lines_are_visible] = "access_lines_are_visible"
@@ -27547,6 +28240,7 @@ class ScenarioGraphics(SupportsDeleteCallback):
     _property_names[text_outline_color] = "text_outline_color"
     _property_names[access_lines_width] = "access_lines_width"
     _property_names[access_line_style] = "access_line_style"
+    _property_names[fonts] = "fonts"
 
     def __init__(self, source_object=None):
         """Construct an object of type ScenarioGraphics."""
@@ -28157,7 +28851,7 @@ class ScenarioGraphics3D(SupportsDeleteCallback):
     >>> scenario.graphics_3d.medium_font.italic = False
     """
 
-    _num_methods = 26
+    _num_methods = 27
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_chunk_image_cache_size_method_offset = 1
     _set_chunk_image_cache_size_method_offset = 2
@@ -28185,6 +28879,7 @@ class ScenarioGraphics3D(SupportsDeleteCallback):
     _hide_objects_method_offset = 24
     _get_draw_on_terrain_method_offset = 25
     _set_draw_on_terrain_method_offset = 26
+    _get_fonts_method_offset = 27
     _metadata = {
         "iid_data" : (5294350066689483887, 16378796118625010595),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -28228,7 +28923,7 @@ class ScenarioGraphics3D(SupportsDeleteCallback):
             "marshallers" : (agmarshall.InterfaceOutArg,) }
     @property
     def small_font(self) -> "Scenario3dFont":
-        """Retrieve small font metrics."""
+        """Do not use this property, as it is deprecated. Use ScenarioFonts instead. Retrieves small font metrics."""
         return self._intf.get_property(ScenarioGraphics3D._metadata, ScenarioGraphics3D._get_small_font_metadata)
 
     _get_medium_font_metadata = { "offset" : _get_medium_font_method_offset,
@@ -28236,7 +28931,7 @@ class ScenarioGraphics3D(SupportsDeleteCallback):
             "marshallers" : (agmarshall.InterfaceOutArg,) }
     @property
     def medium_font(self) -> "Scenario3dFont":
-        """Retrieve medium font metrics."""
+        """Do not use this property, as it is deprecated. Use ScenarioFonts instead. Retrieves medium font metrics."""
         return self._intf.get_property(ScenarioGraphics3D._metadata, ScenarioGraphics3D._get_medium_font_metadata)
 
     _get_large_font_metadata = { "offset" : _get_large_font_method_offset,
@@ -28244,7 +28939,7 @@ class ScenarioGraphics3D(SupportsDeleteCallback):
             "marshallers" : (agmarshall.InterfaceOutArg,) }
     @property
     def large_font(self) -> "Scenario3dFont":
-        """Retrieve large font metrics."""
+        """Do not use this property, as it is deprecated. Use ScenarioFonts instead. Retrieves large font metrics."""
         return self._intf.get_property(ScenarioGraphics3D._metadata, ScenarioGraphics3D._get_large_font_metadata)
 
     _get_surface_reference_metadata = { "offset" : _get_surface_reference_method_offset,
@@ -28374,6 +29069,14 @@ class ScenarioGraphics3D(SupportsDeleteCallback):
     def draw_on_terrain(self, surface_lines_terrain:"SurfaceLinesTerrain") -> None:
         return self._intf.set_property(ScenarioGraphics3D._metadata, ScenarioGraphics3D._set_draw_on_terrain_metadata, surface_lines_terrain)
 
+    _get_fonts_metadata = { "offset" : _get_fonts_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceOutArg,) }
+    @property
+    def fonts(self) -> "ScenarioFonts":
+        """Retrieve font metrics."""
+        return self._intf.get_property(ScenarioGraphics3D._metadata, ScenarioGraphics3D._get_fonts_metadata)
+
     _property_names[chunk_image_cache_size] = "chunk_image_cache_size"
     _property_names[is_negative_altitude_allowed] = "is_negative_altitude_allowed"
     _property_names[small_font] = "small_font"
@@ -28385,6 +29088,7 @@ class ScenarioGraphics3D(SupportsDeleteCallback):
     _property_names[text_outline_color] = "text_outline_color"
     _property_names[text_anti_aliasing_enabled] = "text_anti_aliasing_enabled"
     _property_names[draw_on_terrain] = "draw_on_terrain"
+    _property_names[fonts] = "fonts"
 
     def __init__(self, source_object=None):
         """Construct an object of type ScenarioGraphics3D."""
@@ -28543,7 +29247,7 @@ agcls.AgTypeNameMap["SensorComplexConicPattern"] = SensorComplexConicPattern
 class SensorEOIRPattern(ISensorPattern, SupportsDeleteCallback):
     """SensorEOIRPattern Interface for a sensor pattern."""
 
-    _num_methods = 21
+    _num_methods = 25
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_line_of_site_jitter_method_offset = 1
     _set_line_of_site_jitter_method_offset = 2
@@ -28566,6 +29270,10 @@ class SensorEOIRPattern(ISensorPattern, SupportsDeleteCallback):
     _set_across_scan_smear_rate_method_offset = 19
     _get_scan_mode_method_offset = 20
     _set_scan_mode_method_offset = 21
+    _get_use_render_boost_method_offset = 22
+    _set_use_render_boost_method_offset = 23
+    _get_over_sample_factor_method_offset = 24
+    _set_over_sample_factor_method_offset = 25
     _metadata = {
         "iid_data" : (4789801126753846366, 11365644557188525978),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -28732,6 +29440,36 @@ class SensorEOIRPattern(ISensorPattern, SupportsDeleteCallback):
     def scan_mode(self, value:"SensorEOIRScanMode") -> None:
         return self._intf.set_property(SensorEOIRPattern._metadata, SensorEOIRPattern._set_scan_mode_metadata, value)
 
+    _get_use_render_boost_metadata = { "offset" : _get_use_render_boost_method_offset,
+            "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @property
+    def use_render_boost(self) -> bool:
+        """Enable/disable the use of render boost"""
+        return self._intf.get_property(SensorEOIRPattern._metadata, SensorEOIRPattern._get_use_render_boost_metadata)
+
+    _set_use_render_boost_metadata = { "offset" : _set_use_render_boost_method_offset,
+            "arg_types" : (agcom.VARIANT_BOOL,),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @use_render_boost.setter
+    def use_render_boost(self, value:bool) -> None:
+        return self._intf.set_property(SensorEOIRPattern._metadata, SensorEOIRPattern._set_use_render_boost_metadata, value)
+
+    _get_over_sample_factor_metadata = { "offset" : _get_over_sample_factor_method_offset,
+            "arg_types" : (POINTER(agcom.LONG),),
+            "marshallers" : (agmarshall.EnumArg(SensorEOIROverSampleFactor),) }
+    @property
+    def over_sample_factor(self) -> "SensorEOIROverSampleFactor":
+        """Over sample factor settings."""
+        return self._intf.get_property(SensorEOIRPattern._metadata, SensorEOIRPattern._get_over_sample_factor_metadata)
+
+    _set_over_sample_factor_metadata = { "offset" : _set_over_sample_factor_method_offset,
+            "arg_types" : (agcom.LONG,),
+            "marshallers" : (agmarshall.EnumArg(SensorEOIROverSampleFactor),) }
+    @over_sample_factor.setter
+    def over_sample_factor(self, value:"SensorEOIROverSampleFactor") -> None:
+        return self._intf.set_property(SensorEOIRPattern._metadata, SensorEOIRPattern._set_over_sample_factor_metadata, value)
+
     _property_names[line_of_site_jitter] = "line_of_site_jitter"
     _property_names[processing_level] = "processing_level"
     _property_names[use_motion_blur] = "use_motion_blur"
@@ -28743,6 +29481,8 @@ class SensorEOIRPattern(ISensorPattern, SupportsDeleteCallback):
     _property_names[along_scan_smear_rate] = "along_scan_smear_rate"
     _property_names[across_scan_smear_rate] = "across_scan_smear_rate"
     _property_names[scan_mode] = "scan_mode"
+    _property_names[use_render_boost] = "use_render_boost"
+    _property_names[over_sample_factor] = "over_sample_factor"
 
     def __init__(self, source_object=None):
         """Construct an object of type SensorEOIRPattern."""
@@ -30523,6 +31263,248 @@ class SensorSARPattern(ISensorPattern, SupportsDeleteCallback):
 agcls.AgClassCatalog.add_catalog_entry((5240960132264370975, 11553456360605598389), SensorSARPattern)
 agcls.AgTypeNameMap["SensorSARPattern"] = SensorSARPattern
 
+class SensorSARProjectionSide(SupportsDeleteCallback):
+    """SensorSARProjectionSide Interface used to define the left or right side of the SAR Projection sensor pattern using the SensorSARProjectionPattern interface."""
+
+    _num_methods = 12
+    _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
+    _get_enabled_method_offset = 1
+    _set_enabled_method_offset = 2
+    _get_min_elevation_angle_method_offset = 3
+    _set_min_elevation_angle_method_offset = 4
+    _get_max_elevation_angle_method_offset = 5
+    _set_max_elevation_angle_method_offset = 6
+    _get_forward_exclusion_angle_method_offset = 7
+    _set_forward_exclusion_angle_method_offset = 8
+    _get_aft_exclusion_angle_method_offset = 9
+    _set_aft_exclusion_angle_method_offset = 10
+    _set_elevation_angles_method_offset = 11
+    _set_exclusion_angles_method_offset = 12
+    _metadata = {
+        "iid_data" : (5207265023744952373, 18173043306854483077),
+        "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
+    }
+    _property_names = {}
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, SensorSARProjectionSide)
+
+    _get_enabled_metadata = { "offset" : _get_enabled_method_offset,
+            "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @property
+    def enabled(self) -> bool:
+        """Determine whether these settings are used in the sensor field of view definition for the side."""
+        return self._intf.get_property(SensorSARProjectionSide._metadata, SensorSARProjectionSide._get_enabled_metadata)
+
+    _set_enabled_metadata = { "offset" : _set_enabled_method_offset,
+            "arg_types" : (agcom.VARIANT_BOOL,),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @enabled.setter
+    def enabled(self, value:bool) -> None:
+        return self._intf.set_property(SensorSARProjectionSide._metadata, SensorSARProjectionSide._set_enabled_metadata, value)
+
+    _get_min_elevation_angle_metadata = { "offset" : _get_min_elevation_angle_method_offset,
+            "arg_types" : (POINTER(agcom.Variant),),
+            "marshallers" : (agmarshall.VariantArg,) }
+    @property
+    def min_elevation_angle(self) -> typing.Any:
+        """Minimum ground elevation angle to which the sensor can provide coverage. Uses Angle Dimension."""
+        return self._intf.get_property(SensorSARProjectionSide._metadata, SensorSARProjectionSide._get_min_elevation_angle_metadata)
+
+    _set_min_elevation_angle_metadata = { "offset" : _set_min_elevation_angle_method_offset,
+            "arg_types" : (agcom.Variant,),
+            "marshallers" : (agmarshall.VariantArg,) }
+    @min_elevation_angle.setter
+    def min_elevation_angle(self, value:typing.Any) -> None:
+        return self._intf.set_property(SensorSARProjectionSide._metadata, SensorSARProjectionSide._set_min_elevation_angle_metadata, value)
+
+    _get_max_elevation_angle_metadata = { "offset" : _get_max_elevation_angle_method_offset,
+            "arg_types" : (POINTER(agcom.Variant),),
+            "marshallers" : (agmarshall.VariantArg,) }
+    @property
+    def max_elevation_angle(self) -> typing.Any:
+        """Maximum ground elevation angle to which the sensor can provide coverage. Uses Angle Dimension."""
+        return self._intf.get_property(SensorSARProjectionSide._metadata, SensorSARProjectionSide._get_max_elevation_angle_metadata)
+
+    _set_max_elevation_angle_metadata = { "offset" : _set_max_elevation_angle_method_offset,
+            "arg_types" : (agcom.Variant,),
+            "marshallers" : (agmarshall.VariantArg,) }
+    @max_elevation_angle.setter
+    def max_elevation_angle(self, value:typing.Any) -> None:
+        return self._intf.set_property(SensorSARProjectionSide._metadata, SensorSARProjectionSide._set_max_elevation_angle_metadata, value)
+
+    _get_forward_exclusion_angle_metadata = { "offset" : _get_forward_exclusion_angle_method_offset,
+            "arg_types" : (POINTER(agcom.Variant),),
+            "marshallers" : (agmarshall.VariantArg,) }
+    @property
+    def forward_exclusion_angle(self) -> typing.Any:
+        """The minimum azimuth angle, measured from the forward direction, that a point on the ground must be located to be within the field of view of the sensor. Uses Angle Dimension."""
+        return self._intf.get_property(SensorSARProjectionSide._metadata, SensorSARProjectionSide._get_forward_exclusion_angle_metadata)
+
+    _set_forward_exclusion_angle_metadata = { "offset" : _set_forward_exclusion_angle_method_offset,
+            "arg_types" : (agcom.Variant,),
+            "marshallers" : (agmarshall.VariantArg,) }
+    @forward_exclusion_angle.setter
+    def forward_exclusion_angle(self, value:typing.Any) -> None:
+        return self._intf.set_property(SensorSARProjectionSide._metadata, SensorSARProjectionSide._set_forward_exclusion_angle_metadata, value)
+
+    _get_aft_exclusion_angle_metadata = { "offset" : _get_aft_exclusion_angle_method_offset,
+            "arg_types" : (POINTER(agcom.Variant),),
+            "marshallers" : (agmarshall.VariantArg,) }
+    @property
+    def aft_exclusion_angle(self) -> typing.Any:
+        """The minimum azimuth angle, measured from the aft direction, that a point on the ground must be located to be within the field of view of the sensor. Uses Angle Dimension."""
+        return self._intf.get_property(SensorSARProjectionSide._metadata, SensorSARProjectionSide._get_aft_exclusion_angle_metadata)
+
+    _set_aft_exclusion_angle_metadata = { "offset" : _set_aft_exclusion_angle_method_offset,
+            "arg_types" : (agcom.Variant,),
+            "marshallers" : (agmarshall.VariantArg,) }
+    @aft_exclusion_angle.setter
+    def aft_exclusion_angle(self, value:typing.Any) -> None:
+        return self._intf.set_property(SensorSARProjectionSide._metadata, SensorSARProjectionSide._set_aft_exclusion_angle_metadata, value)
+
+    _set_elevation_angles_metadata = { "offset" : _set_elevation_angles_method_offset,
+            "arg_types" : (agcom.Variant, agcom.Variant,),
+            "marshallers" : (agmarshall.VariantArg, agmarshall.VariantArg,) }
+    def set_elevation_angles(self, min:typing.Any, max:typing.Any) -> None:
+        """Set both the min and max elevation angle. Min/Max use Angle Dimension."""
+        return self._intf.invoke(SensorSARProjectionSide._metadata, SensorSARProjectionSide._set_elevation_angles_metadata, min, max)
+
+    _set_exclusion_angles_metadata = { "offset" : _set_exclusion_angles_method_offset,
+            "arg_types" : (agcom.Variant, agcom.Variant,),
+            "marshallers" : (agmarshall.VariantArg, agmarshall.VariantArg,) }
+    def set_exclusion_angles(self, min:typing.Any, max:typing.Any) -> None:
+        """Set both the min and max exclusion angles. Min/Max use Angle Dimension."""
+        return self._intf.invoke(SensorSARProjectionSide._metadata, SensorSARProjectionSide._set_exclusion_angles_metadata, min, max)
+
+    _property_names[enabled] = "enabled"
+    _property_names[min_elevation_angle] = "min_elevation_angle"
+    _property_names[max_elevation_angle] = "max_elevation_angle"
+    _property_names[forward_exclusion_angle] = "forward_exclusion_angle"
+    _property_names[aft_exclusion_angle] = "aft_exclusion_angle"
+
+    def __init__(self, source_object=None):
+        """Construct an object of type SensorSARProjectionSide."""
+        SupportsDeleteCallback.__init__(self)
+        initialize_from_source_object(self, source_object, SensorSARProjectionSide)
+    def _private_init(self, intf:InterfaceProxy):
+        self.__dict__["_intf"] = intf
+    def __eq__(self, other):
+        """Check equality of the underlying STK references."""
+        return agcls.compare_com_objects(self, other)
+    def __setattr__(self, attrname, value):
+        """Attempt to assign an attribute."""
+        set_class_attribute(self, attrname, value, SensorSARProjectionSide, [SensorSARProjectionSide, ])
+
+agcls.AgClassCatalog.add_catalog_entry((5242221257445851137, 11079370173777083781), SensorSARProjectionSide)
+agcls.AgTypeNameMap["SensorSARProjectionSide"] = SensorSARProjectionSide
+
+class SensorSARProjectionPattern(ISensorPattern, SupportsDeleteCallback):
+    """SensorSARProjectionPattern Interface for the Synthetic Aperture Radar (SAR) Projection sensor type, defined by finding points on the ground meeting min and max ground elevation angle criteria at each time."""
+
+    _num_methods = 8
+    _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
+    _get_leftside_settings_method_offset = 1
+    _get_rightside_settings_method_offset = 2
+    _get_reference_direction_method_offset = 3
+    _set_reference_direction_method_offset = 4
+    _get_offset_azimuth_method_offset = 5
+    _set_offset_azimuth_method_offset = 6
+    _get_angular_resolution_method_offset = 7
+    _set_angular_resolution_method_offset = 8
+    _metadata = {
+        "iid_data" : (5057582075740070766, 10496364799624827574),
+        "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
+    }
+    _property_names = {}
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, SensorSARProjectionPattern)
+
+    _get_leftside_settings_metadata = { "offset" : _get_leftside_settings_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceOutArg,) }
+    @property
+    def leftside_settings(self) -> "SensorSARProjectionSide":
+        """Settings for the left side of the SAR projection."""
+        return self._intf.get_property(SensorSARProjectionPattern._metadata, SensorSARProjectionPattern._get_leftside_settings_metadata)
+
+    _get_rightside_settings_metadata = { "offset" : _get_rightside_settings_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceOutArg,) }
+    @property
+    def rightside_settings(self) -> "SensorSARProjectionSide":
+        """Settings for the right side of the SAR projection."""
+        return self._intf.get_property(SensorSARProjectionPattern._metadata, SensorSARProjectionPattern._get_rightside_settings_metadata)
+
+    _get_reference_direction_metadata = { "offset" : _get_reference_direction_method_offset,
+            "arg_types" : (POINTER(agcom.LONG),),
+            "marshallers" : (agmarshall.EnumArg(SensorSARProjectionReferenceDirection),) }
+    @property
+    def reference_direction(self) -> "SensorSARProjectionReferenceDirection":
+        """The direction that is used to define the forward direction. Forward lies in the plane containing the reference direction and detic nadir, but is perpendicular to detic nadir."""
+        return self._intf.get_property(SensorSARProjectionPattern._metadata, SensorSARProjectionPattern._get_reference_direction_metadata)
+
+    _set_reference_direction_metadata = { "offset" : _set_reference_direction_method_offset,
+            "arg_types" : (agcom.LONG,),
+            "marshallers" : (agmarshall.EnumArg(SensorSARProjectionReferenceDirection),) }
+    @reference_direction.setter
+    def reference_direction(self, value:"SensorSARProjectionReferenceDirection") -> None:
+        return self._intf.set_property(SensorSARProjectionPattern._metadata, SensorSARProjectionPattern._set_reference_direction_metadata, value)
+
+    _get_offset_azimuth_metadata = { "offset" : _get_offset_azimuth_method_offset,
+            "arg_types" : (POINTER(agcom.Variant),),
+            "marshallers" : (agmarshall.VariantArg,) }
+    @property
+    def offset_azimuth(self) -> typing.Any:
+        """The forward direction is offset from the reference direction by the offset azimuth. Uses Angle Dimension."""
+        return self._intf.get_property(SensorSARProjectionPattern._metadata, SensorSARProjectionPattern._get_offset_azimuth_metadata)
+
+    _set_offset_azimuth_metadata = { "offset" : _set_offset_azimuth_method_offset,
+            "arg_types" : (agcom.Variant,),
+            "marshallers" : (agmarshall.VariantArg,) }
+    @offset_azimuth.setter
+    def offset_azimuth(self, value:typing.Any) -> None:
+        return self._intf.set_property(SensorSARProjectionPattern._metadata, SensorSARProjectionPattern._set_offset_azimuth_metadata, value)
+
+    _get_angular_resolution_metadata = { "offset" : _get_angular_resolution_method_offset,
+            "arg_types" : (POINTER(agcom.Variant),),
+            "marshallers" : (agmarshall.VariantArg,) }
+    @property
+    def angular_resolution(self) -> typing.Any:
+        """Allow a user to set the angular separation between the pattern data points. This is an advanced user field, available only through STK's object model interface. The default value for the number of pattern samples is..."""
+        return self._intf.get_property(SensorSARProjectionPattern._metadata, SensorSARProjectionPattern._get_angular_resolution_metadata)
+
+    _set_angular_resolution_metadata = { "offset" : _set_angular_resolution_method_offset,
+            "arg_types" : (agcom.Variant,),
+            "marshallers" : (agmarshall.VariantArg,) }
+    @angular_resolution.setter
+    def angular_resolution(self, value:typing.Any) -> None:
+        return self._intf.set_property(SensorSARProjectionPattern._metadata, SensorSARProjectionPattern._set_angular_resolution_metadata, value)
+
+    _property_names[leftside_settings] = "leftside_settings"
+    _property_names[rightside_settings] = "rightside_settings"
+    _property_names[reference_direction] = "reference_direction"
+    _property_names[offset_azimuth] = "offset_azimuth"
+    _property_names[angular_resolution] = "angular_resolution"
+
+    def __init__(self, source_object=None):
+        """Construct an object of type SensorSARProjectionPattern."""
+        SupportsDeleteCallback.__init__(self)
+        initialize_from_source_object(self, source_object, SensorSARProjectionPattern)
+        ISensorPattern.__init__(self, source_object)
+    def _private_init(self, intf:InterfaceProxy):
+        self.__dict__["_intf"] = intf
+        ISensorPattern._private_init(self, intf)
+    def __eq__(self, other):
+        """Check equality of the underlying STK references."""
+        return agcls.compare_com_objects(self, other)
+    def __setattr__(self, attrname, value):
+        """Attempt to assign an attribute."""
+        set_class_attribute(self, attrname, value, SensorSARProjectionPattern, [SensorSARProjectionPattern, ISensorPattern])
+
+agcls.AgClassCatalog.add_catalog_entry((4885305981131348449, 6001396236963424397), SensorSARProjectionPattern)
+agcls.AgTypeNameMap["SensorSARProjectionPattern"] = SensorSARProjectionPattern
+
 class SensorSimpleConicPattern(ISensorPattern, SupportsDeleteCallback):
     """SensorSimpleConicPattern Interface for a sensor pattern defined by a simple cone angle."""
 
@@ -31736,7 +32718,7 @@ agcls.AgTypeNameMap["SensorAzElMaskFile"] = SensorAzElMaskFile
 class SensorGraphics(SupportsDeleteCallback):
     """SensorGraphics Interface for a sensor's 2D Graphics properties."""
 
-    _num_methods = 23
+    _num_methods = 24
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_inherit_from_scenario_method_offset = 1
     _set_inherit_from_scenario_method_offset = 2
@@ -31761,6 +32743,7 @@ class SensorGraphics(SupportsDeleteCallback):
     _set_percent_translucency_method_offset = 21
     _get_show_graphics_method_offset = 22
     _set_show_graphics_method_offset = 23
+    _get_boresight_graphics_method_offset = 24
     _metadata = {
         "iid_data" : (4770680859809559549, 196328388549576613),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -31942,6 +32925,14 @@ class SensorGraphics(SupportsDeleteCallback):
     def show_graphics(self, is_visible:bool) -> None:
         return self._intf.set_property(SensorGraphics._metadata, SensorGraphics._set_show_graphics_metadata, is_visible)
 
+    _get_boresight_graphics_metadata = { "offset" : _get_boresight_graphics_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceOutArg,) }
+    @property
+    def boresight_graphics(self) -> "BoresightGraphics":
+        """Get the 2D Boresight Graphics properties for the sensor."""
+        return self._intf.get_property(SensorGraphics._metadata, SensorGraphics._get_boresight_graphics_metadata)
+
     _property_names[inherit_from_scenario] = "inherit_from_scenario"
     _property_names[enable] = "enable"
     _property_names[color] = "color"
@@ -31954,6 +32945,7 @@ class SensorGraphics(SupportsDeleteCallback):
     _property_names[show_fill] = "show_fill"
     _property_names[percent_translucency] = "percent_translucency"
     _property_names[show_graphics] = "show_graphics"
+    _property_names[boresight_graphics] = "boresight_graphics"
 
     def __init__(self, source_object=None):
         """Construct an object of type SensorGraphics."""
@@ -31970,6 +32962,90 @@ class SensorGraphics(SupportsDeleteCallback):
 
 agcls.AgClassCatalog.add_catalog_entry((5084613958145511440, 8527392659509516217), SensorGraphics)
 agcls.AgTypeNameMap["SensorGraphics"] = SensorGraphics
+
+class BoresightGraphics(SupportsDeleteCallback):
+    """BoresightGraphics Interface for 2D Graphics boresight properties for object like sensors, receivers, antennas, etc."""
+
+    _num_methods = 6
+    _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
+    _get_show_method_offset = 1
+    _set_show_method_offset = 2
+    _get_color_method_offset = 3
+    _set_color_method_offset = 4
+    _get_marker_style_method_offset = 5
+    _set_marker_style_method_offset = 6
+    _metadata = {
+        "iid_data" : (5451750968254321505, 13564500920700895618),
+        "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
+    }
+    _property_names = {}
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, BoresightGraphics)
+
+    _get_show_metadata = { "offset" : _get_show_method_offset,
+            "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @property
+    def show(self) -> bool:
+        """Opt whether to display boresight graphics for the sensor."""
+        return self._intf.get_property(BoresightGraphics._metadata, BoresightGraphics._get_show_metadata)
+
+    _set_show_metadata = { "offset" : _set_show_method_offset,
+            "arg_types" : (agcom.VARIANT_BOOL,),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @show.setter
+    def show(self, value:bool) -> None:
+        return self._intf.set_property(BoresightGraphics._metadata, BoresightGraphics._set_show_metadata, value)
+
+    _get_color_metadata = { "offset" : _get_color_method_offset,
+            "arg_types" : (POINTER(agcom.OLE_COLOR),),
+            "marshallers" : (agmarshall.OLEColorArg,) }
+    @property
+    def color(self) -> agcolor.Color:
+        """The color in which boresight graphics display."""
+        return self._intf.get_property(BoresightGraphics._metadata, BoresightGraphics._get_color_metadata)
+
+    _set_color_metadata = { "offset" : _set_color_method_offset,
+            "arg_types" : (agcom.OLE_COLOR,),
+            "marshallers" : (agmarshall.OLEColorArg,) }
+    @color.setter
+    def color(self, value:agcolor.Color) -> None:
+        return self._intf.set_property(BoresightGraphics._metadata, BoresightGraphics._set_color_metadata, value)
+
+    _get_marker_style_metadata = { "offset" : _get_marker_style_method_offset,
+            "arg_types" : (POINTER(agcom.BSTR),),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @property
+    def marker_style(self) -> str:
+        """The marker style used to represent the boresight graphically."""
+        return self._intf.get_property(BoresightGraphics._metadata, BoresightGraphics._get_marker_style_metadata)
+
+    _set_marker_style_metadata = { "offset" : _set_marker_style_method_offset,
+            "arg_types" : (agcom.BSTR,),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @marker_style.setter
+    def marker_style(self, value:str) -> None:
+        return self._intf.set_property(BoresightGraphics._metadata, BoresightGraphics._set_marker_style_metadata, value)
+
+    _property_names[show] = "show"
+    _property_names[color] = "color"
+    _property_names[marker_style] = "marker_style"
+
+    def __init__(self, source_object=None):
+        """Construct an object of type BoresightGraphics."""
+        SupportsDeleteCallback.__init__(self)
+        initialize_from_source_object(self, source_object, BoresightGraphics)
+    def _private_init(self, intf:InterfaceProxy):
+        self.__dict__["_intf"] = intf
+    def __eq__(self, other):
+        """Check equality of the underlying STK references."""
+        return agcls.compare_com_objects(self, other)
+    def __setattr__(self, attrname, value):
+        """Attempt to assign an attribute."""
+        set_class_attribute(self, attrname, value, BoresightGraphics, [BoresightGraphics, ])
+
+agcls.AgClassCatalog.add_catalog_entry((5281905520168337135, 8442317037985163924), BoresightGraphics)
+agcls.AgTypeNameMap["BoresightGraphics"] = BoresightGraphics
 
 class SensorProjection(SupportsDeleteCallback):
     """
@@ -33017,7 +34093,7 @@ class SensorGraphics3DOffset(SupportsDeleteCallback):
 agcls.AgClassCatalog.add_catalog_entry((4889635088839885442, 14809489773595376800), SensorGraphics3DOffset)
 agcls.AgTypeNameMap["SensorGraphics3DOffset"] = SensorGraphics3DOffset
 
-class AccessConstraintTimeSlipRange(IAccessConstraint, SupportsDeleteCallback):
+class AccessConstraintTimeSlipRange(IAccessConstraint, IAccessConstraint2, SupportsDeleteCallback):
     """AccessConstraintTimeSlipRange used to access the Time Slip Range."""
 
     _num_methods = 3
@@ -33066,20 +34142,22 @@ class AccessConstraintTimeSlipRange(IAccessConstraint, SupportsDeleteCallback):
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AccessConstraintTimeSlipRange)
         IAccessConstraint.__init__(self, source_object)
+        IAccessConstraint2.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAccessConstraint._private_init(self, intf)
+        IAccessConstraint2._private_init(self, intf)
     def __eq__(self, other):
         """Check equality of the underlying STK references."""
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AccessConstraintTimeSlipRange, [AccessConstraintTimeSlipRange, IAccessConstraint])
+        set_class_attribute(self, attrname, value, AccessConstraintTimeSlipRange, [AccessConstraintTimeSlipRange, IAccessConstraint, IAccessConstraint2])
 
 agcls.AgClassCatalog.add_catalog_entry((5376829370025410194, 15209046392829523637), AccessConstraintTimeSlipRange)
 agcls.AgTypeNameMap["AccessConstraintTimeSlipRange"] = AccessConstraintTimeSlipRange
 
-class AccessConstraintBackground(IAccessConstraint, SupportsDeleteCallback):
+class AccessConstraintBackground(IAccessConstraint, IAccessConstraint2, SupportsDeleteCallback):
     """Access Constraint used for Background Constraints."""
 
     _num_methods = 2
@@ -33116,20 +34194,22 @@ class AccessConstraintBackground(IAccessConstraint, SupportsDeleteCallback):
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AccessConstraintBackground)
         IAccessConstraint.__init__(self, source_object)
+        IAccessConstraint2.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAccessConstraint._private_init(self, intf)
+        IAccessConstraint2._private_init(self, intf)
     def __eq__(self, other):
         """Check equality of the underlying STK references."""
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AccessConstraintBackground, [AccessConstraintBackground, IAccessConstraint])
+        set_class_attribute(self, attrname, value, AccessConstraintBackground, [AccessConstraintBackground, IAccessConstraint, IAccessConstraint2])
 
 agcls.AgClassCatalog.add_catalog_entry((4690790083756826855, 4318287981197667718), AccessConstraintBackground)
 agcls.AgTypeNameMap["AccessConstraintBackground"] = AccessConstraintBackground
 
-class AccessConstraintGroundTrack(IAccessConstraint, SupportsDeleteCallback):
+class AccessConstraintGroundTrack(IAccessConstraint, IAccessConstraint2, SupportsDeleteCallback):
     """Access Constraint used for GroundTrack Constraints."""
 
     _num_methods = 2
@@ -33166,41 +34246,45 @@ class AccessConstraintGroundTrack(IAccessConstraint, SupportsDeleteCallback):
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AccessConstraintGroundTrack)
         IAccessConstraint.__init__(self, source_object)
+        IAccessConstraint2.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAccessConstraint._private_init(self, intf)
+        IAccessConstraint2._private_init(self, intf)
     def __eq__(self, other):
         """Check equality of the underlying STK references."""
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AccessConstraintGroundTrack, [AccessConstraintGroundTrack, IAccessConstraint])
+        set_class_attribute(self, attrname, value, AccessConstraintGroundTrack, [AccessConstraintGroundTrack, IAccessConstraint, IAccessConstraint2])
 
 agcls.AgClassCatalog.add_catalog_entry((5264559817383541580, 13030616808444944035), AccessConstraintGroundTrack)
 agcls.AgTypeNameMap["AccessConstraintGroundTrack"] = AccessConstraintGroundTrack
 
-class AccessConstraintMinMaxBase(IAccessConstraintMinMaxBase, IAccessConstraint, SupportsDeleteCallback):
+class AccessConstraintMinMaxBase(IAccessConstraintMinMaxBase, IAccessConstraint, IAccessConstraint2, SupportsDeleteCallback):
     """Class related to defining constraints in terms of minimum and/or maximum values."""
     def __init__(self, source_object=None):
         """Construct an object of type AccessConstraintMinMaxBase."""
         SupportsDeleteCallback.__init__(self)
         IAccessConstraintMinMaxBase.__init__(self, source_object)
         IAccessConstraint.__init__(self, source_object)
+        IAccessConstraint2.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAccessConstraintMinMaxBase._private_init(self, intf)
         IAccessConstraint._private_init(self, intf)
+        IAccessConstraint2._private_init(self, intf)
     def __eq__(self, other):
         """Check equality of the underlying STK references."""
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AccessConstraintMinMaxBase, [IAccessConstraintMinMaxBase, IAccessConstraint])
+        set_class_attribute(self, attrname, value, AccessConstraintMinMaxBase, [IAccessConstraintMinMaxBase, IAccessConstraint, IAccessConstraint2])
 
 agcls.AgClassCatalog.add_catalog_entry((5113092165515008524, 4222487940051506865), AccessConstraintMinMaxBase)
 agcls.AgTypeNameMap["AccessConstraintMinMaxBase"] = AccessConstraintMinMaxBase
 
-class AccessConstraintAnalysisWorkbenchComponent(IAccessConstraint, SupportsDeleteCallback):
+class AccessConstraintAnalysisWorkbenchComponent(IAccessConstraint, IAccessConstraint2, SupportsDeleteCallback):
     """Access Constraint used for Vector Constraints."""
 
     _num_methods = 11
@@ -33319,20 +34403,22 @@ class AccessConstraintAnalysisWorkbenchComponent(IAccessConstraint, SupportsDele
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AccessConstraintAnalysisWorkbenchComponent)
         IAccessConstraint.__init__(self, source_object)
+        IAccessConstraint2.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAccessConstraint._private_init(self, intf)
+        IAccessConstraint2._private_init(self, intf)
     def __eq__(self, other):
         """Check equality of the underlying STK references."""
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AccessConstraintAnalysisWorkbenchComponent, [AccessConstraintAnalysisWorkbenchComponent, IAccessConstraint])
+        set_class_attribute(self, attrname, value, AccessConstraintAnalysisWorkbenchComponent, [AccessConstraintAnalysisWorkbenchComponent, IAccessConstraint, IAccessConstraint2])
 
 agcls.AgClassCatalog.add_catalog_entry((5292533147546725418, 12903110703371104693), AccessConstraintAnalysisWorkbenchComponent)
 agcls.AgTypeNameMap["AccessConstraintAnalysisWorkbenchComponent"] = AccessConstraintAnalysisWorkbenchComponent
 
-class AccessConstraintCentralBodyObstruction(IAccessConstraint, SupportsDeleteCallback):
+class AccessConstraintCentralBodyObstruction(IAccessConstraint, IAccessConstraint2, SupportsDeleteCallback):
     """Access Constraint used for Central Body Obstruction."""
 
     _num_methods = 5
@@ -33395,20 +34481,22 @@ class AccessConstraintCentralBodyObstruction(IAccessConstraint, SupportsDeleteCa
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AccessConstraintCentralBodyObstruction)
         IAccessConstraint.__init__(self, source_object)
+        IAccessConstraint2.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAccessConstraint._private_init(self, intf)
+        IAccessConstraint2._private_init(self, intf)
     def __eq__(self, other):
         """Check equality of the underlying STK references."""
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AccessConstraintCentralBodyObstruction, [AccessConstraintCentralBodyObstruction, IAccessConstraint])
+        set_class_attribute(self, attrname, value, AccessConstraintCentralBodyObstruction, [AccessConstraintCentralBodyObstruction, IAccessConstraint, IAccessConstraint2])
 
 agcls.AgClassCatalog.add_catalog_entry((4892367291998672073, 8806279439048104619), AccessConstraintCentralBodyObstruction)
 agcls.AgTypeNameMap["AccessConstraintCentralBodyObstruction"] = AccessConstraintCentralBodyObstruction
 
-class AccessConstraintAngle(IAccessConstraint, SupportsDeleteCallback):
+class AccessConstraintAngle(IAccessConstraint, IAccessConstraint2, SupportsDeleteCallback):
     """Access Constraint used for angle constraints."""
 
     _num_methods = 2
@@ -33445,20 +34533,22 @@ class AccessConstraintAngle(IAccessConstraint, SupportsDeleteCallback):
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AccessConstraintAngle)
         IAccessConstraint.__init__(self, source_object)
+        IAccessConstraint2.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAccessConstraint._private_init(self, intf)
+        IAccessConstraint2._private_init(self, intf)
     def __eq__(self, other):
         """Check equality of the underlying STK references."""
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AccessConstraintAngle, [AccessConstraintAngle, IAccessConstraint])
+        set_class_attribute(self, attrname, value, AccessConstraintAngle, [AccessConstraintAngle, IAccessConstraint, IAccessConstraint2])
 
 agcls.AgClassCatalog.add_catalog_entry((5274359539001337775, 5980699942351400331), AccessConstraintAngle)
 agcls.AgTypeNameMap["AccessConstraintAngle"] = AccessConstraintAngle
 
-class AccessConstraintCondition(IAccessConstraint, SupportsDeleteCallback):
+class AccessConstraintCondition(IAccessConstraint, IAccessConstraint2, SupportsDeleteCallback):
     """Access Constraint used for lighting conditions."""
 
     _num_methods = 2
@@ -33495,15 +34585,17 @@ class AccessConstraintCondition(IAccessConstraint, SupportsDeleteCallback):
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AccessConstraintCondition)
         IAccessConstraint.__init__(self, source_object)
+        IAccessConstraint2.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAccessConstraint._private_init(self, intf)
+        IAccessConstraint2._private_init(self, intf)
     def __eq__(self, other):
         """Check equality of the underlying STK references."""
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AccessConstraintCondition, [AccessConstraintCondition, IAccessConstraint])
+        set_class_attribute(self, attrname, value, AccessConstraintCondition, [AccessConstraintCondition, IAccessConstraint, IAccessConstraint2])
 
 agcls.AgClassCatalog.add_catalog_entry((5277661076382520159, 15236821753933285823), AccessConstraintCondition)
 agcls.AgTypeNameMap["AccessConstraintCondition"] = AccessConstraintCondition
@@ -33696,7 +34788,7 @@ class ScheduleTimeCollection(SupportsDeleteCallback):
 agcls.AgClassCatalog.add_catalog_entry((5254779119896181714, 133653954555266959), ScheduleTimeCollection)
 agcls.AgTypeNameMap["ScheduleTimeCollection"] = ScheduleTimeCollection
 
-class AccessConstraintIntervals(IAccessConstraint, SupportsDeleteCallback):
+class AccessConstraintIntervals(IAccessConstraint, IAccessConstraint2, SupportsDeleteCallback):
     """Access Constraint used for time intervals."""
 
     _num_methods = 4
@@ -33753,20 +34845,22 @@ class AccessConstraintIntervals(IAccessConstraint, SupportsDeleteCallback):
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AccessConstraintIntervals)
         IAccessConstraint.__init__(self, source_object)
+        IAccessConstraint2.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAccessConstraint._private_init(self, intf)
+        IAccessConstraint2._private_init(self, intf)
     def __eq__(self, other):
         """Check equality of the underlying STK references."""
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AccessConstraintIntervals, [AccessConstraintIntervals, IAccessConstraint])
+        set_class_attribute(self, attrname, value, AccessConstraintIntervals, [AccessConstraintIntervals, IAccessConstraint, IAccessConstraint2])
 
 agcls.AgClassCatalog.add_catalog_entry((5673040380656527804, 2837756360413252543), AccessConstraintIntervals)
 agcls.AgTypeNameMap["AccessConstraintIntervals"] = AccessConstraintIntervals
 
-class AccessConstraintObjExAngle(IAccessConstraint, SupportsDeleteCallback):
+class AccessConstraintObjExAngle(IAccessConstraint, IAccessConstraint2, SupportsDeleteCallback):
     """Access Constraint used for Object Exclusion Angles."""
 
     _num_methods = 7
@@ -33847,20 +34941,22 @@ class AccessConstraintObjExAngle(IAccessConstraint, SupportsDeleteCallback):
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AccessConstraintObjExAngle)
         IAccessConstraint.__init__(self, source_object)
+        IAccessConstraint2.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAccessConstraint._private_init(self, intf)
+        IAccessConstraint2._private_init(self, intf)
     def __eq__(self, other):
         """Check equality of the underlying STK references."""
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AccessConstraintObjExAngle, [AccessConstraintObjExAngle, IAccessConstraint])
+        set_class_attribute(self, attrname, value, AccessConstraintObjExAngle, [AccessConstraintObjExAngle, IAccessConstraint, IAccessConstraint2])
 
 agcls.AgClassCatalog.add_catalog_entry((5440700832325476609, 14152168399991862671), AccessConstraintObjExAngle)
 agcls.AgTypeNameMap["AccessConstraintObjExAngle"] = AccessConstraintObjExAngle
 
-class AccessConstraintLatitudeLongitudeZone(IAccessConstraint, SupportsDeleteCallback):
+class AccessConstraintLatitudeLongitudeZone(IAccessConstraint, IAccessConstraint2, SupportsDeleteCallback):
     """AccessConstraintLatitudeLongitudeZone used to access the Zone access constraints."""
 
     _num_methods = 8
@@ -33951,23 +35047,25 @@ class AccessConstraintLatitudeLongitudeZone(IAccessConstraint, SupportsDeleteCal
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AccessConstraintLatitudeLongitudeZone)
         IAccessConstraint.__init__(self, source_object)
+        IAccessConstraint2.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAccessConstraint._private_init(self, intf)
+        IAccessConstraint2._private_init(self, intf)
     def __eq__(self, other):
         """Check equality of the underlying STK references."""
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AccessConstraintLatitudeLongitudeZone, [AccessConstraintLatitudeLongitudeZone, IAccessConstraint])
+        set_class_attribute(self, attrname, value, AccessConstraintLatitudeLongitudeZone, [AccessConstraintLatitudeLongitudeZone, IAccessConstraint, IAccessConstraint2])
 
 agcls.AgClassCatalog.add_catalog_entry((5112596854389882340, 16933492587228980385), AccessConstraintLatitudeLongitudeZone)
 agcls.AgTypeNameMap["AccessConstraintLatitudeLongitudeZone"] = AccessConstraintLatitudeLongitudeZone
 
-class AccessConstraintExclZonesCollection(IAccessConstraint, SupportsDeleteCallback):
+class AccessConstraintExclZonesCollection(IAccessConstraint, IAccessConstraint2, SupportsDeleteCallback):
     """AccessConstraintExclZonesCollection used to access the Exclusion Zones List interface."""
 
-    _num_methods = 20
+    _num_methods = 24
     _vtable_offset = IDispatch._vtable_offset + IDispatch._num_methods
     _get_count_method_offset = 1
     _remove_index_method_offset = 2
@@ -33989,6 +35087,10 @@ class AccessConstraintExclZonesCollection(IAccessConstraint, SupportsDeleteCallb
     _set_maximum_relative_motion_method_offset = 18
     _get_enabled_method_offset = 19
     _set_enabled_method_offset = 20
+    _get_max_time_step2_method_offset = 21
+    _set_max_time_step2_method_offset = 22
+    _get_max_relative_motion2_method_offset = 23
+    _set_max_relative_motion2_method_offset = 24
     _metadata = {
         "iid_data" : (5684103379530992330, 17297385939999339177),
         "vtable_reference" : IDispatch._vtable_offset + IDispatch._num_methods - 1,
@@ -34119,7 +35221,7 @@ class AccessConstraintExclZonesCollection(IAccessConstraint, SupportsDeleteCallb
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def maximum_time_step(self) -> float:
-        """Maximum time step used in adaptive sampling."""
+        """Do not use this property, as it is deprecated. Maximum time step used in adaptive sampling. Value is in seconds."""
         return self._intf.get_property(AccessConstraintExclZonesCollection._metadata, AccessConstraintExclZonesCollection._get_maximum_time_step_metadata)
 
     _set_maximum_time_step_metadata = { "offset" : _set_maximum_time_step_method_offset,
@@ -34134,7 +35236,7 @@ class AccessConstraintExclZonesCollection(IAccessConstraint, SupportsDeleteCallb
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def maximum_relative_motion(self) -> float:
-        """Maximum relative motion used in adaptive sampling."""
+        """Do not use this property, as it is deprecated. Maximum relative motion used in adaptive sampling. Value is in radians."""
         return self._intf.get_property(AccessConstraintExclZonesCollection._metadata, AccessConstraintExclZonesCollection._get_maximum_relative_motion_metadata)
 
     _set_maximum_relative_motion_metadata = { "offset" : _set_maximum_relative_motion_method_offset,
@@ -34159,6 +35261,36 @@ class AccessConstraintExclZonesCollection(IAccessConstraint, SupportsDeleteCallb
     def enabled(self, enabled:bool) -> None:
         return self._intf.set_property(AccessConstraintExclZonesCollection._metadata, AccessConstraintExclZonesCollection._set_enabled_metadata, enabled)
 
+    _get_max_time_step2_metadata = { "offset" : _get_max_time_step2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def max_time_step2(self) -> float:
+        """Maximum time step used in adaptive sampling. Uses Time Dimension."""
+        return self._intf.get_property(AccessConstraintExclZonesCollection._metadata, AccessConstraintExclZonesCollection._get_max_time_step2_metadata)
+
+    _set_max_time_step2_metadata = { "offset" : _set_max_time_step2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @max_time_step2.setter
+    def max_time_step2(self, value:float) -> None:
+        return self._intf.set_property(AccessConstraintExclZonesCollection._metadata, AccessConstraintExclZonesCollection._set_max_time_step2_metadata, value)
+
+    _get_max_relative_motion2_metadata = { "offset" : _get_max_relative_motion2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def max_relative_motion2(self) -> float:
+        """Maximum relative motion used in adaptive sampling. Uses Angle Dimension."""
+        return self._intf.get_property(AccessConstraintExclZonesCollection._metadata, AccessConstraintExclZonesCollection._get_max_relative_motion2_metadata)
+
+    _set_max_relative_motion2_metadata = { "offset" : _set_max_relative_motion2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @max_relative_motion2.setter
+    def max_relative_motion2(self, value:float) -> None:
+        return self._intf.set_property(AccessConstraintExclZonesCollection._metadata, AccessConstraintExclZonesCollection._set_max_relative_motion2_metadata, value)
+
     __getitem__ = item
 
 
@@ -34171,26 +35303,30 @@ class AccessConstraintExclZonesCollection(IAccessConstraint, SupportsDeleteCallb
     _property_names[maximum_time_step] = "maximum_time_step"
     _property_names[maximum_relative_motion] = "maximum_relative_motion"
     _property_names[enabled] = "enabled"
+    _property_names[max_time_step2] = "max_time_step2"
+    _property_names[max_relative_motion2] = "max_relative_motion2"
 
     def __init__(self, source_object=None):
         """Construct an object of type AccessConstraintExclZonesCollection."""
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AccessConstraintExclZonesCollection)
         IAccessConstraint.__init__(self, source_object)
+        IAccessConstraint2.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAccessConstraint._private_init(self, intf)
+        IAccessConstraint2._private_init(self, intf)
     def __eq__(self, other):
         """Check equality of the underlying STK references."""
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AccessConstraintExclZonesCollection, [AccessConstraintExclZonesCollection, IAccessConstraint])
+        set_class_attribute(self, attrname, value, AccessConstraintExclZonesCollection, [AccessConstraintExclZonesCollection, IAccessConstraint, IAccessConstraint2])
 
 agcls.AgClassCatalog.add_catalog_entry((4872568981649572806, 10682105980483826834), AccessConstraintExclZonesCollection)
 agcls.AgTypeNameMap["AccessConstraintExclZonesCollection"] = AccessConstraintExclZonesCollection
 
-class AccessConstraintGrazingAltitude(IAccessConstraintMinMaxBase, IAccessConstraint, SupportsDeleteCallback):
+class AccessConstraintGrazingAltitude(IAccessConstraintMinMaxBase, IAccessConstraint, IAccessConstraint2, SupportsDeleteCallback):
     """Access Constraint used for Grazing Altitude Constraint."""
 
     _num_methods = 2
@@ -34228,24 +35364,26 @@ class AccessConstraintGrazingAltitude(IAccessConstraintMinMaxBase, IAccessConstr
         initialize_from_source_object(self, source_object, AccessConstraintGrazingAltitude)
         IAccessConstraintMinMaxBase.__init__(self, source_object)
         IAccessConstraint.__init__(self, source_object)
+        IAccessConstraint2.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAccessConstraintMinMaxBase._private_init(self, intf)
         IAccessConstraint._private_init(self, intf)
+        IAccessConstraint2._private_init(self, intf)
     def __eq__(self, other):
         """Check equality of the underlying STK references."""
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AccessConstraintGrazingAltitude, [AccessConstraintGrazingAltitude, IAccessConstraintMinMaxBase, IAccessConstraint])
+        set_class_attribute(self, attrname, value, AccessConstraintGrazingAltitude, [AccessConstraintGrazingAltitude, IAccessConstraintMinMaxBase, IAccessConstraint, IAccessConstraint2])
 
 agcls.AgClassCatalog.add_catalog_entry((5270452956300806586, 3275170213450325692), AccessConstraintGrazingAltitude)
 agcls.AgTypeNameMap["AccessConstraintGrazingAltitude"] = AccessConstraintGrazingAltitude
 
-class AccessConstraintNoiseTemperature(IAccessConstraintMinMaxBase, IAccessConstraint, SupportsDeleteCallback):
+class AccessConstraintNoiseTemperature(IAccessConstraintMinMaxBase, IAccessConstraint, IAccessConstraint2, SupportsDeleteCallback):
     """Access Constraint used for System Noise Temperature Constraint."""
 
-    _num_methods = 22
+    _num_methods = 24
     _vtable_offset = IAccessConstraintMinMaxBase._vtable_offset + IAccessConstraintMinMaxBase._num_methods
     _get_method_method_offset = 1
     _set_method_method_offset = 2
@@ -34269,6 +35407,8 @@ class AccessConstraintNoiseTemperature(IAccessConstraintMinMaxBase, IAccessConst
     _set_ionospheric_fading_method_offset = 20
     _get_plugin_method_offset = 21
     _set_plugin_method_offset = 22
+    _get_urban_terrestrial_method_offset = 23
+    _set_urban_terrestrial_method_offset = 24
     _metadata = {
         "iid_data" : (4665284807800621644, 6891032967074336930),
         "vtable_reference" : IAccessConstraintMinMaxBase._vtable_offset + IAccessConstraintMinMaxBase._num_methods - 1,
@@ -34442,6 +35582,21 @@ class AccessConstraintNoiseTemperature(IAccessConstraintMinMaxBase, IAccessConst
     def plugin(self, plugin:bool) -> None:
         return self._intf.set_property(AccessConstraintNoiseTemperature._metadata, AccessConstraintNoiseTemperature._set_plugin_metadata, plugin)
 
+    _get_urban_terrestrial_metadata = { "offset" : _get_urban_terrestrial_method_offset,
+            "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @property
+    def urban_terrestrial(self) -> bool:
+        """Use Urban Terrestrial."""
+        return self._intf.get_property(AccessConstraintNoiseTemperature._metadata, AccessConstraintNoiseTemperature._get_urban_terrestrial_metadata)
+
+    _set_urban_terrestrial_metadata = { "offset" : _set_urban_terrestrial_method_offset,
+            "arg_types" : (agcom.VARIANT_BOOL,),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @urban_terrestrial.setter
+    def urban_terrestrial(self, urban_terrestrial:bool) -> None:
+        return self._intf.set_property(AccessConstraintNoiseTemperature._metadata, AccessConstraintNoiseTemperature._set_urban_terrestrial_metadata, urban_terrestrial)
+
     _property_names[method] = "method"
     _property_names[earth] = "earth"
     _property_names[sun] = "sun"
@@ -34453,6 +35608,7 @@ class AccessConstraintNoiseTemperature(IAccessConstraintMinMaxBase, IAccessConst
     _property_names[external] = "external"
     _property_names[ionospheric_fading] = "ionospheric_fading"
     _property_names[plugin] = "plugin"
+    _property_names[urban_terrestrial] = "urban_terrestrial"
 
     def __init__(self, source_object=None):
         """Construct an object of type AccessConstraintNoiseTemperature."""
@@ -34460,21 +35616,23 @@ class AccessConstraintNoiseTemperature(IAccessConstraintMinMaxBase, IAccessConst
         initialize_from_source_object(self, source_object, AccessConstraintNoiseTemperature)
         IAccessConstraintMinMaxBase.__init__(self, source_object)
         IAccessConstraint.__init__(self, source_object)
+        IAccessConstraint2.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAccessConstraintMinMaxBase._private_init(self, intf)
         IAccessConstraint._private_init(self, intf)
+        IAccessConstraint2._private_init(self, intf)
     def __eq__(self, other):
         """Check equality of the underlying STK references."""
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AccessConstraintNoiseTemperature, [AccessConstraintNoiseTemperature, IAccessConstraintMinMaxBase, IAccessConstraint])
+        set_class_attribute(self, attrname, value, AccessConstraintNoiseTemperature, [AccessConstraintNoiseTemperature, IAccessConstraintMinMaxBase, IAccessConstraint, IAccessConstraint2])
 
 agcls.AgClassCatalog.add_catalog_entry((5738797359670411125, 2490156853719575714), AccessConstraintNoiseTemperature)
 agcls.AgTypeNameMap["AccessConstraintNoiseTemperature"] = AccessConstraintNoiseTemperature
 
-class AccessConstraintElevationRiseSet(IAccessConstraint, SupportsDeleteCallback):
+class AccessConstraintElevationRiseSet(IAccessConstraint, IAccessConstraint2, SupportsDeleteCallback):
     """Access Constraint used for Elevation Rise-Set constraint."""
 
     _num_methods = 4
@@ -34529,15 +35687,17 @@ class AccessConstraintElevationRiseSet(IAccessConstraint, SupportsDeleteCallback
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AccessConstraintElevationRiseSet)
         IAccessConstraint.__init__(self, source_object)
+        IAccessConstraint2.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAccessConstraint._private_init(self, intf)
+        IAccessConstraint2._private_init(self, intf)
     def __eq__(self, other):
         """Check equality of the underlying STK references."""
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AccessConstraintElevationRiseSet, [AccessConstraintElevationRiseSet, IAccessConstraint])
+        set_class_attribute(self, attrname, value, AccessConstraintElevationRiseSet, [AccessConstraintElevationRiseSet, IAccessConstraint, IAccessConstraint2])
 
 agcls.AgClassCatalog.add_catalog_entry((5277116914826291952, 4564225189286122636), AccessConstraintElevationRiseSet)
 agcls.AgTypeNameMap["AccessConstraintElevationRiseSet"] = AccessConstraintElevationRiseSet
@@ -34908,7 +36068,7 @@ class Facility(ISTKObject, IGroundLocation, ILifetimeInformation, IDisplayTime, 
 
     Get the cartesian position of a facility:
     >>> # Facility facility: Facility Object
-    >>> (x, y, z) = facility.position.query_cartesian()
+    >>> x, y, z = facility.position.query_cartesian()
 
     Set the geodetic position of a facility:
     >>> # Facility facility: Facility Object
@@ -35048,7 +36208,7 @@ class Facility(ISTKObject, IGroundLocation, ILifetimeInformation, IDisplayTime, 
             "marshallers" : (agmarshall.EnumArg(TerrainNormalType),) }
     @property
     def terrain_normal(self) -> "TerrainNormalType":
-        """Get the normal to the local terrain."""
+        """Get or set the normal to the local terrain."""
         return self._intf.get_property(Facility._metadata, Facility._get_terrain_normal_metadata)
 
     _set_terrain_normal_metadata = { "offset" : _set_terrain_normal_method_offset,
@@ -35056,7 +36216,7 @@ class Facility(ISTKObject, IGroundLocation, ILifetimeInformation, IDisplayTime, 
             "marshallers" : (agmarshall.EnumArg(TerrainNormalType),) }
     @terrain_normal.setter
     def terrain_normal(self, type:"TerrainNormalType") -> None:
-        """Set the normal to the local terrain."""
+        """Get or set the normal to the local terrain."""
         return self._intf.set_property(Facility._metadata, Facility._set_terrain_normal_metadata, type)
 
     _get_terrain_normal_data_metadata = { "offset" : _get_terrain_normal_data_method_offset,
@@ -35391,7 +36551,7 @@ class Target(ISTKObject, IGroundLocation, ILifetimeInformation, IDisplayTime, Su
             "marshallers" : (agmarshall.EnumArg(TerrainNormalType),) }
     @property
     def terrain_normal(self) -> "TerrainNormalType":
-        """Get the normal to the local terrain."""
+        """Get or set the normal to the local terrain."""
         return self._intf.get_property(Target._metadata, Target._get_terrain_normal_metadata)
 
     _set_terrain_normal_metadata = { "offset" : _set_terrain_normal_method_offset,
@@ -35399,7 +36559,7 @@ class Target(ISTKObject, IGroundLocation, ILifetimeInformation, IDisplayTime, Su
             "marshallers" : (agmarshall.EnumArg(TerrainNormalType),) }
     @terrain_normal.setter
     def terrain_normal(self, type:"TerrainNormalType") -> None:
-        """Set the normal to the local terrain."""
+        """Get or set the normal to the local terrain."""
         return self._intf.set_property(Target._metadata, Target._set_terrain_normal_metadata, type)
 
     _get_terrain_normal_data_metadata = { "offset" : _get_terrain_normal_data_method_offset,
@@ -35734,7 +36894,7 @@ class Place(ISTKObject, IGroundLocation, ILifetimeInformation, IDisplayTime, Sup
             "marshallers" : (agmarshall.EnumArg(TerrainNormalType),) }
     @property
     def terrain_normal(self) -> "TerrainNormalType":
-        """Get the normal to the local terrain."""
+        """Get or set the normal to the local terrain."""
         return self._intf.get_property(Place._metadata, Place._get_terrain_normal_metadata)
 
     _set_terrain_normal_metadata = { "offset" : _set_terrain_normal_method_offset,
@@ -35742,7 +36902,7 @@ class Place(ISTKObject, IGroundLocation, ILifetimeInformation, IDisplayTime, Sup
             "marshallers" : (agmarshall.EnumArg(TerrainNormalType),) }
     @terrain_normal.setter
     def terrain_normal(self, type:"TerrainNormalType") -> None:
-        """Set the normal to the local terrain."""
+        """Get or set the normal to the local terrain."""
         return self._intf.set_property(Place._metadata, Place._set_terrain_normal_metadata, type)
 
     _get_terrain_normal_data_metadata = { "offset" : _get_terrain_normal_data_method_offset,
@@ -36506,7 +37666,7 @@ class SensorCommonTasks(SupportsDeleteCallback):
     >>> sensor.common_tasks.set_pointing_fixed_az_el(4.5, -45.0, AzElAboutBoresight.ROTATE)
     """
 
-    _num_methods = 20
+    _num_methods = 21
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _set_pattern_simple_conic_method_offset = 1
     _set_pattern_complex_conic_method_offset = 2
@@ -36528,6 +37688,7 @@ class SensorCommonTasks(SupportsDeleteCallback):
     _set_pointing_spinning_method_offset = 18
     _set_pointing_targeted_tracking_method_offset = 19
     _set_pointing_along_vector_method_offset = 20
+    _set_pattern_sar_projection_method_offset = 21
     _metadata = {
         "iid_data" : (5286983014218064946, 3737095524909748115),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -36749,6 +37910,13 @@ class SensorCommonTasks(SupportsDeleteCallback):
     def set_pointing_along_vector(self, alignment_vector:str, constraint_vector:str, clock_angle_offset:typing.Any) -> "SensorPointingAlongVector":
         """Set the pointing method to Along Vector."""
         return self._intf.invoke(SensorCommonTasks._metadata, SensorCommonTasks._set_pointing_along_vector_metadata, alignment_vector, constraint_vector, clock_angle_offset, OutArg())
+
+    _set_pattern_sar_projection_metadata = { "offset" : _set_pattern_sar_projection_method_offset,
+            "arg_types" : (agcom.LONG, agcom.Variant, agcom.Variant, agcom.Variant, agcom.Variant, agcom.LONG, agcom.Variant, POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.EnumArg(SensorSARProjectionSideEnabled), agmarshall.VariantArg, agmarshall.VariantArg, agmarshall.VariantArg, agmarshall.VariantArg, agmarshall.EnumArg(SensorSARProjectionReferenceDirection), agmarshall.VariantArg, agmarshall.InterfaceOutArg,) }
+    def set_pattern_sar_projection(self, side_enabled:"SensorSARProjectionSideEnabled", min_elevation_angle:typing.Any, max_elevation_angle:typing.Any, forward_exclusion_angle:typing.Any, aft_exclusion_angle:typing.Any, direction:"SensorSARProjectionReferenceDirection", offset_azimuth:typing.Any) -> "SensorSARProjectionPattern":
+        """Define the sensor using a SAR Projection pattern."""
+        return self._intf.invoke(SensorCommonTasks._metadata, SensorCommonTasks._set_pattern_sar_projection_metadata, side_enabled, min_elevation_angle, max_elevation_angle, forward_exclusion_angle, aft_exclusion_angle, direction, offset_azimuth, OutArg())
 
 
     def __init__(self, source_object=None):
@@ -37436,7 +38604,7 @@ class DataProviderCollection(SupportsDeleteCallback):
     >>> satvy = satVelDP.data_sets.get_data_set_by_name("y").get_values()
     >>> satvz = satVelDP.data_sets.get_data_set_by_name("z").get_values()
 
-    Use a Time Dependent Data Provider and requesting only specified elements:
+    Use a time-dependent data provider and request only specified elements:
     >>> # STKObjectRoot root: STK Object Model root
     >>> # Satellite satellite: Satellite object
     >>> # Scenario scenario: Scenario object
@@ -38094,7 +39262,7 @@ class DataProviderResultDataSetCollection(SupportsDeleteCallback):
     >>> # convert dataset collection in a row format as a Pandas DataFrame with default numeric row index
     >>> coverage_df = coverage_data.data_sets.to_pandas_dataframe()
 
-    Load a Numpy array with flight profile data:
+    Load a NumPy array with flight profile data:
     >>> # Aircraft aircraft: Aircraft object
     >>> from scipy.spatial import ConvexHull
     >>> import matplotlib.pyplot as plt
@@ -38108,10 +39276,10 @@ class DataProviderResultDataSetCollection(SupportsDeleteCallback):
     >>>     self.get_scenario().start_time, self.get_scenario().stop_time, time_step_sec, field_names
     >>> )
     >>>
-    >>> # convert dataset collection in a row format as a Numpy array
+    >>> # convert dataset collection in a row format as a NumPy array
     >>> flight_profile_data_arr = flight_profile_data.data_sets.to_numpy_array()
     >>>
-    >>> # plot estimated fligth envelope as a convex hull
+    >>> # plot estimated flight envelope as a convex hull
     >>> hull = ConvexHull(flight_profile_data_arr)
     >>>
     >>> plt.figure(figsize=(15, 10))
@@ -40290,6 +41458,186 @@ class Scenario3dFont(SupportsDeleteCallback):
 agcls.AgClassCatalog.add_catalog_entry((4652625370280513327, 1789876181227807386), Scenario3dFont)
 agcls.AgTypeNameMap["Scenario3dFont"] = Scenario3dFont
 
+class ScenarioFont(SupportsDeleteCallback):
+    """ScenarioFont Interface."""
+
+    _num_methods = 10
+    _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
+    _get_name_method_offset = 1
+    _set_name_method_offset = 2
+    _get_bold_method_offset = 3
+    _set_bold_method_offset = 4
+    _get_italic_method_offset = 5
+    _set_italic_method_offset = 6
+    _get_available_fonts_method_offset = 7
+    _is_font_available_method_offset = 8
+    _get_point_size_method_offset = 9
+    _set_point_size_method_offset = 10
+    _metadata = {
+        "iid_data" : (5129179515453538844, 2376665757862394043),
+        "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
+    }
+    _property_names = {}
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, ScenarioFont)
+
+    _get_name_metadata = { "offset" : _get_name_method_offset,
+            "arg_types" : (POINTER(agcom.BSTR),),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @property
+    def name(self) -> str:
+        """Get or set the font name."""
+        return self._intf.get_property(ScenarioFont._metadata, ScenarioFont._get_name_metadata)
+
+    _set_name_metadata = { "offset" : _set_name_method_offset,
+            "arg_types" : (agcom.BSTR,),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @name.setter
+    def name(self, name:str) -> None:
+        return self._intf.set_property(ScenarioFont._metadata, ScenarioFont._set_name_metadata, name)
+
+    _get_bold_metadata = { "offset" : _get_bold_method_offset,
+            "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @property
+    def bold(self) -> bool:
+        """Specify whether the font is bold."""
+        return self._intf.get_property(ScenarioFont._metadata, ScenarioFont._get_bold_metadata)
+
+    _set_bold_metadata = { "offset" : _set_bold_method_offset,
+            "arg_types" : (agcom.VARIANT_BOOL,),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @bold.setter
+    def bold(self, bold:bool) -> None:
+        return self._intf.set_property(ScenarioFont._metadata, ScenarioFont._set_bold_metadata, bold)
+
+    _get_italic_metadata = { "offset" : _get_italic_method_offset,
+            "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @property
+    def italic(self) -> bool:
+        """Specify whether the font is italic."""
+        return self._intf.get_property(ScenarioFont._metadata, ScenarioFont._get_italic_metadata)
+
+    _set_italic_metadata = { "offset" : _set_italic_method_offset,
+            "arg_types" : (agcom.VARIANT_BOOL,),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @italic.setter
+    def italic(self, italic:bool) -> None:
+        return self._intf.set_property(ScenarioFont._metadata, ScenarioFont._set_italic_metadata, italic)
+
+    _get_available_fonts_metadata = { "offset" : _get_available_fonts_method_offset,
+            "arg_types" : (POINTER(agcom.LPSAFEARRAY),),
+            "marshallers" : (agmarshall.LPSafearrayArg,) }
+    @property
+    def available_fonts(self) -> list:
+        """Names of fonts installed in the system."""
+        return self._intf.get_property(ScenarioFont._metadata, ScenarioFont._get_available_fonts_metadata)
+
+    _is_font_available_metadata = { "offset" : _is_font_available_method_offset,
+            "arg_types" : (agcom.BSTR, POINTER(agcom.VARIANT_BOOL),),
+            "marshallers" : (agmarshall.BStrArg, agmarshall.VariantBoolArg,) }
+    def is_font_available(self, name:str) -> bool:
+        """Return whether the specified font is installed in the system."""
+        return self._intf.invoke(ScenarioFont._metadata, ScenarioFont._is_font_available_metadata, name, OutArg())
+
+    _get_point_size_metadata = { "offset" : _get_point_size_method_offset,
+            "arg_types" : (POINTER(agcom.LONG),),
+            "marshallers" : (agmarshall.EnumArg(ScenarioPointSize),) }
+    @property
+    def point_size(self) -> "ScenarioPointSize":
+        """Font size in points."""
+        return self._intf.get_property(ScenarioFont._metadata, ScenarioFont._get_point_size_metadata)
+
+    _set_point_size_metadata = { "offset" : _set_point_size_method_offset,
+            "arg_types" : (agcom.LONG,),
+            "marshallers" : (agmarshall.EnumArg(ScenarioPointSize),) }
+    @point_size.setter
+    def point_size(self, pt_size:"ScenarioPointSize") -> None:
+        return self._intf.set_property(ScenarioFont._metadata, ScenarioFont._set_point_size_metadata, pt_size)
+
+    _property_names[name] = "name"
+    _property_names[bold] = "bold"
+    _property_names[italic] = "italic"
+    _property_names[available_fonts] = "available_fonts"
+    _property_names[point_size] = "point_size"
+
+    def __init__(self, source_object=None):
+        """Construct an object of type ScenarioFont."""
+        SupportsDeleteCallback.__init__(self)
+        initialize_from_source_object(self, source_object, ScenarioFont)
+    def _private_init(self, intf:InterfaceProxy):
+        self.__dict__["_intf"] = intf
+    def __eq__(self, other):
+        """Check equality of the underlying STK references."""
+        return agcls.compare_com_objects(self, other)
+    def __setattr__(self, attrname, value):
+        """Attempt to assign an attribute."""
+        set_class_attribute(self, attrname, value, ScenarioFont, [ScenarioFont, ])
+
+agcls.AgClassCatalog.add_catalog_entry((5390703838976455324, 2877784807966887585), ScenarioFont)
+agcls.AgTypeNameMap["ScenarioFont"] = ScenarioFont
+
+class ScenarioFonts(SupportsDeleteCallback):
+    """ScenarioFonts Interface."""
+
+    _num_methods = 3
+    _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
+    _get_small_method_offset = 1
+    _get_medium_method_offset = 2
+    _get_large_method_offset = 3
+    _metadata = {
+        "iid_data" : (5606459621104267085, 14200487138874520989),
+        "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
+    }
+    _property_names = {}
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, ScenarioFonts)
+
+    _get_small_metadata = { "offset" : _get_small_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceOutArg,) }
+    @property
+    def small(self) -> "ScenarioFont":
+        """Retrieve small font metrics."""
+        return self._intf.get_property(ScenarioFonts._metadata, ScenarioFonts._get_small_metadata)
+
+    _get_medium_metadata = { "offset" : _get_medium_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceOutArg,) }
+    @property
+    def medium(self) -> "ScenarioFont":
+        """Retrieve medium font metrics."""
+        return self._intf.get_property(ScenarioFonts._metadata, ScenarioFonts._get_medium_metadata)
+
+    _get_large_metadata = { "offset" : _get_large_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceOutArg,) }
+    @property
+    def large(self) -> "ScenarioFont":
+        """Retrieve large font metrics."""
+        return self._intf.get_property(ScenarioFonts._metadata, ScenarioFonts._get_large_metadata)
+
+    _property_names[small] = "small"
+    _property_names[medium] = "medium"
+    _property_names[large] = "large"
+
+    def __init__(self, source_object=None):
+        """Construct an object of type ScenarioFonts."""
+        SupportsDeleteCallback.__init__(self)
+        initialize_from_source_object(self, source_object, ScenarioFonts)
+    def _private_init(self, intf:InterfaceProxy):
+        self.__dict__["_intf"] = intf
+    def __eq__(self, other):
+        """Check equality of the underlying STK references."""
+        return agcls.compare_com_objects(self, other)
+    def __setattr__(self, attrname, value):
+        """Attempt to assign an attribute."""
+        set_class_attribute(self, attrname, value, ScenarioFonts, [ScenarioFonts, ])
+
+agcls.AgClassCatalog.add_catalog_entry((4948752942170376171, 11165168942112793279), ScenarioFonts)
+agcls.AgTypeNameMap["ScenarioFonts"] = ScenarioFonts
+
 class Graphics3DBorderWall(SupportsDeleteCallback):
     """Border Wall Properties."""
 
@@ -41621,7 +42969,7 @@ agcls.AgTypeNameMap["Graphics3DReferencePoint"] = Graphics3DReferencePoint
 class TargetGraphics(IGroundLocationGraphics, SupportsDeleteCallback):
     """TargetGraphics used to access the 2-d graphics properties for a Target object."""
 
-    _num_methods = 22
+    _num_methods = 24
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_inherit_from_scenario_method_offset = 1
     _set_inherit_from_scenario_method_offset = 2
@@ -41645,6 +42993,8 @@ class TargetGraphics(IGroundLocationGraphics, SupportsDeleteCallback):
     _get_show_graphics_method_offset = 20
     _set_show_graphics_method_offset = 21
     _get_radar_cross_section_method_offset = 22
+    _get_marker_visible_method_offset = 23
+    _set_marker_visible_method_offset = 24
     _metadata = {
         "iid_data" : (5192907358526892773, 4113705963105176238),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -41820,6 +43170,21 @@ class TargetGraphics(IGroundLocationGraphics, SupportsDeleteCallback):
         """Get the radar cross section graphics interface."""
         return self._intf.get_property(TargetGraphics._metadata, TargetGraphics._get_radar_cross_section_metadata)
 
+    _get_marker_visible_metadata = { "offset" : _get_marker_visible_method_offset,
+            "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @property
+    def marker_visible(self) -> bool:
+        """Specify whether marker of the target is visible in 2D and 3D windows."""
+        return self._intf.get_property(TargetGraphics._metadata, TargetGraphics._get_marker_visible_metadata)
+
+    _set_marker_visible_metadata = { "offset" : _set_marker_visible_method_offset,
+            "arg_types" : (agcom.VARIANT_BOOL,),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @marker_visible.setter
+    def marker_visible(self, value:bool) -> None:
+        return self._intf.set_property(TargetGraphics._metadata, TargetGraphics._set_marker_visible_metadata, value)
+
     _property_names[inherit_from_scenario] = "inherit_from_scenario"
     _property_names[color] = "color"
     _property_names[marker_style] = "marker_style"
@@ -41833,6 +43198,7 @@ class TargetGraphics(IGroundLocationGraphics, SupportsDeleteCallback):
     _property_names[label_color] = "label_color"
     _property_names[show_graphics] = "show_graphics"
     _property_names[radar_cross_section] = "radar_cross_section"
+    _property_names[marker_visible] = "marker_visible"
 
     def __init__(self, source_object=None):
         """Construct an object of type TargetGraphics."""
@@ -42424,7 +43790,7 @@ class Graphics3DDataDisplayElement(SupportsDeleteCallback):
     >>> datadisplay.show_name = False
     """
 
-    _num_methods = 54
+    _num_methods = 55
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_name_method_offset = 1
     _get_show_graphics_method_offset = 2
@@ -42440,8 +43806,8 @@ class Graphics3DDataDisplayElement(SupportsDeleteCallback):
     _set_y_origin_method_offset = 12
     _get_y_method_offset = 13
     _set_y_method_offset = 14
-    _get_title_method_offset = 15
-    _set_title_method_offset = 16
+    _get_show_title_method_offset = 15
+    _set_show_title_method_offset = 16
     _get_font_size_method_offset = 17
     _set_font_size_method_offset = 18
     _get_font_color_method_offset = 19
@@ -42480,6 +43846,7 @@ class Graphics3DDataDisplayElement(SupportsDeleteCallback):
     _set_use_automatic_size_height_method_offset = 52
     _get_show_name_method_offset = 53
     _set_show_name_method_offset = 54
+    _set_graphics_3d_windows_method_offset = 55
     _metadata = {
         "iid_data" : (4665059035897191682, 16151918306544041120),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -42593,20 +43960,20 @@ class Graphics3DDataDisplayElement(SupportsDeleteCallback):
     def y(self, y:int) -> None:
         return self._intf.set_property(Graphics3DDataDisplayElement._metadata, Graphics3DDataDisplayElement._set_y_metadata, y)
 
-    _get_title_metadata = { "offset" : _get_title_method_offset,
+    _get_show_title_metadata = { "offset" : _get_show_title_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def title(self) -> bool:
+    def show_title(self) -> bool:
         """Opt whether to show the title of the data display."""
-        return self._intf.get_property(Graphics3DDataDisplayElement._metadata, Graphics3DDataDisplayElement._get_title_metadata)
+        return self._intf.get_property(Graphics3DDataDisplayElement._metadata, Graphics3DDataDisplayElement._get_show_title_metadata)
 
-    _set_title_metadata = { "offset" : _set_title_method_offset,
+    _set_show_title_metadata = { "offset" : _set_show_title_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @title.setter
-    def title(self, title:bool) -> None:
-        return self._intf.set_property(Graphics3DDataDisplayElement._metadata, Graphics3DDataDisplayElement._set_title_metadata, title)
+    @show_title.setter
+    def show_title(self, title:bool) -> None:
+        return self._intf.set_property(Graphics3DDataDisplayElement._metadata, Graphics3DDataDisplayElement._set_show_title_metadata, title)
 
     _get_font_size_metadata = { "offset" : _get_font_size_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -42892,6 +44259,13 @@ class Graphics3DDataDisplayElement(SupportsDeleteCallback):
     def show_name(self, show_name:bool) -> None:
         return self._intf.set_property(Graphics3DDataDisplayElement._metadata, Graphics3DDataDisplayElement._set_show_name_metadata, show_name)
 
+    _set_graphics_3d_windows_metadata = { "offset" : _set_graphics_3d_windows_method_offset,
+            "arg_types" : (POINTER(agcom.LPSAFEARRAY),),
+            "marshallers" : (agmarshall.LPSafearrayArg,) }
+    def set_graphics_3d_windows(self, vo_windows:list) -> None:
+        """Add the data display to multiple 3D windows."""
+        return self._intf.invoke(Graphics3DDataDisplayElement._metadata, Graphics3DDataDisplayElement._set_graphics_3d_windows_metadata, vo_windows)
+
     _property_names[name] = "name"
     _property_names[show_graphics] = "show_graphics"
     _property_names[location] = "location"
@@ -42899,7 +44273,7 @@ class Graphics3DDataDisplayElement(SupportsDeleteCallback):
     _property_names[x] = "x"
     _property_names[y_origin] = "y_origin"
     _property_names[y] = "y"
-    _property_names[title] = "title"
+    _property_names[show_title] = "show_title"
     _property_names[font_size] = "font_size"
     _property_names[font_color] = "font_color"
     _property_names[format] = "format"
@@ -55367,12 +56741,14 @@ agcls.AgTypeNameMap["AttitudeStandardRoute"] = AttitudeStandardRoute
 class VehicleGraphics2DLine(SupportsDeleteCallback):
     """Line Style and Line Width properties used in displaying vehicle tracks."""
 
-    _num_methods = 4
+    _num_methods = 6
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_style_method_offset = 1
     _set_style_method_offset = 2
     _get_width_method_offset = 3
     _set_width_method_offset = 4
+    _get_translucency_method_offset = 5
+    _set_translucency_method_offset = 6
     _metadata = {
         "iid_data" : (4832250246949611723, 17554902387821690019),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -55411,8 +56787,24 @@ class VehicleGraphics2DLine(SupportsDeleteCallback):
     def width(self, line_width:"LineWidth") -> None:
         return self._intf.set_property(VehicleGraphics2DLine._metadata, VehicleGraphics2DLine._set_width_metadata, line_width)
 
+    _get_translucency_metadata = { "offset" : _get_translucency_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def translucency(self) -> float:
+        """Line translucency to use in displaying vehicle tracks."""
+        return self._intf.get_property(VehicleGraphics2DLine._metadata, VehicleGraphics2DLine._get_translucency_metadata)
+
+    _set_translucency_metadata = { "offset" : _set_translucency_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @translucency.setter
+    def translucency(self, value:float) -> None:
+        return self._intf.set_property(VehicleGraphics2DLine._metadata, VehicleGraphics2DLine._set_translucency_metadata, value)
+
     _property_names[style] = "style"
     _property_names[width] = "width"
+    _property_names[translucency] = "translucency"
 
     def __init__(self, source_object=None):
         """Construct an object of type VehicleGraphics2DLine."""
@@ -59558,7 +60950,7 @@ class VehicleGraphics3DSystemsCollection(SupportsDeleteCallback):
 
     Examples
     --------
-    Add Fixed System Orbit System in 3D Display:
+    Add Fixed Orbit System in 3D Display:
     >>> # Satellite satellite: Satellite object
     >>> orbitsystems = satellite.graphics_3d.orbit_systems
     >>> orbitsystems.fixed_by_window.show_graphics = True
@@ -68999,7 +70391,7 @@ class MTO(ISTKObject, ILifetimeInformation, SupportsDeleteCallback):
     Examples
     --------
     Load multi-track object (MTO) track points from a file:
-    >>> # load_points expects the path an Ephemeris file path
+    >>> # load_points expects the path to an ephemeris file
     >>> # MTO mto: MTO Object
     >>> track2 = mto.tracks.add(2)
     >>> installPath = r"C:\Program Files\AGI\STK_ODTK 13" if os.name == "nt" else os.environ["STK_INSTALL_DIR"]
@@ -75301,7 +76693,7 @@ class Chain(ISTKObject, ILifetimeInformation, SupportsDeleteCallback):
 
     Examples
     --------
-    Print the strand intervals of chain object:
+    Print the strand intervals of the chain object:
     >>> # Chain chain: Chain Object
     >>> # Compute the chain access if not done already.
     >>> chain.compute_access()
@@ -75377,7 +76769,7 @@ class Chain(ISTKObject, ILifetimeInformation, SupportsDeleteCallback):
     >>> chain = root.current_scenario.children.new(STKObjectType.CHAIN, "MyChain")
     """
 
-    _num_methods = 42
+    _num_methods = 48
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_recompute_automatically_method_offset = 1
     _set_recompute_automatically_method_offset = 2
@@ -75421,6 +76813,12 @@ class Chain(ISTKObject, ILifetimeInformation, SupportsDeleteCallback):
     _get_connections_method_offset = 40
     _get_optimal_strand_opts_method_offset = 41
     _get_strand_analysis_opts_method_offset = 42
+    _get_allow_platform_revisiting_method_offset = 43
+    _set_allow_platform_revisiting_method_offset = 44
+    _get_limit_number_of_sequential_platform_links_method_offset = 45
+    _set_limit_number_of_sequential_platform_links_method_offset = 46
+    _get_maximum_number_of_sequential_platform_links_method_offset = 47
+    _set_maximum_number_of_sequential_platform_links_method_offset = 48
     _metadata = {
         "iid_data" : (5614927203180761813, 10187914962611659711),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -75747,6 +77145,51 @@ class Chain(ISTKObject, ILifetimeInformation, SupportsDeleteCallback):
         """Strand analysis settings for the Chain."""
         return self._intf.get_property(Chain._metadata, Chain._get_strand_analysis_opts_metadata)
 
+    _get_allow_platform_revisiting_metadata = { "offset" : _get_allow_platform_revisiting_method_offset,
+            "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @property
+    def allow_platform_revisiting(self) -> bool:
+        """Allow revisiting of platforms in a strand."""
+        return self._intf.get_property(Chain._metadata, Chain._get_allow_platform_revisiting_metadata)
+
+    _set_allow_platform_revisiting_metadata = { "offset" : _set_allow_platform_revisiting_method_offset,
+            "arg_types" : (agcom.VARIANT_BOOL,),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @allow_platform_revisiting.setter
+    def allow_platform_revisiting(self, value:bool) -> None:
+        return self._intf.set_property(Chain._metadata, Chain._set_allow_platform_revisiting_metadata, value)
+
+    _get_limit_number_of_sequential_platform_links_metadata = { "offset" : _get_limit_number_of_sequential_platform_links_method_offset,
+            "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @property
+    def limit_number_of_sequential_platform_links(self) -> bool:
+        """Limit number of consecutive same platform links in a strand."""
+        return self._intf.get_property(Chain._metadata, Chain._get_limit_number_of_sequential_platform_links_metadata)
+
+    _set_limit_number_of_sequential_platform_links_metadata = { "offset" : _set_limit_number_of_sequential_platform_links_method_offset,
+            "arg_types" : (agcom.VARIANT_BOOL,),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @limit_number_of_sequential_platform_links.setter
+    def limit_number_of_sequential_platform_links(self, value:bool) -> None:
+        return self._intf.set_property(Chain._metadata, Chain._set_limit_number_of_sequential_platform_links_metadata, value)
+
+    _get_maximum_number_of_sequential_platform_links_metadata = { "offset" : _get_maximum_number_of_sequential_platform_links_method_offset,
+            "arg_types" : (POINTER(agcom.INT),),
+            "marshallers" : (agmarshall.IntArg,) }
+    @property
+    def maximum_number_of_sequential_platform_links(self) -> int:
+        """Get or set the maximum number of sequential platform links in a strand."""
+        return self._intf.get_property(Chain._metadata, Chain._get_maximum_number_of_sequential_platform_links_metadata)
+
+    _set_maximum_number_of_sequential_platform_links_metadata = { "offset" : _set_maximum_number_of_sequential_platform_links_method_offset,
+            "arg_types" : (agcom.INT,),
+            "marshallers" : (agmarshall.IntArg,) }
+    @maximum_number_of_sequential_platform_links.setter
+    def maximum_number_of_sequential_platform_links(self, value:int) -> None:
+        return self._intf.set_property(Chain._metadata, Chain._set_maximum_number_of_sequential_platform_links_metadata, value)
+
     _property_names[recompute_automatically] = "recompute_automatically"
     _property_names[time_period_type] = "time_period_type"
     _property_names[time_period] = "time_period"
@@ -75771,6 +77214,9 @@ class Chain(ISTKObject, ILifetimeInformation, SupportsDeleteCallback):
     _property_names[connections] = "connections"
     _property_names[optimal_strand_opts] = "optimal_strand_opts"
     _property_names[strand_analysis_opts] = "strand_analysis_opts"
+    _property_names[allow_platform_revisiting] = "allow_platform_revisiting"
+    _property_names[limit_number_of_sequential_platform_links] = "limit_number_of_sequential_platform_links"
+    _property_names[maximum_number_of_sequential_platform_links] = "maximum_number_of_sequential_platform_links"
 
     def __init__(self, source_object=None):
         """Construct an object of type Chain."""
@@ -76037,7 +77483,7 @@ agcls.AgTypeNameMap["ChainConnectionCollection"] = ChainConnectionCollection
 class ChainStrandAnalysisOpts(SupportsDeleteCallback):
     """Chain strand analysis options."""
 
-    _num_methods = 22
+    _num_methods = 24
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_compute_method_offset = 1
     _set_compute_method_offset = 2
@@ -76061,6 +77507,8 @@ class ChainStrandAnalysisOpts(SupportsDeleteCallback):
     _set_calc_scalar_file_name_method_offset = 20
     _get_compute_type_method_offset = 21
     _set_compute_type_method_offset = 22
+    _get_network_throughput_type_method_offset = 23
+    _set_network_throughput_type_method_offset = 24
     _metadata = {
         "iid_data" : (4660781173273013015, 13633882308297064886),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -76234,6 +77682,21 @@ class ChainStrandAnalysisOpts(SupportsDeleteCallback):
     def compute_type(self, value:"ChainStrandAnalysisComputeType") -> None:
         return self._intf.set_property(ChainStrandAnalysisOpts._metadata, ChainStrandAnalysisOpts._set_compute_type_metadata, value)
 
+    _get_network_throughput_type_metadata = { "offset" : _get_network_throughput_type_method_offset,
+            "arg_types" : (POINTER(agcom.LONG),),
+            "marshallers" : (agmarshall.EnumArg(ChainNetworkThroughputType),) }
+    @property
+    def network_throughput_type(self) -> "ChainNetworkThroughputType":
+        """Strand analysis network throughput type."""
+        return self._intf.get_property(ChainStrandAnalysisOpts._metadata, ChainStrandAnalysisOpts._get_network_throughput_type_metadata)
+
+    _set_network_throughput_type_metadata = { "offset" : _set_network_throughput_type_method_offset,
+            "arg_types" : (agcom.LONG,),
+            "marshallers" : (agmarshall.EnumArg(ChainNetworkThroughputType),) }
+    @network_throughput_type.setter
+    def network_throughput_type(self, value:"ChainNetworkThroughputType") -> None:
+        return self._intf.set_property(ChainStrandAnalysisOpts._metadata, ChainStrandAnalysisOpts._set_network_throughput_type_metadata, value)
+
     _property_names[compute] = "compute"
     _property_names[sampling_time_step] = "sampling_time_step"
     _property_names[include_access_edge_times_in_samples] = "include_access_edge_times_in_samples"
@@ -76245,6 +77708,7 @@ class ChainStrandAnalysisOpts(SupportsDeleteCallback):
     _property_names[calc_scalar_name] = "calc_scalar_name"
     _property_names[calc_scalar_file_name] = "calc_scalar_file_name"
     _property_names[compute_type] = "compute_type"
+    _property_names[network_throughput_type] = "network_throughput_type"
 
     def __init__(self, source_object=None):
         """Construct an object of type ChainStrandAnalysisOpts."""
@@ -76559,7 +78023,7 @@ agcls.AgTypeNameMap["ChainGraphics2DStatic"] = ChainGraphics2DStatic
 class ChainGraphics2DAnimation(SupportsDeleteCallback):
     """2D Animation graphics for a chain."""
 
-    _num_methods = 52
+    _num_methods = 58
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_show_highlight_method_offset = 1
     _set_show_highlight_method_offset = 2
@@ -76613,6 +78077,12 @@ class ChainGraphics2DAnimation(SupportsDeleteCallback):
     _set_network_throughput_zero_pct_contour_color_method_offset = 50
     _get_network_throughput_one_hundred_pct_contour_color_method_offset = 51
     _set_network_throughput_one_hundred_pct_contour_color_method_offset = 52
+    _get_line_translucency_method_offset = 53
+    _set_line_translucency_method_offset = 54
+    _get_optimal_path_line_translucency_method_offset = 55
+    _set_optimal_path_line_translucency_method_offset = 56
+    _get_network_throughput_link_line_translucency_method_offset = 57
+    _set_network_throughput_link_line_translucency_method_offset = 58
     _metadata = {
         "iid_data" : (5651681978576631156, 14115961353000587436),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -77011,6 +78481,51 @@ class ChainGraphics2DAnimation(SupportsDeleteCallback):
     def network_throughput_one_hundred_pct_contour_color(self, network_throughput_one_hundred_pct_contour_color:agcolor.Color) -> None:
         return self._intf.set_property(ChainGraphics2DAnimation._metadata, ChainGraphics2DAnimation._set_network_throughput_one_hundred_pct_contour_color_metadata, network_throughput_one_hundred_pct_contour_color)
 
+    _get_line_translucency_metadata = { "offset" : _get_line_translucency_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def line_translucency(self) -> float:
+        """Get or set the translucency of the valid strand lines used in animation graphics."""
+        return self._intf.get_property(ChainGraphics2DAnimation._metadata, ChainGraphics2DAnimation._get_line_translucency_metadata)
+
+    _set_line_translucency_metadata = { "offset" : _set_line_translucency_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @line_translucency.setter
+    def line_translucency(self, value:float) -> None:
+        return self._intf.set_property(ChainGraphics2DAnimation._metadata, ChainGraphics2DAnimation._set_line_translucency_metadata, value)
+
+    _get_optimal_path_line_translucency_metadata = { "offset" : _get_optimal_path_line_translucency_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def optimal_path_line_translucency(self) -> float:
+        """Get or set the translucency of the optimal strands lines used in animation graphics."""
+        return self._intf.get_property(ChainGraphics2DAnimation._metadata, ChainGraphics2DAnimation._get_optimal_path_line_translucency_metadata)
+
+    _set_optimal_path_line_translucency_metadata = { "offset" : _set_optimal_path_line_translucency_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @optimal_path_line_translucency.setter
+    def optimal_path_line_translucency(self, value:float) -> None:
+        return self._intf.set_property(ChainGraphics2DAnimation._metadata, ChainGraphics2DAnimation._set_optimal_path_line_translucency_metadata, value)
+
+    _get_network_throughput_link_line_translucency_metadata = { "offset" : _get_network_throughput_link_line_translucency_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def network_throughput_link_line_translucency(self) -> float:
+        """Line translucency of links when network throughput graphics are displayed."""
+        return self._intf.get_property(ChainGraphics2DAnimation._metadata, ChainGraphics2DAnimation._get_network_throughput_link_line_translucency_metadata)
+
+    _set_network_throughput_link_line_translucency_metadata = { "offset" : _set_network_throughput_link_line_translucency_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @network_throughput_link_line_translucency.setter
+    def network_throughput_link_line_translucency(self, value:float) -> None:
+        return self._intf.set_property(ChainGraphics2DAnimation._metadata, ChainGraphics2DAnimation._set_network_throughput_link_line_translucency_metadata, value)
+
     _property_names[show_highlight] = "show_highlight"
     _property_names[show_line] = "show_line"
     _property_names[show_link_numbers_in_strands] = "show_link_numbers_in_strands"
@@ -77037,6 +78552,9 @@ class ChainGraphics2DAnimation(SupportsDeleteCallback):
     _property_names[network_throughput_link_labels_include_num_strands] = "network_throughput_link_labels_include_num_strands"
     _property_names[network_throughput_zero_pct_contour_color] = "network_throughput_zero_pct_contour_color"
     _property_names[network_throughput_one_hundred_pct_contour_color] = "network_throughput_one_hundred_pct_contour_color"
+    _property_names[line_translucency] = "line_translucency"
+    _property_names[optimal_path_line_translucency] = "optimal_path_line_translucency"
+    _property_names[network_throughput_link_line_translucency] = "network_throughput_link_line_translucency"
 
     def __init__(self, source_object=None):
         """Construct an object of type ChainGraphics2DAnimation."""
@@ -77411,7 +78929,7 @@ agcls.AgTypeNameMap["RefractionCoefficients"] = RefractionCoefficients
 class RefractionModelEffectiveRadiusMethod(SupportsDeleteCallback):
     """Effective Radius Method."""
 
-    _num_methods = 8
+    _num_methods = 12
     _vtable_offset = IRefractionModelBase._vtable_offset + IRefractionModelBase._num_methods
     _get_effective_radius_method_offset = 1
     _set_effective_radius_method_offset = 2
@@ -77421,6 +78939,10 @@ class RefractionModelEffectiveRadiusMethod(SupportsDeleteCallback):
     _set_use_extrapolation_method_offset = 6
     _get_ceiling_method_offset = 7
     _set_ceiling_method_offset = 8
+    _get_max_target_altitude2_method_offset = 9
+    _set_max_target_altitude2_method_offset = 10
+    _get_ceiling2_method_offset = 11
+    _set_ceiling2_method_offset = 12
     _metadata = {
         "iid_data" : (5002086805998931816, 7147258217234360478),
         "vtable_reference" : IRefractionModelBase._vtable_offset + IRefractionModelBase._num_methods - 1,
@@ -77449,7 +78971,7 @@ class RefractionModelEffectiveRadiusMethod(SupportsDeleteCallback):
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def maximum_target_altitude(self) -> float:
-        """Maximum altitude of target for which the refraction will be computed unless extrapolation is used. Uses Distance Dimension."""
+        """Do not use this property, as it is deprecated. Maximum altitude of target for which the refraction will be computed unless extrapolation is used. Value is in meters."""
         return self._intf.get_property(RefractionModelEffectiveRadiusMethod._metadata, RefractionModelEffectiveRadiusMethod._get_maximum_target_altitude_metadata)
 
     _set_maximum_target_altitude_metadata = { "offset" : _set_maximum_target_altitude_method_offset,
@@ -77479,7 +79001,7 @@ class RefractionModelEffectiveRadiusMethod(SupportsDeleteCallback):
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def ceiling(self) -> float:
-        """Refraction will be ignored if object altitude is higher than the ceiling. Uses Distance Dimension."""
+        """Do not use this property, as it is deprecated. Refraction will be ignored if object altitude is higher than the ceiling. Value is in meters."""
         return self._intf.get_property(RefractionModelEffectiveRadiusMethod._metadata, RefractionModelEffectiveRadiusMethod._get_ceiling_metadata)
 
     _set_ceiling_metadata = { "offset" : _set_ceiling_method_offset,
@@ -77489,10 +79011,42 @@ class RefractionModelEffectiveRadiusMethod(SupportsDeleteCallback):
     def ceiling(self, value:float) -> None:
         return self._intf.set_property(RefractionModelEffectiveRadiusMethod._metadata, RefractionModelEffectiveRadiusMethod._set_ceiling_metadata, value)
 
+    _get_max_target_altitude2_metadata = { "offset" : _get_max_target_altitude2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def max_target_altitude2(self) -> float:
+        """Maximum altitude of target for which the refraction will be computed unless extrapolation is used. Uses Distance Dimension."""
+        return self._intf.get_property(RefractionModelEffectiveRadiusMethod._metadata, RefractionModelEffectiveRadiusMethod._get_max_target_altitude2_metadata)
+
+    _set_max_target_altitude2_metadata = { "offset" : _set_max_target_altitude2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @max_target_altitude2.setter
+    def max_target_altitude2(self, value:float) -> None:
+        return self._intf.set_property(RefractionModelEffectiveRadiusMethod._metadata, RefractionModelEffectiveRadiusMethod._set_max_target_altitude2_metadata, value)
+
+    _get_ceiling2_metadata = { "offset" : _get_ceiling2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def ceiling2(self) -> float:
+        """Refraction will be ignored if object altitude is higher than the ceiling. Uses Distance Dimension."""
+        return self._intf.get_property(RefractionModelEffectiveRadiusMethod._metadata, RefractionModelEffectiveRadiusMethod._get_ceiling2_metadata)
+
+    _set_ceiling2_metadata = { "offset" : _set_ceiling2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @ceiling2.setter
+    def ceiling2(self, value:float) -> None:
+        return self._intf.set_property(RefractionModelEffectiveRadiusMethod._metadata, RefractionModelEffectiveRadiusMethod._set_ceiling2_metadata, value)
+
     _property_names[effective_radius] = "effective_radius"
     _property_names[maximum_target_altitude] = "maximum_target_altitude"
     _property_names[use_extrapolation] = "use_extrapolation"
     _property_names[ceiling] = "ceiling"
+    _property_names[max_target_altitude2] = "max_target_altitude2"
+    _property_names[ceiling2] = "ceiling2"
 
     def __init__(self, source_object=None):
         """Construct an object of type RefractionModelEffectiveRadiusMethod."""
@@ -77597,7 +79151,7 @@ agcls.AgTypeNameMap["RefractionModelITURP8344"] = RefractionModelITURP8344
 class RefractionModelSCFMethod(SupportsDeleteCallback):
     """SCF Method."""
 
-    _num_methods = 15
+    _num_methods = 21
     _vtable_offset = IRefractionModelBase._vtable_offset + IRefractionModelBase._num_methods
     _get_minimum_target_altitude_method_offset = 1
     _set_minimum_target_altitude_method_offset = 2
@@ -77614,6 +79168,12 @@ class RefractionModelSCFMethod(SupportsDeleteCallback):
     _get_refraction_index_method_offset = 13
     _set_refraction_index_method_offset = 14
     _get_coefficients_method_offset = 15
+    _get_min_target_altitude2_method_offset = 16
+    _set_min_target_altitude2_method_offset = 17
+    _get_ceiling2_method_offset = 18
+    _set_ceiling2_method_offset = 19
+    _get_atmosphere_altitude2_method_offset = 20
+    _set_atmosphere_altitude2_method_offset = 21
     _metadata = {
         "iid_data" : (5575435879754726194, 16616836923590388119),
         "vtable_reference" : IRefractionModelBase._vtable_offset + IRefractionModelBase._num_methods - 1,
@@ -77627,7 +79187,7 @@ class RefractionModelSCFMethod(SupportsDeleteCallback):
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def minimum_target_altitude(self) -> float:
-        """Minimum altitude of target for which the refraction will be computed unless extrapolation is used. Uses Distance Dimension."""
+        """Do not use this property, as it is deprecated. Minimum altitude of target for which the refraction will be computed unless extrapolation is used. Value is in meters."""
         return self._intf.get_property(RefractionModelSCFMethod._metadata, RefractionModelSCFMethod._get_minimum_target_altitude_metadata)
 
     _set_minimum_target_altitude_metadata = { "offset" : _set_minimum_target_altitude_method_offset,
@@ -77657,7 +79217,7 @@ class RefractionModelSCFMethod(SupportsDeleteCallback):
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def ceiling(self) -> float:
-        """Refraction will be ignored if object altitude is higher than the ceiling. Uses Distance Dimension."""
+        """Do not use this property, as it is deprecated. Refraction will be ignored if object altitude is higher than the ceiling. Value is in meters."""
         return self._intf.get_property(RefractionModelSCFMethod._metadata, RefractionModelSCFMethod._get_ceiling_metadata)
 
     _set_ceiling_metadata = { "offset" : _set_ceiling_method_offset,
@@ -77672,7 +79232,7 @@ class RefractionModelSCFMethod(SupportsDeleteCallback):
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def atmosphere_altitude(self) -> float:
-        """Altitude of the atmosphere. Used to compute the knee bend point of the refracted path. Uses Distance Dimension."""
+        """Do not use this property, as it is deprecated. Altitude of the atmosphere. Used to compute the knee bend point of the refracted path. Value is in meters."""
         return self._intf.get_property(RefractionModelSCFMethod._metadata, RefractionModelSCFMethod._get_atmosphere_altitude_metadata)
 
     _set_atmosphere_altitude_metadata = { "offset" : _set_atmosphere_altitude_method_offset,
@@ -77735,6 +79295,51 @@ class RefractionModelSCFMethod(SupportsDeleteCallback):
         """Get the polynomial coefficients."""
         return self._intf.get_property(RefractionModelSCFMethod._metadata, RefractionModelSCFMethod._get_coefficients_metadata)
 
+    _get_min_target_altitude2_metadata = { "offset" : _get_min_target_altitude2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def min_target_altitude2(self) -> float:
+        """Minimum altitude of target for which the refraction will be computed unless extrapolation is used. Uses Distance Dimension."""
+        return self._intf.get_property(RefractionModelSCFMethod._metadata, RefractionModelSCFMethod._get_min_target_altitude2_metadata)
+
+    _set_min_target_altitude2_metadata = { "offset" : _set_min_target_altitude2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @min_target_altitude2.setter
+    def min_target_altitude2(self, value:float) -> None:
+        return self._intf.set_property(RefractionModelSCFMethod._metadata, RefractionModelSCFMethod._set_min_target_altitude2_metadata, value)
+
+    _get_ceiling2_metadata = { "offset" : _get_ceiling2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def ceiling2(self) -> float:
+        """Refraction will be ignored if object altitude is higher than the ceiling. Uses Distance Dimension."""
+        return self._intf.get_property(RefractionModelSCFMethod._metadata, RefractionModelSCFMethod._get_ceiling2_metadata)
+
+    _set_ceiling2_metadata = { "offset" : _set_ceiling2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @ceiling2.setter
+    def ceiling2(self, value:float) -> None:
+        return self._intf.set_property(RefractionModelSCFMethod._metadata, RefractionModelSCFMethod._set_ceiling2_metadata, value)
+
+    _get_atmosphere_altitude2_metadata = { "offset" : _get_atmosphere_altitude2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def atmosphere_altitude2(self) -> float:
+        """Altitude of the atmosphere. Used to compute the knee bend point of the refracted path. Uses Distance Dimension."""
+        return self._intf.get_property(RefractionModelSCFMethod._metadata, RefractionModelSCFMethod._get_atmosphere_altitude2_metadata)
+
+    _set_atmosphere_altitude2_metadata = { "offset" : _set_atmosphere_altitude2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @atmosphere_altitude2.setter
+    def atmosphere_altitude2(self, value:float) -> None:
+        return self._intf.set_property(RefractionModelSCFMethod._metadata, RefractionModelSCFMethod._set_atmosphere_altitude2_metadata, value)
+
     _property_names[minimum_target_altitude] = "minimum_target_altitude"
     _property_names[use_extrapolation] = "use_extrapolation"
     _property_names[ceiling] = "ceiling"
@@ -77743,6 +79348,9 @@ class RefractionModelSCFMethod(SupportsDeleteCallback):
     _property_names[use_refraction_index] = "use_refraction_index"
     _property_names[refraction_index] = "refraction_index"
     _property_names[coefficients] = "coefficients"
+    _property_names[min_target_altitude2] = "min_target_altitude2"
+    _property_names[ceiling2] = "ceiling2"
+    _property_names[atmosphere_altitude2] = "atmosphere_altitude2"
 
     def __init__(self, source_object=None):
         """Construct an object of type RefractionModelSCFMethod."""
@@ -78106,7 +79714,7 @@ agcls.AgTypeNameMap["FigureOfMeritDefinitionDataBest4"] = FigureOfMeritDefinitio
 class FigureOfMeritDefinitionAccessConstraint(IFigureOfMeritDefinitionCompute, IFigureOfMeritDefinition, SupportsDeleteCallback):
     """Access Constraint Figure of Merit."""
 
-    _num_methods = 8
+    _num_methods = 10
     _vtable_offset = IFigureOfMeritDefinitionCompute._vtable_offset + IFigureOfMeritDefinitionCompute._num_methods
     _get_across_assets_method_offset = 1
     _set_across_assets_method_offset = 2
@@ -78116,6 +79724,8 @@ class FigureOfMeritDefinitionAccessConstraint(IFigureOfMeritDefinitionCompute, I
     _set_constraint_name_method_offset = 6
     _get_constraint_method_offset = 7
     _set_constraint_method_offset = 8
+    _get_time_step2_method_offset = 9
+    _set_time_step2_method_offset = 10
     _metadata = {
         "iid_data" : (5067277357374028209, 12726484525345141694),
         "vtable_reference" : IFigureOfMeritDefinitionCompute._vtable_offset + IFigureOfMeritDefinitionCompute._num_methods - 1,
@@ -78144,7 +79754,7 @@ class FigureOfMeritDefinitionAccessConstraint(IFigureOfMeritDefinitionCompute, I
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def time_step(self) -> float:
-        """Get or set the value to be used during the sampling of the dynamic definition for use in the static definition."""
+        """Do not use this property, as it is deprecated. The value to be used during the sampling of the dynamic definition for use in the static definition. Value is in seconds."""
         return self._intf.get_property(FigureOfMeritDefinitionAccessConstraint._metadata, FigureOfMeritDefinitionAccessConstraint._get_time_step_metadata)
 
     _set_time_step_metadata = { "offset" : _set_time_step_method_offset,
@@ -78184,10 +79794,26 @@ class FigureOfMeritDefinitionAccessConstraint(IFigureOfMeritDefinitionCompute, I
     def constraint(self, constraint_name:str) -> None:
         return self._intf.set_property(FigureOfMeritDefinitionAccessConstraint._metadata, FigureOfMeritDefinitionAccessConstraint._set_constraint_metadata, constraint_name)
 
+    _get_time_step2_metadata = { "offset" : _get_time_step2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def time_step2(self) -> float:
+        """The value to be used during the sampling of the dynamic definition for use in the static definition. Uses Time Dimension."""
+        return self._intf.get_property(FigureOfMeritDefinitionAccessConstraint._metadata, FigureOfMeritDefinitionAccessConstraint._get_time_step2_metadata)
+
+    _set_time_step2_metadata = { "offset" : _set_time_step2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @time_step2.setter
+    def time_step2(self, time_step:float) -> None:
+        return self._intf.set_property(FigureOfMeritDefinitionAccessConstraint._metadata, FigureOfMeritDefinitionAccessConstraint._set_time_step2_metadata, time_step)
+
     _property_names[across_assets] = "across_assets"
     _property_names[time_step] = "time_step"
     _property_names[constraint_name] = "constraint_name"
     _property_names[constraint] = "constraint"
+    _property_names[time_step2] = "time_step2"
 
     def __init__(self, source_object=None):
         """Construct an object of type FigureOfMeritDefinitionAccessConstraint."""
@@ -78404,7 +80030,7 @@ class FigureOfMerit(ISTKObject, ILifetimeInformation, SupportsDeleteCallback):
     >>> contours.color_method = FigureOfMeritGraphics2DColorMethod.COLOR_RAMP
     >>> contours.level_attributes.remove_all()
     >>>
-    >>> contours.level_attributes.add_level_range(590, 660, 10)  # Start, Start, Step
+    >>> contours.level_attributes.add_level_range(590, 660, 10)  # Start, Stop, Step
     >>> contours.ramp_color.start_color = Colors.Red
     >>> contours.ramp_color.end_color = Colors.Blue
 
@@ -78588,7 +80214,7 @@ class FigureOfMeritDefinitionAccessSeparation(IFigureOfMeritDefinition, Supports
 agcls.AgClassCatalog.add_catalog_entry((4700090263712035670, 6920974242843824793), FigureOfMeritDefinitionAccessSeparation)
 agcls.AgTypeNameMap["FigureOfMeritDefinitionAccessSeparation"] = FigureOfMeritDefinitionAccessSeparation
 
-class FigureOfMeritDefinitionDilutionOfPrecision(IFigureOfMeritDefinitionDilutionOfPrecision, IFigureOfMeritDefinitionCompute, IFigureOfMeritDefinition, SupportsDeleteCallback):
+class FigureOfMeritDefinitionDilutionOfPrecision(IFigureOfMeritDefinitionDilutionOfPrecision, IFigureOfMeritDefinitionCompute, IFigureOfMeritDefinition, IFigureOfMeritDefinitionDilutionOfPrecision2, SupportsDeleteCallback):
     """Dilution Of Precision Figure of Merit."""
     def __init__(self, source_object=None):
         """Construct an object of type FigureOfMeritDefinitionDilutionOfPrecision."""
@@ -78596,22 +80222,24 @@ class FigureOfMeritDefinitionDilutionOfPrecision(IFigureOfMeritDefinitionDilutio
         IFigureOfMeritDefinitionDilutionOfPrecision.__init__(self, source_object)
         IFigureOfMeritDefinitionCompute.__init__(self, source_object)
         IFigureOfMeritDefinition.__init__(self, source_object)
+        IFigureOfMeritDefinitionDilutionOfPrecision2.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IFigureOfMeritDefinitionDilutionOfPrecision._private_init(self, intf)
         IFigureOfMeritDefinitionCompute._private_init(self, intf)
         IFigureOfMeritDefinition._private_init(self, intf)
+        IFigureOfMeritDefinitionDilutionOfPrecision2._private_init(self, intf)
     def __eq__(self, other):
         """Check equality of the underlying STK references."""
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, FigureOfMeritDefinitionDilutionOfPrecision, [IFigureOfMeritDefinitionDilutionOfPrecision, IFigureOfMeritDefinitionCompute, IFigureOfMeritDefinition])
+        set_class_attribute(self, attrname, value, FigureOfMeritDefinitionDilutionOfPrecision, [IFigureOfMeritDefinitionDilutionOfPrecision, IFigureOfMeritDefinitionCompute, IFigureOfMeritDefinition, IFigureOfMeritDefinitionDilutionOfPrecision2])
 
 agcls.AgClassCatalog.add_catalog_entry((5047324947182258971, 447102690529562547), FigureOfMeritDefinitionDilutionOfPrecision)
 agcls.AgTypeNameMap["FigureOfMeritDefinitionDilutionOfPrecision"] = FigureOfMeritDefinitionDilutionOfPrecision
 
-class FigureOfMeritDefinitionNavigationAccuracy(IFigureOfMeritDefinitionDilutionOfPrecision, IFigureOfMeritDefinitionCompute, IFigureOfMeritDefinition, SupportsDeleteCallback):
+class FigureOfMeritDefinitionNavigationAccuracy(IFigureOfMeritDefinitionDilutionOfPrecision, IFigureOfMeritDefinitionCompute, IFigureOfMeritDefinition, IFigureOfMeritDefinitionDilutionOfPrecision2, SupportsDeleteCallback):
     """Navigation Accuracy."""
 
     _num_methods = 1
@@ -78642,17 +80270,19 @@ class FigureOfMeritDefinitionNavigationAccuracy(IFigureOfMeritDefinitionDilution
         IFigureOfMeritDefinitionDilutionOfPrecision.__init__(self, source_object)
         IFigureOfMeritDefinitionCompute.__init__(self, source_object)
         IFigureOfMeritDefinition.__init__(self, source_object)
+        IFigureOfMeritDefinitionDilutionOfPrecision2.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IFigureOfMeritDefinitionDilutionOfPrecision._private_init(self, intf)
         IFigureOfMeritDefinitionCompute._private_init(self, intf)
         IFigureOfMeritDefinition._private_init(self, intf)
+        IFigureOfMeritDefinitionDilutionOfPrecision2._private_init(self, intf)
     def __eq__(self, other):
         """Check equality of the underlying STK references."""
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, FigureOfMeritDefinitionNavigationAccuracy, [FigureOfMeritDefinitionNavigationAccuracy, IFigureOfMeritDefinitionDilutionOfPrecision, IFigureOfMeritDefinitionCompute, IFigureOfMeritDefinition])
+        set_class_attribute(self, attrname, value, FigureOfMeritDefinitionNavigationAccuracy, [FigureOfMeritDefinitionNavigationAccuracy, IFigureOfMeritDefinitionDilutionOfPrecision, IFigureOfMeritDefinitionCompute, IFigureOfMeritDefinition, IFigureOfMeritDefinitionDilutionOfPrecision2])
 
 agcls.AgClassCatalog.add_catalog_entry((5158745207916638081, 16263862008510202269), FigureOfMeritDefinitionNavigationAccuracy)
 agcls.AgTypeNameMap["FigureOfMeritDefinitionNavigationAccuracy"] = FigureOfMeritDefinitionNavigationAccuracy
@@ -79001,7 +80631,7 @@ agcls.AgTypeNameMap["FigureOfMeritDefinitionTimeAverageGap"] = FigureOfMeritDefi
 class FigureOfMeritDefinitionSystemAgeOfData(IFigureOfMeritDefinitionCompute, IFigureOfMeritDefinition, SupportsDeleteCallback):
     """System Age of Data Figure of Merit."""
 
-    _num_methods = 20
+    _num_methods = 34
     _vtable_offset = IFigureOfMeritDefinitionCompute._vtable_offset + IFigureOfMeritDefinitionCompute._num_methods
     _get_command_station_path_method_offset = 1
     _set_command_station_path_method_offset = 2
@@ -79023,6 +80653,20 @@ class FigureOfMeritDefinitionSystemAgeOfData(IFigureOfMeritDefinitionCompute, IF
     _set_allow_forward_crosslink_method_offset = 18
     _get_time_step_method_offset = 19
     _set_time_step_method_offset = 20
+    _get_time_step2_method_offset = 21
+    _set_time_step2_method_offset = 22
+    _get_command_prep_time2_method_offset = 23
+    _set_command_prep_time2_method_offset = 24
+    _get_commanding_time2_method_offset = 25
+    _set_commanding_time2_method_offset = 26
+    _get_pre_collection_time2_method_offset = 27
+    _set_pre_collection_time2_method_offset = 28
+    _get_collection_time2_method_offset = 29
+    _set_collection_time2_method_offset = 30
+    _get_post_collection_time2_method_offset = 31
+    _set_post_collection_time2_method_offset = 32
+    _get_downlink_time2_method_offset = 33
+    _set_downlink_time2_method_offset = 34
     _metadata = {
         "iid_data" : (4777656701311551117, 9488843497513877146),
         "vtable_reference" : IFigureOfMeritDefinitionCompute._vtable_offset + IFigureOfMeritDefinitionCompute._num_methods - 1,
@@ -79066,7 +80710,7 @@ class FigureOfMeritDefinitionSystemAgeOfData(IFigureOfMeritDefinitionCompute, IF
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def command_preparation_time(self) -> float:
-        """Amount of time in seconds required for command preparation."""
+        """Do not use this property, as it is deprecated. Amount of time required for command preparation. Value is in seconds."""
         return self._intf.get_property(FigureOfMeritDefinitionSystemAgeOfData._metadata, FigureOfMeritDefinitionSystemAgeOfData._get_command_preparation_time_metadata)
 
     _set_command_preparation_time_metadata = { "offset" : _set_command_preparation_time_method_offset,
@@ -79081,7 +80725,7 @@ class FigureOfMeritDefinitionSystemAgeOfData(IFigureOfMeritDefinitionCompute, IF
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def commanding_time(self) -> float:
-        """Amount of time in seconds required for transmission of the prepared command from the CommandStation to the assets."""
+        """Do not use this property, as it is deprecated. Amount of time required for transmission of the prepared command from the CommandStation to the assets. Value is in seconds."""
         return self._intf.get_property(FigureOfMeritDefinitionSystemAgeOfData._metadata, FigureOfMeritDefinitionSystemAgeOfData._get_commanding_time_metadata)
 
     _set_commanding_time_metadata = { "offset" : _set_commanding_time_method_offset,
@@ -79096,7 +80740,7 @@ class FigureOfMeritDefinitionSystemAgeOfData(IFigureOfMeritDefinitionCompute, IF
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def pre_collection_time(self) -> float:
-        """Amount of time in seconds required from receipt of commanding until a collection can be performed by the assets."""
+        """Do not use this property, as it is deprecated. Amount of time required from receipt of commanding until a collection can be performed by the assets. Value is in seconds."""
         return self._intf.get_property(FigureOfMeritDefinitionSystemAgeOfData._metadata, FigureOfMeritDefinitionSystemAgeOfData._get_pre_collection_time_metadata)
 
     _set_pre_collection_time_metadata = { "offset" : _set_pre_collection_time_method_offset,
@@ -79111,7 +80755,7 @@ class FigureOfMeritDefinitionSystemAgeOfData(IFigureOfMeritDefinitionCompute, IF
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def collection_time(self) -> float:
-        """Amount of time in seconds required for data collection."""
+        """Do not use this property, as it is deprecated. Amount of time required for data collection. Value is in seconds."""
         return self._intf.get_property(FigureOfMeritDefinitionSystemAgeOfData._metadata, FigureOfMeritDefinitionSystemAgeOfData._get_collection_time_metadata)
 
     _set_collection_time_metadata = { "offset" : _set_collection_time_method_offset,
@@ -79126,7 +80770,7 @@ class FigureOfMeritDefinitionSystemAgeOfData(IFigureOfMeritDefinitionCompute, IF
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def post_collection_time(self) -> float:
-        """Amount of time in seconds required from asset collection until data can be transmitted to the ReceiveStation."""
+        """Do not use this property, as it is deprecated. Amount of time required from asset collection until data can be transmitted to the ReceiveStation. Value is in seconds."""
         return self._intf.get_property(FigureOfMeritDefinitionSystemAgeOfData._metadata, FigureOfMeritDefinitionSystemAgeOfData._get_post_collection_time_metadata)
 
     _set_post_collection_time_metadata = { "offset" : _set_post_collection_time_method_offset,
@@ -79141,7 +80785,7 @@ class FigureOfMeritDefinitionSystemAgeOfData(IFigureOfMeritDefinitionCompute, IF
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def downlink_time(self) -> float:
-        """Amount of time in seconds required for transmission of the collected data from the assets to the ReceiveStation."""
+        """Do not use this property, as it is deprecated. Amount of time required for transmission of the collected data from the assets to the ReceiveStation. Value is in seconds."""
         return self._intf.get_property(FigureOfMeritDefinitionSystemAgeOfData._metadata, FigureOfMeritDefinitionSystemAgeOfData._get_downlink_time_metadata)
 
     _set_downlink_time_metadata = { "offset" : _set_downlink_time_method_offset,
@@ -79171,7 +80815,7 @@ class FigureOfMeritDefinitionSystemAgeOfData(IFigureOfMeritDefinitionCompute, IF
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def time_step(self) -> float:
-        """Get or set the value in seconds to be used during the computation of satisfaction intervals."""
+        """Do not use this property, as it is deprecated. The value to be used during the computation of satisfaction intervals. Value is in seconds."""
         return self._intf.get_property(FigureOfMeritDefinitionSystemAgeOfData._metadata, FigureOfMeritDefinitionSystemAgeOfData._get_time_step_metadata)
 
     _set_time_step_metadata = { "offset" : _set_time_step_method_offset,
@@ -79180,6 +80824,111 @@ class FigureOfMeritDefinitionSystemAgeOfData(IFigureOfMeritDefinitionCompute, IF
     @time_step.setter
     def time_step(self, time_step:float) -> None:
         return self._intf.set_property(FigureOfMeritDefinitionSystemAgeOfData._metadata, FigureOfMeritDefinitionSystemAgeOfData._set_time_step_metadata, time_step)
+
+    _get_time_step2_metadata = { "offset" : _get_time_step2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def time_step2(self) -> float:
+        """The value to be used during the computation of satisfaction intervals. Uses Time Dimension."""
+        return self._intf.get_property(FigureOfMeritDefinitionSystemAgeOfData._metadata, FigureOfMeritDefinitionSystemAgeOfData._get_time_step2_metadata)
+
+    _set_time_step2_metadata = { "offset" : _set_time_step2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @time_step2.setter
+    def time_step2(self, time_step:float) -> None:
+        return self._intf.set_property(FigureOfMeritDefinitionSystemAgeOfData._metadata, FigureOfMeritDefinitionSystemAgeOfData._set_time_step2_metadata, time_step)
+
+    _get_command_prep_time2_metadata = { "offset" : _get_command_prep_time2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def command_prep_time2(self) -> float:
+        """Amount of time required for command preparation. Uses Time Dimension."""
+        return self._intf.get_property(FigureOfMeritDefinitionSystemAgeOfData._metadata, FigureOfMeritDefinitionSystemAgeOfData._get_command_prep_time2_metadata)
+
+    _set_command_prep_time2_metadata = { "offset" : _set_command_prep_time2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @command_prep_time2.setter
+    def command_prep_time2(self, command_prep_time:float) -> None:
+        return self._intf.set_property(FigureOfMeritDefinitionSystemAgeOfData._metadata, FigureOfMeritDefinitionSystemAgeOfData._set_command_prep_time2_metadata, command_prep_time)
+
+    _get_commanding_time2_metadata = { "offset" : _get_commanding_time2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def commanding_time2(self) -> float:
+        """Amount of time required for transmission of the prepared command from the CommandStation to the assets. Uses Time Dimension."""
+        return self._intf.get_property(FigureOfMeritDefinitionSystemAgeOfData._metadata, FigureOfMeritDefinitionSystemAgeOfData._get_commanding_time2_metadata)
+
+    _set_commanding_time2_metadata = { "offset" : _set_commanding_time2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @commanding_time2.setter
+    def commanding_time2(self, commanding_time:float) -> None:
+        return self._intf.set_property(FigureOfMeritDefinitionSystemAgeOfData._metadata, FigureOfMeritDefinitionSystemAgeOfData._set_commanding_time2_metadata, commanding_time)
+
+    _get_pre_collection_time2_metadata = { "offset" : _get_pre_collection_time2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def pre_collection_time2(self) -> float:
+        """Amount of time required from receipt of commanding until a collection can be performed by the assets. Uses Time Dimension."""
+        return self._intf.get_property(FigureOfMeritDefinitionSystemAgeOfData._metadata, FigureOfMeritDefinitionSystemAgeOfData._get_pre_collection_time2_metadata)
+
+    _set_pre_collection_time2_metadata = { "offset" : _set_pre_collection_time2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @pre_collection_time2.setter
+    def pre_collection_time2(self, pre_collection_time:float) -> None:
+        return self._intf.set_property(FigureOfMeritDefinitionSystemAgeOfData._metadata, FigureOfMeritDefinitionSystemAgeOfData._set_pre_collection_time2_metadata, pre_collection_time)
+
+    _get_collection_time2_metadata = { "offset" : _get_collection_time2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def collection_time2(self) -> float:
+        """Amount of time required for data collection. Uses Time Dimension."""
+        return self._intf.get_property(FigureOfMeritDefinitionSystemAgeOfData._metadata, FigureOfMeritDefinitionSystemAgeOfData._get_collection_time2_metadata)
+
+    _set_collection_time2_metadata = { "offset" : _set_collection_time2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @collection_time2.setter
+    def collection_time2(self, collection_time:float) -> None:
+        return self._intf.set_property(FigureOfMeritDefinitionSystemAgeOfData._metadata, FigureOfMeritDefinitionSystemAgeOfData._set_collection_time2_metadata, collection_time)
+
+    _get_post_collection_time2_metadata = { "offset" : _get_post_collection_time2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def post_collection_time2(self) -> float:
+        """Amount of time required from asset collection until data can be transmitted to the ReceiveStation. Uses Time Dimension."""
+        return self._intf.get_property(FigureOfMeritDefinitionSystemAgeOfData._metadata, FigureOfMeritDefinitionSystemAgeOfData._get_post_collection_time2_metadata)
+
+    _set_post_collection_time2_metadata = { "offset" : _set_post_collection_time2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @post_collection_time2.setter
+    def post_collection_time2(self, post_collection_time:float) -> None:
+        return self._intf.set_property(FigureOfMeritDefinitionSystemAgeOfData._metadata, FigureOfMeritDefinitionSystemAgeOfData._set_post_collection_time2_metadata, post_collection_time)
+
+    _get_downlink_time2_metadata = { "offset" : _get_downlink_time2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def downlink_time2(self) -> float:
+        """Amount of time required for transmission of the collected data from the assets to the ReceiveStation. Uses Time Dimension."""
+        return self._intf.get_property(FigureOfMeritDefinitionSystemAgeOfData._metadata, FigureOfMeritDefinitionSystemAgeOfData._get_downlink_time2_metadata)
+
+    _set_downlink_time2_metadata = { "offset" : _set_downlink_time2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @downlink_time2.setter
+    def downlink_time2(self, downlink_time:float) -> None:
+        return self._intf.set_property(FigureOfMeritDefinitionSystemAgeOfData._metadata, FigureOfMeritDefinitionSystemAgeOfData._set_downlink_time2_metadata, downlink_time)
 
     _property_names[command_station_path] = "command_station_path"
     _property_names[receive_station_path] = "receive_station_path"
@@ -79191,6 +80940,13 @@ class FigureOfMeritDefinitionSystemAgeOfData(IFigureOfMeritDefinitionCompute, IF
     _property_names[downlink_time] = "downlink_time"
     _property_names[allow_forward_crosslink] = "allow_forward_crosslink"
     _property_names[time_step] = "time_step"
+    _property_names[time_step2] = "time_step2"
+    _property_names[command_prep_time2] = "command_prep_time2"
+    _property_names[commanding_time2] = "commanding_time2"
+    _property_names[pre_collection_time2] = "pre_collection_time2"
+    _property_names[collection_time2] = "collection_time2"
+    _property_names[post_collection_time2] = "post_collection_time2"
+    _property_names[downlink_time2] = "downlink_time2"
 
     def __init__(self, source_object=None):
         """Construct an object of type FigureOfMeritDefinitionSystemAgeOfData."""
@@ -80471,10 +82227,12 @@ agcls.AgTypeNameMap["FigureOfMeritGraphics3D"] = FigureOfMeritGraphics3D
 class AttitudeProfileGPS(IVehicleAttitudeProfile, SupportsDeleteCallback):
     """GPS Attitude profile."""
 
-    _num_methods = 2
+    _num_methods = 4
     _vtable_offset = IVehicleAttitudeProfile._vtable_offset + IVehicleAttitudeProfile._num_methods
     _get_model_type_method_offset = 1
     _set_model_type_method_offset = 2
+    _get_model_type2_method_offset = 3
+    _set_model_type2_method_offset = 4
     _metadata = {
         "iid_data" : (5485018980761996440, 11022700787818298552),
         "vtable_reference" : IVehicleAttitudeProfile._vtable_offset + IVehicleAttitudeProfile._num_methods - 1,
@@ -80488,7 +82246,7 @@ class AttitudeProfileGPS(IVehicleAttitudeProfile, SupportsDeleteCallback):
             "marshallers" : (agmarshall.EnumArg(GPSAttitudeModelType),) }
     @property
     def model_type(self) -> "GPSAttitudeModelType":
-        """Get or set the GPS attitude model type."""
+        """Do not use this property, as it is deprecated. Use ModelType2 instead. Gets or sets the GPS attitude model type."""
         return self._intf.get_property(AttitudeProfileGPS._metadata, AttitudeProfileGPS._get_model_type_metadata)
 
     _set_model_type_metadata = { "offset" : _set_model_type_method_offset,
@@ -80498,7 +82256,23 @@ class AttitudeProfileGPS(IVehicleAttitudeProfile, SupportsDeleteCallback):
     def model_type(self, model_type:"GPSAttitudeModelType") -> None:
         return self._intf.set_property(AttitudeProfileGPS._metadata, AttitudeProfileGPS._set_model_type_metadata, model_type)
 
+    _get_model_type2_metadata = { "offset" : _get_model_type2_method_offset,
+            "arg_types" : (POINTER(agcom.LONG),),
+            "marshallers" : (agmarshall.EnumArg(GPSAttitudeModelType2),) }
+    @property
+    def model_type2(self) -> "GPSAttitudeModelType2":
+        """Get or set the GPS attitude model type."""
+        return self._intf.get_property(AttitudeProfileGPS._metadata, AttitudeProfileGPS._get_model_type2_metadata)
+
+    _set_model_type2_metadata = { "offset" : _set_model_type2_method_offset,
+            "arg_types" : (agcom.LONG,),
+            "marshallers" : (agmarshall.EnumArg(GPSAttitudeModelType2),) }
+    @model_type2.setter
+    def model_type2(self, model_type:"GPSAttitudeModelType2") -> None:
+        return self._intf.set_property(AttitudeProfileGPS._metadata, AttitudeProfileGPS._set_model_type2_metadata, model_type)
+
     _property_names[model_type] = "model_type"
+    _property_names[model_type2] = "model_type2"
 
     def __init__(self, source_object=None):
         """Construct an object of type AttitudeProfileGPS."""
@@ -81166,7 +82940,7 @@ class VehicleTargetPointingIntervalCollection(SupportsDeleteCallback):
 agcls.AgClassCatalog.add_catalog_entry((5472377567133220416, 12186457794572490653), VehicleTargetPointingIntervalCollection)
 agcls.AgTypeNameMap["VehicleTargetPointingIntervalCollection"] = VehicleTargetPointingIntervalCollection
 
-class AccessConstraintPluginMinMax(IAccessConstraintMinMaxBase, IAccessConstraint, SupportsDeleteCallback):
+class AccessConstraintPluginMinMax(IAccessConstraintMinMaxBase, IAccessConstraint, IAccessConstraint2, SupportsDeleteCallback):
     """Access Constraint used for min/max plugin constraints."""
 
     _num_methods = 4
@@ -81220,16 +82994,18 @@ class AccessConstraintPluginMinMax(IAccessConstraintMinMaxBase, IAccessConstrain
         initialize_from_source_object(self, source_object, AccessConstraintPluginMinMax)
         IAccessConstraintMinMaxBase.__init__(self, source_object)
         IAccessConstraint.__init__(self, source_object)
+        IAccessConstraint2.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAccessConstraintMinMaxBase._private_init(self, intf)
         IAccessConstraint._private_init(self, intf)
+        IAccessConstraint2._private_init(self, intf)
     def __eq__(self, other):
         """Check equality of the underlying STK references."""
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AccessConstraintPluginMinMax, [AccessConstraintPluginMinMax, IAccessConstraintMinMaxBase, IAccessConstraint])
+        set_class_attribute(self, attrname, value, AccessConstraintPluginMinMax, [AccessConstraintPluginMinMax, IAccessConstraintMinMaxBase, IAccessConstraint, IAccessConstraint2])
 
 agcls.AgClassCatalog.add_catalog_entry((5149810786236500365, 3407032388301395330), AccessConstraintPluginMinMax)
 agcls.AgTypeNameMap["AccessConstraintPluginMinMax"] = AccessConstraintPluginMinMax
@@ -91124,7 +92900,7 @@ agcls.AgTypeNameMap["CentralBodyCollection"] = CentralBodyCollection
 class FigureOfMeritDefinitionSystemResponseTime(IFigureOfMeritDefinitionCompute, IFigureOfMeritDefinition, SupportsDeleteCallback):
     """System Response Time Figure of Merit."""
 
-    _num_methods = 20
+    _num_methods = 34
     _vtable_offset = IFigureOfMeritDefinitionCompute._vtable_offset + IFigureOfMeritDefinitionCompute._num_methods
     _get_command_station_path_method_offset = 1
     _set_command_station_path_method_offset = 2
@@ -91146,6 +92922,20 @@ class FigureOfMeritDefinitionSystemResponseTime(IFigureOfMeritDefinitionCompute,
     _set_allow_forward_crosslink_method_offset = 18
     _get_time_step_method_offset = 19
     _set_time_step_method_offset = 20
+    _get_time_step2_method_offset = 21
+    _set_time_step2_method_offset = 22
+    _get_command_prep_time2_method_offset = 23
+    _set_command_prep_time2_method_offset = 24
+    _get_commanding_time2_method_offset = 25
+    _set_commanding_time2_method_offset = 26
+    _get_pre_collection_time2_method_offset = 27
+    _set_pre_collection_time2_method_offset = 28
+    _get_collection_time2_method_offset = 29
+    _set_collection_time2_method_offset = 30
+    _get_post_collection_time2_method_offset = 31
+    _set_post_collection_time2_method_offset = 32
+    _get_downlink_time2_method_offset = 33
+    _set_downlink_time2_method_offset = 34
     _metadata = {
         "iid_data" : (5414741233380571799, 3632003753314957723),
         "vtable_reference" : IFigureOfMeritDefinitionCompute._vtable_offset + IFigureOfMeritDefinitionCompute._num_methods - 1,
@@ -91189,7 +92979,7 @@ class FigureOfMeritDefinitionSystemResponseTime(IFigureOfMeritDefinitionCompute,
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def command_preparation_time(self) -> float:
-        """Amount of time in seconds required for command preparation."""
+        """Do not use this property, as it is deprecated. Amount of time required for command preparation. Value is in seconds."""
         return self._intf.get_property(FigureOfMeritDefinitionSystemResponseTime._metadata, FigureOfMeritDefinitionSystemResponseTime._get_command_preparation_time_metadata)
 
     _set_command_preparation_time_metadata = { "offset" : _set_command_preparation_time_method_offset,
@@ -91204,7 +92994,7 @@ class FigureOfMeritDefinitionSystemResponseTime(IFigureOfMeritDefinitionCompute,
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def commanding_time(self) -> float:
-        """Amount of time in seconds required for transmission of the prepared command from the CommandStation to the assets."""
+        """Do not use this property, as it is deprecated. Amount of time required for transmission of the prepared command from the CommandStation to the assets. Value is in seconds."""
         return self._intf.get_property(FigureOfMeritDefinitionSystemResponseTime._metadata, FigureOfMeritDefinitionSystemResponseTime._get_commanding_time_metadata)
 
     _set_commanding_time_metadata = { "offset" : _set_commanding_time_method_offset,
@@ -91219,7 +93009,7 @@ class FigureOfMeritDefinitionSystemResponseTime(IFigureOfMeritDefinitionCompute,
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def pre_collection_time(self) -> float:
-        """Amount of time in seconds required from receipt of commanding until a collection can be performed by the assets."""
+        """Do not use this property, as it is deprecated. Amount of time required from receipt of commanding until a collection can be performed by the assets. Value is in seconds."""
         return self._intf.get_property(FigureOfMeritDefinitionSystemResponseTime._metadata, FigureOfMeritDefinitionSystemResponseTime._get_pre_collection_time_metadata)
 
     _set_pre_collection_time_metadata = { "offset" : _set_pre_collection_time_method_offset,
@@ -91234,7 +93024,7 @@ class FigureOfMeritDefinitionSystemResponseTime(IFigureOfMeritDefinitionCompute,
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def collection_time(self) -> float:
-        """Amount of time in seconds required for data collection."""
+        """Do not use this property, as it is deprecated. Amount of time required for data collection. Value is in seconds."""
         return self._intf.get_property(FigureOfMeritDefinitionSystemResponseTime._metadata, FigureOfMeritDefinitionSystemResponseTime._get_collection_time_metadata)
 
     _set_collection_time_metadata = { "offset" : _set_collection_time_method_offset,
@@ -91249,7 +93039,7 @@ class FigureOfMeritDefinitionSystemResponseTime(IFigureOfMeritDefinitionCompute,
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def post_collection_time(self) -> float:
-        """Amount of time in seconds required from asset collection until data can be transmitted to the ReceiveStation."""
+        """Do not use this property, as it is deprecated. Amount of time required from asset collection until data can be transmitted to the ReceiveStation. Value is in seconds."""
         return self._intf.get_property(FigureOfMeritDefinitionSystemResponseTime._metadata, FigureOfMeritDefinitionSystemResponseTime._get_post_collection_time_metadata)
 
     _set_post_collection_time_metadata = { "offset" : _set_post_collection_time_method_offset,
@@ -91264,7 +93054,7 @@ class FigureOfMeritDefinitionSystemResponseTime(IFigureOfMeritDefinitionCompute,
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def downlink_time(self) -> float:
-        """Amount of time in seconds required for transmission of the collected data from the assets to the ReceiveStation."""
+        """Do not use this property, as it is deprecated. Amount of time required for transmission of the collected data from the assets to the ReceiveStation. Value is in seconds."""
         return self._intf.get_property(FigureOfMeritDefinitionSystemResponseTime._metadata, FigureOfMeritDefinitionSystemResponseTime._get_downlink_time_metadata)
 
     _set_downlink_time_metadata = { "offset" : _set_downlink_time_method_offset,
@@ -91294,7 +93084,7 @@ class FigureOfMeritDefinitionSystemResponseTime(IFigureOfMeritDefinitionCompute,
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def time_step(self) -> float:
-        """Get or set the value in seconds to be used during the computation of satisfaction intervals."""
+        """Do not use this property, as it is deprecated. The value to be used during the computation of satisfaction intervals. Value is in seconds."""
         return self._intf.get_property(FigureOfMeritDefinitionSystemResponseTime._metadata, FigureOfMeritDefinitionSystemResponseTime._get_time_step_metadata)
 
     _set_time_step_metadata = { "offset" : _set_time_step_method_offset,
@@ -91303,6 +93093,111 @@ class FigureOfMeritDefinitionSystemResponseTime(IFigureOfMeritDefinitionCompute,
     @time_step.setter
     def time_step(self, time_step:float) -> None:
         return self._intf.set_property(FigureOfMeritDefinitionSystemResponseTime._metadata, FigureOfMeritDefinitionSystemResponseTime._set_time_step_metadata, time_step)
+
+    _get_time_step2_metadata = { "offset" : _get_time_step2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def time_step2(self) -> float:
+        """The value to be used during the computation of satisfaction intervals. Uses Time Dimension."""
+        return self._intf.get_property(FigureOfMeritDefinitionSystemResponseTime._metadata, FigureOfMeritDefinitionSystemResponseTime._get_time_step2_metadata)
+
+    _set_time_step2_metadata = { "offset" : _set_time_step2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @time_step2.setter
+    def time_step2(self, time_step:float) -> None:
+        return self._intf.set_property(FigureOfMeritDefinitionSystemResponseTime._metadata, FigureOfMeritDefinitionSystemResponseTime._set_time_step2_metadata, time_step)
+
+    _get_command_prep_time2_metadata = { "offset" : _get_command_prep_time2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def command_prep_time2(self) -> float:
+        """Amount of time required for command preparation. Uses Time Dimension."""
+        return self._intf.get_property(FigureOfMeritDefinitionSystemResponseTime._metadata, FigureOfMeritDefinitionSystemResponseTime._get_command_prep_time2_metadata)
+
+    _set_command_prep_time2_metadata = { "offset" : _set_command_prep_time2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @command_prep_time2.setter
+    def command_prep_time2(self, command_prep_time:float) -> None:
+        return self._intf.set_property(FigureOfMeritDefinitionSystemResponseTime._metadata, FigureOfMeritDefinitionSystemResponseTime._set_command_prep_time2_metadata, command_prep_time)
+
+    _get_commanding_time2_metadata = { "offset" : _get_commanding_time2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def commanding_time2(self) -> float:
+        """Amount of time required for transmission of the prepared command from the CommandStation to the assets. Uses Time Dimension."""
+        return self._intf.get_property(FigureOfMeritDefinitionSystemResponseTime._metadata, FigureOfMeritDefinitionSystemResponseTime._get_commanding_time2_metadata)
+
+    _set_commanding_time2_metadata = { "offset" : _set_commanding_time2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @commanding_time2.setter
+    def commanding_time2(self, commanding_time:float) -> None:
+        return self._intf.set_property(FigureOfMeritDefinitionSystemResponseTime._metadata, FigureOfMeritDefinitionSystemResponseTime._set_commanding_time2_metadata, commanding_time)
+
+    _get_pre_collection_time2_metadata = { "offset" : _get_pre_collection_time2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def pre_collection_time2(self) -> float:
+        """Amount of time required from receipt of commanding until a collection can be performed by the assets. Uses Time Dimension."""
+        return self._intf.get_property(FigureOfMeritDefinitionSystemResponseTime._metadata, FigureOfMeritDefinitionSystemResponseTime._get_pre_collection_time2_metadata)
+
+    _set_pre_collection_time2_metadata = { "offset" : _set_pre_collection_time2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @pre_collection_time2.setter
+    def pre_collection_time2(self, pre_collection_time:float) -> None:
+        return self._intf.set_property(FigureOfMeritDefinitionSystemResponseTime._metadata, FigureOfMeritDefinitionSystemResponseTime._set_pre_collection_time2_metadata, pre_collection_time)
+
+    _get_collection_time2_metadata = { "offset" : _get_collection_time2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def collection_time2(self) -> float:
+        """Amount of time required for data collection. Uses Time Dimension."""
+        return self._intf.get_property(FigureOfMeritDefinitionSystemResponseTime._metadata, FigureOfMeritDefinitionSystemResponseTime._get_collection_time2_metadata)
+
+    _set_collection_time2_metadata = { "offset" : _set_collection_time2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @collection_time2.setter
+    def collection_time2(self, collection_time:float) -> None:
+        return self._intf.set_property(FigureOfMeritDefinitionSystemResponseTime._metadata, FigureOfMeritDefinitionSystemResponseTime._set_collection_time2_metadata, collection_time)
+
+    _get_post_collection_time2_metadata = { "offset" : _get_post_collection_time2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def post_collection_time2(self) -> float:
+        """Amount of time required from asset collection until data can be transmitted to the ReceiveStation. Uses Time Dimension."""
+        return self._intf.get_property(FigureOfMeritDefinitionSystemResponseTime._metadata, FigureOfMeritDefinitionSystemResponseTime._get_post_collection_time2_metadata)
+
+    _set_post_collection_time2_metadata = { "offset" : _set_post_collection_time2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @post_collection_time2.setter
+    def post_collection_time2(self, post_collection_time:float) -> None:
+        return self._intf.set_property(FigureOfMeritDefinitionSystemResponseTime._metadata, FigureOfMeritDefinitionSystemResponseTime._set_post_collection_time2_metadata, post_collection_time)
+
+    _get_downlink_time2_metadata = { "offset" : _get_downlink_time2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def downlink_time2(self) -> float:
+        """Amount of time required for transmission of the collected data from the assets to the ReceiveStation. Uses Time Dimension."""
+        return self._intf.get_property(FigureOfMeritDefinitionSystemResponseTime._metadata, FigureOfMeritDefinitionSystemResponseTime._get_downlink_time2_metadata)
+
+    _set_downlink_time2_metadata = { "offset" : _set_downlink_time2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @downlink_time2.setter
+    def downlink_time2(self, downlink_time:float) -> None:
+        return self._intf.set_property(FigureOfMeritDefinitionSystemResponseTime._metadata, FigureOfMeritDefinitionSystemResponseTime._set_downlink_time2_metadata, downlink_time)
 
     _property_names[command_station_path] = "command_station_path"
     _property_names[receive_station_path] = "receive_station_path"
@@ -91314,6 +93209,13 @@ class FigureOfMeritDefinitionSystemResponseTime(IFigureOfMeritDefinitionCompute,
     _property_names[downlink_time] = "downlink_time"
     _property_names[allow_forward_crosslink] = "allow_forward_crosslink"
     _property_names[time_step] = "time_step"
+    _property_names[time_step2] = "time_step2"
+    _property_names[command_prep_time2] = "command_prep_time2"
+    _property_names[commanding_time2] = "commanding_time2"
+    _property_names[pre_collection_time2] = "pre_collection_time2"
+    _property_names[collection_time2] = "collection_time2"
+    _property_names[post_collection_time2] = "post_collection_time2"
+    _property_names[downlink_time2] = "downlink_time2"
 
     def __init__(self, source_object=None):
         """Construct an object of type FigureOfMeritDefinitionSystemResponseTime."""
@@ -91390,7 +93292,7 @@ agcls.AgTypeNameMap["FigureOfMeritDefinitionAgeOfData"] = FigureOfMeritDefinitio
 class FigureOfMeritDefinitionScalarCalculation(IFigureOfMeritDefinitionCompute, IFigureOfMeritDefinition, SupportsDeleteCallback):
     """Figure of Merit using an Analysis Workbench scalar calculation component as the metric."""
 
-    _num_methods = 6
+    _num_methods = 8
     _vtable_offset = IFigureOfMeritDefinitionCompute._vtable_offset + IFigureOfMeritDefinitionCompute._num_methods
     _get_time_step_method_offset = 1
     _set_time_step_method_offset = 2
@@ -91398,6 +93300,8 @@ class FigureOfMeritDefinitionScalarCalculation(IFigureOfMeritDefinitionCompute, 
     _set_calculation_scalar_method_offset = 4
     _get_should_update_accesses_method_offset = 5
     _set_should_update_accesses_method_offset = 6
+    _get_time_step2_method_offset = 7
+    _set_time_step2_method_offset = 8
     _metadata = {
         "iid_data" : (5123617930262261640, 1782082187396968065),
         "vtable_reference" : IFigureOfMeritDefinitionCompute._vtable_offset + IFigureOfMeritDefinitionCompute._num_methods - 1,
@@ -91411,7 +93315,7 @@ class FigureOfMeritDefinitionScalarCalculation(IFigureOfMeritDefinitionCompute, 
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def time_step(self) -> float:
-        """Get or set the value to be used during the sampling of the dynamic definition for use in the static definition."""
+        """Do not use this property, as it is deprecated. The value to be used during the sampling of the dynamic definition for use in the static definition. Value is in seconds."""
         return self._intf.get_property(FigureOfMeritDefinitionScalarCalculation._metadata, FigureOfMeritDefinitionScalarCalculation._get_time_step_metadata)
 
     _set_time_step_metadata = { "offset" : _set_time_step_method_offset,
@@ -91451,9 +93355,25 @@ class FigureOfMeritDefinitionScalarCalculation(IFigureOfMeritDefinitionCompute, 
     def should_update_accesses(self, value:bool) -> None:
         return self._intf.set_property(FigureOfMeritDefinitionScalarCalculation._metadata, FigureOfMeritDefinitionScalarCalculation._set_should_update_accesses_metadata, value)
 
+    _get_time_step2_metadata = { "offset" : _get_time_step2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def time_step2(self) -> float:
+        """The value to be used during the sampling of the dynamic definition for use in the static definition. Uses Time Dimension."""
+        return self._intf.get_property(FigureOfMeritDefinitionScalarCalculation._metadata, FigureOfMeritDefinitionScalarCalculation._get_time_step2_metadata)
+
+    _set_time_step2_metadata = { "offset" : _set_time_step2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @time_step2.setter
+    def time_step2(self, time_step:float) -> None:
+        return self._intf.set_property(FigureOfMeritDefinitionScalarCalculation._metadata, FigureOfMeritDefinitionScalarCalculation._set_time_step2_metadata, time_step)
+
     _property_names[time_step] = "time_step"
     _property_names[calculation_scalar] = "calculation_scalar"
     _property_names[should_update_accesses] = "should_update_accesses"
+    _property_names[time_step2] = "time_step2"
 
     def __init__(self, source_object=None):
         """Construct an object of type FigureOfMeritDefinitionScalarCalculation."""
@@ -91897,7 +93817,7 @@ class PropagatorSP3File(SupportsDeleteCallback):
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def step_size(self) -> float:
-        """Get the step size."""
+        """Get the step size in seconds."""
         return self._intf.get_property(PropagatorSP3File._metadata, PropagatorSP3File._get_step_size_metadata)
 
     _get_agency_metadata = { "offset" : _get_agency_method_offset,
@@ -95759,11 +97679,14 @@ agcls.AgTypeNameMap["VehicleGraphics2DAttributesTimeComponents"] = VehicleGraphi
 class Preferences(SupportsDeleteCallback):
     """Configures STK preferences."""
 
-    _num_methods = 3
+    _num_methods = 6
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_vdf_preferences_method_offset = 1
     _get_connect_preferences_method_offset = 2
     _get_python_plugins_preferences_method_offset = 3
+    _get_stk_preferences_data_services_method_offset = 4
+    _get_stk_preferences_grpc_server_method_offset = 5
+    _get_stk_preferences_propagator_defaults_method_offset = 6
     _metadata = {
         "iid_data" : (5024184341980130121, 12034679719610942640),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -95796,9 +97719,36 @@ class Preferences(SupportsDeleteCallback):
         """Configures STK Python plugin preferences."""
         return self._intf.get_property(Preferences._metadata, Preferences._get_python_plugins_preferences_metadata)
 
+    _get_stk_preferences_data_services_metadata = { "offset" : _get_stk_preferences_data_services_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceOutArg,) }
+    @property
+    def stk_preferences_data_services(self) -> "STKPreferencesDataServices":
+        """Configures STK data services preferences."""
+        return self._intf.get_property(Preferences._metadata, Preferences._get_stk_preferences_data_services_metadata)
+
+    _get_stk_preferences_grpc_server_metadata = { "offset" : _get_stk_preferences_grpc_server_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceOutArg,) }
+    @property
+    def stk_preferences_grpc_server(self) -> "STKPreferencesGrpcServer":
+        """Configures gRPC Server preferences."""
+        return self._intf.get_property(Preferences._metadata, Preferences._get_stk_preferences_grpc_server_metadata)
+
+    _get_stk_preferences_propagator_defaults_metadata = { "offset" : _get_stk_preferences_propagator_defaults_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceOutArg,) }
+    @property
+    def stk_preferences_propagator_defaults(self) -> "STKPreferencesPropagatorDefaults":
+        """Configures propagator defaults preferences."""
+        return self._intf.get_property(Preferences._metadata, Preferences._get_stk_preferences_propagator_defaults_metadata)
+
     _property_names[vdf_preferences] = "vdf_preferences"
     _property_names[connect_preferences] = "connect_preferences"
     _property_names[python_plugins_preferences] = "python_plugins_preferences"
+    _property_names[stk_preferences_data_services] = "stk_preferences_data_services"
+    _property_names[stk_preferences_grpc_server] = "stk_preferences_grpc_server"
+    _property_names[stk_preferences_propagator_defaults] = "stk_preferences_propagator_defaults"
 
     def __init__(self, source_object=None):
         """Construct an object of type Preferences."""
@@ -97528,7 +99478,7 @@ class PreferencesConnect(SupportsDeleteCallback):
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
     def wildcard_ignore_nack(self) -> bool:
-        """Ignore Backs when Wildcards used."""
+        """Ignore NACKS when Wildcards used."""
         return self._intf.get_property(PreferencesConnect._metadata, PreferencesConnect._get_wildcard_ignore_nack_metadata)
 
     _set_wildcard_ignore_nack_metadata = { "offset" : _set_wildcard_ignore_nack_method_offset,
@@ -97536,7 +99486,7 @@ class PreferencesConnect(SupportsDeleteCallback):
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @wildcard_ignore_nack.setter
     def wildcard_ignore_nack(self, value:bool) -> None:
-        """Ignore Backs when Wildcards used."""
+        """Ignore NACKS when Wildcards used."""
         return self._intf.set_property(PreferencesConnect._metadata, PreferencesConnect._set_wildcard_ignore_nack_metadata, value)
 
     _get_verbose_metadata = { "offset" : _get_verbose_method_offset,
@@ -97734,7 +99684,7 @@ class PreferencesConnect(SupportsDeleteCallback):
 agcls.AgClassCatalog.add_catalog_entry((4925974819168089481, 9755429421925578175), PreferencesConnect)
 agcls.AgTypeNameMap["PreferencesConnect"] = PreferencesConnect
 
-class Antenna(ISTKObject, ILifetimeInformation, IDisplayTime, SupportsDeleteCallback):
+class Antenna(ISTKObject, ILifetimeInformation, IDisplayTime, IAntennaVolumeGeneratorFactory, SupportsDeleteCallback):
     """
     Provide access to the properties and methods defining an Antenna object.
 
@@ -97942,32 +99892,345 @@ class Antenna(ISTKObject, ILifetimeInformation, IDisplayTime, SupportsDeleteCall
         ISTKObject.__init__(self, source_object)
         ILifetimeInformation.__init__(self, source_object)
         IDisplayTime.__init__(self, source_object)
+        IAntennaVolumeGeneratorFactory.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         ISTKObject._private_init(self, intf)
         ILifetimeInformation._private_init(self, intf)
         IDisplayTime._private_init(self, intf)
+        IAntennaVolumeGeneratorFactory._private_init(self, intf)
     def __eq__(self, other):
         """Check equality of the underlying STK references."""
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, Antenna, [Antenna, ISTKObject, ILifetimeInformation, IDisplayTime])
+        set_class_attribute(self, attrname, value, Antenna, [Antenna, ISTKObject, ILifetimeInformation, IDisplayTime, IAntennaVolumeGeneratorFactory])
 
 agcls.AgClassCatalog.add_catalog_entry((5729613648712408696, 15942702294997312671), Antenna)
 agcls.AgTypeNameMap["Antenna"] = Antenna
 
-class AntennaModel(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaVolumeGenerator(SupportsDeleteCallback):
+    """Provide access to the properties and methods of the antenna volume mesh generator."""
+
+    _num_methods = 10
+    _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
+    _get_minimum_displayed_gain_method_offset = 1
+    _set_minimum_displayed_gain_method_offset = 2
+    _get_size_scale_factor_method_offset = 3
+    _set_size_scale_factor_method_offset = 4
+    _get_grid_definition_method_offset = 5
+    _get_coloring_method_method_offset = 6
+    _generate_gltf_method_offset = 7
+    _generate_gltf_to_file_method_offset = 8
+    _generate_gltf_in_system_method_offset = 9
+    _generate_gltf_in_system_to_file_method_offset = 10
+    _metadata = {
+        "iid_data" : (5111212651449629049, 15242342936706432428),
+        "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
+    }
+    _property_names = {}
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, AntennaVolumeGenerator)
+
+    _get_minimum_displayed_gain_metadata = { "offset" : _get_minimum_displayed_gain_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def minimum_displayed_gain(self) -> float:
+        """Get or set the minimum displayed gain value. Values of the gain volume less than this value will not appear in the resulting volume."""
+        return self._intf.get_property(AntennaVolumeGenerator._metadata, AntennaVolumeGenerator._get_minimum_displayed_gain_metadata)
+
+    _set_minimum_displayed_gain_metadata = { "offset" : _set_minimum_displayed_gain_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @minimum_displayed_gain.setter
+    def minimum_displayed_gain(self, value:float) -> None:
+        """Get or set the minimum displayed gain value. Values of the gain volume less than this value will not appear in the resulting volume."""
+        return self._intf.set_property(AntennaVolumeGenerator._metadata, AntennaVolumeGenerator._set_minimum_displayed_gain_metadata, value)
+
+    _get_size_scale_factor_metadata = { "offset" : _get_size_scale_factor_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def size_scale_factor(self) -> float:
+        """Get or set the scale factor for sizing the volume in km/dB."""
+        return self._intf.get_property(AntennaVolumeGenerator._metadata, AntennaVolumeGenerator._get_size_scale_factor_metadata)
+
+    _set_size_scale_factor_metadata = { "offset" : _set_size_scale_factor_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @size_scale_factor.setter
+    def size_scale_factor(self, value:float) -> None:
+        """Get or set the scale factor for sizing the volume in km/dB."""
+        return self._intf.set_property(AntennaVolumeGenerator._metadata, AntennaVolumeGenerator._set_size_scale_factor_metadata, value)
+
+    _get_grid_definition_metadata = { "offset" : _get_grid_definition_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceOutArg,) }
+    @property
+    def grid_definition(self) -> "IAntennaVolumeGridDefinitionMethod":
+        """Get the volume grid definition method properties"""
+        return self._intf.get_property(AntennaVolumeGenerator._metadata, AntennaVolumeGenerator._get_grid_definition_metadata)
+
+    _get_coloring_method_metadata = { "offset" : _get_coloring_method_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceOutArg,) }
+    @property
+    def coloring_method(self) -> "IAntennaVolumeColoringMethod":
+        """Get the volume coloring method properties"""
+        return self._intf.get_property(AntennaVolumeGenerator._metadata, AntennaVolumeGenerator._get_coloring_method_metadata)
+
+    _generate_gltf_metadata = { "offset" : _generate_gltf_method_offset,
+            "arg_types" : (agcom.DOUBLE, POINTER(agcom.LPSAFEARRAY),),
+            "marshallers" : (agmarshall.DoubleArg, agmarshall.LPSafearrayArg,) }
+    def generate_gltf(self, time:float) -> list:
+        """Generate the glTF antenna volume mesh in the default body coordinate system."""
+        return self._intf.invoke(AntennaVolumeGenerator._metadata, AntennaVolumeGenerator._generate_gltf_metadata, time, OutArg())
+
+    _generate_gltf_to_file_metadata = { "offset" : _generate_gltf_to_file_method_offset,
+            "arg_types" : (agcom.DOUBLE, agcom.BSTR,),
+            "marshallers" : (agmarshall.DoubleArg, agmarshall.BStrArg,) }
+    def generate_gltf_to_file(self, time:float, gltf_file_path:str) -> None:
+        """Generate the glTF antenna volume mesh in the default body coordinate system and write to file."""
+        return self._intf.invoke(AntennaVolumeGenerator._metadata, AntennaVolumeGenerator._generate_gltf_to_file_metadata, time, gltf_file_path)
+
+    _generate_gltf_in_system_metadata = { "offset" : _generate_gltf_in_system_method_offset,
+            "arg_types" : (agcom.DOUBLE, agcom.PVOID, POINTER(agcom.LPSAFEARRAY),),
+            "marshallers" : (agmarshall.DoubleArg, agmarshall.InterfaceInArg("IVectorGeometryToolSystem"), agmarshall.LPSafearrayArg,) }
+    def generate_gltf_in_system(self, time:float, desired_system:"IVectorGeometryToolSystem") -> list:
+        """Generate the glTF antenna volume mesh in the supplied coordinate system."""
+        return self._intf.invoke(AntennaVolumeGenerator._metadata, AntennaVolumeGenerator._generate_gltf_in_system_metadata, time, desired_system, OutArg())
+
+    _generate_gltf_in_system_to_file_metadata = { "offset" : _generate_gltf_in_system_to_file_method_offset,
+            "arg_types" : (agcom.DOUBLE, agcom.PVOID, agcom.BSTR,),
+            "marshallers" : (agmarshall.DoubleArg, agmarshall.InterfaceInArg("IVectorGeometryToolSystem"), agmarshall.BStrArg,) }
+    def generate_gltf_in_system_to_file(self, time:float, desired_system:"IVectorGeometryToolSystem", gltf_file_path:str) -> None:
+        """Generate the glTF antenna volume mesh in the supplied coordinate system and write to file."""
+        return self._intf.invoke(AntennaVolumeGenerator._metadata, AntennaVolumeGenerator._generate_gltf_in_system_to_file_metadata, time, desired_system, gltf_file_path)
+
+    _property_names[minimum_displayed_gain] = "minimum_displayed_gain"
+    _property_names[size_scale_factor] = "size_scale_factor"
+    _property_names[grid_definition] = "grid_definition"
+    _property_names[coloring_method] = "coloring_method"
+
+    def __init__(self, source_object=None):
+        """Construct an object of type AntennaVolumeGenerator."""
+        SupportsDeleteCallback.__init__(self)
+        initialize_from_source_object(self, source_object, AntennaVolumeGenerator)
+    def _private_init(self, intf:InterfaceProxy):
+        self.__dict__["_intf"] = intf
+    def __eq__(self, other):
+        """Check equality of the underlying STK references."""
+        return agcls.compare_com_objects(self, other)
+    def __setattr__(self, attrname, value):
+        """Attempt to assign an attribute."""
+        set_class_attribute(self, attrname, value, AntennaVolumeGenerator, [AntennaVolumeGenerator, ])
+
+agcls.AgClassCatalog.add_catalog_entry((5449960400408707072, 2765367480718370192), AntennaVolumeGenerator)
+agcls.AgTypeNameMap["AntennaVolumeGenerator"] = AntennaVolumeGenerator
+
+class AntennaVolumeColoringMethodColorRamp(IAntennaVolumeColoringMethod, SupportsDeleteCallback):
+    """Provide access to the properties of the antenna volume color ramp coloring method."""
+
+    _num_methods = 6
+    _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
+    _get_start_color_method_offset = 1
+    _set_start_color_method_offset = 2
+    _get_stop_color_method_offset = 3
+    _set_stop_color_method_offset = 4
+    _get_color_level_count_method_offset = 5
+    _set_color_level_count_method_offset = 6
+    _metadata = {
+        "iid_data" : (4708004720486434666, 2543925448497575064),
+        "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
+    }
+    _property_names = {}
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, AntennaVolumeColoringMethodColorRamp)
+
+    _get_start_color_metadata = { "offset" : _get_start_color_method_offset,
+            "arg_types" : (POINTER(agcom.OLE_COLOR),),
+            "marshallers" : (agmarshall.OLEColorArg,) }
+    @property
+    def start_color(self) -> agcolor.Color:
+        """Get or set the color ramp start color."""
+        return self._intf.get_property(AntennaVolumeColoringMethodColorRamp._metadata, AntennaVolumeColoringMethodColorRamp._get_start_color_metadata)
+
+    _set_start_color_metadata = { "offset" : _set_start_color_method_offset,
+            "arg_types" : (agcom.OLE_COLOR,),
+            "marshallers" : (agmarshall.OLEColorArg,) }
+    @start_color.setter
+    def start_color(self, start_color:agcolor.Color) -> None:
+        """Get or set the color ramp start color.."""
+        return self._intf.set_property(AntennaVolumeColoringMethodColorRamp._metadata, AntennaVolumeColoringMethodColorRamp._set_start_color_metadata, start_color)
+
+    _get_stop_color_metadata = { "offset" : _get_stop_color_method_offset,
+            "arg_types" : (POINTER(agcom.OLE_COLOR),),
+            "marshallers" : (agmarshall.OLEColorArg,) }
+    @property
+    def stop_color(self) -> agcolor.Color:
+        """Get or set the color ramp stop color."""
+        return self._intf.get_property(AntennaVolumeColoringMethodColorRamp._metadata, AntennaVolumeColoringMethodColorRamp._get_stop_color_metadata)
+
+    _set_stop_color_metadata = { "offset" : _set_stop_color_method_offset,
+            "arg_types" : (agcom.OLE_COLOR,),
+            "marshallers" : (agmarshall.OLEColorArg,) }
+    @stop_color.setter
+    def stop_color(self, start_color:agcolor.Color) -> None:
+        """Get or set the color ramp stop color.."""
+        return self._intf.set_property(AntennaVolumeColoringMethodColorRamp._metadata, AntennaVolumeColoringMethodColorRamp._set_stop_color_metadata, start_color)
+
+    _get_color_level_count_metadata = { "offset" : _get_color_level_count_method_offset,
+            "arg_types" : (POINTER(agcom.INT),),
+            "marshallers" : (agmarshall.IntArg,) }
+    @property
+    def color_level_count(self) -> int:
+        """Get or set the number of color levels in the color ramp."""
+        return self._intf.get_property(AntennaVolumeColoringMethodColorRamp._metadata, AntennaVolumeColoringMethodColorRamp._get_color_level_count_metadata)
+
+    _set_color_level_count_metadata = { "offset" : _set_color_level_count_method_offset,
+            "arg_types" : (agcom.INT,),
+            "marshallers" : (agmarshall.IntArg,) }
+    @color_level_count.setter
+    def color_level_count(self, color_level_count:int) -> None:
+        """Get or set the number of color levels in the color ramp."""
+        return self._intf.set_property(AntennaVolumeColoringMethodColorRamp._metadata, AntennaVolumeColoringMethodColorRamp._set_color_level_count_metadata, color_level_count)
+
+    _property_names[start_color] = "start_color"
+    _property_names[stop_color] = "stop_color"
+    _property_names[color_level_count] = "color_level_count"
+
+    def __init__(self, source_object=None):
+        """Construct an object of type AntennaVolumeColoringMethodColorRamp."""
+        SupportsDeleteCallback.__init__(self)
+        initialize_from_source_object(self, source_object, AntennaVolumeColoringMethodColorRamp)
+        IAntennaVolumeColoringMethod.__init__(self, source_object)
+    def _private_init(self, intf:InterfaceProxy):
+        self.__dict__["_intf"] = intf
+        IAntennaVolumeColoringMethod._private_init(self, intf)
+    def __eq__(self, other):
+        """Check equality of the underlying STK references."""
+        return agcls.compare_com_objects(self, other)
+    def __setattr__(self, attrname, value):
+        """Attempt to assign an attribute."""
+        set_class_attribute(self, attrname, value, AntennaVolumeColoringMethodColorRamp, [AntennaVolumeColoringMethodColorRamp, IAntennaVolumeColoringMethod])
+
+agcls.AgClassCatalog.add_catalog_entry((4928164950588960369, 15573692748257925251), AntennaVolumeColoringMethodColorRamp)
+agcls.AgTypeNameMap["AntennaVolumeColoringMethodColorRamp"] = AntennaVolumeColoringMethodColorRamp
+
+class AntennaVolumeGridDefinitionMethodPolar(IAntennaVolumeGridDefinitionMethod, SupportsDeleteCallback):
+    """Provide access to the properties of the antenna volume polar grid definition method."""
+
+    _num_methods = 7
+    _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
+    _get_phi_start_method_offset = 1
+    _get_phi_stop_method_offset = 2
+    _get_phi_count_method_offset = 3
+    _get_theta_start_method_offset = 4
+    _get_theta_stop_method_offset = 5
+    _get_theta_count_method_offset = 6
+    _set_angle_ranges_method_offset = 7
+    _metadata = {
+        "iid_data" : (4952743563596617523, 5151163880542606255),
+        "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
+    }
+    _property_names = {}
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, AntennaVolumeGridDefinitionMethodPolar)
+
+    _get_phi_start_metadata = { "offset" : _get_phi_start_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def phi_start(self) -> float:
+        """Get or set the phi start angle"""
+        return self._intf.get_property(AntennaVolumeGridDefinitionMethodPolar._metadata, AntennaVolumeGridDefinitionMethodPolar._get_phi_start_metadata)
+
+    _get_phi_stop_metadata = { "offset" : _get_phi_stop_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def phi_stop(self) -> float:
+        """Get or set the phi stop angle"""
+        return self._intf.get_property(AntennaVolumeGridDefinitionMethodPolar._metadata, AntennaVolumeGridDefinitionMethodPolar._get_phi_stop_metadata)
+
+    _get_phi_count_metadata = { "offset" : _get_phi_count_method_offset,
+            "arg_types" : (POINTER(agcom.INT),),
+            "marshallers" : (agmarshall.IntArg,) }
+    @property
+    def phi_count(self) -> int:
+        """Get or set the phi angle count"""
+        return self._intf.get_property(AntennaVolumeGridDefinitionMethodPolar._metadata, AntennaVolumeGridDefinitionMethodPolar._get_phi_count_metadata)
+
+    _get_theta_start_metadata = { "offset" : _get_theta_start_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def theta_start(self) -> float:
+        """Get or set the theta start angle"""
+        return self._intf.get_property(AntennaVolumeGridDefinitionMethodPolar._metadata, AntennaVolumeGridDefinitionMethodPolar._get_theta_start_metadata)
+
+    _get_theta_stop_metadata = { "offset" : _get_theta_stop_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def theta_stop(self) -> float:
+        """Get or set the theta stop angle"""
+        return self._intf.get_property(AntennaVolumeGridDefinitionMethodPolar._metadata, AntennaVolumeGridDefinitionMethodPolar._get_theta_stop_metadata)
+
+    _get_theta_count_metadata = { "offset" : _get_theta_count_method_offset,
+            "arg_types" : (POINTER(agcom.INT),),
+            "marshallers" : (agmarshall.IntArg,) }
+    @property
+    def theta_count(self) -> int:
+        """Get or set the theta angle count"""
+        return self._intf.get_property(AntennaVolumeGridDefinitionMethodPolar._metadata, AntennaVolumeGridDefinitionMethodPolar._get_theta_count_metadata)
+
+    _set_angle_ranges_metadata = { "offset" : _set_angle_ranges_method_offset,
+            "arg_types" : (agcom.DOUBLE, agcom.DOUBLE, agcom.INT, agcom.DOUBLE, agcom.DOUBLE, agcom.INT,),
+            "marshallers" : (agmarshall.DoubleArg, agmarshall.DoubleArg, agmarshall.IntArg, agmarshall.DoubleArg, agmarshall.DoubleArg, agmarshall.IntArg,) }
+    def set_angle_ranges(self, theta_start:float, theta_stop:float, theta_count:int, phi_start:float, phi_stop:float, phi_count:int) -> None:
+        """Set the angle ranges"""
+        return self._intf.invoke(AntennaVolumeGridDefinitionMethodPolar._metadata, AntennaVolumeGridDefinitionMethodPolar._set_angle_ranges_metadata, theta_start, theta_stop, theta_count, phi_start, phi_stop, phi_count)
+
+    _property_names[phi_start] = "phi_start"
+    _property_names[phi_stop] = "phi_stop"
+    _property_names[phi_count] = "phi_count"
+    _property_names[theta_start] = "theta_start"
+    _property_names[theta_stop] = "theta_stop"
+    _property_names[theta_count] = "theta_count"
+
+    def __init__(self, source_object=None):
+        """Construct an object of type AntennaVolumeGridDefinitionMethodPolar."""
+        SupportsDeleteCallback.__init__(self)
+        initialize_from_source_object(self, source_object, AntennaVolumeGridDefinitionMethodPolar)
+        IAntennaVolumeGridDefinitionMethod.__init__(self, source_object)
+    def _private_init(self, intf:InterfaceProxy):
+        self.__dict__["_intf"] = intf
+        IAntennaVolumeGridDefinitionMethod._private_init(self, intf)
+    def __eq__(self, other):
+        """Check equality of the underlying STK references."""
+        return agcls.compare_com_objects(self, other)
+    def __setattr__(self, attrname, value):
+        """Attempt to assign an attribute."""
+        set_class_attribute(self, attrname, value, AntennaVolumeGridDefinitionMethodPolar, [AntennaVolumeGridDefinitionMethodPolar, IAntennaVolumeGridDefinitionMethod])
+
+agcls.AgClassCatalog.add_catalog_entry((5119602656214262777, 2655965388991465404), AntennaVolumeGridDefinitionMethodPolar)
+agcls.AgTypeNameMap["AntennaVolumeGridDefinitionMethodPolar"] = AntennaVolumeGridDefinitionMethodPolar
+
+class AntennaModel(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Class defining a generic antenna model."""
     def __init__(self, source_object=None):
         """Construct an object of type AntennaModel."""
         SupportsDeleteCallback.__init__(self)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -97975,7 +100238,7 @@ class AntennaModel(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCall
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModel, [IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModel, [IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5305145600002358534, 15529997476140775592), AntennaModel)
 agcls.AgTypeNameMap["AntennaModel"] = AntennaModel
@@ -98030,7 +100293,7 @@ class AntennaModelOpticalGaussian(IAntennaModelOpticalSimple, IAntennaModel, ICo
 agcls.AgClassCatalog.add_catalog_entry((5610018013383194394, 272498140339034755), AntennaModelOpticalGaussian)
 agcls.AgTypeNameMap["AntennaModelOpticalGaussian"] = AntennaModelOpticalGaussian
 
-class AntennaModelGaussian(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelGaussian(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a gaussian antenna model."""
 
     _num_methods = 14
@@ -98045,8 +100308,8 @@ class AntennaModelGaussian(IAntennaModel, IComponentInfo, ICloneable, SupportsDe
     _set_mainlobe_gain_method_offset = 8
     _get_backlobe_gain_method_offset = 9
     _set_backlobe_gain_method_offset = 10
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 11
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 12
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 11
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 12
     _get_efficiency_method_offset = 13
     _set_efficiency_method_offset = 14
     _metadata = {
@@ -98132,20 +100395,20 @@ class AntennaModelGaussian(IAntennaModel, IComponentInfo, ICloneable, SupportsDe
     def backlobe_gain(self, backlobe_gain:float) -> None:
         return self._intf.set_property(AntennaModelGaussian._metadata, AntennaModelGaussian._set_backlobe_gain_metadata, backlobe_gain)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the use back-lobe gain as main-lobe attenuation flag."""
-        return self._intf.get_property(AntennaModelGaussian._metadata, AntennaModelGaussian._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelGaussian._metadata, AntennaModelGaussian._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, backlobe_as_mainlobe_atten:bool) -> None:
-        return self._intf.set_property(AntennaModelGaussian._metadata, AntennaModelGaussian._set_use_backlobe_as_mainlobe_atten_metadata, backlobe_as_mainlobe_atten)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, backlobe_as_mainlobe_atten:bool) -> None:
+        return self._intf.set_property(AntennaModelGaussian._metadata, AntennaModelGaussian._set_use_backlobe_as_mainlobe_attenuation_metadata, backlobe_as_mainlobe_atten)
 
     _get_efficiency_metadata = { "offset" : _get_efficiency_method_offset,
             "arg_types" : (POINTER(agcom.DOUBLE),),
@@ -98167,7 +100430,7 @@ class AntennaModelGaussian(IAntennaModel, IComponentInfo, ICloneable, SupportsDe
     _property_names[beamwidth] = "beamwidth"
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[efficiency] = "efficiency"
 
     def __init__(self, source_object=None):
@@ -98175,11 +100438,13 @@ class AntennaModelGaussian(IAntennaModel, IComponentInfo, ICloneable, SupportsDe
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelGaussian)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -98187,12 +100452,12 @@ class AntennaModelGaussian(IAntennaModel, IComponentInfo, ICloneable, SupportsDe
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelGaussian, [AntennaModelGaussian, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelGaussian, [AntennaModelGaussian, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5530751117887382508, 6061842679698374792), AntennaModelGaussian)
 agcls.AgTypeNameMap["AntennaModelGaussian"] = AntennaModelGaussian
 
-class AntennaModelParabolic(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelParabolic(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a parabolic antenna model."""
 
     _num_methods = 14
@@ -98207,8 +100472,8 @@ class AntennaModelParabolic(IAntennaModel, IComponentInfo, ICloneable, SupportsD
     _set_mainlobe_gain_method_offset = 8
     _get_backlobe_gain_method_offset = 9
     _set_backlobe_gain_method_offset = 10
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 11
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 12
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 11
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 12
     _get_efficiency_method_offset = 13
     _set_efficiency_method_offset = 14
     _metadata = {
@@ -98294,20 +100559,20 @@ class AntennaModelParabolic(IAntennaModel, IComponentInfo, ICloneable, SupportsD
     def backlobe_gain(self, backlobe_gain:float) -> None:
         return self._intf.set_property(AntennaModelParabolic._metadata, AntennaModelParabolic._set_backlobe_gain_metadata, backlobe_gain)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the use back-lobe gain as main-lobe attenuation flag."""
-        return self._intf.get_property(AntennaModelParabolic._metadata, AntennaModelParabolic._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelParabolic._metadata, AntennaModelParabolic._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, backlobe_as_mainlobe_atten:bool) -> None:
-        return self._intf.set_property(AntennaModelParabolic._metadata, AntennaModelParabolic._set_use_backlobe_as_mainlobe_atten_metadata, backlobe_as_mainlobe_atten)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, backlobe_as_mainlobe_atten:bool) -> None:
+        return self._intf.set_property(AntennaModelParabolic._metadata, AntennaModelParabolic._set_use_backlobe_as_mainlobe_attenuation_metadata, backlobe_as_mainlobe_atten)
 
     _get_efficiency_metadata = { "offset" : _get_efficiency_method_offset,
             "arg_types" : (POINTER(agcom.DOUBLE),),
@@ -98329,7 +100594,7 @@ class AntennaModelParabolic(IAntennaModel, IComponentInfo, ICloneable, SupportsD
     _property_names[beamwidth] = "beamwidth"
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[efficiency] = "efficiency"
 
     def __init__(self, source_object=None):
@@ -98337,11 +100602,13 @@ class AntennaModelParabolic(IAntennaModel, IComponentInfo, ICloneable, SupportsD
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelParabolic)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -98349,12 +100616,12 @@ class AntennaModelParabolic(IAntennaModel, IComponentInfo, ICloneable, SupportsD
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelParabolic, [AntennaModelParabolic, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelParabolic, [AntennaModelParabolic, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5681594324789382800, 12831793791134863761), AntennaModelParabolic)
 agcls.AgTypeNameMap["AntennaModelParabolic"] = AntennaModelParabolic
 
-class AntennaModelSquareHorn(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelSquareHorn(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a square horn antenna model."""
 
     _num_methods = 14
@@ -98369,8 +100636,8 @@ class AntennaModelSquareHorn(IAntennaModel, IComponentInfo, ICloneable, Supports
     _set_mainlobe_gain_method_offset = 8
     _get_backlobe_gain_method_offset = 9
     _set_backlobe_gain_method_offset = 10
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 11
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 12
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 11
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 12
     _get_efficiency_method_offset = 13
     _set_efficiency_method_offset = 14
     _metadata = {
@@ -98456,20 +100723,20 @@ class AntennaModelSquareHorn(IAntennaModel, IComponentInfo, ICloneable, Supports
     def backlobe_gain(self, backlobe_gain:float) -> None:
         return self._intf.set_property(AntennaModelSquareHorn._metadata, AntennaModelSquareHorn._set_backlobe_gain_metadata, backlobe_gain)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the use back-lobe gain as main-lobe attenuation flag."""
-        return self._intf.get_property(AntennaModelSquareHorn._metadata, AntennaModelSquareHorn._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelSquareHorn._metadata, AntennaModelSquareHorn._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, backlobe_as_mainlobe_atten:bool) -> None:
-        return self._intf.set_property(AntennaModelSquareHorn._metadata, AntennaModelSquareHorn._set_use_backlobe_as_mainlobe_atten_metadata, backlobe_as_mainlobe_atten)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, backlobe_as_mainlobe_atten:bool) -> None:
+        return self._intf.set_property(AntennaModelSquareHorn._metadata, AntennaModelSquareHorn._set_use_backlobe_as_mainlobe_attenuation_metadata, backlobe_as_mainlobe_atten)
 
     _get_efficiency_metadata = { "offset" : _get_efficiency_method_offset,
             "arg_types" : (POINTER(agcom.DOUBLE),),
@@ -98491,7 +100758,7 @@ class AntennaModelSquareHorn(IAntennaModel, IComponentInfo, ICloneable, Supports
     _property_names[beamwidth] = "beamwidth"
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[efficiency] = "efficiency"
 
     def __init__(self, source_object=None):
@@ -98499,11 +100766,13 @@ class AntennaModelSquareHorn(IAntennaModel, IComponentInfo, ICloneable, Supports
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelSquareHorn)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -98511,12 +100780,12 @@ class AntennaModelSquareHorn(IAntennaModel, IComponentInfo, ICloneable, Supports
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelSquareHorn, [AntennaModelSquareHorn, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelSquareHorn, [AntennaModelSquareHorn, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5476859049947809367, 330732369526430344), AntennaModelSquareHorn)
 agcls.AgTypeNameMap["AntennaModelSquareHorn"] = AntennaModelSquareHorn
 
-class AntennaModelScriptPlugin(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelScriptPlugin(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a script plugin antenna model."""
 
     _num_methods = 2
@@ -98553,11 +100822,13 @@ class AntennaModelScriptPlugin(IAntennaModel, IComponentInfo, ICloneable, Suppor
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelScriptPlugin)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -98565,12 +100836,12 @@ class AntennaModelScriptPlugin(IAntennaModel, IComponentInfo, ICloneable, Suppor
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelScriptPlugin, [AntennaModelScriptPlugin, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelScriptPlugin, [AntennaModelScriptPlugin, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5258221176352898977, 8589809818013575612), AntennaModelScriptPlugin)
 agcls.AgTypeNameMap["AntennaModelScriptPlugin"] = AntennaModelScriptPlugin
 
-class AntennaModelExternal(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelExternal(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a external antenna model."""
 
     _num_methods = 2
@@ -98607,11 +100878,13 @@ class AntennaModelExternal(IAntennaModel, IComponentInfo, ICloneable, SupportsDe
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelExternal)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -98619,12 +100892,12 @@ class AntennaModelExternal(IAntennaModel, IComponentInfo, ICloneable, SupportsDe
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelExternal, [AntennaModelExternal, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelExternal, [AntennaModelExternal, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5122451148077725710, 17896319479238480307), AntennaModelExternal)
 agcls.AgTypeNameMap["AntennaModelExternal"] = AntennaModelExternal
 
-class AntennaModelGIMROC(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelGIMROC(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a GIMROC antenna model."""
 
     _num_methods = 2
@@ -98661,11 +100934,13 @@ class AntennaModelGIMROC(IAntennaModel, IComponentInfo, ICloneable, SupportsDele
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelGIMROC)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -98673,12 +100948,12 @@ class AntennaModelGIMROC(IAntennaModel, IComponentInfo, ICloneable, SupportsDele
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelGIMROC, [AntennaModelGIMROC, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelGIMROC, [AntennaModelGIMROC, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((4734621053571522084, 4821011227827212418), AntennaModelGIMROC)
 agcls.AgTypeNameMap["AntennaModelGIMROC"] = AntennaModelGIMROC
 
-class AntennaModelRemcomUanFormat(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelRemcomUanFormat(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining an antnna pattern Remcom uan format model."""
 
     _num_methods = 2
@@ -98715,11 +100990,13 @@ class AntennaModelRemcomUanFormat(IAntennaModel, IComponentInfo, ICloneable, Sup
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelRemcomUanFormat)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -98727,12 +101004,12 @@ class AntennaModelRemcomUanFormat(IAntennaModel, IComponentInfo, ICloneable, Sup
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelRemcomUanFormat, [AntennaModelRemcomUanFormat, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelRemcomUanFormat, [AntennaModelRemcomUanFormat, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5257545969641922885, 2392683600475677349), AntennaModelRemcomUanFormat)
 agcls.AgTypeNameMap["AntennaModelRemcomUanFormat"] = AntennaModelRemcomUanFormat
 
-class AntennaModelANSYSffdFormat(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelANSYSffdFormat(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining an antnna pattern ANSYS ffd format model."""
 
     _num_methods = 10
@@ -98843,11 +101120,13 @@ class AntennaModelANSYSffdFormat(IAntennaModel, IComponentInfo, ICloneable, Supp
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelANSYSffdFormat)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -98855,21 +101134,23 @@ class AntennaModelANSYSffdFormat(IAntennaModel, IComponentInfo, ICloneable, Supp
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelANSYSffdFormat, [AntennaModelANSYSffdFormat, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelANSYSffdFormat, [AntennaModelANSYSffdFormat, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5251646040684600788, 17731094088954012091), AntennaModelANSYSffdFormat)
 agcls.AgTypeNameMap["AntennaModelANSYSffdFormat"] = AntennaModelANSYSffdFormat
 
-class AntennaModelHFSSDesign(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelHFSSDesign(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining an HFSS design antenna model."""
 
-    _num_methods = 5
+    _num_methods = 7
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_status_method_offset = 1
     _generate_method_offset = 2
     _set_design_type_method_offset = 3
     _get_design_method_offset = 4
     _get_availability_method_offset = 5
+    _get_auto_compute_parameters_method_offset = 6
+    _set_auto_compute_parameters_method_offset = 7
     _metadata = {
         "iid_data" : (4981833557198522150, 9972210690786575253),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -98916,20 +101197,38 @@ class AntennaModelHFSSDesign(IAntennaModel, IComponentInfo, ICloneable, Supports
         """Get the availability of the HFSS design antenna."""
         return self._intf.get_property(AntennaModelHFSSDesign._metadata, AntennaModelHFSSDesign._get_availability_metadata)
 
+    _get_auto_compute_parameters_metadata = { "offset" : _get_auto_compute_parameters_method_offset,
+            "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @property
+    def auto_compute_parameters(self) -> bool:
+        """Get or set the option to auto-compute dependent parameters."""
+        return self._intf.get_property(AntennaModelHFSSDesign._metadata, AntennaModelHFSSDesign._get_auto_compute_parameters_metadata)
+
+    _set_auto_compute_parameters_metadata = { "offset" : _set_auto_compute_parameters_method_offset,
+            "arg_types" : (agcom.VARIANT_BOOL,),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @auto_compute_parameters.setter
+    def auto_compute_parameters(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelHFSSDesign._metadata, AntennaModelHFSSDesign._set_auto_compute_parameters_metadata, value)
+
     _property_names[status] = "status"
     _property_names[design] = "design"
     _property_names[availability] = "availability"
+    _property_names[auto_compute_parameters] = "auto_compute_parameters"
 
     def __init__(self, source_object=None):
         """Construct an object of type AntennaModelHFSSDesign."""
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelHFSSDesign)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -98937,7 +101236,7 @@ class AntennaModelHFSSDesign(IAntennaModel, IComponentInfo, ICloneable, Supports
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelHFSSDesign, [AntennaModelHFSSDesign, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelHFSSDesign, [AntennaModelHFSSDesign, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5706694164737253177, 13061114762391961528), AntennaModelHFSSDesign)
 agcls.AgTypeNameMap["AntennaModelHFSSDesign"] = AntennaModelHFSSDesign
@@ -99027,6 +101326,398 @@ class AntennaHFSSDesignWireDipole(IAntennaHFSSDesign, SupportsDeleteCallback):
 
 agcls.AgClassCatalog.add_catalog_entry((5752885715441634178, 16308974031013143216), AntennaHFSSDesignWireDipole)
 agcls.AgTypeNameMap["AntennaHFSSDesignWireDipole"] = AntennaHFSSDesignWireDipole
+
+class AntennaHFSSDesignBladeMonopole(IAntennaHFSSDesign, SupportsDeleteCallback):
+    """Provide access to the properties and methods defining an HFSS blade monopole design."""
+
+    _num_methods = 40
+    _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
+    _get_flare_angle_method_offset = 1
+    _set_flare_angle_method_offset = 2
+    _get_width_blade_base_method_offset = 3
+    _set_width_blade_base_method_offset = 4
+    _get_width_blade_top_method_offset = 5
+    _set_width_blade_top_method_offset = 6
+    _get_height_blade_method_offset = 7
+    _set_height_blade_method_offset = 8
+    _get_thickness_blade_method_offset = 9
+    _set_thickness_blade_method_offset = 10
+    _get_width_feed_base_method_offset = 11
+    _set_width_feed_base_method_offset = 12
+    _get_width_feed_top_method_offset = 13
+    _set_width_feed_top_method_offset = 14
+    _get_height_feed_method_offset = 15
+    _set_height_feed_method_offset = 16
+    _get_spacing_feed_method_offset = 17
+    _set_spacing_feed_method_offset = 18
+    _get_height_port_method_offset = 19
+    _set_height_port_method_offset = 20
+    _get_spacing_port_method_offset = 21
+    _set_spacing_port_method_offset = 22
+    _get_width_slot1_method_offset = 23
+    _set_width_slot1_method_offset = 24
+    _get_height_slot1_method_offset = 25
+    _set_height_slot1_method_offset = 26
+    _get_width_slot2_method_offset = 27
+    _set_width_slot2_method_offset = 28
+    _get_height_slot2_method_offset = 29
+    _set_height_slot2_method_offset = 30
+    _get_width_slot3_method_offset = 31
+    _set_width_slot3_method_offset = 32
+    _get_height_slot3_method_offset = 33
+    _set_height_slot3_method_offset = 34
+    _get_thickness_slots_method_offset = 35
+    _set_thickness_slots_method_offset = 36
+    _get_ground_x_dimension_method_offset = 37
+    _set_ground_x_dimension_method_offset = 38
+    _get_ground_y_dimension_method_offset = 39
+    _set_ground_y_dimension_method_offset = 40
+    _metadata = {
+        "iid_data" : (4713211411048074848, 10686338788952372668),
+        "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
+    }
+    _property_names = {}
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, AntennaHFSSDesignBladeMonopole)
+
+    _get_flare_angle_metadata = { "offset" : _get_flare_angle_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def flare_angle(self) -> float:
+        """Get or set the flare angle."""
+        return self._intf.get_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._get_flare_angle_metadata)
+
+    _set_flare_angle_metadata = { "offset" : _set_flare_angle_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @flare_angle.setter
+    def flare_angle(self, value:float) -> None:
+        return self._intf.set_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._set_flare_angle_metadata, value)
+
+    _get_width_blade_base_metadata = { "offset" : _get_width_blade_base_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def width_blade_base(self) -> float:
+        """Get or set the width of the blade base."""
+        return self._intf.get_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._get_width_blade_base_metadata)
+
+    _set_width_blade_base_metadata = { "offset" : _set_width_blade_base_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @width_blade_base.setter
+    def width_blade_base(self, value:float) -> None:
+        return self._intf.set_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._set_width_blade_base_metadata, value)
+
+    _get_width_blade_top_metadata = { "offset" : _get_width_blade_top_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def width_blade_top(self) -> float:
+        """Get or set the width of the blade top."""
+        return self._intf.get_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._get_width_blade_top_metadata)
+
+    _set_width_blade_top_metadata = { "offset" : _set_width_blade_top_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @width_blade_top.setter
+    def width_blade_top(self, value:float) -> None:
+        return self._intf.set_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._set_width_blade_top_metadata, value)
+
+    _get_height_blade_metadata = { "offset" : _get_height_blade_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def height_blade(self) -> float:
+        """Get or set the height of the blade."""
+        return self._intf.get_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._get_height_blade_metadata)
+
+    _set_height_blade_metadata = { "offset" : _set_height_blade_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @height_blade.setter
+    def height_blade(self, value:float) -> None:
+        return self._intf.set_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._set_height_blade_metadata, value)
+
+    _get_thickness_blade_metadata = { "offset" : _get_thickness_blade_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def thickness_blade(self) -> float:
+        """Get or set the thickness of the blade."""
+        return self._intf.get_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._get_thickness_blade_metadata)
+
+    _set_thickness_blade_metadata = { "offset" : _set_thickness_blade_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @thickness_blade.setter
+    def thickness_blade(self, value:float) -> None:
+        return self._intf.set_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._set_thickness_blade_metadata, value)
+
+    _get_width_feed_base_metadata = { "offset" : _get_width_feed_base_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def width_feed_base(self) -> float:
+        """Get or set the width of the feed base."""
+        return self._intf.get_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._get_width_feed_base_metadata)
+
+    _set_width_feed_base_metadata = { "offset" : _set_width_feed_base_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @width_feed_base.setter
+    def width_feed_base(self, value:float) -> None:
+        return self._intf.set_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._set_width_feed_base_metadata, value)
+
+    _get_width_feed_top_metadata = { "offset" : _get_width_feed_top_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def width_feed_top(self) -> float:
+        """Get or set the width of the feed top."""
+        return self._intf.get_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._get_width_feed_top_metadata)
+
+    _set_width_feed_top_metadata = { "offset" : _set_width_feed_top_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @width_feed_top.setter
+    def width_feed_top(self, value:float) -> None:
+        return self._intf.set_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._set_width_feed_top_metadata, value)
+
+    _get_height_feed_metadata = { "offset" : _get_height_feed_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def height_feed(self) -> float:
+        """Get or set the height of the feed."""
+        return self._intf.get_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._get_height_feed_metadata)
+
+    _set_height_feed_metadata = { "offset" : _set_height_feed_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @height_feed.setter
+    def height_feed(self, value:float) -> None:
+        return self._intf.set_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._set_height_feed_metadata, value)
+
+    _get_spacing_feed_metadata = { "offset" : _get_spacing_feed_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def spacing_feed(self) -> float:
+        """Get or set the spacing of the feed."""
+        return self._intf.get_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._get_spacing_feed_metadata)
+
+    _set_spacing_feed_metadata = { "offset" : _set_spacing_feed_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @spacing_feed.setter
+    def spacing_feed(self, value:float) -> None:
+        return self._intf.set_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._set_spacing_feed_metadata, value)
+
+    _get_height_port_metadata = { "offset" : _get_height_port_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def height_port(self) -> float:
+        """Get or set the height of the port."""
+        return self._intf.get_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._get_height_port_metadata)
+
+    _set_height_port_metadata = { "offset" : _set_height_port_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @height_port.setter
+    def height_port(self, value:float) -> None:
+        return self._intf.set_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._set_height_port_metadata, value)
+
+    _get_spacing_port_metadata = { "offset" : _get_spacing_port_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def spacing_port(self) -> float:
+        """Get or set the spacing of the port."""
+        return self._intf.get_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._get_spacing_port_metadata)
+
+    _set_spacing_port_metadata = { "offset" : _set_spacing_port_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @spacing_port.setter
+    def spacing_port(self, value:float) -> None:
+        return self._intf.set_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._set_spacing_port_metadata, value)
+
+    _get_width_slot1_metadata = { "offset" : _get_width_slot1_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def width_slot1(self) -> float:
+        """Get or set the width of slot 1."""
+        return self._intf.get_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._get_width_slot1_metadata)
+
+    _set_width_slot1_metadata = { "offset" : _set_width_slot1_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @width_slot1.setter
+    def width_slot1(self, value:float) -> None:
+        return self._intf.set_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._set_width_slot1_metadata, value)
+
+    _get_height_slot1_metadata = { "offset" : _get_height_slot1_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def height_slot1(self) -> float:
+        """Get or set the height of slot 1."""
+        return self._intf.get_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._get_height_slot1_metadata)
+
+    _set_height_slot1_metadata = { "offset" : _set_height_slot1_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @height_slot1.setter
+    def height_slot1(self, value:float) -> None:
+        return self._intf.set_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._set_height_slot1_metadata, value)
+
+    _get_width_slot2_metadata = { "offset" : _get_width_slot2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def width_slot2(self) -> float:
+        """Get or set the width of slot 2."""
+        return self._intf.get_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._get_width_slot2_metadata)
+
+    _set_width_slot2_metadata = { "offset" : _set_width_slot2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @width_slot2.setter
+    def width_slot2(self, value:float) -> None:
+        return self._intf.set_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._set_width_slot2_metadata, value)
+
+    _get_height_slot2_metadata = { "offset" : _get_height_slot2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def height_slot2(self) -> float:
+        """Get or set the height of slot 2."""
+        return self._intf.get_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._get_height_slot2_metadata)
+
+    _set_height_slot2_metadata = { "offset" : _set_height_slot2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @height_slot2.setter
+    def height_slot2(self, value:float) -> None:
+        return self._intf.set_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._set_height_slot2_metadata, value)
+
+    _get_width_slot3_metadata = { "offset" : _get_width_slot3_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def width_slot3(self) -> float:
+        """Get or set the width of slot 3."""
+        return self._intf.get_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._get_width_slot3_metadata)
+
+    _set_width_slot3_metadata = { "offset" : _set_width_slot3_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @width_slot3.setter
+    def width_slot3(self, value:float) -> None:
+        return self._intf.set_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._set_width_slot3_metadata, value)
+
+    _get_height_slot3_metadata = { "offset" : _get_height_slot3_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def height_slot3(self) -> float:
+        """Get or set the height of slot 3."""
+        return self._intf.get_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._get_height_slot3_metadata)
+
+    _set_height_slot3_metadata = { "offset" : _set_height_slot3_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @height_slot3.setter
+    def height_slot3(self, value:float) -> None:
+        return self._intf.set_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._set_height_slot3_metadata, value)
+
+    _get_thickness_slots_metadata = { "offset" : _get_thickness_slots_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def thickness_slots(self) -> float:
+        """Get or set the thickness of the slots."""
+        return self._intf.get_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._get_thickness_slots_metadata)
+
+    _set_thickness_slots_metadata = { "offset" : _set_thickness_slots_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @thickness_slots.setter
+    def thickness_slots(self, value:float) -> None:
+        return self._intf.set_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._set_thickness_slots_metadata, value)
+
+    _get_ground_x_dimension_metadata = { "offset" : _get_ground_x_dimension_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def ground_x_dimension(self) -> float:
+        """Get or set the ground's x dimension."""
+        return self._intf.get_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._get_ground_x_dimension_metadata)
+
+    _set_ground_x_dimension_metadata = { "offset" : _set_ground_x_dimension_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @ground_x_dimension.setter
+    def ground_x_dimension(self, value:float) -> None:
+        return self._intf.set_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._set_ground_x_dimension_metadata, value)
+
+    _get_ground_y_dimension_metadata = { "offset" : _get_ground_y_dimension_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def ground_y_dimension(self) -> float:
+        """Get or set the ground's y dimension."""
+        return self._intf.get_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._get_ground_y_dimension_metadata)
+
+    _set_ground_y_dimension_metadata = { "offset" : _set_ground_y_dimension_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @ground_y_dimension.setter
+    def ground_y_dimension(self, value:float) -> None:
+        return self._intf.set_property(AntennaHFSSDesignBladeMonopole._metadata, AntennaHFSSDesignBladeMonopole._set_ground_y_dimension_metadata, value)
+
+    _property_names[flare_angle] = "flare_angle"
+    _property_names[width_blade_base] = "width_blade_base"
+    _property_names[width_blade_top] = "width_blade_top"
+    _property_names[height_blade] = "height_blade"
+    _property_names[thickness_blade] = "thickness_blade"
+    _property_names[width_feed_base] = "width_feed_base"
+    _property_names[width_feed_top] = "width_feed_top"
+    _property_names[height_feed] = "height_feed"
+    _property_names[spacing_feed] = "spacing_feed"
+    _property_names[height_port] = "height_port"
+    _property_names[spacing_port] = "spacing_port"
+    _property_names[width_slot1] = "width_slot1"
+    _property_names[height_slot1] = "height_slot1"
+    _property_names[width_slot2] = "width_slot2"
+    _property_names[height_slot2] = "height_slot2"
+    _property_names[width_slot3] = "width_slot3"
+    _property_names[height_slot3] = "height_slot3"
+    _property_names[thickness_slots] = "thickness_slots"
+    _property_names[ground_x_dimension] = "ground_x_dimension"
+    _property_names[ground_y_dimension] = "ground_y_dimension"
+
+    def __init__(self, source_object=None):
+        """Construct an object of type AntennaHFSSDesignBladeMonopole."""
+        SupportsDeleteCallback.__init__(self)
+        initialize_from_source_object(self, source_object, AntennaHFSSDesignBladeMonopole)
+        IAntennaHFSSDesign.__init__(self, source_object)
+    def _private_init(self, intf:InterfaceProxy):
+        self.__dict__["_intf"] = intf
+        IAntennaHFSSDesign._private_init(self, intf)
+    def __eq__(self, other):
+        """Check equality of the underlying STK references."""
+        return agcls.compare_com_objects(self, other)
+    def __setattr__(self, attrname, value):
+        """Attempt to assign an attribute."""
+        set_class_attribute(self, attrname, value, AntennaHFSSDesignBladeMonopole, [AntennaHFSSDesignBladeMonopole, IAntennaHFSSDesign])
+
+agcls.AgClassCatalog.add_catalog_entry((5380103245633909898, 1516756806404248237), AntennaHFSSDesignBladeMonopole)
+agcls.AgTypeNameMap["AntennaHFSSDesignBladeMonopole"] = AntennaHFSSDesignBladeMonopole
 
 class AntennaHFSSDesignSlotGap(IAntennaHFSSDesign, SupportsDeleteCallback):
     """Provide access to the properties and methods defining an HFSS slot gap design."""
@@ -99467,7 +102158,7 @@ class AntennaHFSSDesign(IAntennaHFSSDesign, SupportsDeleteCallback):
 agcls.AgClassCatalog.add_catalog_entry((5681127913254486420, 18420853056599019662), AntennaHFSSDesign)
 agcls.AgTypeNameMap["AntennaHFSSDesign"] = AntennaHFSSDesign
 
-class AntennaModelTicraGRASPFormat(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelTicraGRASPFormat(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining an antnna pattern Ticra GRASP format model."""
 
     _num_methods = 2
@@ -99504,11 +102195,13 @@ class AntennaModelTicraGRASPFormat(IAntennaModel, IComponentInfo, ICloneable, Su
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelTicraGRASPFormat)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -99516,12 +102209,12 @@ class AntennaModelTicraGRASPFormat(IAntennaModel, IComponentInfo, ICloneable, Su
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelTicraGRASPFormat, [AntennaModelTicraGRASPFormat, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelTicraGRASPFormat, [AntennaModelTicraGRASPFormat, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5568235923330619253, 8844927732572411797), AntennaModelTicraGRASPFormat)
 agcls.AgTypeNameMap["AntennaModelTicraGRASPFormat"] = AntennaModelTicraGRASPFormat
 
-class AntennaModelElevationAzimuthCuts(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelElevationAzimuthCuts(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a pattern elevation/azimuth cuts antenna model."""
 
     _num_methods = 2
@@ -99558,11 +102251,13 @@ class AntennaModelElevationAzimuthCuts(IAntennaModel, IComponentInfo, ICloneable
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelElevationAzimuthCuts)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -99570,12 +102265,12 @@ class AntennaModelElevationAzimuthCuts(IAntennaModel, IComponentInfo, ICloneable
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelElevationAzimuthCuts, [AntennaModelElevationAzimuthCuts, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelElevationAzimuthCuts, [AntennaModelElevationAzimuthCuts, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5722291844197980842, 13081810181239738500), AntennaModelElevationAzimuthCuts)
 agcls.AgTypeNameMap["AntennaModelElevationAzimuthCuts"] = AntennaModelElevationAzimuthCuts
 
-class AntennaModelIEEE1979(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelIEEE1979(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a IEEE 1979 antenna model."""
 
     _num_methods = 2
@@ -99612,11 +102307,13 @@ class AntennaModelIEEE1979(IAntennaModel, IComponentInfo, ICloneable, SupportsDe
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelIEEE1979)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -99624,12 +102321,12 @@ class AntennaModelIEEE1979(IAntennaModel, IComponentInfo, ICloneable, SupportsDe
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelIEEE1979, [AntennaModelIEEE1979, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelIEEE1979, [AntennaModelIEEE1979, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5115768270568100649, 1542512993879708858), AntennaModelIEEE1979)
 agcls.AgTypeNameMap["AntennaModelIEEE1979"] = AntennaModelIEEE1979
 
-class AntennaModelDipole(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelDipole(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a dipole antenna model."""
 
     _num_methods = 6
@@ -99702,11 +102399,13 @@ class AntennaModelDipole(IAntennaModel, IComponentInfo, ICloneable, SupportsDele
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelDipole)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -99714,12 +102413,12 @@ class AntennaModelDipole(IAntennaModel, IComponentInfo, ICloneable, SupportsDele
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelDipole, [AntennaModelDipole, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelDipole, [AntennaModelDipole, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5494416112500283457, 6762879489244617099), AntennaModelDipole)
 agcls.AgTypeNameMap["AntennaModelDipole"] = AntennaModelDipole
 
-class AntennaModelHelix(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelHelix(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a helix antenna model."""
 
     _num_methods = 12
@@ -99734,8 +102433,8 @@ class AntennaModelHelix(IAntennaModel, IComponentInfo, ICloneable, SupportsDelet
     _set_turn_spacing_method_offset = 8
     _get_number_of_turns_method_offset = 9
     _set_number_of_turns_method_offset = 10
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 11
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 12
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 11
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 12
     _metadata = {
         "iid_data" : (4655964828463147873, 15365324899463407748),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -99819,38 +102518,40 @@ class AntennaModelHelix(IAntennaModel, IComponentInfo, ICloneable, SupportsDelet
     def number_of_turns(self, value:float) -> None:
         return self._intf.set_property(AntennaModelHelix._metadata, AntennaModelHelix._set_number_of_turns_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelHelix._metadata, AntennaModelHelix._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelHelix._metadata, AntennaModelHelix._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelHelix._metadata, AntennaModelHelix._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelHelix._metadata, AntennaModelHelix._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _property_names[diameter] = "diameter"
     _property_names[efficiency] = "efficiency"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[turn_spacing] = "turn_spacing"
     _property_names[number_of_turns] = "number_of_turns"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
 
     def __init__(self, source_object=None):
         """Construct an object of type AntennaModelHelix."""
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelHelix)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -99858,12 +102559,12 @@ class AntennaModelHelix(IAntennaModel, IComponentInfo, ICloneable, SupportsDelet
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelHelix, [AntennaModelHelix, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelHelix, [AntennaModelHelix, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5482920006896041997, 15485679617879225220), AntennaModelHelix)
 agcls.AgTypeNameMap["AntennaModelHelix"] = AntennaModelHelix
 
-class AntennaModelCosecantSquared(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelCosecantSquared(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a cosecant squared antenna model."""
 
     _num_methods = 12
@@ -99991,11 +102692,13 @@ class AntennaModelCosecantSquared(IAntennaModel, IComponentInfo, ICloneable, Sup
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelCosecantSquared)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -100003,12 +102706,12 @@ class AntennaModelCosecantSquared(IAntennaModel, IComponentInfo, ICloneable, Sup
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelCosecantSquared, [AntennaModelCosecantSquared, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelCosecantSquared, [AntennaModelCosecantSquared, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5183458157270007926, 2343612700007736984), AntennaModelCosecantSquared)
 agcls.AgTypeNameMap["AntennaModelCosecantSquared"] = AntennaModelCosecantSquared
 
-class AntennaModelHemispherical(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelHemispherical(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a hemispherical antenna model."""
 
     _num_methods = 3
@@ -100055,11 +102758,13 @@ class AntennaModelHemispherical(IAntennaModel, IComponentInfo, ICloneable, Suppo
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelHemispherical)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -100067,12 +102772,12 @@ class AntennaModelHemispherical(IAntennaModel, IComponentInfo, ICloneable, Suppo
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelHemispherical, [AntennaModelHemispherical, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelHemispherical, [AntennaModelHemispherical, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5439057896631342333, 9836051215240452532), AntennaModelHemispherical)
 agcls.AgTypeNameMap["AntennaModelHemispherical"] = AntennaModelHemispherical
 
-class AntennaModelPencilBeam(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelPencilBeam(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a pencil beam antenna model."""
 
     _num_methods = 5
@@ -100137,11 +102842,13 @@ class AntennaModelPencilBeam(IAntennaModel, IComponentInfo, ICloneable, Supports
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelPencilBeam)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -100149,12 +102856,12 @@ class AntennaModelPencilBeam(IAntennaModel, IComponentInfo, ICloneable, Supports
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelPencilBeam, [AntennaModelPencilBeam, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelPencilBeam, [AntennaModelPencilBeam, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5275793577768887078, 3079594685031838382), AntennaModelPencilBeam)
 agcls.AgTypeNameMap["AntennaModelPencilBeam"] = AntennaModelPencilBeam
 
-class AntennaModelPhasedArray(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelPhasedArray(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a phased array antenna model."""
 
     _num_methods = 28
@@ -100435,11 +103142,13 @@ class AntennaModelPhasedArray(IAntennaModel, IComponentInfo, ICloneable, Support
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelPhasedArray)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -100447,12 +103156,12 @@ class AntennaModelPhasedArray(IAntennaModel, IComponentInfo, ICloneable, Support
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelPhasedArray, [AntennaModelPhasedArray, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelPhasedArray, [AntennaModelPhasedArray, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5496504504276759834, 11885316014288193931), AntennaModelPhasedArray)
 agcls.AgTypeNameMap["AntennaModelPhasedArray"] = AntennaModelPhasedArray
 
-class AntennaModelHfssEepArray(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelHfssEepArray(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining an HFSS EEP array antenna model."""
 
     _num_methods = 12
@@ -100587,11 +103296,13 @@ class AntennaModelHfssEepArray(IAntennaModel, IComponentInfo, ICloneable, Suppor
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelHfssEepArray)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -100599,12 +103310,12 @@ class AntennaModelHfssEepArray(IAntennaModel, IComponentInfo, ICloneable, Suppor
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelHfssEepArray, [AntennaModelHfssEepArray, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelHfssEepArray, [AntennaModelHfssEepArray, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5031611103570334733, 5304868126081421723), AntennaModelHfssEepArray)
 agcls.AgTypeNameMap["AntennaModelHfssEepArray"] = AntennaModelHfssEepArray
 
-class AntennaModelIsotropic(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelIsotropic(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining an isotropic antenna model."""
 
     _num_methods = 3
@@ -100651,11 +103362,13 @@ class AntennaModelIsotropic(IAntennaModel, IComponentInfo, ICloneable, SupportsD
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelIsotropic)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -100663,12 +103376,12 @@ class AntennaModelIsotropic(IAntennaModel, IComponentInfo, ICloneable, SupportsD
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelIsotropic, [AntennaModelIsotropic, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelIsotropic, [AntennaModelIsotropic, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5016940972342331696, 14117305530185473962), AntennaModelIsotropic)
 agcls.AgTypeNameMap["AntennaModelIsotropic"] = AntennaModelIsotropic
 
-class AntennaModelIntelSat(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelIntelSat(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining an IntelSat antenna model."""
 
     _num_methods = 2
@@ -100705,11 +103418,13 @@ class AntennaModelIntelSat(IAntennaModel, IComponentInfo, ICloneable, SupportsDe
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelIntelSat)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -100717,12 +103432,12 @@ class AntennaModelIntelSat(IAntennaModel, IComponentInfo, ICloneable, SupportsDe
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelIntelSat, [AntennaModelIntelSat, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelIntelSat, [AntennaModelIntelSat, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((4795303641921815441, 14936720840987419290), AntennaModelIntelSat)
 agcls.AgTypeNameMap["AntennaModelIntelSat"] = AntennaModelIntelSat
 
-class AntennaModelGPSGlobal(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelGPSGlobal(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a GPS global antenna model."""
 
     _num_methods = 7
@@ -100807,11 +103522,13 @@ class AntennaModelGPSGlobal(IAntennaModel, IComponentInfo, ICloneable, SupportsD
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelGPSGlobal)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -100819,12 +103536,12 @@ class AntennaModelGPSGlobal(IAntennaModel, IComponentInfo, ICloneable, SupportsD
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelGPSGlobal, [AntennaModelGPSGlobal, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelGPSGlobal, [AntennaModelGPSGlobal, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((4776423186861370863, 9718067054444232842), AntennaModelGPSGlobal)
 agcls.AgTypeNameMap["AntennaModelGPSGlobal"] = AntennaModelGPSGlobal
 
-class AntennaModelGPSFRPA(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelGPSFRPA(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a GPS FRPA antenna model."""
 
     _num_methods = 2
@@ -100861,11 +103578,13 @@ class AntennaModelGPSFRPA(IAntennaModel, IComponentInfo, ICloneable, SupportsDel
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelGPSFRPA)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -100873,12 +103592,12 @@ class AntennaModelGPSFRPA(IAntennaModel, IComponentInfo, ICloneable, SupportsDel
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelGPSFRPA, [AntennaModelGPSFRPA, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelGPSFRPA, [AntennaModelGPSFRPA, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((4959279761129644931, 12201773421738857126), AntennaModelGPSFRPA)
 agcls.AgTypeNameMap["AntennaModelGPSFRPA"] = AntennaModelGPSFRPA
 
-class AntennaModelITUBO1213CoPolar(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelITUBO1213CoPolar(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining an ITU-R BO1213 co-polar antenna model."""
 
     _num_methods = 6
@@ -100951,11 +103670,13 @@ class AntennaModelITUBO1213CoPolar(IAntennaModel, IComponentInfo, ICloneable, Su
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelITUBO1213CoPolar)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -100963,12 +103684,12 @@ class AntennaModelITUBO1213CoPolar(IAntennaModel, IComponentInfo, ICloneable, Su
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelITUBO1213CoPolar, [AntennaModelITUBO1213CoPolar, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelITUBO1213CoPolar, [AntennaModelITUBO1213CoPolar, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5331449535647252688, 2129749549636298893), AntennaModelITUBO1213CoPolar)
 agcls.AgTypeNameMap["AntennaModelITUBO1213CoPolar"] = AntennaModelITUBO1213CoPolar
 
-class AntennaModelITUBO1213CrossPolar(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelITUBO1213CrossPolar(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining an ITU-R BO1213 cross-polar antenna model."""
 
     _num_methods = 6
@@ -101041,11 +103762,13 @@ class AntennaModelITUBO1213CrossPolar(IAntennaModel, IComponentInfo, ICloneable,
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelITUBO1213CrossPolar)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -101053,12 +103776,12 @@ class AntennaModelITUBO1213CrossPolar(IAntennaModel, IComponentInfo, ICloneable,
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelITUBO1213CrossPolar, [AntennaModelITUBO1213CrossPolar, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelITUBO1213CrossPolar, [AntennaModelITUBO1213CrossPolar, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5394952071893827644, 10559142512165741462), AntennaModelITUBO1213CrossPolar)
 agcls.AgTypeNameMap["AntennaModelITUBO1213CrossPolar"] = AntennaModelITUBO1213CrossPolar
 
-class AntennaModelITUF1245(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelITUF1245(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining an ITU-R F1245-3 antenna model."""
 
     _num_methods = 8
@@ -101149,11 +103872,13 @@ class AntennaModelITUF1245(IAntennaModel, IComponentInfo, ICloneable, SupportsDe
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelITUF1245)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -101161,12 +103886,12 @@ class AntennaModelITUF1245(IAntennaModel, IComponentInfo, ICloneable, SupportsDe
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelITUF1245, [AntennaModelITUF1245, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelITUF1245, [AntennaModelITUF1245, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5604077411325498564, 10906834081093278650), AntennaModelITUF1245)
 agcls.AgTypeNameMap["AntennaModelITUF1245"] = AntennaModelITUF1245
 
-class AntennaModelITUS580(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelITUS580(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining an ITU-R S580-6 antenna model."""
 
     _num_methods = 12
@@ -101293,11 +104018,13 @@ class AntennaModelITUS580(IAntennaModel, IComponentInfo, ICloneable, SupportsDel
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelITUS580)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -101305,12 +104032,12 @@ class AntennaModelITUS580(IAntennaModel, IComponentInfo, ICloneable, SupportsDel
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelITUS580, [AntennaModelITUS580, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelITUS580, [AntennaModelITUS580, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((4967247342805891971, 3908228760916475837), AntennaModelITUS580)
 agcls.AgTypeNameMap["AntennaModelITUS580"] = AntennaModelITUS580
 
-class AntennaModelITUS465(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelITUS465(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining an ITU-R S465-6 antenna model."""
 
     _num_methods = 14
@@ -101455,11 +104182,13 @@ class AntennaModelITUS465(IAntennaModel, IComponentInfo, ICloneable, SupportsDel
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelITUS465)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -101467,12 +104196,12 @@ class AntennaModelITUS465(IAntennaModel, IComponentInfo, ICloneable, SupportsDel
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelITUS465, [AntennaModelITUS465, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelITUS465, [AntennaModelITUS465, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5125376585777642835, 6966090730501992090), AntennaModelITUS465)
 agcls.AgTypeNameMap["AntennaModelITUS465"] = AntennaModelITUS465
 
-class AntennaModelITUS731(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelITUS731(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining an ITU-R S731 antenna model."""
 
     _num_methods = 12
@@ -101599,11 +104328,13 @@ class AntennaModelITUS731(IAntennaModel, IComponentInfo, ICloneable, SupportsDel
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelITUS731)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -101611,12 +104342,12 @@ class AntennaModelITUS731(IAntennaModel, IComponentInfo, ICloneable, SupportsDel
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelITUS731, [AntennaModelITUS731, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelITUS731, [AntennaModelITUS731, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5284436273746328205, 12884799258651940007), AntennaModelITUS731)
 agcls.AgTypeNameMap["AntennaModelITUS731"] = AntennaModelITUS731
 
-class AntennaModelITUS1528R12Circular(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelITUS1528R12Circular(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining an ITU-R S1528 1.2 circular antenna model."""
 
     _num_methods = 16
@@ -101779,11 +104510,13 @@ class AntennaModelITUS1528R12Circular(IAntennaModel, IComponentInfo, ICloneable,
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelITUS1528R12Circular)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -101791,12 +104524,12 @@ class AntennaModelITUS1528R12Circular(IAntennaModel, IComponentInfo, ICloneable,
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelITUS1528R12Circular, [AntennaModelITUS1528R12Circular, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelITUS1528R12Circular, [AntennaModelITUS1528R12Circular, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5553297706526896476, 14670554009873416330), AntennaModelITUS1528R12Circular)
 agcls.AgTypeNameMap["AntennaModelITUS1528R12Circular"] = AntennaModelITUS1528R12Circular
 
-class AntennaModelITUS1528R13(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelITUS1528R13(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining an ITU-R S1528 1.3 antenna model."""
 
     _num_methods = 16
@@ -101959,11 +104692,13 @@ class AntennaModelITUS1528R13(IAntennaModel, IComponentInfo, ICloneable, Support
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelITUS1528R13)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -101971,12 +104706,12 @@ class AntennaModelITUS1528R13(IAntennaModel, IComponentInfo, ICloneable, Support
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelITUS1528R13, [AntennaModelITUS1528R13, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelITUS1528R13, [AntennaModelITUS1528R13, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((4659103082247596979, 3208392727284159894), AntennaModelITUS1528R13)
 agcls.AgTypeNameMap["AntennaModelITUS1528R13"] = AntennaModelITUS1528R13
 
-class AntennaModelITUS672Circular(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelITUS672Circular(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining an ITU-R S672-4 circular antenna model."""
 
     _num_methods = 16
@@ -102139,11 +104874,13 @@ class AntennaModelITUS672Circular(IAntennaModel, IComponentInfo, ICloneable, Sup
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelITUS672Circular)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -102151,12 +104888,12 @@ class AntennaModelITUS672Circular(IAntennaModel, IComponentInfo, ICloneable, Sup
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelITUS672Circular, [AntennaModelITUS672Circular, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelITUS672Circular, [AntennaModelITUS672Circular, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5383412376027905183, 4891057970215287967), AntennaModelITUS672Circular)
 agcls.AgTypeNameMap["AntennaModelITUS672Circular"] = AntennaModelITUS672Circular
 
-class AntennaModelITUS1528R12Rectangular(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelITUS1528R12Rectangular(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining an ITU-R S1528 1.2 rectangular antenna model."""
 
     _num_methods = 18
@@ -102337,11 +105074,13 @@ class AntennaModelITUS1528R12Rectangular(IAntennaModel, IComponentInfo, ICloneab
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelITUS1528R12Rectangular)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -102349,12 +105088,12 @@ class AntennaModelITUS1528R12Rectangular(IAntennaModel, IComponentInfo, ICloneab
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelITUS1528R12Rectangular, [AntennaModelITUS1528R12Rectangular, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelITUS1528R12Rectangular, [AntennaModelITUS1528R12Rectangular, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5319282969357599156, 3599529253763776669), AntennaModelITUS1528R12Rectangular)
 agcls.AgTypeNameMap["AntennaModelITUS1528R12Rectangular"] = AntennaModelITUS1528R12Rectangular
 
-class AntennaModelITUS672Rectangular(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelITUS672Rectangular(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining an ITU-R S672-4 1.2 rectangular antenna model."""
 
     _num_methods = 18
@@ -102535,11 +105274,13 @@ class AntennaModelITUS672Rectangular(IAntennaModel, IComponentInfo, ICloneable, 
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelITUS672Rectangular)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -102547,12 +105288,12 @@ class AntennaModelITUS672Rectangular(IAntennaModel, IComponentInfo, ICloneable, 
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelITUS672Rectangular, [AntennaModelITUS672Rectangular, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelITUS672Rectangular, [AntennaModelITUS672Rectangular, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5622633790071318495, 408274529278916751), AntennaModelITUS672Rectangular)
 agcls.AgTypeNameMap["AntennaModelITUS672Rectangular"] = AntennaModelITUS672Rectangular
 
-class AntennaModelApertureCircularCosine(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelApertureCircularCosine(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a circular cosine aperture antenna model."""
 
     _num_methods = 16
@@ -102565,8 +105306,8 @@ class AntennaModelApertureCircularCosine(IAntennaModel, IComponentInfo, ICloneab
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_diameter_method_offset = 13
@@ -102641,20 +105382,20 @@ class AntennaModelApertureCircularCosine(IAntennaModel, IComponentInfo, ICloneab
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureCircularCosine._metadata, AntennaModelApertureCircularCosine._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureCircularCosine._metadata, AntennaModelApertureCircularCosine._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureCircularCosine._metadata, AntennaModelApertureCircularCosine._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureCircularCosine._metadata, AntennaModelApertureCircularCosine._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureCircularCosine._metadata, AntennaModelApertureCircularCosine._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -102705,7 +105446,7 @@ class AntennaModelApertureCircularCosine(IAntennaModel, IComponentInfo, ICloneab
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[diameter] = "diameter"
     _property_names[beamwidth] = "beamwidth"
@@ -102715,11 +105456,13 @@ class AntennaModelApertureCircularCosine(IAntennaModel, IComponentInfo, ICloneab
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelApertureCircularCosine)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -102727,12 +105470,12 @@ class AntennaModelApertureCircularCosine(IAntennaModel, IComponentInfo, ICloneab
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelApertureCircularCosine, [AntennaModelApertureCircularCosine, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelApertureCircularCosine, [AntennaModelApertureCircularCosine, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5472929275544127575, 7012801914287395501), AntennaModelApertureCircularCosine)
 agcls.AgTypeNameMap["AntennaModelApertureCircularCosine"] = AntennaModelApertureCircularCosine
 
-class AntennaModelApertureCircularUniform(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelApertureCircularUniform(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a circular uniform aperture antenna model."""
 
     _num_methods = 16
@@ -102745,8 +105488,8 @@ class AntennaModelApertureCircularUniform(IAntennaModel, IComponentInfo, IClonea
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_diameter_method_offset = 13
@@ -102821,20 +105564,20 @@ class AntennaModelApertureCircularUniform(IAntennaModel, IComponentInfo, IClonea
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureCircularUniform._metadata, AntennaModelApertureCircularUniform._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureCircularUniform._metadata, AntennaModelApertureCircularUniform._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureCircularUniform._metadata, AntennaModelApertureCircularUniform._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureCircularUniform._metadata, AntennaModelApertureCircularUniform._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureCircularUniform._metadata, AntennaModelApertureCircularUniform._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -102885,7 +105628,7 @@ class AntennaModelApertureCircularUniform(IAntennaModel, IComponentInfo, IClonea
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[diameter] = "diameter"
     _property_names[beamwidth] = "beamwidth"
@@ -102895,11 +105638,13 @@ class AntennaModelApertureCircularUniform(IAntennaModel, IComponentInfo, IClonea
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelApertureCircularUniform)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -102907,12 +105652,12 @@ class AntennaModelApertureCircularUniform(IAntennaModel, IComponentInfo, IClonea
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelApertureCircularUniform, [AntennaModelApertureCircularUniform, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelApertureCircularUniform, [AntennaModelApertureCircularUniform, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((4868202272935364730, 11721957110322471832), AntennaModelApertureCircularUniform)
 agcls.AgTypeNameMap["AntennaModelApertureCircularUniform"] = AntennaModelApertureCircularUniform
 
-class AntennaModelApertureCircularCosineSquared(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelApertureCircularCosineSquared(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a circular cosine squared aperture antenna model."""
 
     _num_methods = 16
@@ -102925,8 +105670,8 @@ class AntennaModelApertureCircularCosineSquared(IAntennaModel, IComponentInfo, I
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_diameter_method_offset = 13
@@ -103001,20 +105746,20 @@ class AntennaModelApertureCircularCosineSquared(IAntennaModel, IComponentInfo, I
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureCircularCosineSquared._metadata, AntennaModelApertureCircularCosineSquared._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureCircularCosineSquared._metadata, AntennaModelApertureCircularCosineSquared._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureCircularCosineSquared._metadata, AntennaModelApertureCircularCosineSquared._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureCircularCosineSquared._metadata, AntennaModelApertureCircularCosineSquared._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureCircularCosineSquared._metadata, AntennaModelApertureCircularCosineSquared._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -103065,7 +105810,7 @@ class AntennaModelApertureCircularCosineSquared(IAntennaModel, IComponentInfo, I
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[diameter] = "diameter"
     _property_names[beamwidth] = "beamwidth"
@@ -103075,11 +105820,13 @@ class AntennaModelApertureCircularCosineSquared(IAntennaModel, IComponentInfo, I
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelApertureCircularCosineSquared)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -103087,12 +105834,12 @@ class AntennaModelApertureCircularCosineSquared(IAntennaModel, IComponentInfo, I
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelApertureCircularCosineSquared, [AntennaModelApertureCircularCosineSquared, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelApertureCircularCosineSquared, [AntennaModelApertureCircularCosineSquared, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5300768153562880840, 7765354123406306988), AntennaModelApertureCircularCosineSquared)
 agcls.AgTypeNameMap["AntennaModelApertureCircularCosineSquared"] = AntennaModelApertureCircularCosineSquared
 
-class AntennaModelApertureCircularBessel(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelApertureCircularBessel(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a circular bessel aperture antenna model."""
 
     _num_methods = 20
@@ -103105,8 +105852,8 @@ class AntennaModelApertureCircularBessel(IAntennaModel, IComponentInfo, ICloneab
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_diameter_method_offset = 13
@@ -103185,20 +105932,20 @@ class AntennaModelApertureCircularBessel(IAntennaModel, IComponentInfo, ICloneab
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureCircularBessel._metadata, AntennaModelApertureCircularBessel._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureCircularBessel._metadata, AntennaModelApertureCircularBessel._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureCircularBessel._metadata, AntennaModelApertureCircularBessel._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureCircularBessel._metadata, AntennaModelApertureCircularBessel._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureCircularBessel._metadata, AntennaModelApertureCircularBessel._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -103279,7 +106026,7 @@ class AntennaModelApertureCircularBessel(IAntennaModel, IComponentInfo, ICloneab
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[diameter] = "diameter"
     _property_names[beamwidth] = "beamwidth"
@@ -103291,11 +106038,13 @@ class AntennaModelApertureCircularBessel(IAntennaModel, IComponentInfo, ICloneab
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelApertureCircularBessel)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -103303,12 +106052,12 @@ class AntennaModelApertureCircularBessel(IAntennaModel, IComponentInfo, ICloneab
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelApertureCircularBessel, [AntennaModelApertureCircularBessel, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelApertureCircularBessel, [AntennaModelApertureCircularBessel, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5379460301302937008, 5468360992329498795), AntennaModelApertureCircularBessel)
 agcls.AgTypeNameMap["AntennaModelApertureCircularBessel"] = AntennaModelApertureCircularBessel
 
-class AntennaModelApertureCircularBesselEnvelope(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelApertureCircularBesselEnvelope(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a circular bessel envelope aperture antenna model."""
 
     _num_methods = 20
@@ -103321,8 +106070,8 @@ class AntennaModelApertureCircularBesselEnvelope(IAntennaModel, IComponentInfo, 
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_diameter_method_offset = 13
@@ -103401,20 +106150,20 @@ class AntennaModelApertureCircularBesselEnvelope(IAntennaModel, IComponentInfo, 
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureCircularBesselEnvelope._metadata, AntennaModelApertureCircularBesselEnvelope._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureCircularBesselEnvelope._metadata, AntennaModelApertureCircularBesselEnvelope._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureCircularBesselEnvelope._metadata, AntennaModelApertureCircularBesselEnvelope._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureCircularBesselEnvelope._metadata, AntennaModelApertureCircularBesselEnvelope._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureCircularBesselEnvelope._metadata, AntennaModelApertureCircularBesselEnvelope._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -103495,7 +106244,7 @@ class AntennaModelApertureCircularBesselEnvelope(IAntennaModel, IComponentInfo, 
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[diameter] = "diameter"
     _property_names[beamwidth] = "beamwidth"
@@ -103507,11 +106256,13 @@ class AntennaModelApertureCircularBesselEnvelope(IAntennaModel, IComponentInfo, 
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelApertureCircularBesselEnvelope)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -103519,12 +106270,12 @@ class AntennaModelApertureCircularBesselEnvelope(IAntennaModel, IComponentInfo, 
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelApertureCircularBesselEnvelope, [AntennaModelApertureCircularBesselEnvelope, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelApertureCircularBesselEnvelope, [AntennaModelApertureCircularBesselEnvelope, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5367416137324341927, 5058135021094312635), AntennaModelApertureCircularBesselEnvelope)
 agcls.AgTypeNameMap["AntennaModelApertureCircularBesselEnvelope"] = AntennaModelApertureCircularBesselEnvelope
 
-class AntennaModelApertureCircularCosinePedestal(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelApertureCircularCosinePedestal(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a circular cosine pedestal aperture antenna model."""
 
     _num_methods = 18
@@ -103537,8 +106288,8 @@ class AntennaModelApertureCircularCosinePedestal(IAntennaModel, IComponentInfo, 
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_diameter_method_offset = 13
@@ -103615,20 +106366,20 @@ class AntennaModelApertureCircularCosinePedestal(IAntennaModel, IComponentInfo, 
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureCircularCosinePedestal._metadata, AntennaModelApertureCircularCosinePedestal._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureCircularCosinePedestal._metadata, AntennaModelApertureCircularCosinePedestal._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureCircularCosinePedestal._metadata, AntennaModelApertureCircularCosinePedestal._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureCircularCosinePedestal._metadata, AntennaModelApertureCircularCosinePedestal._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureCircularCosinePedestal._metadata, AntennaModelApertureCircularCosinePedestal._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -103694,7 +106445,7 @@ class AntennaModelApertureCircularCosinePedestal(IAntennaModel, IComponentInfo, 
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[diameter] = "diameter"
     _property_names[beamwidth] = "beamwidth"
@@ -103705,11 +106456,13 @@ class AntennaModelApertureCircularCosinePedestal(IAntennaModel, IComponentInfo, 
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelApertureCircularCosinePedestal)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -103717,12 +106470,12 @@ class AntennaModelApertureCircularCosinePedestal(IAntennaModel, IComponentInfo, 
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelApertureCircularCosinePedestal, [AntennaModelApertureCircularCosinePedestal, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelApertureCircularCosinePedestal, [AntennaModelApertureCircularCosinePedestal, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5056059886663622921, 17740707446558704281), AntennaModelApertureCircularCosinePedestal)
 agcls.AgTypeNameMap["AntennaModelApertureCircularCosinePedestal"] = AntennaModelApertureCircularCosinePedestal
 
-class AntennaModelApertureCircularCosineSquaredPedestal(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelApertureCircularCosineSquaredPedestal(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a circular cosine squared pedestal aperture antenna model."""
 
     _num_methods = 18
@@ -103735,8 +106488,8 @@ class AntennaModelApertureCircularCosineSquaredPedestal(IAntennaModel, IComponen
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_diameter_method_offset = 13
@@ -103813,20 +106566,20 @@ class AntennaModelApertureCircularCosineSquaredPedestal(IAntennaModel, IComponen
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureCircularCosineSquaredPedestal._metadata, AntennaModelApertureCircularCosineSquaredPedestal._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureCircularCosineSquaredPedestal._metadata, AntennaModelApertureCircularCosineSquaredPedestal._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureCircularCosineSquaredPedestal._metadata, AntennaModelApertureCircularCosineSquaredPedestal._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureCircularCosineSquaredPedestal._metadata, AntennaModelApertureCircularCosineSquaredPedestal._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureCircularCosineSquaredPedestal._metadata, AntennaModelApertureCircularCosineSquaredPedestal._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -103892,7 +106645,7 @@ class AntennaModelApertureCircularCosineSquaredPedestal(IAntennaModel, IComponen
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[diameter] = "diameter"
     _property_names[beamwidth] = "beamwidth"
@@ -103903,11 +106656,13 @@ class AntennaModelApertureCircularCosineSquaredPedestal(IAntennaModel, IComponen
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelApertureCircularCosineSquaredPedestal)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -103915,12 +106670,12 @@ class AntennaModelApertureCircularCosineSquaredPedestal(IAntennaModel, IComponen
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelApertureCircularCosineSquaredPedestal, [AntennaModelApertureCircularCosineSquaredPedestal, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelApertureCircularCosineSquaredPedestal, [AntennaModelApertureCircularCosineSquaredPedestal, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((4767525413232244933, 9176013034601276827), AntennaModelApertureCircularCosineSquaredPedestal)
 agcls.AgTypeNameMap["AntennaModelApertureCircularCosineSquaredPedestal"] = AntennaModelApertureCircularCosineSquaredPedestal
 
-class AntennaModelApertureCircularSincIntegerPower(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelApertureCircularSincIntegerPower(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a circular sinc integer power aperture antenna model."""
 
     _num_methods = 18
@@ -103933,8 +106688,8 @@ class AntennaModelApertureCircularSincIntegerPower(IAntennaModel, IComponentInfo
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_diameter_method_offset = 13
@@ -104011,20 +106766,20 @@ class AntennaModelApertureCircularSincIntegerPower(IAntennaModel, IComponentInfo
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureCircularSincIntegerPower._metadata, AntennaModelApertureCircularSincIntegerPower._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureCircularSincIntegerPower._metadata, AntennaModelApertureCircularSincIntegerPower._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureCircularSincIntegerPower._metadata, AntennaModelApertureCircularSincIntegerPower._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureCircularSincIntegerPower._metadata, AntennaModelApertureCircularSincIntegerPower._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureCircularSincIntegerPower._metadata, AntennaModelApertureCircularSincIntegerPower._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -104090,7 +106845,7 @@ class AntennaModelApertureCircularSincIntegerPower(IAntennaModel, IComponentInfo
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[diameter] = "diameter"
     _property_names[beamwidth] = "beamwidth"
@@ -104101,11 +106856,13 @@ class AntennaModelApertureCircularSincIntegerPower(IAntennaModel, IComponentInfo
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelApertureCircularSincIntegerPower)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -104113,12 +106870,12 @@ class AntennaModelApertureCircularSincIntegerPower(IAntennaModel, IComponentInfo
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelApertureCircularSincIntegerPower, [AntennaModelApertureCircularSincIntegerPower, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelApertureCircularSincIntegerPower, [AntennaModelApertureCircularSincIntegerPower, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((4895605072286623917, 13175408458078758589), AntennaModelApertureCircularSincIntegerPower)
 agcls.AgTypeNameMap["AntennaModelApertureCircularSincIntegerPower"] = AntennaModelApertureCircularSincIntegerPower
 
-class AntennaModelApertureCircularSincRealPower(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelApertureCircularSincRealPower(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a circular sinc real power aperture antenna model."""
 
     _num_methods = 18
@@ -104131,8 +106888,8 @@ class AntennaModelApertureCircularSincRealPower(IAntennaModel, IComponentInfo, I
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_diameter_method_offset = 13
@@ -104209,20 +106966,20 @@ class AntennaModelApertureCircularSincRealPower(IAntennaModel, IComponentInfo, I
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureCircularSincRealPower._metadata, AntennaModelApertureCircularSincRealPower._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureCircularSincRealPower._metadata, AntennaModelApertureCircularSincRealPower._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureCircularSincRealPower._metadata, AntennaModelApertureCircularSincRealPower._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureCircularSincRealPower._metadata, AntennaModelApertureCircularSincRealPower._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureCircularSincRealPower._metadata, AntennaModelApertureCircularSincRealPower._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -104288,7 +107045,7 @@ class AntennaModelApertureCircularSincRealPower(IAntennaModel, IComponentInfo, I
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[diameter] = "diameter"
     _property_names[beamwidth] = "beamwidth"
@@ -104299,11 +107056,13 @@ class AntennaModelApertureCircularSincRealPower(IAntennaModel, IComponentInfo, I
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelApertureCircularSincRealPower)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -104311,12 +107070,12 @@ class AntennaModelApertureCircularSincRealPower(IAntennaModel, IComponentInfo, I
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelApertureCircularSincRealPower, [AntennaModelApertureCircularSincRealPower, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelApertureCircularSincRealPower, [AntennaModelApertureCircularSincRealPower, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5764506537274894060, 13123539509294469296), AntennaModelApertureCircularSincRealPower)
 agcls.AgTypeNameMap["AntennaModelApertureCircularSincRealPower"] = AntennaModelApertureCircularSincRealPower
 
-class AntennaModelApertureRectangularCosine(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelApertureRectangularCosine(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a rectangular cosine aperture antenna model."""
 
     _num_methods = 20
@@ -104329,8 +107088,8 @@ class AntennaModelApertureRectangularCosine(IAntennaModel, IComponentInfo, IClon
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_x_dimension_method_offset = 13
@@ -104409,20 +107168,20 @@ class AntennaModelApertureRectangularCosine(IAntennaModel, IComponentInfo, IClon
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureRectangularCosine._metadata, AntennaModelApertureRectangularCosine._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureRectangularCosine._metadata, AntennaModelApertureRectangularCosine._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureRectangularCosine._metadata, AntennaModelApertureRectangularCosine._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureRectangularCosine._metadata, AntennaModelApertureRectangularCosine._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureRectangularCosine._metadata, AntennaModelApertureRectangularCosine._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -104503,7 +107262,7 @@ class AntennaModelApertureRectangularCosine(IAntennaModel, IComponentInfo, IClon
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[x_dimension] = "x_dimension"
     _property_names[y_dimension] = "y_dimension"
@@ -104515,11 +107274,13 @@ class AntennaModelApertureRectangularCosine(IAntennaModel, IComponentInfo, IClon
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelApertureRectangularCosine)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -104527,12 +107288,12 @@ class AntennaModelApertureRectangularCosine(IAntennaModel, IComponentInfo, IClon
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelApertureRectangularCosine, [AntennaModelApertureRectangularCosine, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelApertureRectangularCosine, [AntennaModelApertureRectangularCosine, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5520911388007875948, 12335380248109776034), AntennaModelApertureRectangularCosine)
 agcls.AgTypeNameMap["AntennaModelApertureRectangularCosine"] = AntennaModelApertureRectangularCosine
 
-class AntennaModelApertureRectangularCosinePedestal(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelApertureRectangularCosinePedestal(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a rectangular cosine pedestal aperture antenna model."""
 
     _num_methods = 22
@@ -104545,8 +107306,8 @@ class AntennaModelApertureRectangularCosinePedestal(IAntennaModel, IComponentInf
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_x_dimension_method_offset = 13
@@ -104627,20 +107388,20 @@ class AntennaModelApertureRectangularCosinePedestal(IAntennaModel, IComponentInf
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureRectangularCosinePedestal._metadata, AntennaModelApertureRectangularCosinePedestal._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureRectangularCosinePedestal._metadata, AntennaModelApertureRectangularCosinePedestal._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureRectangularCosinePedestal._metadata, AntennaModelApertureRectangularCosinePedestal._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureRectangularCosinePedestal._metadata, AntennaModelApertureRectangularCosinePedestal._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureRectangularCosinePedestal._metadata, AntennaModelApertureRectangularCosinePedestal._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -104736,7 +107497,7 @@ class AntennaModelApertureRectangularCosinePedestal(IAntennaModel, IComponentInf
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[x_dimension] = "x_dimension"
     _property_names[y_dimension] = "y_dimension"
@@ -104749,11 +107510,13 @@ class AntennaModelApertureRectangularCosinePedestal(IAntennaModel, IComponentInf
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelApertureRectangularCosinePedestal)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -104761,12 +107524,12 @@ class AntennaModelApertureRectangularCosinePedestal(IAntennaModel, IComponentInf
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelApertureRectangularCosinePedestal, [AntennaModelApertureRectangularCosinePedestal, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelApertureRectangularCosinePedestal, [AntennaModelApertureRectangularCosinePedestal, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5392706615386017752, 1387636089324198544), AntennaModelApertureRectangularCosinePedestal)
 agcls.AgTypeNameMap["AntennaModelApertureRectangularCosinePedestal"] = AntennaModelApertureRectangularCosinePedestal
 
-class AntennaModelApertureRectangularCosineSquaredPedestal(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelApertureRectangularCosineSquaredPedestal(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a rectangular cosine squared pedestal aperture antenna model."""
 
     _num_methods = 22
@@ -104779,8 +107542,8 @@ class AntennaModelApertureRectangularCosineSquaredPedestal(IAntennaModel, ICompo
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_x_dimension_method_offset = 13
@@ -104861,20 +107624,20 @@ class AntennaModelApertureRectangularCosineSquaredPedestal(IAntennaModel, ICompo
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureRectangularCosineSquaredPedestal._metadata, AntennaModelApertureRectangularCosineSquaredPedestal._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureRectangularCosineSquaredPedestal._metadata, AntennaModelApertureRectangularCosineSquaredPedestal._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureRectangularCosineSquaredPedestal._metadata, AntennaModelApertureRectangularCosineSquaredPedestal._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureRectangularCosineSquaredPedestal._metadata, AntennaModelApertureRectangularCosineSquaredPedestal._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureRectangularCosineSquaredPedestal._metadata, AntennaModelApertureRectangularCosineSquaredPedestal._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -104970,7 +107733,7 @@ class AntennaModelApertureRectangularCosineSquaredPedestal(IAntennaModel, ICompo
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[x_dimension] = "x_dimension"
     _property_names[y_dimension] = "y_dimension"
@@ -104983,11 +107746,13 @@ class AntennaModelApertureRectangularCosineSquaredPedestal(IAntennaModel, ICompo
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelApertureRectangularCosineSquaredPedestal)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -104995,12 +107760,12 @@ class AntennaModelApertureRectangularCosineSquaredPedestal(IAntennaModel, ICompo
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelApertureRectangularCosineSquaredPedestal, [AntennaModelApertureRectangularCosineSquaredPedestal, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelApertureRectangularCosineSquaredPedestal, [AntennaModelApertureRectangularCosineSquaredPedestal, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((4785523559712556303, 15253421165907108029), AntennaModelApertureRectangularCosineSquaredPedestal)
 agcls.AgTypeNameMap["AntennaModelApertureRectangularCosineSquaredPedestal"] = AntennaModelApertureRectangularCosineSquaredPedestal
 
-class AntennaModelApertureRectangularSincIntegerPower(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelApertureRectangularSincIntegerPower(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a rectangular sinc integer power aperture antenna model."""
 
     _num_methods = 22
@@ -105013,8 +107778,8 @@ class AntennaModelApertureRectangularSincIntegerPower(IAntennaModel, IComponentI
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_x_dimension_method_offset = 13
@@ -105095,20 +107860,20 @@ class AntennaModelApertureRectangularSincIntegerPower(IAntennaModel, IComponentI
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureRectangularSincIntegerPower._metadata, AntennaModelApertureRectangularSincIntegerPower._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureRectangularSincIntegerPower._metadata, AntennaModelApertureRectangularSincIntegerPower._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureRectangularSincIntegerPower._metadata, AntennaModelApertureRectangularSincIntegerPower._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureRectangularSincIntegerPower._metadata, AntennaModelApertureRectangularSincIntegerPower._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureRectangularSincIntegerPower._metadata, AntennaModelApertureRectangularSincIntegerPower._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -105204,7 +107969,7 @@ class AntennaModelApertureRectangularSincIntegerPower(IAntennaModel, IComponentI
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[x_dimension] = "x_dimension"
     _property_names[y_dimension] = "y_dimension"
@@ -105217,11 +107982,13 @@ class AntennaModelApertureRectangularSincIntegerPower(IAntennaModel, IComponentI
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelApertureRectangularSincIntegerPower)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -105229,12 +107996,12 @@ class AntennaModelApertureRectangularSincIntegerPower(IAntennaModel, IComponentI
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelApertureRectangularSincIntegerPower, [AntennaModelApertureRectangularSincIntegerPower, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelApertureRectangularSincIntegerPower, [AntennaModelApertureRectangularSincIntegerPower, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((4946855196989306834, 17494426698614004644), AntennaModelApertureRectangularSincIntegerPower)
 agcls.AgTypeNameMap["AntennaModelApertureRectangularSincIntegerPower"] = AntennaModelApertureRectangularSincIntegerPower
 
-class AntennaModelApertureRectangularSincRealPower(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelApertureRectangularSincRealPower(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a rectangular sinc real power aperture antenna model."""
 
     _num_methods = 22
@@ -105247,8 +108014,8 @@ class AntennaModelApertureRectangularSincRealPower(IAntennaModel, IComponentInfo
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_x_dimension_method_offset = 13
@@ -105329,20 +108096,20 @@ class AntennaModelApertureRectangularSincRealPower(IAntennaModel, IComponentInfo
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureRectangularSincRealPower._metadata, AntennaModelApertureRectangularSincRealPower._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureRectangularSincRealPower._metadata, AntennaModelApertureRectangularSincRealPower._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureRectangularSincRealPower._metadata, AntennaModelApertureRectangularSincRealPower._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureRectangularSincRealPower._metadata, AntennaModelApertureRectangularSincRealPower._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureRectangularSincRealPower._metadata, AntennaModelApertureRectangularSincRealPower._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -105438,7 +108205,7 @@ class AntennaModelApertureRectangularSincRealPower(IAntennaModel, IComponentInfo
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[x_dimension] = "x_dimension"
     _property_names[y_dimension] = "y_dimension"
@@ -105451,11 +108218,13 @@ class AntennaModelApertureRectangularSincRealPower(IAntennaModel, IComponentInfo
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelApertureRectangularSincRealPower)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -105463,12 +108232,12 @@ class AntennaModelApertureRectangularSincRealPower(IAntennaModel, IComponentInfo
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelApertureRectangularSincRealPower, [AntennaModelApertureRectangularSincRealPower, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelApertureRectangularSincRealPower, [AntennaModelApertureRectangularSincRealPower, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((4669883804086798567, 12965999430375219629), AntennaModelApertureRectangularSincRealPower)
 agcls.AgTypeNameMap["AntennaModelApertureRectangularSincRealPower"] = AntennaModelApertureRectangularSincRealPower
 
-class AntennaModelApertureRectangularCosineSquared(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelApertureRectangularCosineSquared(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a rectangular cosine squared aperture antenna model."""
 
     _num_methods = 20
@@ -105481,8 +108250,8 @@ class AntennaModelApertureRectangularCosineSquared(IAntennaModel, IComponentInfo
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_x_dimension_method_offset = 13
@@ -105561,20 +108330,20 @@ class AntennaModelApertureRectangularCosineSquared(IAntennaModel, IComponentInfo
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureRectangularCosineSquared._metadata, AntennaModelApertureRectangularCosineSquared._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureRectangularCosineSquared._metadata, AntennaModelApertureRectangularCosineSquared._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureRectangularCosineSquared._metadata, AntennaModelApertureRectangularCosineSquared._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureRectangularCosineSquared._metadata, AntennaModelApertureRectangularCosineSquared._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureRectangularCosineSquared._metadata, AntennaModelApertureRectangularCosineSquared._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -105655,7 +108424,7 @@ class AntennaModelApertureRectangularCosineSquared(IAntennaModel, IComponentInfo
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[x_dimension] = "x_dimension"
     _property_names[y_dimension] = "y_dimension"
@@ -105667,11 +108436,13 @@ class AntennaModelApertureRectangularCosineSquared(IAntennaModel, IComponentInfo
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelApertureRectangularCosineSquared)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -105679,12 +108450,12 @@ class AntennaModelApertureRectangularCosineSquared(IAntennaModel, IComponentInfo
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelApertureRectangularCosineSquared, [AntennaModelApertureRectangularCosineSquared, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelApertureRectangularCosineSquared, [AntennaModelApertureRectangularCosineSquared, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((4861876892322936599, 12150181165843464116), AntennaModelApertureRectangularCosineSquared)
 agcls.AgTypeNameMap["AntennaModelApertureRectangularCosineSquared"] = AntennaModelApertureRectangularCosineSquared
 
-class AntennaModelApertureRectangularUniform(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelApertureRectangularUniform(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a rectangular uniform aperture antenna model."""
 
     _num_methods = 20
@@ -105697,8 +108468,8 @@ class AntennaModelApertureRectangularUniform(IAntennaModel, IComponentInfo, IClo
     _set_backlobe_gain_method_offset = 6
     _get_efficiency_method_offset = 7
     _set_efficiency_method_offset = 8
-    _get_use_backlobe_as_mainlobe_atten_method_offset = 9
-    _set_use_backlobe_as_mainlobe_atten_method_offset = 10
+    _get_use_backlobe_as_mainlobe_attenuation_method_offset = 9
+    _set_use_backlobe_as_mainlobe_attenuation_method_offset = 10
     _get_input_type_method_offset = 11
     _set_input_type_method_offset = 12
     _get_x_dimension_method_offset = 13
@@ -105777,20 +108548,20 @@ class AntennaModelApertureRectangularUniform(IAntennaModel, IComponentInfo, IClo
     def efficiency(self, value:float) -> None:
         return self._intf.set_property(AntennaModelApertureRectangularUniform._metadata, AntennaModelApertureRectangularUniform._set_efficiency_metadata, value)
 
-    _get_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _get_use_backlobe_as_mainlobe_atten_method_offset,
+    _get_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _get_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
             "marshallers" : (agmarshall.VariantBoolArg,) }
     @property
-    def use_backlobe_as_mainlobe_atten(self) -> bool:
+    def use_backlobe_as_mainlobe_attenuation(self) -> bool:
         """Get or set the option for using the back lobe gain as a main lobe gain attenuation."""
-        return self._intf.get_property(AntennaModelApertureRectangularUniform._metadata, AntennaModelApertureRectangularUniform._get_use_backlobe_as_mainlobe_atten_metadata)
+        return self._intf.get_property(AntennaModelApertureRectangularUniform._metadata, AntennaModelApertureRectangularUniform._get_use_backlobe_as_mainlobe_attenuation_metadata)
 
-    _set_use_backlobe_as_mainlobe_atten_metadata = { "offset" : _set_use_backlobe_as_mainlobe_atten_method_offset,
+    _set_use_backlobe_as_mainlobe_attenuation_metadata = { "offset" : _set_use_backlobe_as_mainlobe_attenuation_method_offset,
             "arg_types" : (agcom.VARIANT_BOOL,),
             "marshallers" : (agmarshall.VariantBoolArg,) }
-    @use_backlobe_as_mainlobe_atten.setter
-    def use_backlobe_as_mainlobe_atten(self, value:bool) -> None:
-        return self._intf.set_property(AntennaModelApertureRectangularUniform._metadata, AntennaModelApertureRectangularUniform._set_use_backlobe_as_mainlobe_atten_metadata, value)
+    @use_backlobe_as_mainlobe_attenuation.setter
+    def use_backlobe_as_mainlobe_attenuation(self, value:bool) -> None:
+        return self._intf.set_property(AntennaModelApertureRectangularUniform._metadata, AntennaModelApertureRectangularUniform._set_use_backlobe_as_mainlobe_attenuation_metadata, value)
 
     _get_input_type_metadata = { "offset" : _get_input_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
@@ -105871,7 +108642,7 @@ class AntennaModelApertureRectangularUniform(IAntennaModel, IComponentInfo, IClo
     _property_names[mainlobe_gain] = "mainlobe_gain"
     _property_names[backlobe_gain] = "backlobe_gain"
     _property_names[efficiency] = "efficiency"
-    _property_names[use_backlobe_as_mainlobe_atten] = "use_backlobe_as_mainlobe_atten"
+    _property_names[use_backlobe_as_mainlobe_attenuation] = "use_backlobe_as_mainlobe_attenuation"
     _property_names[input_type] = "input_type"
     _property_names[x_dimension] = "x_dimension"
     _property_names[y_dimension] = "y_dimension"
@@ -105883,11 +108654,13 @@ class AntennaModelApertureRectangularUniform(IAntennaModel, IComponentInfo, IClo
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelApertureRectangularUniform)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -105895,12 +108668,12 @@ class AntennaModelApertureRectangularUniform(IAntennaModel, IComponentInfo, IClo
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelApertureRectangularUniform, [AntennaModelApertureRectangularUniform, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelApertureRectangularUniform, [AntennaModelApertureRectangularUniform, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5738695519410197195, 1615369575816854658), AntennaModelApertureRectangularUniform)
 agcls.AgTypeNameMap["AntennaModelApertureRectangularUniform"] = AntennaModelApertureRectangularUniform
 
-class AntennaModelRectangularPattern(IAntennaModel, IComponentInfo, ICloneable, SupportsDeleteCallback):
+class AntennaModelRectangularPattern(IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable, SupportsDeleteCallback):
     """Provide access to the properties and methods defining a rectangular pattern antenna model."""
 
     _num_methods = 7
@@ -105983,11 +108756,13 @@ class AntennaModelRectangularPattern(IAntennaModel, IComponentInfo, ICloneable, 
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AntennaModelRectangularPattern)
         IAntennaModel.__init__(self, source_object)
+        IAntennaFarFieldDataPatternSource.__init__(self, source_object)
         IComponentInfo.__init__(self, source_object)
         ICloneable.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAntennaModel._private_init(self, intf)
+        IAntennaFarFieldDataPatternSource._private_init(self, intf)
         IComponentInfo._private_init(self, intf)
         ICloneable._private_init(self, intf)
     def __eq__(self, other):
@@ -105995,7 +108770,7 @@ class AntennaModelRectangularPattern(IAntennaModel, IComponentInfo, ICloneable, 
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AntennaModelRectangularPattern, [AntennaModelRectangularPattern, IAntennaModel, IComponentInfo, ICloneable])
+        set_class_attribute(self, attrname, value, AntennaModelRectangularPattern, [AntennaModelRectangularPattern, IAntennaModel, IAntennaFarFieldDataPatternSource, IComponentInfo, ICloneable])
 
 agcls.AgClassCatalog.add_catalog_entry((5302717357804120518, 16330156724864900760), AntennaModelRectangularPattern)
 agcls.AgTypeNameMap["AntennaModelRectangularPattern"] = AntennaModelRectangularPattern
@@ -107265,7 +110040,7 @@ agcls.AgTypeNameMap["AntennaContourGraphics"] = AntennaContourGraphics
 class AntennaGraphics(SupportsDeleteCallback):
     """AntennaGraphics Interface for a antenna's 2D Graphics properties."""
 
-    _num_methods = 9
+    _num_methods = 10
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_show_method_offset = 1
     _set_show_method_offset = 2
@@ -107276,6 +110051,7 @@ class AntennaGraphics(SupportsDeleteCallback):
     _get_boresight_marker_style_method_offset = 7
     _set_boresight_marker_style_method_offset = 8
     _get_contour_graphics_method_offset = 9
+    _get_boresight_graphics_method_offset = 10
     _metadata = {
         "iid_data" : (4906271130824577180, 8340483946255948183),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -107352,11 +110128,20 @@ class AntennaGraphics(SupportsDeleteCallback):
         """Get the antenna contour graphics interface."""
         return self._intf.get_property(AntennaGraphics._metadata, AntennaGraphics._get_contour_graphics_metadata)
 
+    _get_boresight_graphics_metadata = { "offset" : _get_boresight_graphics_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceOutArg,) }
+    @property
+    def boresight_graphics(self) -> "BoresightGraphics":
+        """Get the 2D Boresight Graphics properties for the antenna."""
+        return self._intf.get_property(AntennaGraphics._metadata, AntennaGraphics._get_boresight_graphics_metadata)
+
     _property_names[show] = "show"
     _property_names[show_boresight] = "show_boresight"
     _property_names[boresight_color] = "boresight_color"
     _property_names[boresight_marker_style] = "boresight_marker_style"
     _property_names[contour_graphics] = "contour_graphics"
+    _property_names[boresight_graphics] = "boresight_graphics"
 
     def __init__(self, source_object=None):
         """Construct an object of type AntennaGraphics."""
@@ -108632,7 +111417,7 @@ class AntennaContourSpectralFluxDensity(IAntennaContour, SupportsDeleteCallback)
 agcls.AgClassCatalog.add_catalog_entry((5509973284204760823, 12853814531006280378), AntennaContourSpectralFluxDensity)
 agcls.AgTypeNameMap["AntennaContourSpectralFluxDensity"] = AntennaContourSpectralFluxDensity
 
-class Transmitter(ISTKObject, ILifetimeInformation, IDisplayTime, SupportsDeleteCallback):
+class Transmitter(ISTKObject, ILifetimeInformation, IDisplayTime, IAntennaVolumeGeneratorFactory, SupportsDeleteCallback):
     """
     Provide access to the properties and methods defining an Transmitter object.
 
@@ -108844,17 +111629,19 @@ class Transmitter(ISTKObject, ILifetimeInformation, IDisplayTime, SupportsDelete
         ISTKObject.__init__(self, source_object)
         ILifetimeInformation.__init__(self, source_object)
         IDisplayTime.__init__(self, source_object)
+        IAntennaVolumeGeneratorFactory.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         ISTKObject._private_init(self, intf)
         ILifetimeInformation._private_init(self, intf)
         IDisplayTime._private_init(self, intf)
+        IAntennaVolumeGeneratorFactory._private_init(self, intf)
     def __eq__(self, other):
         """Check equality of the underlying STK references."""
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, Transmitter, [Transmitter, ISTKObject, ILifetimeInformation, IDisplayTime])
+        set_class_attribute(self, attrname, value, Transmitter, [Transmitter, ISTKObject, ILifetimeInformation, IDisplayTime, IAntennaVolumeGeneratorFactory])
 
 agcls.AgClassCatalog.add_catalog_entry((4617783579043955893, 5256150276961495735), Transmitter)
 agcls.AgTypeNameMap["Transmitter"] = Transmitter
@@ -110457,7 +113244,7 @@ agcls.AgTypeNameMap["TransmitterGraphics3D"] = TransmitterGraphics3D
 class TransmitterGraphics(SupportsDeleteCallback):
     """TransmitterGraphics Interface for a transmitter's 2D Graphics properties."""
 
-    _num_methods = 9
+    _num_methods = 10
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_show_method_offset = 1
     _set_show_method_offset = 2
@@ -110468,6 +113255,7 @@ class TransmitterGraphics(SupportsDeleteCallback):
     _get_boresight_marker_style_method_offset = 7
     _set_boresight_marker_style_method_offset = 8
     _get_contour_graphics_method_offset = 9
+    _get_boresight_graphics_method_offset = 10
     _metadata = {
         "iid_data" : (4755500782088360478, 4745347430195703464),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -110544,11 +113332,20 @@ class TransmitterGraphics(SupportsDeleteCallback):
         """Get the transmitter's antenna contour graphics interface."""
         return self._intf.get_property(TransmitterGraphics._metadata, TransmitterGraphics._get_contour_graphics_metadata)
 
+    _get_boresight_graphics_metadata = { "offset" : _get_boresight_graphics_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceOutArg,) }
+    @property
+    def boresight_graphics(self) -> "BoresightGraphics":
+        """Get the 2D Boresight Graphics properties for the transmitter."""
+        return self._intf.get_property(TransmitterGraphics._metadata, TransmitterGraphics._get_boresight_graphics_metadata)
+
     _property_names[show] = "show"
     _property_names[show_boresight] = "show_boresight"
     _property_names[boresight_color] = "boresight_color"
     _property_names[boresight_marker_style] = "boresight_marker_style"
     _property_names[contour_graphics] = "contour_graphics"
+    _property_names[boresight_graphics] = "boresight_graphics"
 
     def __init__(self, source_object=None):
         """Construct an object of type TransmitterGraphics."""
@@ -110566,7 +113363,7 @@ class TransmitterGraphics(SupportsDeleteCallback):
 agcls.AgClassCatalog.add_catalog_entry((5393472777552647421, 109387659827712929), TransmitterGraphics)
 agcls.AgTypeNameMap["TransmitterGraphics"] = TransmitterGraphics
 
-class Receiver(ISTKObject, ILifetimeInformation, IDisplayTime, SupportsDeleteCallback):
+class Receiver(ISTKObject, ILifetimeInformation, IDisplayTime, IAntennaVolumeGeneratorFactory, SupportsDeleteCallback):
     """
     Provide access to the properties and methods defining an Receiver object.
 
@@ -110783,17 +113580,19 @@ class Receiver(ISTKObject, ILifetimeInformation, IDisplayTime, SupportsDeleteCal
         ISTKObject.__init__(self, source_object)
         ILifetimeInformation.__init__(self, source_object)
         IDisplayTime.__init__(self, source_object)
+        IAntennaVolumeGeneratorFactory.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         ISTKObject._private_init(self, intf)
         ILifetimeInformation._private_init(self, intf)
         IDisplayTime._private_init(self, intf)
+        IAntennaVolumeGeneratorFactory._private_init(self, intf)
     def __eq__(self, other):
         """Check equality of the underlying STK references."""
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, Receiver, [Receiver, ISTKObject, ILifetimeInformation, IDisplayTime])
+        set_class_attribute(self, attrname, value, Receiver, [Receiver, ISTKObject, ILifetimeInformation, IDisplayTime, IAntennaVolumeGeneratorFactory])
 
 agcls.AgClassCatalog.add_catalog_entry((5121689050818890003, 10802636483523707813), Receiver)
 agcls.AgTypeNameMap["Receiver"] = Receiver
@@ -112867,7 +115666,7 @@ agcls.AgTypeNameMap["ReceiverGraphics3D"] = ReceiverGraphics3D
 class ReceiverGraphics(SupportsDeleteCallback):
     """ReceiverGraphics Interface for a receiver's 2D Graphics properties."""
 
-    _num_methods = 9
+    _num_methods = 10
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_show_method_offset = 1
     _set_show_method_offset = 2
@@ -112878,6 +115677,7 @@ class ReceiverGraphics(SupportsDeleteCallback):
     _get_boresight_marker_style_method_offset = 7
     _set_boresight_marker_style_method_offset = 8
     _get_contour_graphics_method_offset = 9
+    _get_boresight_graphics_method_offset = 10
     _metadata = {
         "iid_data" : (5363890019728614098, 10761702586599144116),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -112954,11 +115754,20 @@ class ReceiverGraphics(SupportsDeleteCallback):
         """Get the receiver's antenna contour graphics interface."""
         return self._intf.get_property(ReceiverGraphics._metadata, ReceiverGraphics._get_contour_graphics_metadata)
 
+    _get_boresight_graphics_metadata = { "offset" : _get_boresight_graphics_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceOutArg,) }
+    @property
+    def boresight_graphics(self) -> "BoresightGraphics":
+        """Get the 2D Boresight Graphics properties for the receiver."""
+        return self._intf.get_property(ReceiverGraphics._metadata, ReceiverGraphics._get_boresight_graphics_metadata)
+
     _property_names[show] = "show"
     _property_names[show_boresight] = "show_boresight"
     _property_names[boresight_color] = "boresight_color"
     _property_names[boresight_marker_style] = "boresight_marker_style"
     _property_names[contour_graphics] = "contour_graphics"
+    _property_names[boresight_graphics] = "boresight_graphics"
 
     def __init__(self, source_object=None):
         """Construct an object of type ReceiverGraphics."""
@@ -113855,7 +116664,7 @@ class WaveformSelectionStrategyRangeLimits(IWaveformSelectionStrategy, SupportsD
 agcls.AgClassCatalog.add_catalog_entry((5668680130009891033, 3997245144345656486), WaveformSelectionStrategyRangeLimits)
 agcls.AgTypeNameMap["WaveformSelectionStrategyRangeLimits"] = WaveformSelectionStrategyRangeLimits
 
-class Radar(ISTKObject, ILifetimeInformation, SupportsDeleteCallback):
+class Radar(ISTKObject, ILifetimeInformation, IAntennaVolumeGeneratorFactory, SupportsDeleteCallback):
     """Provide access to the properties and methods defining an Radar object."""
 
     _num_methods = 12
@@ -113989,16 +116798,18 @@ class Radar(ISTKObject, ILifetimeInformation, SupportsDeleteCallback):
         initialize_from_source_object(self, source_object, Radar)
         ISTKObject.__init__(self, source_object)
         ILifetimeInformation.__init__(self, source_object)
+        IAntennaVolumeGeneratorFactory.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         ISTKObject._private_init(self, intf)
         ILifetimeInformation._private_init(self, intf)
+        IAntennaVolumeGeneratorFactory._private_init(self, intf)
     def __eq__(self, other):
         """Check equality of the underlying STK references."""
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, Radar, [Radar, ISTKObject, ILifetimeInformation])
+        set_class_attribute(self, attrname, value, Radar, [Radar, ISTKObject, ILifetimeInformation, IAntennaVolumeGeneratorFactory])
 
 agcls.AgClassCatalog.add_catalog_entry((4889215404414092995, 14613625265981620396), Radar)
 agcls.AgTypeNameMap["Radar"] = Radar
@@ -114517,7 +117328,7 @@ agcls.AgTypeNameMap["RadarGraphics3D"] = RadarGraphics3D
 class RadarGraphics(SupportsDeleteCallback):
     """RadarGraphics Interface for a radar's 2D Graphics properties."""
 
-    _num_methods = 11
+    _num_methods = 12
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_show_method_offset = 1
     _set_show_method_offset = 2
@@ -114530,6 +117341,7 @@ class RadarGraphics(SupportsDeleteCallback):
     _get_contour_graphics_method_offset = 9
     _get_access_method_offset = 10
     _get_multipath_method_offset = 11
+    _get_boresight_graphics_method_offset = 12
     _metadata = {
         "iid_data" : (5633231305775776364, 411039162159242393),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -114622,6 +117434,14 @@ class RadarGraphics(SupportsDeleteCallback):
         """Get the radar's multipath graphics interface."""
         return self._intf.get_property(RadarGraphics._metadata, RadarGraphics._get_multipath_metadata)
 
+    _get_boresight_graphics_metadata = { "offset" : _get_boresight_graphics_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceOutArg,) }
+    @property
+    def boresight_graphics(self) -> "BoresightGraphics":
+        """Get the 2D Boresight Graphics properties for the radar."""
+        return self._intf.get_property(RadarGraphics._metadata, RadarGraphics._get_boresight_graphics_metadata)
+
     _property_names[show] = "show"
     _property_names[show_boresight] = "show_boresight"
     _property_names[boresight_color] = "boresight_color"
@@ -114629,6 +117449,7 @@ class RadarGraphics(SupportsDeleteCallback):
     _property_names[contour_graphics] = "contour_graphics"
     _property_names[access] = "access"
     _property_names[multipath] = "multipath"
+    _property_names[boresight_graphics] = "boresight_graphics"
 
     def __init__(self, source_object=None):
         """Construct an object of type RadarGraphics."""
@@ -131098,7 +133919,7 @@ agcls.AgTypeNameMap["VolumetricExternalFile"] = VolumetricExternalFile
 class VolumetricAnalysisInterval(SupportsDeleteCallback):
     """VolumetricAnalysisInterval Interface for volume analysis interval."""
 
-    _num_methods = 10
+    _num_methods = 12
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_analysis_interval_method_offset = 1
     _set_analysis_interval_method_offset = 2
@@ -131110,6 +133931,8 @@ class VolumetricAnalysisInterval(SupportsDeleteCallback):
     _set_step_size_method_offset = 8
     _get_available_analysis_intervals_method_offset = 9
     _get_available_times_from_time_array_method_offset = 10
+    _get_step_size2_method_offset = 11
+    _set_step_size2_method_offset = 12
     _metadata = {
         "iid_data" : (5193131356806059047, 17225439931106823315),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -131168,7 +133991,7 @@ class VolumetricAnalysisInterval(SupportsDeleteCallback):
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def step_size(self) -> float:
-        """Get or set the step size."""
+        """Do not use this property, as it is deprecated. Gets or sets the step size. Value is in seconds."""
         return self._intf.get_property(VolumetricAnalysisInterval._metadata, VolumetricAnalysisInterval._get_step_size_metadata)
 
     _set_step_size_metadata = { "offset" : _set_step_size_method_offset,
@@ -131194,12 +134017,28 @@ class VolumetricAnalysisInterval(SupportsDeleteCallback):
         """Get the available times from time array."""
         return self._intf.get_property(VolumetricAnalysisInterval._metadata, VolumetricAnalysisInterval._get_available_times_from_time_array_metadata)
 
+    _get_step_size2_metadata = { "offset" : _get_step_size2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def step_size2(self) -> float:
+        """Get or set the step size. Uses Time Dimension."""
+        return self._intf.get_property(VolumetricAnalysisInterval._metadata, VolumetricAnalysisInterval._get_step_size2_metadata)
+
+    _set_step_size2_metadata = { "offset" : _set_step_size2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @step_size2.setter
+    def step_size2(self, value:float) -> None:
+        return self._intf.set_property(VolumetricAnalysisInterval._metadata, VolumetricAnalysisInterval._set_step_size2_metadata, value)
+
     _property_names[analysis_interval] = "analysis_interval"
     _property_names[evaluation_of_spatial_calculation_type] = "evaluation_of_spatial_calculation_type"
     _property_names[time_array] = "time_array"
     _property_names[step_size] = "step_size"
     _property_names[available_analysis_intervals] = "available_analysis_intervals"
     _property_names[available_times_from_time_array] = "available_times_from_time_array"
+    _property_names[step_size2] = "step_size2"
 
     def __init__(self, source_object=None):
         """Construct an object of type VolumetricAnalysisInterval."""
@@ -134429,17 +137268,17 @@ class DirectionProviderObject(IDirectionProvider, SupportsDeleteCallback):
 
     _get_target_selection_method_type_metadata = { "offset" : _get_target_selection_method_type_method_offset,
             "arg_types" : (POINTER(agcom.LONG),),
-            "marshallers" : (agmarshall.EnumArg(TargetSelectionMethod),) }
+            "marshallers" : (agmarshall.EnumArg(TargetSelectionMethodType),) }
     @property
-    def target_selection_method_type(self) -> "TargetSelectionMethod":
+    def target_selection_method_type(self) -> "TargetSelectionMethodType":
         """Get or set the method type used to determine which targets are selected for steering."""
         return self._intf.get_property(DirectionProviderObject._metadata, DirectionProviderObject._get_target_selection_method_type_metadata)
 
     _set_target_selection_method_type_metadata = { "offset" : _set_target_selection_method_type_method_offset,
             "arg_types" : (agcom.LONG,),
-            "marshallers" : (agmarshall.EnumArg(TargetSelectionMethod),) }
+            "marshallers" : (agmarshall.EnumArg(TargetSelectionMethodType),) }
     @target_selection_method_type.setter
-    def target_selection_method_type(self, value:"TargetSelectionMethod") -> None:
+    def target_selection_method_type(self, value:"TargetSelectionMethodType") -> None:
         return self._intf.set_property(DirectionProviderObject._metadata, DirectionProviderObject._set_target_selection_method_type_metadata, value)
 
     _get_target_selection_method_metadata = { "offset" : _get_target_selection_method_method_offset,
@@ -134817,7 +137656,7 @@ agcls.AgTypeNameMap["ElementCollection"] = ElementCollection
 class KeyValueCollection(SupportsDeleteCallback):
     """A collection of keys and values associated with the keys."""
 
-    _num_methods = 10
+    _num_methods = 14
     _vtable_offset = IDispatch._vtable_offset + IDispatch._num_methods
     _get_count_method_offset = 1
     _item_method_offset = 2
@@ -134829,6 +137668,10 @@ class KeyValueCollection(SupportsDeleteCallback):
     _get_keys_method_offset = 8
     _get_read_only_method_offset = 9
     _set_read_only_method_offset = 10
+    _modify_key_by_name_method_offset = 11
+    _modify_key_by_index_method_offset = 12
+    _modify_value_by_index_method_offset = 13
+    _remove_by_index_method_offset = 14
     _metadata = {
         "iid_data" : (4847253288662636419, 5417603800378444183),
         "vtable_reference" : IDispatch._vtable_offset + IDispatch._num_methods - 1,
@@ -134898,7 +137741,7 @@ class KeyValueCollection(SupportsDeleteCallback):
             "arg_types" : (agcom.BSTR, agcom.BSTR,),
             "marshallers" : (agmarshall.BStrArg, agmarshall.BStrArg,) }
     def set(self, key:str, value:str) -> None:
-        """Set the value associated with specified key."""
+        """Set or modify the value associated with specified key."""
         return self._intf.invoke(KeyValueCollection._metadata, KeyValueCollection._set_metadata, key, value)
 
     _get_keys_metadata = { "offset" : _get_keys_method_offset,
@@ -134922,6 +137765,34 @@ class KeyValueCollection(SupportsDeleteCallback):
     def set_read_only(self, key:str, is_read_only:bool) -> None:
         """Given a key, sets read-only flag."""
         return self._intf.invoke(KeyValueCollection._metadata, KeyValueCollection._set_read_only_metadata, key, is_read_only)
+
+    _modify_key_by_name_metadata = { "offset" : _modify_key_by_name_method_offset,
+            "arg_types" : (agcom.BSTR, agcom.BSTR,),
+            "marshallers" : (agmarshall.BStrArg, agmarshall.BStrArg,) }
+    def modify_key_by_name(self, key:str, new_key:str) -> None:
+        """Replace the specified key with a new one."""
+        return self._intf.invoke(KeyValueCollection._metadata, KeyValueCollection._modify_key_by_name_metadata, key, new_key)
+
+    _modify_key_by_index_metadata = { "offset" : _modify_key_by_index_method_offset,
+            "arg_types" : (agcom.LONG, agcom.BSTR,),
+            "marshallers" : (agmarshall.LongArg, agmarshall.BStrArg,) }
+    def modify_key_by_index(self, index:int, new_key:str) -> None:
+        """Replace the key at the specified index."""
+        return self._intf.invoke(KeyValueCollection._metadata, KeyValueCollection._modify_key_by_index_metadata, index, new_key)
+
+    _modify_value_by_index_metadata = { "offset" : _modify_value_by_index_method_offset,
+            "arg_types" : (agcom.LONG, agcom.BSTR,),
+            "marshallers" : (agmarshall.LongArg, agmarshall.BStrArg,) }
+    def modify_value_by_index(self, index:int, new_value:str) -> None:
+        """Replace the value at the specified index."""
+        return self._intf.invoke(KeyValueCollection._metadata, KeyValueCollection._modify_value_by_index_metadata, index, new_value)
+
+    _remove_by_index_metadata = { "offset" : _remove_by_index_method_offset,
+            "arg_types" : (agcom.LONG,),
+            "marshallers" : (agmarshall.LongArg,) }
+    def remove_by_index(self, index:int) -> None:
+        """Remove the element at the specified index."""
+        return self._intf.invoke(KeyValueCollection._metadata, KeyValueCollection._remove_by_index_metadata, index)
 
     __getitem__ = item
 
@@ -135508,7 +138379,7 @@ class SensorPointingSchedule(ISensorPointing, SupportsDeleteCallback):
 agcls.AgClassCatalog.add_catalog_entry((5420550820288139397, 9333486091785413506), SensorPointingSchedule)
 agcls.AgTypeNameMap["SensorPointingSchedule"] = SensorPointingSchedule
 
-class AccessConstraintAnalysisWorkbenchCollection(IAccessConstraint, SupportsDeleteCallback):
+class AccessConstraintAnalysisWorkbenchCollection(IAccessConstraint, IAccessConstraint2, SupportsDeleteCallback):
     """AccessConstraintAnalysisWorkbenchCollection used to access angle, vector and condition constraint List interface."""
 
     _num_methods = 8
@@ -135611,20 +138482,22 @@ class AccessConstraintAnalysisWorkbenchCollection(IAccessConstraint, SupportsDel
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AccessConstraintAnalysisWorkbenchCollection)
         IAccessConstraint.__init__(self, source_object)
+        IAccessConstraint2.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAccessConstraint._private_init(self, intf)
+        IAccessConstraint2._private_init(self, intf)
     def __eq__(self, other):
         """Check equality of the underlying STK references."""
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AccessConstraintAnalysisWorkbenchCollection, [AccessConstraintAnalysisWorkbenchCollection, IAccessConstraint])
+        set_class_attribute(self, attrname, value, AccessConstraintAnalysisWorkbenchCollection, [AccessConstraintAnalysisWorkbenchCollection, IAccessConstraint, IAccessConstraint2])
 
 agcls.AgClassCatalog.add_catalog_entry((5684597072704726644, 7520169430275021749), AccessConstraintAnalysisWorkbenchCollection)
 agcls.AgTypeNameMap["AccessConstraintAnalysisWorkbenchCollection"] = AccessConstraintAnalysisWorkbenchCollection
 
-class AccessConstraintAnalysisWorkbench(IAccessConstraint, SupportsDeleteCallback):
+class AccessConstraintAnalysisWorkbench(IAccessConstraint, IAccessConstraint2, SupportsDeleteCallback):
     """Access Constraint used for Analysis Workbench Constraints."""
 
     _num_methods = 9
@@ -135725,15 +138598,17 @@ class AccessConstraintAnalysisWorkbench(IAccessConstraint, SupportsDeleteCallbac
         SupportsDeleteCallback.__init__(self)
         initialize_from_source_object(self, source_object, AccessConstraintAnalysisWorkbench)
         IAccessConstraint.__init__(self, source_object)
+        IAccessConstraint2.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
         IAccessConstraint._private_init(self, intf)
+        IAccessConstraint2._private_init(self, intf)
     def __eq__(self, other):
         """Check equality of the underlying STK references."""
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, AccessConstraintAnalysisWorkbench, [AccessConstraintAnalysisWorkbench, IAccessConstraint])
+        set_class_attribute(self, attrname, value, AccessConstraintAnalysisWorkbench, [AccessConstraintAnalysisWorkbench, IAccessConstraint, IAccessConstraint2])
 
 agcls.AgClassCatalog.add_catalog_entry((4815680230865124725, 14522505413422853514), AccessConstraintAnalysisWorkbench)
 agcls.AgTypeNameMap["AccessConstraintAnalysisWorkbench"] = AccessConstraintAnalysisWorkbench
@@ -139099,12 +141974,16 @@ agcls.AgTypeNameMap["VehicleEOIR"] = VehicleEOIR
 class ChainAnalysisOptions(SupportsDeleteCallback):
     """Contains Chain analysis options for an object when used to compute optimal strands for a chain."""
 
-    _num_methods = 4
+    _num_methods = 8
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_processing_delay_time_method_offset = 1
     _set_processing_delay_time_method_offset = 2
     _get_data_rate_method_offset = 3
     _set_data_rate_method_offset = 4
+    _get_processing_delay_time2_method_offset = 5
+    _set_processing_delay_time2_method_offset = 6
+    _get_data_rate2_method_offset = 7
+    _set_data_rate2_method_offset = 8
     _metadata = {
         "iid_data" : (5259400419325245020, 7457934201974644623),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -139118,7 +141997,7 @@ class ChainAnalysisOptions(SupportsDeleteCallback):
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def processing_delay_time(self) -> float:
-        """The processing delay time used for this object when computing optimal strands."""
+        """Do not use this property, as it is deprecated. The processing delay time used for this object when computing optimal strands. Value is in seconds."""
         return self._intf.get_property(ChainAnalysisOptions._metadata, ChainAnalysisOptions._get_processing_delay_time_metadata)
 
     _set_processing_delay_time_metadata = { "offset" : _set_processing_delay_time_method_offset,
@@ -139133,7 +142012,7 @@ class ChainAnalysisOptions(SupportsDeleteCallback):
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def data_rate(self) -> float:
-        """The data rate used for this object when computing optimal strands."""
+        """Do not use this property, as it is deprecated. The data rate used for this object when computing optimal strands. Value is in bits/sec."""
         return self._intf.get_property(ChainAnalysisOptions._metadata, ChainAnalysisOptions._get_data_rate_metadata)
 
     _set_data_rate_metadata = { "offset" : _set_data_rate_method_offset,
@@ -139143,8 +142022,40 @@ class ChainAnalysisOptions(SupportsDeleteCallback):
     def data_rate(self, data_rate:float) -> None:
         return self._intf.set_property(ChainAnalysisOptions._metadata, ChainAnalysisOptions._set_data_rate_metadata, data_rate)
 
+    _get_processing_delay_time2_metadata = { "offset" : _get_processing_delay_time2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def processing_delay_time2(self) -> float:
+        """The processing delay time used for this object when computing optimal strands. Uses Time Dimension."""
+        return self._intf.get_property(ChainAnalysisOptions._metadata, ChainAnalysisOptions._get_processing_delay_time2_metadata)
+
+    _set_processing_delay_time2_metadata = { "offset" : _set_processing_delay_time2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @processing_delay_time2.setter
+    def processing_delay_time2(self, processing_delay_time:float) -> None:
+        return self._intf.set_property(ChainAnalysisOptions._metadata, ChainAnalysisOptions._set_processing_delay_time2_metadata, processing_delay_time)
+
+    _get_data_rate2_metadata = { "offset" : _get_data_rate2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def data_rate2(self) -> float:
+        """The data rate used for this object when computing optimal strands. Uses DataRate Dimension."""
+        return self._intf.get_property(ChainAnalysisOptions._metadata, ChainAnalysisOptions._get_data_rate2_metadata)
+
+    _set_data_rate2_metadata = { "offset" : _set_data_rate2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @data_rate2.setter
+    def data_rate2(self, data_rate:float) -> None:
+        return self._intf.set_property(ChainAnalysisOptions._metadata, ChainAnalysisOptions._set_data_rate2_metadata, data_rate)
+
     _property_names[processing_delay_time] = "processing_delay_time"
     _property_names[data_rate] = "data_rate"
+    _property_names[processing_delay_time2] = "processing_delay_time2"
+    _property_names[data_rate2] = "data_rate2"
 
     def __init__(self, source_object=None):
         """Construct an object of type ChainAnalysisOptions."""
@@ -139161,3 +142072,1401 @@ class ChainAnalysisOptions(SupportsDeleteCallback):
 
 agcls.AgClassCatalog.add_catalog_entry((4994094206187719470, 13331333896534157245), ChainAnalysisOptions)
 agcls.AgTypeNameMap["ChainAnalysisOptions"] = ChainAnalysisOptions
+
+class STKPreferencesDataServices(SupportsDeleteCallback):
+    """Data services settings."""
+
+    _num_methods = 5
+    _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
+    _get_standard_object_data_services_method_offset = 1
+    _get_cesium_ion_configurations_method_offset = 2
+    _get_google_maps_method_offset = 3
+    _get_minerva_method_offset = 4
+    _get_terrain_server_method_offset = 5
+    _metadata = {
+        "iid_data" : (5513598176969416821, 15234450731090558641),
+        "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
+    }
+    _property_names = {}
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, STKPreferencesDataServices)
+
+    _get_standard_object_data_services_metadata = { "offset" : _get_standard_object_data_services_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceOutArg,) }
+    @property
+    def standard_object_data_services(self) -> "STKPreferencesStandardObjectDataServicesCollection":
+        """Get the collection of standard data objects."""
+        return self._intf.get_property(STKPreferencesDataServices._metadata, STKPreferencesDataServices._get_standard_object_data_services_metadata)
+
+    _get_cesium_ion_configurations_metadata = { "offset" : _get_cesium_ion_configurations_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceOutArg,) }
+    @property
+    def cesium_ion_configurations(self) -> "STKPreferencesCesiumIonConfigurationsCollection":
+        """Get the collection of Cesium ion objects."""
+        return self._intf.get_property(STKPreferencesDataServices._metadata, STKPreferencesDataServices._get_cesium_ion_configurations_metadata)
+
+    _get_google_maps_metadata = { "offset" : _get_google_maps_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceOutArg,) }
+    @property
+    def google_maps(self) -> "STKPreferencesGoogleMaps":
+        """Configures STK data services Google Maps preferences."""
+        return self._intf.get_property(STKPreferencesDataServices._metadata, STKPreferencesDataServices._get_google_maps_metadata)
+
+    _get_minerva_metadata = { "offset" : _get_minerva_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceOutArg,) }
+    @property
+    def minerva(self) -> "STKPreferencesMinerva":
+        """Configures STK data services Minerva preferences."""
+        return self._intf.get_property(STKPreferencesDataServices._metadata, STKPreferencesDataServices._get_minerva_metadata)
+
+    _get_terrain_server_metadata = { "offset" : _get_terrain_server_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceOutArg,) }
+    @property
+    def terrain_server(self) -> "STKPreferencesTerrainServer":
+        """Configures STK data services Terrain Server preferences."""
+        return self._intf.get_property(STKPreferencesDataServices._metadata, STKPreferencesDataServices._get_terrain_server_metadata)
+
+    _property_names[standard_object_data_services] = "standard_object_data_services"
+    _property_names[cesium_ion_configurations] = "cesium_ion_configurations"
+    _property_names[google_maps] = "google_maps"
+    _property_names[minerva] = "minerva"
+    _property_names[terrain_server] = "terrain_server"
+
+    def __init__(self, source_object=None):
+        """Construct an object of type STKPreferencesDataServices."""
+        SupportsDeleteCallback.__init__(self)
+        initialize_from_source_object(self, source_object, STKPreferencesDataServices)
+    def _private_init(self, intf:InterfaceProxy):
+        self.__dict__["_intf"] = intf
+    def __eq__(self, other):
+        """Check equality of the underlying STK references."""
+        return agcls.compare_com_objects(self, other)
+    def __setattr__(self, attrname, value):
+        """Attempt to assign an attribute."""
+        set_class_attribute(self, attrname, value, STKPreferencesDataServices, [STKPreferencesDataServices, ])
+
+agcls.AgClassCatalog.add_catalog_entry((4701443442966374246, 8111275170254522765), STKPreferencesDataServices)
+agcls.AgTypeNameMap["STKPreferencesDataServices"] = STKPreferencesDataServices
+
+class STKPreferencesTerrainServer(SupportsDeleteCallback):
+    """Terrain server settings."""
+
+    _num_methods = 8
+    _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
+    _get_terrain_server_method_offset = 1
+    _set_terrain_server_method_offset = 2
+    _get_server_url_method_offset = 3
+    _set_server_url_method_offset = 4
+    _get_tileset_method_offset = 5
+    _set_tileset_method_offset = 6
+    _get_available_terrain_servers_method_offset = 7
+    _get_available_tilesets_method_offset = 8
+    _metadata = {
+        "iid_data" : (5081446677628033936, 5101706241658756480),
+        "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
+    }
+    _property_names = {}
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, STKPreferencesTerrainServer)
+
+    _get_terrain_server_metadata = { "offset" : _get_terrain_server_method_offset,
+            "arg_types" : (POINTER(agcom.BSTR),),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @property
+    def terrain_server(self) -> str:
+        """Get or set terrain server end point source."""
+        return self._intf.get_property(STKPreferencesTerrainServer._metadata, STKPreferencesTerrainServer._get_terrain_server_metadata)
+
+    _set_terrain_server_metadata = { "offset" : _set_terrain_server_method_offset,
+            "arg_types" : (agcom.BSTR,),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @terrain_server.setter
+    def terrain_server(self, value:str) -> None:
+        """Get or set terrain server end point source."""
+        return self._intf.set_property(STKPreferencesTerrainServer._metadata, STKPreferencesTerrainServer._set_terrain_server_metadata, value)
+
+    _get_server_url_metadata = { "offset" : _get_server_url_method_offset,
+            "arg_types" : (POINTER(agcom.BSTR),),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @property
+    def server_url(self) -> str:
+        """Get or set terrain server end point."""
+        return self._intf.get_property(STKPreferencesTerrainServer._metadata, STKPreferencesTerrainServer._get_server_url_metadata)
+
+    _set_server_url_metadata = { "offset" : _set_server_url_method_offset,
+            "arg_types" : (agcom.BSTR,),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @server_url.setter
+    def server_url(self, value:str) -> None:
+        """Get or set terrain server end point."""
+        return self._intf.set_property(STKPreferencesTerrainServer._metadata, STKPreferencesTerrainServer._set_server_url_metadata, value)
+
+    _get_tileset_metadata = { "offset" : _get_tileset_method_offset,
+            "arg_types" : (POINTER(agcom.BSTR),),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @property
+    def tileset(self) -> str:
+        """Get or set terrain tileset."""
+        return self._intf.get_property(STKPreferencesTerrainServer._metadata, STKPreferencesTerrainServer._get_tileset_metadata)
+
+    _set_tileset_metadata = { "offset" : _set_tileset_method_offset,
+            "arg_types" : (agcom.BSTR,),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @tileset.setter
+    def tileset(self, value:str) -> None:
+        """Get or set terrain tileset."""
+        return self._intf.set_property(STKPreferencesTerrainServer._metadata, STKPreferencesTerrainServer._set_tileset_metadata, value)
+
+    _get_available_terrain_servers_metadata = { "offset" : _get_available_terrain_servers_method_offset,
+            "arg_types" : (POINTER(agcom.LPSAFEARRAY),),
+            "marshallers" : (agmarshall.LPSafearrayArg,) }
+    @property
+    def available_terrain_servers(self) -> list:
+        """List of terrain server end points."""
+        return self._intf.get_property(STKPreferencesTerrainServer._metadata, STKPreferencesTerrainServer._get_available_terrain_servers_metadata)
+
+    _get_available_tilesets_metadata = { "offset" : _get_available_tilesets_method_offset,
+            "arg_types" : (POINTER(agcom.LPSAFEARRAY),),
+            "marshallers" : (agmarshall.LPSafearrayArg,) }
+    @property
+    def available_tilesets(self) -> list:
+        """List of available terrain tileset"""
+        return self._intf.get_property(STKPreferencesTerrainServer._metadata, STKPreferencesTerrainServer._get_available_tilesets_metadata)
+
+    _property_names[terrain_server] = "terrain_server"
+    _property_names[server_url] = "server_url"
+    _property_names[tileset] = "tileset"
+    _property_names[available_terrain_servers] = "available_terrain_servers"
+    _property_names[available_tilesets] = "available_tilesets"
+
+    def __init__(self, source_object=None):
+        """Construct an object of type STKPreferencesTerrainServer."""
+        SupportsDeleteCallback.__init__(self)
+        initialize_from_source_object(self, source_object, STKPreferencesTerrainServer)
+    def _private_init(self, intf:InterfaceProxy):
+        self.__dict__["_intf"] = intf
+    def __eq__(self, other):
+        """Check equality of the underlying STK references."""
+        return agcls.compare_com_objects(self, other)
+    def __setattr__(self, attrname, value):
+        """Attempt to assign an attribute."""
+        set_class_attribute(self, attrname, value, STKPreferencesTerrainServer, [STKPreferencesTerrainServer, ])
+
+agcls.AgClassCatalog.add_catalog_entry((5096000596426115141, 2793573708296389041), STKPreferencesTerrainServer)
+agcls.AgTypeNameMap["STKPreferencesTerrainServer"] = STKPreferencesTerrainServer
+
+class STKPreferencesStandardObjectDataService(SupportsDeleteCallback):
+    """STKPreferencesStandardObjectDataService Interface for defining the individual standard object data properties."""
+
+    _num_methods = 11
+    _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
+    _get_name_method_offset = 1
+    _set_name_method_offset = 2
+    _get_description_method_offset = 3
+    _set_description_method_offset = 4
+    _get_scheme_method_offset = 5
+    _get_port_method_offset = 6
+    _get_host_method_offset = 7
+    _get_path_method_offset = 8
+    _get_is_active_method_offset = 9
+    _set_is_active_method_offset = 10
+    _set_standard_object_connection_info_method_offset = 11
+    _metadata = {
+        "iid_data" : (5357208836733884028, 9295479054699914384),
+        "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
+    }
+    _property_names = {}
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, STKPreferencesStandardObjectDataService)
+
+    _get_name_metadata = { "offset" : _get_name_method_offset,
+            "arg_types" : (POINTER(agcom.BSTR),),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @property
+    def name(self) -> str:
+        """Get or set service name."""
+        return self._intf.get_property(STKPreferencesStandardObjectDataService._metadata, STKPreferencesStandardObjectDataService._get_name_metadata)
+
+    _set_name_metadata = { "offset" : _set_name_method_offset,
+            "arg_types" : (agcom.BSTR,),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @name.setter
+    def name(self, value:str) -> None:
+        return self._intf.set_property(STKPreferencesStandardObjectDataService._metadata, STKPreferencesStandardObjectDataService._set_name_metadata, value)
+
+    _get_description_metadata = { "offset" : _get_description_method_offset,
+            "arg_types" : (POINTER(agcom.BSTR),),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @property
+    def description(self) -> str:
+        """Get or set service description."""
+        return self._intf.get_property(STKPreferencesStandardObjectDataService._metadata, STKPreferencesStandardObjectDataService._get_description_metadata)
+
+    _set_description_metadata = { "offset" : _set_description_method_offset,
+            "arg_types" : (agcom.BSTR,),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @description.setter
+    def description(self, value:str) -> None:
+        return self._intf.set_property(STKPreferencesStandardObjectDataService._metadata, STKPreferencesStandardObjectDataService._set_description_metadata, value)
+
+    _get_scheme_metadata = { "offset" : _get_scheme_method_offset,
+            "arg_types" : (POINTER(agcom.BSTR),),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @property
+    def scheme(self) -> str:
+        """Get service Scheme."""
+        return self._intf.get_property(STKPreferencesStandardObjectDataService._metadata, STKPreferencesStandardObjectDataService._get_scheme_metadata)
+
+    _get_port_metadata = { "offset" : _get_port_method_offset,
+            "arg_types" : (POINTER(agcom.LONG),),
+            "marshallers" : (agmarshall.LongArg,) }
+    @property
+    def port(self) -> int:
+        """Get service port."""
+        return self._intf.get_property(STKPreferencesStandardObjectDataService._metadata, STKPreferencesStandardObjectDataService._get_port_metadata)
+
+    _get_host_metadata = { "offset" : _get_host_method_offset,
+            "arg_types" : (POINTER(agcom.BSTR),),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @property
+    def host(self) -> str:
+        """Get service host."""
+        return self._intf.get_property(STKPreferencesStandardObjectDataService._metadata, STKPreferencesStandardObjectDataService._get_host_metadata)
+
+    _get_path_metadata = { "offset" : _get_path_method_offset,
+            "arg_types" : (POINTER(agcom.BSTR),),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @property
+    def path(self) -> str:
+        """Get service path."""
+        return self._intf.get_property(STKPreferencesStandardObjectDataService._metadata, STKPreferencesStandardObjectDataService._get_path_metadata)
+
+    _get_is_active_metadata = { "offset" : _get_is_active_method_offset,
+            "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @property
+    def is_active(self) -> bool:
+        """Enable/disable service active status."""
+        return self._intf.get_property(STKPreferencesStandardObjectDataService._metadata, STKPreferencesStandardObjectDataService._get_is_active_metadata)
+
+    _set_is_active_metadata = { "offset" : _set_is_active_method_offset,
+            "arg_types" : (agcom.VARIANT_BOOL,),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @is_active.setter
+    def is_active(self, value:bool) -> None:
+        """Enable/disable service active status."""
+        return self._intf.set_property(STKPreferencesStandardObjectDataService._metadata, STKPreferencesStandardObjectDataService._set_is_active_metadata, value)
+
+    _set_standard_object_connection_info_metadata = { "offset" : _set_standard_object_connection_info_method_offset,
+            "arg_types" : (agcom.BSTR, agcom.LONG, agcom.BSTR, agcom.BSTR,),
+            "marshallers" : (agmarshall.BStrArg, agmarshall.LongArg, agmarshall.BStrArg, agmarshall.BStrArg,) }
+    def set_standard_object_connection_info(self, scheme:str, port:int, host:str, path:str) -> None:
+        """Set the Standard Object Data connection info."""
+        return self._intf.invoke(STKPreferencesStandardObjectDataService._metadata, STKPreferencesStandardObjectDataService._set_standard_object_connection_info_metadata, scheme, port, host, path)
+
+    _property_names[name] = "name"
+    _property_names[description] = "description"
+    _property_names[scheme] = "scheme"
+    _property_names[port] = "port"
+    _property_names[host] = "host"
+    _property_names[path] = "path"
+    _property_names[is_active] = "is_active"
+
+    def __init__(self, source_object=None):
+        """Construct an object of type STKPreferencesStandardObjectDataService."""
+        SupportsDeleteCallback.__init__(self)
+        initialize_from_source_object(self, source_object, STKPreferencesStandardObjectDataService)
+    def _private_init(self, intf:InterfaceProxy):
+        self.__dict__["_intf"] = intf
+    def __eq__(self, other):
+        """Check equality of the underlying STK references."""
+        return agcls.compare_com_objects(self, other)
+    def __setattr__(self, attrname, value):
+        """Attempt to assign an attribute."""
+        set_class_attribute(self, attrname, value, STKPreferencesStandardObjectDataService, [STKPreferencesStandardObjectDataService, ])
+
+agcls.AgClassCatalog.add_catalog_entry((5218346545664252827, 9621889150852326043), STKPreferencesStandardObjectDataService)
+agcls.AgTypeNameMap["STKPreferencesStandardObjectDataService"] = STKPreferencesStandardObjectDataService
+
+class STKPreferencesStandardObjectDataServicesCollection(SupportsDeleteCallback):
+    """IAgStkPrefStandardDataObjectCollection Interface. A collection of standard object data items."""
+
+    _num_methods = 5
+    _vtable_offset = IDispatch._vtable_offset + IDispatch._num_methods
+    _get_count_method_offset = 1
+    _get__new_enum_method_offset = 2
+    _item_method_offset = 3
+    _add_method_offset = 4
+    _remove_at_method_offset = 5
+    _metadata = {
+        "iid_data" : (4692508236133763436, 7158739977011689873),
+        "vtable_reference" : IDispatch._vtable_offset + IDispatch._num_methods - 1,
+    }
+    _property_names = {}
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, STKPreferencesStandardObjectDataServicesCollection)
+    def __iter__(self):
+        """Create an iterator for the STKPreferencesStandardObjectDataServicesCollection object."""
+        self.__dict__["_enumerator"] = self._new_enum
+        self._enumerator.reset()
+        return self
+    def __next__(self) -> "STKPreferencesStandardObjectDataService":
+        """Return the next element in the collection."""
+        if self._enumerator is None:
+            raise StopIteration
+        nextval = self._enumerator.next()
+        if nextval is None:
+            raise StopIteration
+        return nextval
+
+    _get_count_metadata = { "offset" : _get_count_method_offset,
+            "arg_types" : (POINTER(agcom.LONG),),
+            "marshallers" : (agmarshall.LongArg,) }
+    @property
+    def count(self) -> int:
+        """The number of items in the collection."""
+        return self._intf.get_property(STKPreferencesStandardObjectDataServicesCollection._metadata, STKPreferencesStandardObjectDataServicesCollection._get_count_metadata)
+
+    _get__new_enum_metadata = { "offset" : _get__new_enum_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.IEnumVariantArg,) }
+    @property
+    def _new_enum(self) -> EnumeratorProxy:
+        """Enumerates through the collection."""
+        return self._intf.get_property(STKPreferencesStandardObjectDataServicesCollection._metadata, STKPreferencesStandardObjectDataServicesCollection._get__new_enum_metadata)
+
+    _item_metadata = { "offset" : _item_method_offset,
+            "arg_types" : (agcom.LONG, POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.LongArg, agmarshall.InterfaceOutArg,) }
+    def item(self, index:int) -> "STKPreferencesStandardObjectDataService":
+        """Given an index, returns an STKPreferencesStandardObjectDataService interface."""
+        return self._intf.invoke(STKPreferencesStandardObjectDataServicesCollection._metadata, STKPreferencesStandardObjectDataServicesCollection._item_metadata, index, OutArg())
+
+    _add_metadata = { "offset" : _add_method_offset,
+            "arg_types" : (agcom.BSTR, agcom.BSTR, agcom.BSTR, agcom.LONG, agcom.BSTR, agcom.BSTR, agcom.VARIANT_BOOL, POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.BStrArg, agmarshall.BStrArg, agmarshall.BStrArg, agmarshall.LongArg, agmarshall.BStrArg, agmarshall.BStrArg, agmarshall.VariantBoolArg, agmarshall.InterfaceOutArg,) }
+    def add(self, name:str, description:str, scheme:str, port:int, host:str, path:str, is_active:bool) -> "STKPreferencesStandardObjectDataService":
+        """Add a standard object data item."""
+        return self._intf.invoke(STKPreferencesStandardObjectDataServicesCollection._metadata, STKPreferencesStandardObjectDataServicesCollection._add_metadata, name, description, scheme, port, host, path, is_active, OutArg())
+
+    _remove_at_metadata = { "offset" : _remove_at_method_offset,
+            "arg_types" : (agcom.LONG,),
+            "marshallers" : (agmarshall.LongArg,) }
+    def remove_at(self, index:int) -> None:
+        """Remove a standard object data item at given index."""
+        return self._intf.invoke(STKPreferencesStandardObjectDataServicesCollection._metadata, STKPreferencesStandardObjectDataServicesCollection._remove_at_metadata, index)
+
+    __getitem__ = item
+
+
+    _property_names[count] = "count"
+    _property_names[_new_enum] = "_new_enum"
+
+    def __init__(self, source_object=None):
+        """Construct an object of type STKPreferencesStandardObjectDataServicesCollection."""
+        SupportsDeleteCallback.__init__(self)
+        initialize_from_source_object(self, source_object, STKPreferencesStandardObjectDataServicesCollection)
+    def _private_init(self, intf:InterfaceProxy):
+        self.__dict__["_intf"] = intf
+    def __eq__(self, other):
+        """Check equality of the underlying STK references."""
+        return agcls.compare_com_objects(self, other)
+    def __setattr__(self, attrname, value):
+        """Attempt to assign an attribute."""
+        set_class_attribute(self, attrname, value, STKPreferencesStandardObjectDataServicesCollection, [STKPreferencesStandardObjectDataServicesCollection, ])
+
+agcls.AgClassCatalog.add_catalog_entry((5440379603864252281, 5271633362116552595), STKPreferencesStandardObjectDataServicesCollection)
+agcls.AgTypeNameMap["STKPreferencesStandardObjectDataServicesCollection"] = STKPreferencesStandardObjectDataServicesCollection
+
+class STKPreferencesCesiumIonConfiguration(SupportsDeleteCallback):
+    """STKPreferencesCesiumIonConfiguration Interface for defining the individual cesium ion config properties."""
+
+    _num_methods = 5
+    _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
+    _get_server_name_method_offset = 1
+    _set_server_name_method_offset = 2
+    _get_end_point_url_method_offset = 3
+    _set_end_point_url_method_offset = 4
+    _get_access_tokens_method_offset = 5
+    _metadata = {
+        "iid_data" : (5002465361112032897, 8775617138736938672),
+        "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
+    }
+    _property_names = {}
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, STKPreferencesCesiumIonConfiguration)
+
+    _get_server_name_metadata = { "offset" : _get_server_name_method_offset,
+            "arg_types" : (POINTER(agcom.BSTR),),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @property
+    def server_name(self) -> str:
+        """Get or set server name."""
+        return self._intf.get_property(STKPreferencesCesiumIonConfiguration._metadata, STKPreferencesCesiumIonConfiguration._get_server_name_metadata)
+
+    _set_server_name_metadata = { "offset" : _set_server_name_method_offset,
+            "arg_types" : (agcom.BSTR,),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @server_name.setter
+    def server_name(self, value:str) -> None:
+        return self._intf.set_property(STKPreferencesCesiumIonConfiguration._metadata, STKPreferencesCesiumIonConfiguration._set_server_name_metadata, value)
+
+    _get_end_point_url_metadata = { "offset" : _get_end_point_url_method_offset,
+            "arg_types" : (POINTER(agcom.BSTR),),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @property
+    def end_point_url(self) -> str:
+        """Get or set end point url."""
+        return self._intf.get_property(STKPreferencesCesiumIonConfiguration._metadata, STKPreferencesCesiumIonConfiguration._get_end_point_url_metadata)
+
+    _set_end_point_url_metadata = { "offset" : _set_end_point_url_method_offset,
+            "arg_types" : (agcom.BSTR,),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @end_point_url.setter
+    def end_point_url(self, value:str) -> None:
+        return self._intf.set_property(STKPreferencesCesiumIonConfiguration._metadata, STKPreferencesCesiumIonConfiguration._set_end_point_url_metadata, value)
+
+    _get_access_tokens_metadata = { "offset" : _get_access_tokens_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceOutArg,) }
+    @property
+    def access_tokens(self) -> "STKPreferencesCesiumIonAccessTokensCollection":
+        """Get the collection of Cesium ion access tokens."""
+        return self._intf.get_property(STKPreferencesCesiumIonConfiguration._metadata, STKPreferencesCesiumIonConfiguration._get_access_tokens_metadata)
+
+    _property_names[server_name] = "server_name"
+    _property_names[end_point_url] = "end_point_url"
+    _property_names[access_tokens] = "access_tokens"
+
+    def __init__(self, source_object=None):
+        """Construct an object of type STKPreferencesCesiumIonConfiguration."""
+        SupportsDeleteCallback.__init__(self)
+        initialize_from_source_object(self, source_object, STKPreferencesCesiumIonConfiguration)
+    def _private_init(self, intf:InterfaceProxy):
+        self.__dict__["_intf"] = intf
+    def __eq__(self, other):
+        """Check equality of the underlying STK references."""
+        return agcls.compare_com_objects(self, other)
+    def __setattr__(self, attrname, value):
+        """Attempt to assign an attribute."""
+        set_class_attribute(self, attrname, value, STKPreferencesCesiumIonConfiguration, [STKPreferencesCesiumIonConfiguration, ])
+
+agcls.AgClassCatalog.add_catalog_entry((5492491874561354033, 10260692843905666202), STKPreferencesCesiumIonConfiguration)
+agcls.AgTypeNameMap["STKPreferencesCesiumIonConfiguration"] = STKPreferencesCesiumIonConfiguration
+
+class STKPreferencesCesiumIonConfigurationsCollection(SupportsDeleteCallback):
+    """STKPreferencesCesiumIonConfigurationsCollection Interface. A collection of cesium ion configs."""
+
+    _num_methods = 5
+    _vtable_offset = IDispatch._vtable_offset + IDispatch._num_methods
+    _get_count_method_offset = 1
+    _get__new_enum_method_offset = 2
+    _item_method_offset = 3
+    _add_method_offset = 4
+    _remove_at_method_offset = 5
+    _metadata = {
+        "iid_data" : (5071666168540946274, 6885456390814548148),
+        "vtable_reference" : IDispatch._vtable_offset + IDispatch._num_methods - 1,
+    }
+    _property_names = {}
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, STKPreferencesCesiumIonConfigurationsCollection)
+    def __iter__(self):
+        """Create an iterator for the STKPreferencesCesiumIonConfigurationsCollection object."""
+        self.__dict__["_enumerator"] = self._new_enum
+        self._enumerator.reset()
+        return self
+    def __next__(self) -> "STKPreferencesCesiumIonConfiguration":
+        """Return the next element in the collection."""
+        if self._enumerator is None:
+            raise StopIteration
+        nextval = self._enumerator.next()
+        if nextval is None:
+            raise StopIteration
+        return nextval
+
+    _get_count_metadata = { "offset" : _get_count_method_offset,
+            "arg_types" : (POINTER(agcom.LONG),),
+            "marshallers" : (agmarshall.LongArg,) }
+    @property
+    def count(self) -> int:
+        """The number of items in the collection."""
+        return self._intf.get_property(STKPreferencesCesiumIonConfigurationsCollection._metadata, STKPreferencesCesiumIonConfigurationsCollection._get_count_metadata)
+
+    _get__new_enum_metadata = { "offset" : _get__new_enum_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.IEnumVariantArg,) }
+    @property
+    def _new_enum(self) -> EnumeratorProxy:
+        """Enumerates through the collection."""
+        return self._intf.get_property(STKPreferencesCesiumIonConfigurationsCollection._metadata, STKPreferencesCesiumIonConfigurationsCollection._get__new_enum_metadata)
+
+    _item_metadata = { "offset" : _item_method_offset,
+            "arg_types" : (agcom.LONG, POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.LongArg, agmarshall.InterfaceOutArg,) }
+    def item(self, index:int) -> "STKPreferencesCesiumIonConfiguration":
+        """Given an index, returns an STKPreferencesCesiumIonConfiguration interface."""
+        return self._intf.invoke(STKPreferencesCesiumIonConfigurationsCollection._metadata, STKPreferencesCesiumIonConfigurationsCollection._item_metadata, index, OutArg())
+
+    _add_metadata = { "offset" : _add_method_offset,
+            "arg_types" : (agcom.BSTR, agcom.BSTR, POINTER(agcom.LPSAFEARRAY), POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.BStrArg, agmarshall.BStrArg, agmarshall.LPSafearrayArg, agmarshall.InterfaceOutArg,) }
+    def add(self, server_name:str, end_point_url:str, access_tokens:list) -> "STKPreferencesCesiumIonConfiguration":
+        """Add a cesium ion config item."""
+        return self._intf.invoke(STKPreferencesCesiumIonConfigurationsCollection._metadata, STKPreferencesCesiumIonConfigurationsCollection._add_metadata, server_name, end_point_url, access_tokens, OutArg())
+
+    _remove_at_metadata = { "offset" : _remove_at_method_offset,
+            "arg_types" : (agcom.LONG,),
+            "marshallers" : (agmarshall.LongArg,) }
+    def remove_at(self, index:int) -> None:
+        """Remove a cesium ion config at given index."""
+        return self._intf.invoke(STKPreferencesCesiumIonConfigurationsCollection._metadata, STKPreferencesCesiumIonConfigurationsCollection._remove_at_metadata, index)
+
+    __getitem__ = item
+
+
+    _property_names[count] = "count"
+    _property_names[_new_enum] = "_new_enum"
+
+    def __init__(self, source_object=None):
+        """Construct an object of type STKPreferencesCesiumIonConfigurationsCollection."""
+        SupportsDeleteCallback.__init__(self)
+        initialize_from_source_object(self, source_object, STKPreferencesCesiumIonConfigurationsCollection)
+    def _private_init(self, intf:InterfaceProxy):
+        self.__dict__["_intf"] = intf
+    def __eq__(self, other):
+        """Check equality of the underlying STK references."""
+        return agcls.compare_com_objects(self, other)
+    def __setattr__(self, attrname, value):
+        """Attempt to assign an attribute."""
+        set_class_attribute(self, attrname, value, STKPreferencesCesiumIonConfigurationsCollection, [STKPreferencesCesiumIonConfigurationsCollection, ])
+
+agcls.AgClassCatalog.add_catalog_entry((5613718197865877454, 610085026003139984), STKPreferencesCesiumIonConfigurationsCollection)
+agcls.AgTypeNameMap["STKPreferencesCesiumIonConfigurationsCollection"] = STKPreferencesCesiumIonConfigurationsCollection
+
+class STKPreferencesCesiumIonAccessToken(SupportsDeleteCallback):
+    """STKPreferencesCesiumIonAccessToken Interface for defining the individual cesium ion access token properties."""
+
+    _num_methods = 4
+    _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
+    _get_name_method_offset = 1
+    _set_name_method_offset = 2
+    _get_value_method_offset = 3
+    _set_value_method_offset = 4
+    _metadata = {
+        "iid_data" : (5155345293909779512, 2893161432349615287),
+        "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
+    }
+    _property_names = {}
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, STKPreferencesCesiumIonAccessToken)
+
+    _get_name_metadata = { "offset" : _get_name_method_offset,
+            "arg_types" : (POINTER(agcom.BSTR),),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @property
+    def name(self) -> str:
+        """Get or set access token name."""
+        return self._intf.get_property(STKPreferencesCesiumIonAccessToken._metadata, STKPreferencesCesiumIonAccessToken._get_name_metadata)
+
+    _set_name_metadata = { "offset" : _set_name_method_offset,
+            "arg_types" : (agcom.BSTR,),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @name.setter
+    def name(self, value:str) -> None:
+        return self._intf.set_property(STKPreferencesCesiumIonAccessToken._metadata, STKPreferencesCesiumIonAccessToken._set_name_metadata, value)
+
+    _get_value_metadata = { "offset" : _get_value_method_offset,
+            "arg_types" : (POINTER(agcom.BSTR),),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @property
+    def value(self) -> str:
+        """Get or set access token value."""
+        return self._intf.get_property(STKPreferencesCesiumIonAccessToken._metadata, STKPreferencesCesiumIonAccessToken._get_value_metadata)
+
+    _set_value_metadata = { "offset" : _set_value_method_offset,
+            "arg_types" : (agcom.BSTR,),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @value.setter
+    def value(self, value:str) -> None:
+        return self._intf.set_property(STKPreferencesCesiumIonAccessToken._metadata, STKPreferencesCesiumIonAccessToken._set_value_metadata, value)
+
+    _property_names[name] = "name"
+    _property_names[value] = "value"
+
+    def __init__(self, source_object=None):
+        """Construct an object of type STKPreferencesCesiumIonAccessToken."""
+        SupportsDeleteCallback.__init__(self)
+        initialize_from_source_object(self, source_object, STKPreferencesCesiumIonAccessToken)
+    def _private_init(self, intf:InterfaceProxy):
+        self.__dict__["_intf"] = intf
+    def __eq__(self, other):
+        """Check equality of the underlying STK references."""
+        return agcls.compare_com_objects(self, other)
+    def __setattr__(self, attrname, value):
+        """Attempt to assign an attribute."""
+        set_class_attribute(self, attrname, value, STKPreferencesCesiumIonAccessToken, [STKPreferencesCesiumIonAccessToken, ])
+
+agcls.AgClassCatalog.add_catalog_entry((4791262398460969085, 15924331165145400755), STKPreferencesCesiumIonAccessToken)
+agcls.AgTypeNameMap["STKPreferencesCesiumIonAccessToken"] = STKPreferencesCesiumIonAccessToken
+
+class STKPreferencesCesiumIonAccessTokensCollection(SupportsDeleteCallback):
+    """STKPreferencesCesiumIonConfigurationsCollection Interface. A collection of cesium ion configs."""
+
+    _num_methods = 5
+    _vtable_offset = IDispatch._vtable_offset + IDispatch._num_methods
+    _get_count_method_offset = 1
+    _get__new_enum_method_offset = 2
+    _item_method_offset = 3
+    _add_method_offset = 4
+    _remove_at_method_offset = 5
+    _metadata = {
+        "iid_data" : (4867092571403139319, 5867493725008145284),
+        "vtable_reference" : IDispatch._vtable_offset + IDispatch._num_methods - 1,
+    }
+    _property_names = {}
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, STKPreferencesCesiumIonAccessTokensCollection)
+    def __iter__(self):
+        """Create an iterator for the STKPreferencesCesiumIonAccessTokensCollection object."""
+        self.__dict__["_enumerator"] = self._new_enum
+        self._enumerator.reset()
+        return self
+    def __next__(self) -> "STKPreferencesCesiumIonAccessToken":
+        """Return the next element in the collection."""
+        if self._enumerator is None:
+            raise StopIteration
+        nextval = self._enumerator.next()
+        if nextval is None:
+            raise StopIteration
+        return nextval
+
+    _get_count_metadata = { "offset" : _get_count_method_offset,
+            "arg_types" : (POINTER(agcom.LONG),),
+            "marshallers" : (agmarshall.LongArg,) }
+    @property
+    def count(self) -> int:
+        """The number of items in the collection."""
+        return self._intf.get_property(STKPreferencesCesiumIonAccessTokensCollection._metadata, STKPreferencesCesiumIonAccessTokensCollection._get_count_metadata)
+
+    _get__new_enum_metadata = { "offset" : _get__new_enum_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.IEnumVariantArg,) }
+    @property
+    def _new_enum(self) -> EnumeratorProxy:
+        """Enumerates through the collection."""
+        return self._intf.get_property(STKPreferencesCesiumIonAccessTokensCollection._metadata, STKPreferencesCesiumIonAccessTokensCollection._get__new_enum_metadata)
+
+    _item_metadata = { "offset" : _item_method_offset,
+            "arg_types" : (agcom.LONG, POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.LongArg, agmarshall.InterfaceOutArg,) }
+    def item(self, index:int) -> "STKPreferencesCesiumIonAccessToken":
+        """Given an index, returns an STKPreferencesCesiumIonAccessToken interface."""
+        return self._intf.invoke(STKPreferencesCesiumIonAccessTokensCollection._metadata, STKPreferencesCesiumIonAccessTokensCollection._item_metadata, index, OutArg())
+
+    _add_metadata = { "offset" : _add_method_offset,
+            "arg_types" : (agcom.BSTR, agcom.BSTR, POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.BStrArg, agmarshall.BStrArg, agmarshall.InterfaceOutArg,) }
+    def add(self, name:str, value:str) -> "STKPreferencesCesiumIonAccessToken":
+        """Add a cesium ion access token."""
+        return self._intf.invoke(STKPreferencesCesiumIonAccessTokensCollection._metadata, STKPreferencesCesiumIonAccessTokensCollection._add_metadata, name, value, OutArg())
+
+    _remove_at_metadata = { "offset" : _remove_at_method_offset,
+            "arg_types" : (agcom.LONG,),
+            "marshallers" : (agmarshall.LongArg,) }
+    def remove_at(self, index:int) -> None:
+        """Remove an access token at given index."""
+        return self._intf.invoke(STKPreferencesCesiumIonAccessTokensCollection._metadata, STKPreferencesCesiumIonAccessTokensCollection._remove_at_metadata, index)
+
+    __getitem__ = item
+
+
+    _property_names[count] = "count"
+    _property_names[_new_enum] = "_new_enum"
+
+    def __init__(self, source_object=None):
+        """Construct an object of type STKPreferencesCesiumIonAccessTokensCollection."""
+        SupportsDeleteCallback.__init__(self)
+        initialize_from_source_object(self, source_object, STKPreferencesCesiumIonAccessTokensCollection)
+    def _private_init(self, intf:InterfaceProxy):
+        self.__dict__["_intf"] = intf
+    def __eq__(self, other):
+        """Check equality of the underlying STK references."""
+        return agcls.compare_com_objects(self, other)
+    def __setattr__(self, attrname, value):
+        """Attempt to assign an attribute."""
+        set_class_attribute(self, attrname, value, STKPreferencesCesiumIonAccessTokensCollection, [STKPreferencesCesiumIonAccessTokensCollection, ])
+
+agcls.AgClassCatalog.add_catalog_entry((4808853031849338731, 16326649528012651913), STKPreferencesCesiumIonAccessTokensCollection)
+agcls.AgTypeNameMap["STKPreferencesCesiumIonAccessTokensCollection"] = STKPreferencesCesiumIonAccessTokensCollection
+
+class STKPreferencesGoogleMaps(SupportsDeleteCallback):
+    """Google Maps settings."""
+
+    _num_methods = 4
+    _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
+    _get_server_method_offset = 1
+    _get_end_point_url_method_offset = 2
+    _get_api_key_method_offset = 3
+    _update_google_maps_settings_method_offset = 4
+    _metadata = {
+        "iid_data" : (5463570027265355480, 938958778344265401),
+        "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
+    }
+    _property_names = {}
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, STKPreferencesGoogleMaps)
+
+    _get_server_metadata = { "offset" : _get_server_method_offset,
+            "arg_types" : (POINTER(agcom.BSTR),),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @property
+    def server(self) -> str:
+        """Get the server."""
+        return self._intf.get_property(STKPreferencesGoogleMaps._metadata, STKPreferencesGoogleMaps._get_server_metadata)
+
+    _get_end_point_url_metadata = { "offset" : _get_end_point_url_method_offset,
+            "arg_types" : (POINTER(agcom.BSTR),),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @property
+    def end_point_url(self) -> str:
+        """Get the end point url."""
+        return self._intf.get_property(STKPreferencesGoogleMaps._metadata, STKPreferencesGoogleMaps._get_end_point_url_metadata)
+
+    _get_api_key_metadata = { "offset" : _get_api_key_method_offset,
+            "arg_types" : (POINTER(agcom.BSTR),),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @property
+    def api_key(self) -> str:
+        """Get the api key."""
+        return self._intf.get_property(STKPreferencesGoogleMaps._metadata, STKPreferencesGoogleMaps._get_api_key_metadata)
+
+    _update_google_maps_settings_metadata = { "offset" : _update_google_maps_settings_method_offset,
+            "arg_types" : (agcom.BSTR, agcom.BSTR, agcom.BSTR,),
+            "marshallers" : (agmarshall.BStrArg, agmarshall.BStrArg, agmarshall.BStrArg,) }
+    def update_google_maps_settings(self, server:str, end_point_url:str, api_key:str) -> None:
+        """Update Google Maps settings."""
+        return self._intf.invoke(STKPreferencesGoogleMaps._metadata, STKPreferencesGoogleMaps._update_google_maps_settings_metadata, server, end_point_url, api_key)
+
+    _property_names[server] = "server"
+    _property_names[end_point_url] = "end_point_url"
+    _property_names[api_key] = "api_key"
+
+    def __init__(self, source_object=None):
+        """Construct an object of type STKPreferencesGoogleMaps."""
+        SupportsDeleteCallback.__init__(self)
+        initialize_from_source_object(self, source_object, STKPreferencesGoogleMaps)
+    def _private_init(self, intf:InterfaceProxy):
+        self.__dict__["_intf"] = intf
+    def __eq__(self, other):
+        """Check equality of the underlying STK references."""
+        return agcls.compare_com_objects(self, other)
+    def __setattr__(self, attrname, value):
+        """Attempt to assign an attribute."""
+        set_class_attribute(self, attrname, value, STKPreferencesGoogleMaps, [STKPreferencesGoogleMaps, ])
+
+agcls.AgClassCatalog.add_catalog_entry((5716452027636995240, 18137485238867030665), STKPreferencesGoogleMaps)
+agcls.AgTypeNameMap["STKPreferencesGoogleMaps"] = STKPreferencesGoogleMaps
+
+class STKPreferencesMinerva(SupportsDeleteCallback):
+    """Minerva settings."""
+
+    _num_methods = 3
+    _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
+    _get_name_method_offset = 1
+    _get_server_url_method_offset = 2
+    _update_minerva_settings_method_offset = 3
+    _metadata = {
+        "iid_data" : (4861502265165692234, 15429799596433868430),
+        "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
+    }
+    _property_names = {}
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, STKPreferencesMinerva)
+
+    _get_name_metadata = { "offset" : _get_name_method_offset,
+            "arg_types" : (POINTER(agcom.BSTR),),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @property
+    def name(self) -> str:
+        """Get or set the name."""
+        return self._intf.get_property(STKPreferencesMinerva._metadata, STKPreferencesMinerva._get_name_metadata)
+
+    _get_server_url_metadata = { "offset" : _get_server_url_method_offset,
+            "arg_types" : (POINTER(agcom.BSTR),),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @property
+    def server_url(self) -> str:
+        """Get or set server url."""
+        return self._intf.get_property(STKPreferencesMinerva._metadata, STKPreferencesMinerva._get_server_url_metadata)
+
+    _update_minerva_settings_metadata = { "offset" : _update_minerva_settings_method_offset,
+            "arg_types" : (agcom.BSTR, agcom.BSTR,),
+            "marshallers" : (agmarshall.BStrArg, agmarshall.BStrArg,) }
+    def update_minerva_settings(self, name:str, server_url:str) -> None:
+        """Update Minerva settings."""
+        return self._intf.invoke(STKPreferencesMinerva._metadata, STKPreferencesMinerva._update_minerva_settings_metadata, name, server_url)
+
+    _property_names[name] = "name"
+    _property_names[server_url] = "server_url"
+
+    def __init__(self, source_object=None):
+        """Construct an object of type STKPreferencesMinerva."""
+        SupportsDeleteCallback.__init__(self)
+        initialize_from_source_object(self, source_object, STKPreferencesMinerva)
+    def _private_init(self, intf:InterfaceProxy):
+        self.__dict__["_intf"] = intf
+    def __eq__(self, other):
+        """Check equality of the underlying STK references."""
+        return agcls.compare_com_objects(self, other)
+    def __setattr__(self, attrname, value):
+        """Attempt to assign an attribute."""
+        set_class_attribute(self, attrname, value, STKPreferencesMinerva, [STKPreferencesMinerva, ])
+
+agcls.AgClassCatalog.add_catalog_entry((5276595625883672965, 8919693807475549343), STKPreferencesMinerva)
+agcls.AgTypeNameMap["STKPreferencesMinerva"] = STKPreferencesMinerva
+
+class STKPreferencesGrpcServer(SupportsDeleteCallback):
+    """gRPC STK preferences settings."""
+
+    _num_methods = 16
+    _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
+    _get_enable_server_method_offset = 1
+    _set_enable_server_method_offset = 2
+    _get_host_method_offset = 3
+    _set_host_method_offset = 4
+    _get_port_method_offset = 5
+    _set_port_method_offset = 6
+    _get_allow_remote_connections_method_offset = 7
+    _set_allow_remote_connections_method_offset = 8
+    _get_authentication_mode_method_offset = 9
+    _set_authentication_mode_method_offset = 10
+    _get_tls_server_cert_file_method_offset = 11
+    _set_tls_server_cert_file_method_offset = 12
+    _get_tls_server_key_file_method_offset = 13
+    _set_tls_server_key_file_method_offset = 14
+    _get_tls_root_cert_file_method_offset = 15
+    _set_tls_root_cert_file_method_offset = 16
+    _metadata = {
+        "iid_data" : (5382117206237677568, 4636128172856157323),
+        "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
+    }
+    _property_names = {}
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, STKPreferencesGrpcServer)
+
+    _get_enable_server_metadata = { "offset" : _get_enable_server_method_offset,
+            "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @property
+    def enable_server(self) -> bool:
+        """Enable/disable gRPC server."""
+        return self._intf.get_property(STKPreferencesGrpcServer._metadata, STKPreferencesGrpcServer._get_enable_server_metadata)
+
+    _set_enable_server_metadata = { "offset" : _set_enable_server_method_offset,
+            "arg_types" : (agcom.VARIANT_BOOL,),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @enable_server.setter
+    def enable_server(self, value:bool) -> None:
+        return self._intf.set_property(STKPreferencesGrpcServer._metadata, STKPreferencesGrpcServer._set_enable_server_metadata, value)
+
+    _get_host_metadata = { "offset" : _get_host_method_offset,
+            "arg_types" : (POINTER(agcom.BSTR),),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @property
+    def host(self) -> str:
+        """The gRPC Host."""
+        return self._intf.get_property(STKPreferencesGrpcServer._metadata, STKPreferencesGrpcServer._get_host_metadata)
+
+    _set_host_metadata = { "offset" : _set_host_method_offset,
+            "arg_types" : (agcom.BSTR,),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @host.setter
+    def host(self, value:str) -> None:
+        return self._intf.set_property(STKPreferencesGrpcServer._metadata, STKPreferencesGrpcServer._set_host_metadata, value)
+
+    _get_port_metadata = { "offset" : _get_port_method_offset,
+            "arg_types" : (POINTER(agcom.LONG),),
+            "marshallers" : (agmarshall.LongArg,) }
+    @property
+    def port(self) -> int:
+        """The gRPC Port."""
+        return self._intf.get_property(STKPreferencesGrpcServer._metadata, STKPreferencesGrpcServer._get_port_metadata)
+
+    _set_port_metadata = { "offset" : _set_port_method_offset,
+            "arg_types" : (agcom.LONG,),
+            "marshallers" : (agmarshall.LongArg,) }
+    @port.setter
+    def port(self, value:int) -> None:
+        return self._intf.set_property(STKPreferencesGrpcServer._metadata, STKPreferencesGrpcServer._set_port_metadata, value)
+
+    _get_allow_remote_connections_metadata = { "offset" : _get_allow_remote_connections_method_offset,
+            "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @property
+    def allow_remote_connections(self) -> bool:
+        """Allow connections from other machines."""
+        return self._intf.get_property(STKPreferencesGrpcServer._metadata, STKPreferencesGrpcServer._get_allow_remote_connections_metadata)
+
+    _set_allow_remote_connections_metadata = { "offset" : _set_allow_remote_connections_method_offset,
+            "arg_types" : (agcom.VARIANT_BOOL,),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @allow_remote_connections.setter
+    def allow_remote_connections(self, value:bool) -> None:
+        return self._intf.set_property(STKPreferencesGrpcServer._metadata, STKPreferencesGrpcServer._set_allow_remote_connections_metadata, value)
+
+    _get_authentication_mode_metadata = { "offset" : _get_authentication_mode_method_offset,
+            "arg_types" : (POINTER(agcom.LONG),),
+            "marshallers" : (agmarshall.EnumArg(STKGrpcAuthenticationMode),) }
+    @property
+    def authentication_mode(self) -> "STKGrpcAuthenticationMode":
+        """Get or set gRPC server authentication mode."""
+        return self._intf.get_property(STKPreferencesGrpcServer._metadata, STKPreferencesGrpcServer._get_authentication_mode_metadata)
+
+    _set_authentication_mode_metadata = { "offset" : _set_authentication_mode_method_offset,
+            "arg_types" : (agcom.LONG,),
+            "marshallers" : (agmarshall.EnumArg(STKGrpcAuthenticationMode),) }
+    @authentication_mode.setter
+    def authentication_mode(self, value:"STKGrpcAuthenticationMode") -> None:
+        return self._intf.set_property(STKPreferencesGrpcServer._metadata, STKPreferencesGrpcServer._set_authentication_mode_metadata, value)
+
+    _get_tls_server_cert_file_metadata = { "offset" : _get_tls_server_cert_file_method_offset,
+            "arg_types" : (POINTER(agcom.BSTR),),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @property
+    def tls_server_cert_file(self) -> str:
+        """Get or set the filepath to the server certificate file for mTLS authentication. (e.g. server.crt)"""
+        return self._intf.get_property(STKPreferencesGrpcServer._metadata, STKPreferencesGrpcServer._get_tls_server_cert_file_metadata)
+
+    _set_tls_server_cert_file_metadata = { "offset" : _set_tls_server_cert_file_method_offset,
+            "arg_types" : (agcom.BSTR,),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @tls_server_cert_file.setter
+    def tls_server_cert_file(self, value:str) -> None:
+        return self._intf.set_property(STKPreferencesGrpcServer._metadata, STKPreferencesGrpcServer._set_tls_server_cert_file_metadata, value)
+
+    _get_tls_server_key_file_metadata = { "offset" : _get_tls_server_key_file_method_offset,
+            "arg_types" : (POINTER(agcom.BSTR),),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @property
+    def tls_server_key_file(self) -> str:
+        """Get or set sets the filepath to the server key file for mTLS authentication. (e.g. server.key)"""
+        return self._intf.get_property(STKPreferencesGrpcServer._metadata, STKPreferencesGrpcServer._get_tls_server_key_file_metadata)
+
+    _set_tls_server_key_file_metadata = { "offset" : _set_tls_server_key_file_method_offset,
+            "arg_types" : (agcom.BSTR,),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @tls_server_key_file.setter
+    def tls_server_key_file(self, value:str) -> None:
+        return self._intf.set_property(STKPreferencesGrpcServer._metadata, STKPreferencesGrpcServer._set_tls_server_key_file_metadata, value)
+
+    _get_tls_root_cert_file_metadata = { "offset" : _get_tls_root_cert_file_method_offset,
+            "arg_types" : (POINTER(agcom.BSTR),),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @property
+    def tls_root_cert_file(self) -> str:
+        """Get or set the filepath to the server certificate authentication file for mTLS authentication. (e.g. ca.crt)"""
+        return self._intf.get_property(STKPreferencesGrpcServer._metadata, STKPreferencesGrpcServer._get_tls_root_cert_file_metadata)
+
+    _set_tls_root_cert_file_metadata = { "offset" : _set_tls_root_cert_file_method_offset,
+            "arg_types" : (agcom.BSTR,),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @tls_root_cert_file.setter
+    def tls_root_cert_file(self, value:str) -> None:
+        return self._intf.set_property(STKPreferencesGrpcServer._metadata, STKPreferencesGrpcServer._set_tls_root_cert_file_metadata, value)
+
+    _property_names[enable_server] = "enable_server"
+    _property_names[host] = "host"
+    _property_names[port] = "port"
+    _property_names[allow_remote_connections] = "allow_remote_connections"
+    _property_names[authentication_mode] = "authentication_mode"
+    _property_names[tls_server_cert_file] = "tls_server_cert_file"
+    _property_names[tls_server_key_file] = "tls_server_key_file"
+    _property_names[tls_root_cert_file] = "tls_root_cert_file"
+
+    def __init__(self, source_object=None):
+        """Construct an object of type STKPreferencesGrpcServer."""
+        SupportsDeleteCallback.__init__(self)
+        initialize_from_source_object(self, source_object, STKPreferencesGrpcServer)
+    def _private_init(self, intf:InterfaceProxy):
+        self.__dict__["_intf"] = intf
+    def __eq__(self, other):
+        """Check equality of the underlying STK references."""
+        return agcls.compare_com_objects(self, other)
+    def __setattr__(self, attrname, value):
+        """Attempt to assign an attribute."""
+        set_class_attribute(self, attrname, value, STKPreferencesGrpcServer, [STKPreferencesGrpcServer, ])
+
+agcls.AgClassCatalog.add_catalog_entry((5577827291730875311, 16748325187153219240), STKPreferencesGrpcServer)
+agcls.AgTypeNameMap["STKPreferencesGrpcServer"] = STKPreferencesGrpcServer
+
+class STKPreferencesPropagatorDefaults(SupportsDeleteCallback):
+    """Propagator Defaults."""
+
+    _num_methods = 2
+    _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
+    _get_stk_preferences_sgp4_propagator_method_offset = 1
+    _get_stk_preferences_gps_propagator_method_offset = 2
+    _metadata = {
+        "iid_data" : (5065714067514170323, 14556789056257234600),
+        "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
+    }
+    _property_names = {}
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, STKPreferencesPropagatorDefaults)
+
+    _get_stk_preferences_sgp4_propagator_metadata = { "offset" : _get_stk_preferences_sgp4_propagator_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceOutArg,) }
+    @property
+    def stk_preferences_sgp4_propagator(self) -> "STKPreferencesSGP4Propagator":
+        """SGP4 propagator defaults preferences."""
+        return self._intf.get_property(STKPreferencesPropagatorDefaults._metadata, STKPreferencesPropagatorDefaults._get_stk_preferences_sgp4_propagator_metadata)
+
+    _get_stk_preferences_gps_propagator_metadata = { "offset" : _get_stk_preferences_gps_propagator_method_offset,
+            "arg_types" : (POINTER(agcom.PVOID),),
+            "marshallers" : (agmarshall.InterfaceOutArg,) }
+    @property
+    def stk_preferences_gps_propagator(self) -> "STKPreferencesGPSPropagator":
+        """GPS propagator defaults preferences."""
+        return self._intf.get_property(STKPreferencesPropagatorDefaults._metadata, STKPreferencesPropagatorDefaults._get_stk_preferences_gps_propagator_metadata)
+
+    _property_names[stk_preferences_sgp4_propagator] = "stk_preferences_sgp4_propagator"
+    _property_names[stk_preferences_gps_propagator] = "stk_preferences_gps_propagator"
+
+    def __init__(self, source_object=None):
+        """Construct an object of type STKPreferencesPropagatorDefaults."""
+        SupportsDeleteCallback.__init__(self)
+        initialize_from_source_object(self, source_object, STKPreferencesPropagatorDefaults)
+    def _private_init(self, intf:InterfaceProxy):
+        self.__dict__["_intf"] = intf
+    def __eq__(self, other):
+        """Check equality of the underlying STK references."""
+        return agcls.compare_com_objects(self, other)
+    def __setattr__(self, attrname, value):
+        """Attempt to assign an attribute."""
+        set_class_attribute(self, attrname, value, STKPreferencesPropagatorDefaults, [STKPreferencesPropagatorDefaults, ])
+
+agcls.AgClassCatalog.add_catalog_entry((5245780326961818435, 13744981279936981385), STKPreferencesPropagatorDefaults)
+agcls.AgTypeNameMap["STKPreferencesPropagatorDefaults"] = STKPreferencesPropagatorDefaults
+
+class STKPreferencesSGP4Propagator(SupportsDeleteCallback):
+    """SGP4 propagator default settings."""
+
+    _num_methods = 17
+    _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
+    _get_update_mode_method_offset = 1
+    _set_update_mode_method_offset = 2
+    _get_retrieve_mode_method_offset = 3
+    _set_retrieve_mode_method_offset = 4
+    _get_switch_mode_method_offset = 5
+    _set_switch_mode_method_offset = 6
+    _get_routine_method_offset = 7
+    _set_routine_method_offset = 8
+    _get_available_routines_method_offset = 9
+    _get_source_file_method_offset = 10
+    _set_source_file_method_offset = 11
+    _get_use1_point_interpolation_method_offset = 12
+    _set_use1_point_interpolation_method_offset = 13
+    _get_use1_point_validation_method_offset = 14
+    _set_use1_point_validation_method_offset = 15
+    _get_suppress1_point_interpolation_warning_method_offset = 16
+    _set_suppress1_point_interpolation_warning_method_offset = 17
+    _metadata = {
+        "iid_data" : (5754121658554372588, 3737001475093856688),
+        "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
+    }
+    _property_names = {}
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, STKPreferencesSGP4Propagator)
+
+    _get_update_mode_metadata = { "offset" : _get_update_mode_method_offset,
+            "arg_types" : (POINTER(agcom.LONG),),
+            "marshallers" : (agmarshall.EnumArg(PropagatorUpdateMode),) }
+    @property
+    def update_mode(self) -> "PropagatorUpdateMode":
+        """Update mode."""
+        return self._intf.get_property(STKPreferencesSGP4Propagator._metadata, STKPreferencesSGP4Propagator._get_update_mode_metadata)
+
+    _set_update_mode_metadata = { "offset" : _set_update_mode_method_offset,
+            "arg_types" : (agcom.LONG,),
+            "marshallers" : (agmarshall.EnumArg(PropagatorUpdateMode),) }
+    @update_mode.setter
+    def update_mode(self, value:"PropagatorUpdateMode") -> None:
+        return self._intf.set_property(STKPreferencesSGP4Propagator._metadata, STKPreferencesSGP4Propagator._set_update_mode_metadata, value)
+
+    _get_retrieve_mode_metadata = { "offset" : _get_retrieve_mode_method_offset,
+            "arg_types" : (POINTER(agcom.LONG),),
+            "marshallers" : (agmarshall.EnumArg(PropagatorSGP4RetrieveMode),) }
+    @property
+    def retrieve_mode(self) -> "PropagatorSGP4RetrieveMode":
+        """Retrieve mode."""
+        return self._intf.get_property(STKPreferencesSGP4Propagator._metadata, STKPreferencesSGP4Propagator._get_retrieve_mode_metadata)
+
+    _set_retrieve_mode_metadata = { "offset" : _set_retrieve_mode_method_offset,
+            "arg_types" : (agcom.LONG,),
+            "marshallers" : (agmarshall.EnumArg(PropagatorSGP4RetrieveMode),) }
+    @retrieve_mode.setter
+    def retrieve_mode(self, value:"PropagatorSGP4RetrieveMode") -> None:
+        return self._intf.set_property(STKPreferencesSGP4Propagator._metadata, STKPreferencesSGP4Propagator._set_retrieve_mode_metadata, value)
+
+    _get_switch_mode_metadata = { "offset" : _get_switch_mode_method_offset,
+            "arg_types" : (POINTER(agcom.LONG),),
+            "marshallers" : (agmarshall.EnumArg(PropagatorSwitchMode),) }
+    @property
+    def switch_mode(self) -> "PropagatorSwitchMode":
+        """Switch mode."""
+        return self._intf.get_property(STKPreferencesSGP4Propagator._metadata, STKPreferencesSGP4Propagator._get_switch_mode_metadata)
+
+    _set_switch_mode_metadata = { "offset" : _set_switch_mode_method_offset,
+            "arg_types" : (agcom.LONG,),
+            "marshallers" : (agmarshall.EnumArg(PropagatorSwitchMode),) }
+    @switch_mode.setter
+    def switch_mode(self, value:"PropagatorSwitchMode") -> None:
+        return self._intf.set_property(STKPreferencesSGP4Propagator._metadata, STKPreferencesSGP4Propagator._set_switch_mode_metadata, value)
+
+    _get_routine_metadata = { "offset" : _get_routine_method_offset,
+            "arg_types" : (POINTER(agcom.BSTR),),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @property
+    def routine(self) -> str:
+        """Get or set the Routine name of the algorithm computing SGP4."""
+        return self._intf.get_property(STKPreferencesSGP4Propagator._metadata, STKPreferencesSGP4Propagator._get_routine_metadata)
+
+    _set_routine_metadata = { "offset" : _set_routine_method_offset,
+            "arg_types" : (agcom.BSTR,),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @routine.setter
+    def routine(self, routine:str) -> None:
+        """."""
+        return self._intf.set_property(STKPreferencesSGP4Propagator._metadata, STKPreferencesSGP4Propagator._set_routine_metadata, routine)
+
+    _get_available_routines_metadata = { "offset" : _get_available_routines_method_offset,
+            "arg_types" : (POINTER(agcom.LPSAFEARRAY),),
+            "marshallers" : (agmarshall.LPSafearrayArg,) }
+    @property
+    def available_routines(self) -> list:
+        """List of available routines."""
+        return self._intf.get_property(STKPreferencesSGP4Propagator._metadata, STKPreferencesSGP4Propagator._get_available_routines_metadata)
+
+    _get_source_file_metadata = { "offset" : _get_source_file_method_offset,
+            "arg_types" : (POINTER(agcom.BSTR),),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @property
+    def source_file(self) -> str:
+        """Get or set the filepath to the source file)"""
+        return self._intf.get_property(STKPreferencesSGP4Propagator._metadata, STKPreferencesSGP4Propagator._get_source_file_metadata)
+
+    _set_source_file_metadata = { "offset" : _set_source_file_method_offset,
+            "arg_types" : (agcom.BSTR,),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @source_file.setter
+    def source_file(self, value:str) -> None:
+        return self._intf.set_property(STKPreferencesSGP4Propagator._metadata, STKPreferencesSGP4Propagator._set_source_file_metadata, value)
+
+    _get_use1_point_interpolation_metadata = { "offset" : _get_use1_point_interpolation_method_offset,
+            "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @property
+    def use1_point_interpolation(self) -> bool:
+        """Use 1Pt interpolation (ie re-compute on demand)."""
+        return self._intf.get_property(STKPreferencesSGP4Propagator._metadata, STKPreferencesSGP4Propagator._get_use1_point_interpolation_metadata)
+
+    _set_use1_point_interpolation_metadata = { "offset" : _set_use1_point_interpolation_method_offset,
+            "arg_types" : (agcom.VARIANT_BOOL,),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @use1_point_interpolation.setter
+    def use1_point_interpolation(self, value:bool) -> None:
+        return self._intf.set_property(STKPreferencesSGP4Propagator._metadata, STKPreferencesSGP4Propagator._set_use1_point_interpolation_metadata, value)
+
+    _get_use1_point_validation_metadata = { "offset" : _get_use1_point_validation_method_offset,
+            "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @property
+    def use1_point_validation(self) -> bool:
+        """Validate ephemeris generation when using 1Pt interpolation."""
+        return self._intf.get_property(STKPreferencesSGP4Propagator._metadata, STKPreferencesSGP4Propagator._get_use1_point_validation_metadata)
+
+    _set_use1_point_validation_metadata = { "offset" : _set_use1_point_validation_method_offset,
+            "arg_types" : (agcom.VARIANT_BOOL,),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @use1_point_validation.setter
+    def use1_point_validation(self, value:bool) -> None:
+        return self._intf.set_property(STKPreferencesSGP4Propagator._metadata, STKPreferencesSGP4Propagator._set_use1_point_validation_metadata, value)
+
+    _get_suppress1_point_interpolation_warning_metadata = { "offset" : _get_suppress1_point_interpolation_warning_method_offset,
+            "arg_types" : (POINTER(agcom.VARIANT_BOOL),),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @property
+    def suppress1_point_interpolation_warning(self) -> bool:
+        """Suppress any 1Pt interpolation warning messages."""
+        return self._intf.get_property(STKPreferencesSGP4Propagator._metadata, STKPreferencesSGP4Propagator._get_suppress1_point_interpolation_warning_metadata)
+
+    _set_suppress1_point_interpolation_warning_metadata = { "offset" : _set_suppress1_point_interpolation_warning_method_offset,
+            "arg_types" : (agcom.VARIANT_BOOL,),
+            "marshallers" : (agmarshall.VariantBoolArg,) }
+    @suppress1_point_interpolation_warning.setter
+    def suppress1_point_interpolation_warning(self, value:bool) -> None:
+        return self._intf.set_property(STKPreferencesSGP4Propagator._metadata, STKPreferencesSGP4Propagator._set_suppress1_point_interpolation_warning_metadata, value)
+
+    _property_names[update_mode] = "update_mode"
+    _property_names[retrieve_mode] = "retrieve_mode"
+    _property_names[switch_mode] = "switch_mode"
+    _property_names[routine] = "routine"
+    _property_names[available_routines] = "available_routines"
+    _property_names[source_file] = "source_file"
+    _property_names[use1_point_interpolation] = "use1_point_interpolation"
+    _property_names[use1_point_validation] = "use1_point_validation"
+    _property_names[suppress1_point_interpolation_warning] = "suppress1_point_interpolation_warning"
+
+    def __init__(self, source_object=None):
+        """Construct an object of type STKPreferencesSGP4Propagator."""
+        SupportsDeleteCallback.__init__(self)
+        initialize_from_source_object(self, source_object, STKPreferencesSGP4Propagator)
+    def _private_init(self, intf:InterfaceProxy):
+        self.__dict__["_intf"] = intf
+    def __eq__(self, other):
+        """Check equality of the underlying STK references."""
+        return agcls.compare_com_objects(self, other)
+    def __setattr__(self, attrname, value):
+        """Attempt to assign an attribute."""
+        set_class_attribute(self, attrname, value, STKPreferencesSGP4Propagator, [STKPreferencesSGP4Propagator, ])
+
+agcls.AgClassCatalog.add_catalog_entry((4839995510946703594, 9021591066707526064), STKPreferencesSGP4Propagator)
+agcls.AgTypeNameMap["STKPreferencesSGP4Propagator"] = STKPreferencesSGP4Propagator
+
+class STKPreferencesGPSPropagator(SupportsDeleteCallback):
+    """GPS propagator default settings."""
+
+    _num_methods = 11
+    _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
+    _get_update_mode_method_offset = 1
+    _set_update_mode_method_offset = 2
+    _get_retrieve_mode_method_offset = 3
+    _set_retrieve_mode_method_offset = 4
+    _get_switch_mode_method_offset = 5
+    _set_switch_mode_method_offset = 6
+    _get_source_file_method_offset = 7
+    _set_source_file_method_offset = 8
+    _get_week_reference_method_offset = 9
+    _set_week_reference_method_offset = 10
+    _get_available_week_references_method_offset = 11
+    _metadata = {
+        "iid_data" : (4639567720875532302, 7528564976694786214),
+        "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
+    }
+    _property_names = {}
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, STKPreferencesGPSPropagator)
+
+    _get_update_mode_metadata = { "offset" : _get_update_mode_method_offset,
+            "arg_types" : (POINTER(agcom.LONG),),
+            "marshallers" : (agmarshall.EnumArg(PropagatorUpdateMode),) }
+    @property
+    def update_mode(self) -> "PropagatorUpdateMode":
+        """Update mode."""
+        return self._intf.get_property(STKPreferencesGPSPropagator._metadata, STKPreferencesGPSPropagator._get_update_mode_metadata)
+
+    _set_update_mode_metadata = { "offset" : _set_update_mode_method_offset,
+            "arg_types" : (agcom.LONG,),
+            "marshallers" : (agmarshall.EnumArg(PropagatorUpdateMode),) }
+    @update_mode.setter
+    def update_mode(self, value:"PropagatorUpdateMode") -> None:
+        return self._intf.set_property(STKPreferencesGPSPropagator._metadata, STKPreferencesGPSPropagator._set_update_mode_metadata, value)
+
+    _get_retrieve_mode_metadata = { "offset" : _get_retrieve_mode_method_offset,
+            "arg_types" : (POINTER(agcom.LONG),),
+            "marshallers" : (agmarshall.EnumArg(PropagatorGPSRetrieveMode),) }
+    @property
+    def retrieve_mode(self) -> "PropagatorGPSRetrieveMode":
+        """Retrieve mode."""
+        return self._intf.get_property(STKPreferencesGPSPropagator._metadata, STKPreferencesGPSPropagator._get_retrieve_mode_metadata)
+
+    _set_retrieve_mode_metadata = { "offset" : _set_retrieve_mode_method_offset,
+            "arg_types" : (agcom.LONG,),
+            "marshallers" : (agmarshall.EnumArg(PropagatorGPSRetrieveMode),) }
+    @retrieve_mode.setter
+    def retrieve_mode(self, value:"PropagatorGPSRetrieveMode") -> None:
+        return self._intf.set_property(STKPreferencesGPSPropagator._metadata, STKPreferencesGPSPropagator._set_retrieve_mode_metadata, value)
+
+    _get_switch_mode_metadata = { "offset" : _get_switch_mode_method_offset,
+            "arg_types" : (POINTER(agcom.LONG),),
+            "marshallers" : (agmarshall.EnumArg(PropagatorSwitchMode),) }
+    @property
+    def switch_mode(self) -> "PropagatorSwitchMode":
+        """Switch mode."""
+        return self._intf.get_property(STKPreferencesGPSPropagator._metadata, STKPreferencesGPSPropagator._get_switch_mode_metadata)
+
+    _set_switch_mode_metadata = { "offset" : _set_switch_mode_method_offset,
+            "arg_types" : (agcom.LONG,),
+            "marshallers" : (agmarshall.EnumArg(PropagatorSwitchMode),) }
+    @switch_mode.setter
+    def switch_mode(self, value:"PropagatorSwitchMode") -> None:
+        return self._intf.set_property(STKPreferencesGPSPropagator._metadata, STKPreferencesGPSPropagator._set_switch_mode_metadata, value)
+
+    _get_source_file_metadata = { "offset" : _get_source_file_method_offset,
+            "arg_types" : (POINTER(agcom.BSTR),),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @property
+    def source_file(self) -> str:
+        """Get or set the filepath to the source file)"""
+        return self._intf.get_property(STKPreferencesGPSPropagator._metadata, STKPreferencesGPSPropagator._get_source_file_metadata)
+
+    _set_source_file_metadata = { "offset" : _set_source_file_method_offset,
+            "arg_types" : (agcom.BSTR,),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @source_file.setter
+    def source_file(self, value:str) -> None:
+        return self._intf.set_property(STKPreferencesGPSPropagator._metadata, STKPreferencesGPSPropagator._set_source_file_metadata, value)
+
+    _get_week_reference_metadata = { "offset" : _get_week_reference_method_offset,
+            "arg_types" : (POINTER(agcom.BSTR),),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @property
+    def week_reference(self) -> str:
+        """GPS Week Reference Epoch."""
+        return self._intf.get_property(STKPreferencesGPSPropagator._metadata, STKPreferencesGPSPropagator._get_week_reference_metadata)
+
+    _set_week_reference_metadata = { "offset" : _set_week_reference_method_offset,
+            "arg_types" : (agcom.BSTR,),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @week_reference.setter
+    def week_reference(self, routine:str) -> None:
+        """."""
+        return self._intf.set_property(STKPreferencesGPSPropagator._metadata, STKPreferencesGPSPropagator._set_week_reference_metadata, routine)
+
+    _get_available_week_references_metadata = { "offset" : _get_available_week_references_method_offset,
+            "arg_types" : (POINTER(agcom.LPSAFEARRAY),),
+            "marshallers" : (agmarshall.LPSafearrayArg,) }
+    @property
+    def available_week_references(self) -> list:
+        """List of available GPS Week Reference Epoch."""
+        return self._intf.get_property(STKPreferencesGPSPropagator._metadata, STKPreferencesGPSPropagator._get_available_week_references_metadata)
+
+    _property_names[update_mode] = "update_mode"
+    _property_names[retrieve_mode] = "retrieve_mode"
+    _property_names[switch_mode] = "switch_mode"
+    _property_names[source_file] = "source_file"
+    _property_names[week_reference] = "week_reference"
+    _property_names[available_week_references] = "available_week_references"
+
+    def __init__(self, source_object=None):
+        """Construct an object of type STKPreferencesGPSPropagator."""
+        SupportsDeleteCallback.__init__(self)
+        initialize_from_source_object(self, source_object, STKPreferencesGPSPropagator)
+    def _private_init(self, intf:InterfaceProxy):
+        self.__dict__["_intf"] = intf
+    def __eq__(self, other):
+        """Check equality of the underlying STK references."""
+        return agcls.compare_com_objects(self, other)
+    def __setattr__(self, attrname, value):
+        """Attempt to assign an attribute."""
+        set_class_attribute(self, attrname, value, STKPreferencesGPSPropagator, [STKPreferencesGPSPropagator, ])
+
+agcls.AgClassCatalog.add_catalog_entry((4849951850898653427, 12938355687277022884), STKPreferencesGPSPropagator)
+agcls.AgTypeNameMap["STKPreferencesGPSPropagator"] = STKPreferencesGPSPropagator

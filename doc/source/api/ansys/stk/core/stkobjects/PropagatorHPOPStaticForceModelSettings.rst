@@ -24,7 +24,6 @@ Overview
               - A value for the satellite's mass to be used in atmospheric drag and solar radiation pressure calculations. Uses Mass Dimension.
 
 
-
 Import detail
 -------------
 

@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -141,7 +141,7 @@ class AccessSnippets(CodeSnippetsTestBase):
 
     def AddAndConfigureAltitudeConstraint(self, accessConstraints: "AccessConstraintCollection"):
         # To make this more efficient, wrap this method between calls to root.BeginUpdate() and root.EndUpdate()
-        # Attitude constraint
+        # Altitude constraint
         altitude: "IAccessConstraintMinMaxBase" = clr.CastAs(
             accessConstraints.add_constraint(AccessConstraintType.ALTITUDE), IAccessConstraintMinMaxBase
         )

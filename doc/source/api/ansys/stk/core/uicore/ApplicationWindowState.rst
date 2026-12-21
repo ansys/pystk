@@ -5,7 +5,6 @@ ApplicationWindowState
 
    IntEnum
 
-
 .. py:currentmodule:: ApplicationWindowState
 
 Overview

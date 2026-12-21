@@ -29,9 +29,13 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFinitePathBoundaryConditions.l`
               - Bound limits for element L.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFinitePathBoundaryConditions.lower_bound_azimuth`
-              - Thrust direction azimuth lower bound along the path.
+              - Do not use this property, as it is deprecated. Thrust direction azimuth lower bound along the path. Value is in radians.
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFinitePathBoundaryConditions.lower_bound_azimuth2`
+              - Thrust direction azimuth lower bound along the path. Uses Angle Dimension.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFinitePathBoundaryConditions.lower_bound_elevation`
-              - Thrust direction elevation lower bound along the path.
+              - Do not use this property, as it is deprecated. Thrust direction elevation lower bound along the path. Value is in radians.
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFinitePathBoundaryConditions.lower_bound_elevation2`
+              - Thrust direction elevation lower bound along the path. Uses Angle Dimension.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFinitePathBoundaryConditions.p`
               - Bound limits for element p.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFinitePathBoundaryConditions.provide_runtime_type_info`
@@ -39,10 +43,13 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFinitePathBoundaryConditions.q`
               - Bound limits for element q.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFinitePathBoundaryConditions.upper_bound_azimuth`
-              - Thrust direction azimuth upper bound along the path.
+              - Do not use this property, as it is deprecated. Thrust direction azimuth upper bound along the path. Value is in radians.
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFinitePathBoundaryConditions.upper_bound_azimuth2`
+              - Thrust direction azimuth upper bound along the path. Uses Angle Dimension.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFinitePathBoundaryConditions.upper_bound_elevation`
-              - Thrust direction elevation upper bound along the path.
-
+              - Do not use this property, as it is deprecated. Thrust direction elevation upper bound along the path. Value is in radians.
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFinitePathBoundaryConditions.upper_bound_elevation2`
+              - Thrust direction elevation upper bound along the path. Uses Angle Dimension.
 
 
 Import detail
@@ -90,13 +97,25 @@ Property detail
     :canonical: ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFinitePathBoundaryConditions.lower_bound_azimuth
     :type: float
 
-    Thrust direction azimuth lower bound along the path.
+    Do not use this property, as it is deprecated. Thrust direction azimuth lower bound along the path. Value is in radians.
+
+.. py:property:: lower_bound_azimuth2
+    :canonical: ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFinitePathBoundaryConditions.lower_bound_azimuth2
+    :type: float
+
+    Thrust direction azimuth lower bound along the path. Uses Angle Dimension.
 
 .. py:property:: lower_bound_elevation
     :canonical: ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFinitePathBoundaryConditions.lower_bound_elevation
     :type: float
 
-    Thrust direction elevation lower bound along the path.
+    Do not use this property, as it is deprecated. Thrust direction elevation lower bound along the path. Value is in radians.
+
+.. py:property:: lower_bound_elevation2
+    :canonical: ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFinitePathBoundaryConditions.lower_bound_elevation2
+    :type: float
+
+    Thrust direction elevation lower bound along the path. Uses Angle Dimension.
 
 .. py:property:: p
     :canonical: ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFinitePathBoundaryConditions.p
@@ -120,12 +139,24 @@ Property detail
     :canonical: ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFinitePathBoundaryConditions.upper_bound_azimuth
     :type: float
 
-    Thrust direction azimuth upper bound along the path.
+    Do not use this property, as it is deprecated. Thrust direction azimuth upper bound along the path. Value is in radians.
+
+.. py:property:: upper_bound_azimuth2
+    :canonical: ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFinitePathBoundaryConditions.upper_bound_azimuth2
+    :type: float
+
+    Thrust direction azimuth upper bound along the path. Uses Angle Dimension.
 
 .. py:property:: upper_bound_elevation
     :canonical: ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFinitePathBoundaryConditions.upper_bound_elevation
     :type: float
 
-    Thrust direction elevation upper bound along the path.
+    Do not use this property, as it is deprecated. Thrust direction elevation upper bound along the path. Value is in radians.
+
+.. py:property:: upper_bound_elevation2
+    :canonical: ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFinitePathBoundaryConditions.upper_bound_elevation2
+    :type: float
+
+    Thrust direction elevation upper bound along the path. Uses Angle Dimension.
 
 

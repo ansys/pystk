@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -76,7 +76,7 @@ class ScenarioSnippets(CodeSnippetsTestBase):
 
         root.new_scenario("Scenario1")
 
-        # Get Scenario interface
+        # Get IAgScenario interface
         scenario: "Scenario" = clr.CastAs(root.current_scenario, Scenario)
 
         # Set scenario start and stop times
@@ -148,7 +148,7 @@ class ScenarioSnippets(CodeSnippetsTestBase):
         )
 
     def AddAnalyticalTerrainToEarthCentralBody(self, root: "STKObjectRoot", terrainFile: str):
-        # Retrieve the Scenario interface
+        # Retrieve the IAgScenario interface
         scenario: "Scenario" = clr.CastAs(root.current_scenario, Scenario)
 
         terrainCollection: "CentralBodyTerrainCollection" = scenario.terrain

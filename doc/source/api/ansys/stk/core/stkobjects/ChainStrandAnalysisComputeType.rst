@@ -5,7 +5,6 @@ ChainStrandAnalysisComputeType
 
    IntEnum
 
-
 .. py:currentmodule:: ChainStrandAnalysisComputeType
 
 Overview

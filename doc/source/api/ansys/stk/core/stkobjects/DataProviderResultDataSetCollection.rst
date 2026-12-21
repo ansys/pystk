@@ -49,7 +49,6 @@ Overview
               - Return the number of rows in the dataset collection.
 
 
-
 Examples
 --------
 
@@ -133,7 +132,7 @@ Convert coverage definition data provider results to a Pandas DataFrame
     coverage_df = coverage_data.data_sets.to_pandas_dataframe()
 
 
-Load a Numpy array with flight profile data
+Load a NumPy array with flight profile data
 
 .. code-block:: python
 
@@ -150,10 +149,10 @@ Load a Numpy array with flight profile data
         self.get_scenario().start_time, self.get_scenario().stop_time, time_step_sec, field_names
     )
 
-    # convert dataset collection in a row format as a Numpy array
+    # convert dataset collection in a row format as a NumPy array
     flight_profile_data_arr = flight_profile_data.data_sets.to_numpy_array()
 
-    # plot estimated fligth envelope as a convex hull
+    # plot estimated flight envelope as a convex hull
     hull = ConvexHull(flight_profile_data_arr)
 
     plt.figure(figsize=(15, 10))
@@ -204,11 +203,8 @@ Property detail
 
     Return the number of rows in the dataset collection.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: get_data_set_by_name(self, data_set_name: str) -> DataProviderResultDataSet
     :canonical: ansys.stk.core.stkobjects.DataProviderResultDataSetCollection.get_data_set_by_name
@@ -252,7 +248,6 @@ Method detail
 
         :obj:`~DataProviderResultDataSet`
 
-
 .. py:method:: to_array(self) -> list
     :canonical: ansys.stk.core.stkobjects.DataProviderResultDataSetCollection.to_array
 
@@ -278,6 +273,7 @@ Method detail
 
         :obj:`~list`
 
+
 .. py:method:: to_numpy_array(self) -> ndarray
     :canonical: ansys.stk.core.stkobjects.DataProviderResultDataSetCollection.to_numpy_array
 
@@ -300,7 +296,6 @@ Method detail
         **index_element_name** : :obj:`~str`
 
         **data_provider_elements** : :obj:`~DataProviderElements`
-
 
     :Returns:
 

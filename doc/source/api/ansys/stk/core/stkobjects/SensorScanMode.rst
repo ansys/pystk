@@ -5,7 +5,6 @@ SensorScanMode
 
    IntEnum
 
-
 .. py:currentmodule:: SensorScanMode
 
 Overview

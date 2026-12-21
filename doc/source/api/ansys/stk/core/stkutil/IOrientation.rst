@@ -74,7 +74,6 @@ Property detail
 
     Return the orientation method currently being used.
 
-
 Method detail
 -------------
 
@@ -184,7 +183,6 @@ Method detail
 
         :obj:`~IOrientation`
 
-
 .. py:method:: query_az_el(self) -> typing.Tuple[typing.Any, typing.Any, AzElAboutBoresight]
     :canonical: ansys.stk.core.stkutil.IOrientation.query_az_el
 
@@ -276,4 +274,5 @@ Method detail
     :Returns:
 
         :obj:`~list`
+
 

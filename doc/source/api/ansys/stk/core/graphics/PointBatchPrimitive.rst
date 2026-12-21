@@ -28,6 +28,10 @@ Overview
               - For convenience. Defines the positions and colors of points in a point batch using cartographic positions. This is equivalent to converting each position in positions to cartesian and calling Set.
             * - :py:attr:`~ansys.stk.core.graphics.PointBatchPrimitive.set_cartographic_with_colors_and_render_pass`
               - For convenience. Defines the positions and colors of points in a point batch using cartographic positions. renderPassHint is provided for efficiency. This is equivalent to converting each position in positions to cartesian and calling Set.
+            * - :py:attr:`~ansys.stk.core.graphics.PointBatchPrimitive.set_cartographic_with_optional_parameters`
+              - For convenience. Defines the positions of points in a point batch using cartographic positions. This is equivalent to converting each position in positions to cartesian and calling Set.
+            * - :py:attr:`~ansys.stk.core.graphics.PointBatchPrimitive.set_cartographic_with_optional_parameters_and_render_pass`
+              - For convenience. Defines the positions of points in a point batch using cartographic positions. This is equivalent to converting each position in positions to cartesian and calling Set. renderPassHint is provided for efficiency.
             * - :py:attr:`~ansys.stk.core.graphics.PointBatchPrimitive.set_partial`
               - Update a subset of positions in a point batch.
             * - :py:attr:`~ansys.stk.core.graphics.PointBatchPrimitive.set_partial_cartographic`
@@ -38,18 +42,28 @@ Overview
               - For convenience. Updates a subset of positions and/or colors in a point batch using cartographic positions. This is equivalent to converting each position in positions to cartesian and calling SetPartial.
             * - :py:attr:`~ansys.stk.core.graphics.PointBatchPrimitive.set_partial_cartographic_with_indices_order`
               - For convenience. Updates a subset of positions in a point batch using cartographic positions. This is equivalent to converting each position in positions to cartesian and calling SetPartial.
+            * - :py:attr:`~ansys.stk.core.graphics.PointBatchPrimitive.set_partial_cartographic_with_optional_parameters`
+              - For convenience. Updates a subset of positions and/or colors in a point batch using cartographic positions. This is equivalent to converting each position in positions to cartesian and calling SetPartial.
+            * - :py:attr:`~ansys.stk.core.graphics.PointBatchPrimitive.set_partial_cartographic_with_optional_parameters_indices_order_and_render_pass`
+              - For convenience. Updates a subset of positions and/or colors in a point batch using cartographic positions. This is equivalent to converting each position in positions to cartesian and calling SetPartial.
             * - :py:attr:`~ansys.stk.core.graphics.PointBatchPrimitive.set_partial_with_colors`
               - Update a subset of positions and/or colors in a point batch.
             * - :py:attr:`~ansys.stk.core.graphics.PointBatchPrimitive.set_partial_with_colors_indices_order_and_render_pass`
               - Update a subset of positions and/or colors in a point batch.
             * - :py:attr:`~ansys.stk.core.graphics.PointBatchPrimitive.set_partial_with_indices_order`
               - Update a subset of positions in a point batch.
+            * - :py:attr:`~ansys.stk.core.graphics.PointBatchPrimitive.set_partial_with_optional_parameters`
+              - Update a subset of positions and/or colors in a point batch.
+            * - :py:attr:`~ansys.stk.core.graphics.PointBatchPrimitive.set_partial_with_optional_parameters_indices_order_and_render_pass`
+              - Update a subset of positions and/or colors in a point batch.
             * - :py:attr:`~ansys.stk.core.graphics.PointBatchPrimitive.set_with_colors`
               - Define the positions and colors of points in a point batch. The points are rendered in the primitive's reference frame.
             * - :py:attr:`~ansys.stk.core.graphics.PointBatchPrimitive.set_with_colors_and_render_pass`
               - Define the positions and colors of points in a point batch. The points are rendered in the primitive's reference frame. renderPassHint is provided for efficiency.
             * - :py:attr:`~ansys.stk.core.graphics.PointBatchPrimitive.set_with_optional_parameters`
-              - Define the positions, colors, and optional parameters of points in a point batch. The points are rendered in the primitive's reference frame. renderPassHint is provided for efficiency.
+              - Do not use this method, as it is deprecated. Colors are now included in the optional parameters. Defines the positions, colors, and optional parameters of points in a point batch. The points are rendered in the primitive's reference frame...
+            * - :py:attr:`~ansys.stk.core.graphics.PointBatchPrimitive.set_with_optional_parameters_and_render_hint`
+              - Define the positions, and optional parameters of points in a point batch. The points are rendered in the primitive's reference frame. renderPassHint is provided for efficiency.
 
     .. tab-item:: Properties
 
@@ -62,7 +76,7 @@ Overview
             * - :py:attr:`~ansys.stk.core.graphics.PointBatchPrimitive.display_outline`
               - Get or set whether an outline is rendered around each point in the batch.
             * - :py:attr:`~ansys.stk.core.graphics.PointBatchPrimitive.distance_display_condition_per_point`
-              - Get or set a distance display condition that is evaluated per point in the point batch during rendering. This is different than display condition, which is evaluated once for the entire point batch...
+              - Get or set a distance display condition that is evaluated per point in the point batch during rendering. This is different from display condition, which is evaluated once for the entire point batch...
             * - :py:attr:`~ansys.stk.core.graphics.PointBatchPrimitive.maximum_pixel_size_supported`
               - Get the maximum pixel size supported by the video card.
             * - :py:attr:`~ansys.stk.core.graphics.PointBatchPrimitive.minimum_pixel_size_supported`
@@ -79,7 +93,6 @@ Overview
               - Get or set the size, in pixels, of each point in the point batch.
             * - :py:attr:`~ansys.stk.core.graphics.PointBatchPrimitive.set_hint`
               - Get the primitive's set hint. See the Set Hint Performance Overview for selecting an appropriate value to construct the primitive with.
-
 
 
 Examples
@@ -133,7 +146,7 @@ Property detail
     :canonical: ansys.stk.core.graphics.PointBatchPrimitive.distance_display_condition_per_point
     :type: DistanceDisplayCondition
 
-    Get or set a distance display condition that is evaluated per point in the point batch during rendering. This is different than display condition, which is evaluated once for the entire point batch...
+    Get or set a distance display condition that is evaluated per point in the point batch during rendering. This is different from display condition, which is evaluated once for the entire point batch...
 
 .. py:property:: maximum_pixel_size_supported
     :canonical: ansys.stk.core.graphics.PointBatchPrimitive.maximum_pixel_size_supported
@@ -183,27 +196,8 @@ Property detail
 
     Get the primitive's set hint. See the Set Hint Performance Overview for selecting an appropriate value to construct the primitive with.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set(self, positions: list) -> None
     :canonical: ansys.stk.core.graphics.PointBatchPrimitive.set
@@ -273,6 +267,43 @@ Method detail
 
         :obj:`~None`
 
+.. py:method:: set_cartographic_with_optional_parameters(self, central_body: str, positions: list, optional_parameters: PointBatchPrimitiveOptionalParameters) -> None
+    :canonical: ansys.stk.core.graphics.PointBatchPrimitive.set_cartographic_with_optional_parameters
+
+    For convenience. Defines the positions of points in a point batch using cartographic positions. This is equivalent to converting each position in positions to cartesian and calling Set.
+
+    :Parameters:
+
+        **central_body** : :obj:`~str`
+
+        **positions** : :obj:`~list`
+
+        **optional_parameters** : :obj:`~PointBatchPrimitiveOptionalParameters`
+
+
+    :Returns:
+
+        :obj:`~None`
+
+.. py:method:: set_cartographic_with_optional_parameters_and_render_pass(self, central_body: str, positions: list, optional_parameters: PointBatchPrimitiveOptionalParameters, render_pass_hint: RenderPassHint) -> None
+    :canonical: ansys.stk.core.graphics.PointBatchPrimitive.set_cartographic_with_optional_parameters_and_render_pass
+
+    For convenience. Defines the positions of points in a point batch using cartographic positions. This is equivalent to converting each position in positions to cartesian and calling Set. renderPassHint is provided for efficiency.
+
+    :Parameters:
+
+        **central_body** : :obj:`~str`
+
+        **positions** : :obj:`~list`
+
+        **optional_parameters** : :obj:`~PointBatchPrimitiveOptionalParameters`
+
+        **render_pass_hint** : :obj:`~RenderPassHint`
+
+
+    :Returns:
+
+        :obj:`~None`
 
 .. py:method:: set_partial(self, positions: list, indices: list) -> None
     :canonical: ansys.stk.core.graphics.PointBatchPrimitive.set_partial
@@ -372,6 +403,50 @@ Method detail
 
         :obj:`~None`
 
+.. py:method:: set_partial_cartographic_with_optional_parameters(self, central_body: str, positions: list, optional_parameters: PointBatchPrimitiveOptionalParameters, indices: list) -> None
+    :canonical: ansys.stk.core.graphics.PointBatchPrimitive.set_partial_cartographic_with_optional_parameters
+
+    For convenience. Updates a subset of positions and/or colors in a point batch using cartographic positions. This is equivalent to converting each position in positions to cartesian and calling SetPartial.
+
+    :Parameters:
+
+        **central_body** : :obj:`~str`
+
+        **positions** : :obj:`~list`
+
+        **optional_parameters** : :obj:`~PointBatchPrimitiveOptionalParameters`
+
+        **indices** : :obj:`~list`
+
+
+    :Returns:
+
+        :obj:`~None`
+
+.. py:method:: set_partial_cartographic_with_optional_parameters_indices_order_and_render_pass(self, central_body: str, positions: list, optional_parameters: PointBatchPrimitiveOptionalParameters, indices: list, indices_order_hint: PrimitiveIndicesOrderHint, render_pass_hint: RenderPassHint) -> None
+    :canonical: ansys.stk.core.graphics.PointBatchPrimitive.set_partial_cartographic_with_optional_parameters_indices_order_and_render_pass
+
+    For convenience. Updates a subset of positions and/or colors in a point batch using cartographic positions. This is equivalent to converting each position in positions to cartesian and calling SetPartial.
+
+    :Parameters:
+
+        **central_body** : :obj:`~str`
+
+        **positions** : :obj:`~list`
+
+        **optional_parameters** : :obj:`~PointBatchPrimitiveOptionalParameters`
+
+        **indices** : :obj:`~list`
+
+        **indices_order_hint** : :obj:`~PrimitiveIndicesOrderHint`
+
+        **render_pass_hint** : :obj:`~RenderPassHint`
+
+
+    :Returns:
+
+        :obj:`~None`
+
 .. py:method:: set_partial_with_colors(self, positions: list, colors: list, indices: list) -> None
     :canonical: ansys.stk.core.graphics.PointBatchPrimitive.set_partial_with_colors
 
@@ -430,6 +505,46 @@ Method detail
 
         :obj:`~None`
 
+.. py:method:: set_partial_with_optional_parameters(self, positions: list, optional_parameters: PointBatchPrimitiveOptionalParameters, indices: list) -> None
+    :canonical: ansys.stk.core.graphics.PointBatchPrimitive.set_partial_with_optional_parameters
+
+    Update a subset of positions and/or colors in a point batch.
+
+    :Parameters:
+
+        **positions** : :obj:`~list`
+
+        **optional_parameters** : :obj:`~PointBatchPrimitiveOptionalParameters`
+
+        **indices** : :obj:`~list`
+
+
+    :Returns:
+
+        :obj:`~None`
+
+.. py:method:: set_partial_with_optional_parameters_indices_order_and_render_pass(self, positions: list, optional_parameters: PointBatchPrimitiveOptionalParameters, indices: list, indices_order_hint: PrimitiveIndicesOrderHint, render_pass_hint: RenderPassHint) -> None
+    :canonical: ansys.stk.core.graphics.PointBatchPrimitive.set_partial_with_optional_parameters_indices_order_and_render_pass
+
+    Update a subset of positions and/or colors in a point batch.
+
+    :Parameters:
+
+        **positions** : :obj:`~list`
+
+        **optional_parameters** : :obj:`~PointBatchPrimitiveOptionalParameters`
+
+        **indices** : :obj:`~list`
+
+        **indices_order_hint** : :obj:`~PrimitiveIndicesOrderHint`
+
+        **render_pass_hint** : :obj:`~RenderPassHint`
+
+
+    :Returns:
+
+        :obj:`~None`
+
 .. py:method:: set_with_colors(self, positions: list, colors: list) -> None
     :canonical: ansys.stk.core.graphics.PointBatchPrimitive.set_with_colors
 
@@ -467,7 +582,7 @@ Method detail
 .. py:method:: set_with_optional_parameters(self, positions: list, colors: list, optional_parameters: PointBatchPrimitiveOptionalParameters, render_pass_hint: RenderPassHint) -> None
     :canonical: ansys.stk.core.graphics.PointBatchPrimitive.set_with_optional_parameters
 
-    Define the positions, colors, and optional parameters of points in a point batch. The points are rendered in the primitive's reference frame. renderPassHint is provided for efficiency.
+    Do not use this method, as it is deprecated. Colors are now included in the optional parameters. Defines the positions, colors, and optional parameters of points in a point batch. The points are rendered in the primitive's reference frame...
 
     :Parameters:
 
@@ -483,4 +598,23 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
+.. py:method:: set_with_optional_parameters_and_render_hint(self, positions: list, optional_parameters: PointBatchPrimitiveOptionalParameters, render_pass_hint: RenderPassHint) -> None
+    :canonical: ansys.stk.core.graphics.PointBatchPrimitive.set_with_optional_parameters_and_render_hint
+
+    Define the positions, and optional parameters of points in a point batch. The points are rendered in the primitive's reference frame. renderPassHint is provided for efficiency.
+
+    :Parameters:
+
+        **positions** : :obj:`~list`
+
+        **optional_parameters** : :obj:`~PointBatchPrimitiveOptionalParameters`
+
+        **render_pass_hint** : :obj:`~RenderPassHint`
+
+
+    :Returns:
+
+        :obj:`~None`
+
 

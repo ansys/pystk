@@ -43,8 +43,6 @@ Import detail
 
     from ansys.stk.core.analysis_workbench import SpatialAnalysisToolVolumeGridFactory
 
-
-
 Method detail
 -------------
 
@@ -175,4 +173,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
+
 

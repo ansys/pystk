@@ -37,8 +37,6 @@ Import detail
 
     from ansys.stk.core.stkobjects import DataProviderInterval
 
-
-
 Method detail
 -------------
 
@@ -113,4 +111,5 @@ Method detail
     :Returns:
 
         :obj:`~DataProviderResult`
+
 

@@ -30,7 +30,6 @@ Overview
               - Get the interface for a simple aerodynamics strategy.
 
 
-
 Import detail
 -------------
 

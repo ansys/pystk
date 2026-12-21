@@ -22,7 +22,6 @@ Overview
               - Get the cross section plane.
 
 
-
 Import detail
 -------------
 

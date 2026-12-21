@@ -5,7 +5,6 @@ ScriptingParameterType
 
    IntEnum
 
-
 .. py:currentmodule:: ScriptingParameterType
 
 Overview

@@ -5,7 +5,6 @@ VehicleSpaceEnvironmentDoseChannel
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleSpaceEnvironmentDoseChannel
 
 Overview

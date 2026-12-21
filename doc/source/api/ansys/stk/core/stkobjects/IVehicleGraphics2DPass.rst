@@ -7,12 +7,12 @@ IVehicleGraphics2DPass
 
 .. py:currentmodule:: IVehicleGraphics2DPass
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects import IVehicleGraphics2DPass
-
 
 

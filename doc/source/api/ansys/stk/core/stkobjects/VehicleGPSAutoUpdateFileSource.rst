@@ -31,7 +31,6 @@ Overview
               - Get or set the name of the source file.
 
 
-
 Import detail
 -------------
 
@@ -49,11 +48,8 @@ Property detail
 
     Get or set the name of the source file.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: preview(self) -> VehicleGPSElementCollection
     :canonical: ansys.stk.core.stkobjects.VehicleGPSAutoUpdateFileSource.preview
@@ -63,4 +59,5 @@ Method detail
     :Returns:
 
         :obj:`~VehicleGPSElementCollection`
+
 

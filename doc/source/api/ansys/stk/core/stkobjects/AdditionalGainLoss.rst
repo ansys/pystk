@@ -24,7 +24,6 @@ Overview
               - Get or set the gain/loss identifier.
 
 
-
 Import detail
 -------------
 

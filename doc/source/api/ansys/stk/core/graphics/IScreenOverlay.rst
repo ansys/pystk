@@ -7,12 +7,12 @@ IScreenOverlay
 
 .. py:currentmodule:: IScreenOverlay
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.graphics import IScreenOverlay
-
 
 

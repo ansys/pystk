@@ -38,6 +38,10 @@ Overview
               - Is the named constraint supported for this object.
             * - :py:attr:`~ansys.stk.core.stkobjects.AccessConstraintCollection.item`
               - Return an AccessConstraint interface using an index.
+            * - :py:attr:`~ansys.stk.core.stkobjects.AccessConstraintCollection.remove_all`
+              - Remove all items from the collection.
+            * - :py:attr:`~ansys.stk.core.stkobjects.AccessConstraintCollection.remove_by_index`
+              - Remove an item given an index.
             * - :py:attr:`~ansys.stk.core.stkobjects.AccessConstraintCollection.remove_constraint`
               - Remove a constraint from the collection.
             * - :py:attr:`~ansys.stk.core.stkobjects.AccessConstraintCollection.remove_named_constraint`
@@ -61,11 +65,10 @@ Overview
               - Flag indicating that the preferred max time step should be used in access computations.
 
 
-
 Examples
 --------
 
-Get handle to the object access constraints
+Get a handle to the object access constraints
 
 .. code-block:: python
 
@@ -114,10 +117,8 @@ Property detail
 
     Flag indicating that the preferred max time step should be used in access computations.
 
-
 Method detail
 -------------
-
 
 .. py:method:: add_constraint(self, constraint: AccessConstraintType) -> IAccessConstraint
     :canonical: ansys.stk.core.stkobjects.AccessConstraintCollection.add_constraint
@@ -155,7 +156,6 @@ Method detail
     :Returns:
 
         :obj:`~list`
-
 
 .. py:method:: get_active_constraint(self, constraint: AccessConstraintType) -> IAccessConstraint
     :canonical: ansys.stk.core.stkobjects.AccessConstraintCollection.get_active_constraint
@@ -255,7 +255,28 @@ Method detail
 
         :obj:`~IAccessConstraint`
 
+.. py:method:: remove_all(self) -> None
+    :canonical: ansys.stk.core.stkobjects.AccessConstraintCollection.remove_all
 
+    Remove all items from the collection.
+
+    :Returns:
+
+        :obj:`~None`
+
+.. py:method:: remove_by_index(self, index: int) -> None
+    :canonical: ansys.stk.core.stkobjects.AccessConstraintCollection.remove_by_index
+
+    Remove an item given an index.
+
+    :Parameters:
+
+        **index** : :obj:`~int`
+
+
+    :Returns:
+
+        :obj:`~None`
 
 .. py:method:: remove_constraint(self, constraint: AccessConstraintType) -> None
     :canonical: ansys.stk.core.stkobjects.AccessConstraintCollection.remove_constraint
@@ -284,7 +305,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 

@@ -5,7 +5,6 @@ StereoProjectionMode
 
    IntEnum
 
-
 .. py:currentmodule:: StereoProjectionMode
 
 Overview

@@ -33,7 +33,6 @@ Overview
               - Distance at which one level of detail is swapped for another. Uses Distance Dimension.
 
 
-
 Import detail
 -------------
 
@@ -57,12 +56,8 @@ Property detail
 
     Distance at which one level of detail is swapped for another. Uses Distance Dimension.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: set_distance_level(self, value: Graphics3DLabelSwapDistanceType) -> None
     :canonical: ansys.stk.core.stkobjects.Graphics3DLabelSwapDistance.set_distance_level
@@ -77,4 +72,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

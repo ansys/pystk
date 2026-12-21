@@ -28,7 +28,6 @@ Overview
               - Get or set the minimum altitude of the inclusive altitude interval. Use Double.MinValue to ignore checking the minimum altitude.
 
 
-
 Import detail
 -------------
 

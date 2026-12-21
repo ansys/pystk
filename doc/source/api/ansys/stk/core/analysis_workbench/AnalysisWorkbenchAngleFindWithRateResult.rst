@@ -34,7 +34,6 @@ Overview
               - The second of the two vectors the angle is measured.
 
 
-
 Import detail
 -------------
 

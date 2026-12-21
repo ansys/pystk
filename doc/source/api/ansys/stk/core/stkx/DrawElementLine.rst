@@ -43,7 +43,6 @@ Overview
               - The y-coordinate of the top edge of this line.
 
 
-
 Import detail
 -------------
 
@@ -97,18 +96,8 @@ Property detail
 
     The y-coordinate of the top edge of this line.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set(self, left: int, top: int, right: int, bottom: int) -> None
     :canonical: ansys.stk.core.stkx.DrawElementLine.set

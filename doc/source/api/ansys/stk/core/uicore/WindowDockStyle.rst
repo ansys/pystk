@@ -5,7 +5,6 @@ WindowDockStyle
 
    IntEnum
 
-
 .. py:currentmodule:: WindowDockStyle
 
 Overview

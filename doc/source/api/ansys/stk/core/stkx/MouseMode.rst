@@ -5,7 +5,6 @@ MouseMode
 
    IntEnum
 
-
 .. py:currentmodule:: MouseMode
 
 Overview

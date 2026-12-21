@@ -5,7 +5,6 @@ CoverageAssetGrouping
 
    IntEnum
 
-
 .. py:currentmodule:: CoverageAssetGrouping
 
 Overview

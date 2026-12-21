@@ -37,7 +37,6 @@ Overview
               - Get the type of event detection (e.g., with or without subsampling).
 
 
-
 Import detail
 -------------
 
@@ -66,7 +65,6 @@ Property detail
     :type: EventDetection
 
     Get the type of event detection (e.g., with or without subsampling).
-
 
 Method detail
 -------------
@@ -98,7 +96,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 

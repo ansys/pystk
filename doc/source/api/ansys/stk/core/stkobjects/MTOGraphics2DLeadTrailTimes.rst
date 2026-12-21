@@ -26,7 +26,6 @@ Overview
               - Opt whether to use lead and trail times.
 
 
-
 Import detail
 -------------
 

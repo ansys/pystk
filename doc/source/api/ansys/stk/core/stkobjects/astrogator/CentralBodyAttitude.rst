@@ -5,7 +5,6 @@ CentralBodyAttitude
 
    IntEnum
 
-
 .. py:currentmodule:: CentralBodyAttitude
 
 Overview

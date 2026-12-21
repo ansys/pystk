@@ -28,7 +28,6 @@ Overview
               - Get the value of the constraint at the computed time, in internal units.
 
 
-
 Import detail
 -------------
 

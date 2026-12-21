@@ -3,7 +3,7 @@ Radar
 
 .. py:class:: ansys.stk.core.stkobjects.Radar
 
-   Bases: :py:class:`~ansys.stk.core.stkobjects.ISTKObject`, :py:class:`~ansys.stk.core.stkobjects.ILifetimeInformation`
+   Bases: :py:class:`~ansys.stk.core.stkobjects.ISTKObject`, :py:class:`~ansys.stk.core.stkobjects.ILifetimeInformation`, :py:class:`~ansys.stk.core.stkobjects.IAntennaVolumeGeneratorFactory`
 
    Class defining the radar object.
 
@@ -47,7 +47,6 @@ Overview
               - Get the object RF Environment settings.
             * - :py:attr:`~ansys.stk.core.stkobjects.Radar.use_refraction_in_access`
               - Flag controls whether refraction is applied when computing relative position in Access.
-
 
 
 Import detail
@@ -115,11 +114,8 @@ Property detail
 
     Flag controls whether refraction is applied when computing relative position in Access.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: is_refraction_type_supported(self, model: SensorRefractionType) -> bool
     :canonical: ansys.stk.core.stkobjects.Radar.is_refraction_type_supported
@@ -134,13 +130,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
-
-
-
-
-
 
 

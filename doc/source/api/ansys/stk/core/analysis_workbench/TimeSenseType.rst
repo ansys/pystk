@@ -5,7 +5,6 @@ TimeSenseType
 
    IntEnum
 
-
 .. py:currentmodule:: TimeSenseType
 
 Overview

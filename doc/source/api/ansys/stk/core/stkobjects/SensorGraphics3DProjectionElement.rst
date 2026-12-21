@@ -24,7 +24,6 @@ Overview
               - Time used together with distance to compute the space projection. Uses DateFormat Dimension.
 
 
-
 Import detail
 -------------
 

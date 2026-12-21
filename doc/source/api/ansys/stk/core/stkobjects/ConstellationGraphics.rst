@@ -31,8 +31,6 @@ Import detail
 
     from ansys.stk.core.stkobjects import ConstellationGraphics
 
-
-
 Method detail
 -------------
 
@@ -53,4 +51,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

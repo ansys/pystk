@@ -24,7 +24,6 @@ Overview
               - If true, the segment will stop the execution of the MCS.
 
 
-
 Import detail
 -------------
 

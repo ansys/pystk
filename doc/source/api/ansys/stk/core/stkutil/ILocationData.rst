@@ -7,12 +7,12 @@ ILocationData
 
 .. py:currentmodule:: ILocationData
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkutil import ILocationData
-
 
 

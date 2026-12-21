@@ -41,7 +41,6 @@ Overview
               - Return the size of the collection.
 
 
-
 Import detail
 -------------
 
@@ -64,7 +63,6 @@ Property detail
     :type: int
 
     Return the size of the collection.
-
 
 Method detail
 -------------
@@ -100,7 +98,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: item(self, index: int) -> LevelAttribute
     :canonical: ansys.stk.core.stkobjects.LevelAttributeCollection.item

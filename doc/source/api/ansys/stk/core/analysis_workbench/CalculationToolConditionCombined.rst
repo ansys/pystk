@@ -45,7 +45,6 @@ Overview
               - Get the number of conditions in the combined condition.
 
 
-
 Import detail
 -------------
 
@@ -69,7 +68,6 @@ Property detail
 
     Get the number of conditions in the combined condition.
 
-
 Method detail
 -------------
 
@@ -86,9 +84,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 .. py:method:: get_all_conditions(self) -> list
     :canonical: ansys.stk.core.analysis_workbench.CalculationToolConditionCombined.get_all_conditions
@@ -156,4 +151,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

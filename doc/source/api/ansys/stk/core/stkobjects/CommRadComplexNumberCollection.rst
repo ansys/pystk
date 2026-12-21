@@ -41,7 +41,6 @@ Overview
               - Return the number of elements in the collection.
 
 
-
 Import detail
 -------------
 
@@ -64,7 +63,6 @@ Property detail
     :type: int
 
     Return the number of elements in the collection.
-
 
 Method detail
 -------------
@@ -93,7 +91,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: insert_at(self, index: int, real: float, imaginary: float) -> CommRadComplexNumber
     :canonical: ansys.stk.core.stkobjects.CommRadComplexNumberCollection.insert_at

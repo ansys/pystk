@@ -24,7 +24,6 @@ Overview
               - Path and file name of the sensor pointing (.sp) file.
 
 
-
 Import detail
 -------------
 

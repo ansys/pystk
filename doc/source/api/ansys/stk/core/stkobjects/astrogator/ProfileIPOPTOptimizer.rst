@@ -44,7 +44,6 @@ Overview
               - Get or set the desired absolute tolerance on the maximum norm of the dual infeasibility. The default value is 1.
 
 
-
 Import detail
 -------------
 

@@ -28,7 +28,6 @@ Overview
               - Radius measured from the center of mass of the central body. Uses Distance Dimension.
 
 
-
 Import detail
 -------------
 

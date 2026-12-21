@@ -50,7 +50,6 @@ Property detail
 
     Return the type of condition set.
 
-
 Method detail
 -------------
 

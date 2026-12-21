@@ -43,7 +43,6 @@ Overview
               - Whether the color ramp is used. Setting this property has no effect if the color ramp is not supported.
 
 
-
 Import detail
 -------------
 
@@ -91,13 +90,8 @@ Property detail
 
     Whether the color ramp is used. Setting this property has no effect if the color ramp is not supported.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: get_time_component(self) -> IAnalysisWorkbenchComponent
     :canonical: ansys.stk.core.stkobjects.VehicleGraphics2DTimeComponentsEventCollectionElement.get_time_component
@@ -107,9 +101,5 @@ Method detail
     :Returns:
 
         :obj:`~IAnalysisWorkbenchComponent`
-
-
-
-
 
 

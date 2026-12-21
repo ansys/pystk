@@ -5,7 +5,6 @@ RadarSARPulseIntegrationAnalysisMode
 
    IntEnum
 
-
 .. py:currentmodule:: RadarSARPulseIntegrationAnalysisMode
 
 Overview

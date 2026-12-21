@@ -28,7 +28,6 @@ Overview
               - A percentage of time the condition must be satisfied.
 
 
-
 Import detail
 -------------
 

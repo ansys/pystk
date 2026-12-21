@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -185,6 +185,26 @@ class GroundLocationHelper(object):
         AssertEx.AreEqual(uiNewColor, gfx.marker_color)
         gfx.label_name = "Finish"
 
+        # Marker options
+        gfx.marker_visible = False
+        Assert.assertFalse(gfx.marker_visible)
+        gfx.marker_visible = True
+        Assert.assertTrue(gfx.marker_visible)
+
+        # Test when marker properties cannot be set due to off options
+        gfx.show_graphics = False
+        with pytest.raises(Exception):
+            gfx.marker_visible = False
+        with pytest.raises(Exception):
+            gfx.marker_style = "Star"
+
+        gfx.show_graphics = True
+        gfx.marker_visible = False
+        with pytest.raises(Exception):
+            gfx.marker_style = "Star"
+
+        gfx.marker_visible = True
+
     # endregion
 
     # region Run_GfxRangeContours method
@@ -216,9 +236,9 @@ class GroundLocationHelper(object):
         Assert.assertEqual(10, azel.display_range_minimum)
         azel.display_color_at_altitude = False
         azel.show_color_at_range = False
-        with pytest.raises(Exception):
+        with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
             azel.altitude_color = Colors.Yellow
-        with pytest.raises(Exception):
+        with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
             azel.range_color = Colors.Yellow
         azel.display_color_at_altitude = True
         Assert.assertTrue(azel.display_color_at_altitude)
@@ -269,7 +289,7 @@ class GroundLocationHelper(object):
         self.m_oLogger.WriteLine5("\t\tThe current Filename is: {0}", oModelFile.filename)
         oModelFile.filename = TestBase.GetScenarioFile("VO", "Models", "m1a1.mdl")
         self.m_oLogger.WriteLine5("\t\tThe new Filename is: {0}", oModelFile.filename)
-        with pytest.raises(Exception):
+        with pytest.raises(Exception, match=RegexSubstringMatch("does not exist")):
             oModelFile.filename = ""
 
         oModelPointingHelper = VOModelPointingHelper()

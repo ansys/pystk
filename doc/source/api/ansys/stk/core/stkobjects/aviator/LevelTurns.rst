@@ -45,7 +45,6 @@ Overview
               - Get the turn rate.
 
 
-
 Examples
 --------
 
@@ -56,7 +55,7 @@ Configure the basic acceleration performance model of an aircraft
     # AircraftModel aviatorAircraft: Aviator Aircraft object
     # Get the acceleration type
     acceleration = aviatorAircraft.acceleration
-    # Get the build in performance model
+    # Get the built-in performance model
     basicAccModel = acceleration.get_built_in_model()
 
     # Get the level turns options
@@ -155,13 +154,8 @@ Property detail
 
     Get the turn rate.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: set_level_turn(self, turn_mode: TurnMode, turn_value: typing.Any) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.LevelTurns.set_level_turn
@@ -178,9 +172,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
 
 

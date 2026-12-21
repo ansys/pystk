@@ -24,7 +24,6 @@ Overview
               - Offset used to shift all basic attitude segments in time. Uses Time Dimension.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ HoverAltitudeMode
 
    IntEnum
 
-
 .. py:currentmodule:: HoverAltitudeMode
 
 Overview

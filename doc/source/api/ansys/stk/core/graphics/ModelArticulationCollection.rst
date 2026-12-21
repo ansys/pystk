@@ -39,7 +39,6 @@ Overview
               - Get the number of articulations in the collection.
 
 
-
 Import detail
 -------------
 
@@ -63,7 +62,6 @@ Property detail
 
     Get the number of articulations in the collection.
 
-
 Method detail
 -------------
 
@@ -80,7 +78,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
 
 .. py:method:: get_by_name(self, name: str) -> ModelArticulation
     :canonical: ansys.stk.core.graphics.ModelArticulationCollection.get_by_name

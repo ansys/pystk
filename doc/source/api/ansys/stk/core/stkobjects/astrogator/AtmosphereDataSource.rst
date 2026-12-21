@@ -5,7 +5,6 @@ AtmosphereDataSource
 
    IntEnum
 
-
 .. py:currentmodule:: AtmosphereDataSource
 
 Overview

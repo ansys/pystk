@@ -66,12 +66,8 @@ Property detail
 
     Return the display times data.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: is_display_status_type_supported(self, display_status: DisplayTimesType) -> bool
     :canonical: ansys.stk.core.stkobjects.IDisplayTime.is_display_status_type_supported
@@ -100,4 +96,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

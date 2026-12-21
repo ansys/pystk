@@ -30,7 +30,7 @@ Overview
               - Get the initial value of the control parameter. Dimension depends on context.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.SearchPluginControl.parent_segment_name`
               - Get the parent segment of the control parameter.
-            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.SearchPluginControl.plugin_config`
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.SearchPluginControl.plugin_configuration`
               - Get the properties of the selected plugin.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.SearchPluginControl.plugin_identifier`
               - Get the plugin identifier.
@@ -38,7 +38,6 @@ Overview
               - If true, allows display of values in another unit.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.SearchPluginControl.values`
               - List of values of this independent variable at each iteration, including nominal run. Dimension depends on context.
-
 
 
 Import detail
@@ -88,8 +87,8 @@ Property detail
 
     Get the parent segment of the control parameter.
 
-.. py:property:: plugin_config
-    :canonical: ansys.stk.core.stkobjects.astrogator.SearchPluginControl.plugin_config
+.. py:property:: plugin_configuration
+    :canonical: ansys.stk.core.stkobjects.astrogator.SearchPluginControl.plugin_configuration
     :type: PluginProperties
 
     Get the properties of the selected plugin.

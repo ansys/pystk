@@ -39,7 +39,6 @@ Overview
               - Get or set the waypoint longitude.
 
 
-
 Import detail
 -------------
 
@@ -63,7 +62,6 @@ Property detail
 
     Get or set the waypoint longitude.
 
-
 Method detail
 -------------
 
@@ -85,10 +83,6 @@ Method detail
 
         :obj:`~ICatalogItem`
 
-
-
-
-
 .. py:method:: paste_site(self) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.UserWaypoint.paste_site
 
@@ -97,4 +91,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

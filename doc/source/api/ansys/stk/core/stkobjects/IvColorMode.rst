@@ -5,7 +5,6 @@ IvColorMode
 
    IntEnum
 
-
 .. py:currentmodule:: IvColorMode
 
 Overview

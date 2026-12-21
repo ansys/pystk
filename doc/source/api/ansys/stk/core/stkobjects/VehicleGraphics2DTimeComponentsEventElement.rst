@@ -33,7 +33,6 @@ Overview
               - Return the 2D attributes used to configure the appearance of ground tracks, orbits, etc. in 2D and 3D views.
 
 
-
 Import detail
 -------------
 
@@ -51,10 +50,8 @@ Property detail
 
     Return the 2D attributes used to configure the appearance of ground tracks, orbits, etc. in 2D and 3D views.
 
-
 Method detail
 -------------
-
 
 .. py:method:: get_time_component(self) -> IAnalysisWorkbenchComponent
     :canonical: ansys.stk.core.stkobjects.VehicleGraphics2DTimeComponentsEventElement.get_time_component
@@ -64,4 +61,5 @@ Method detail
     :Returns:
 
         :obj:`~IAnalysisWorkbenchComponent`
+
 

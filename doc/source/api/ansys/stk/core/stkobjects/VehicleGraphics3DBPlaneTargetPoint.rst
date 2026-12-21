@@ -41,7 +41,6 @@ Overview
               - Whether the Target Point is displayed.
 
 
-
 Import detail
 -------------
 
@@ -83,11 +82,8 @@ Property detail
 
     Whether the Target Point is displayed.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: is_position_type_supported(self, position: VehicleGraphics3DBPlaneTargetPointPosition) -> bool
     :canonical: ansys.stk.core.stkobjects.VehicleGraphics3DBPlaneTargetPoint.is_position_type_supported
@@ -103,11 +99,6 @@ Method detail
 
         :obj:`~bool`
 
-
-
-
-
-
 .. py:method:: set_position_type(self, position: VehicleGraphics3DBPlaneTargetPointPosition) -> None
     :canonical: ansys.stk.core.stkobjects.VehicleGraphics3DBPlaneTargetPoint.set_position_type
 
@@ -121,4 +112,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

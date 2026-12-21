@@ -39,7 +39,6 @@ Overview
               - Volumetric data export format type.
 
 
-
 Import detail
 -------------
 
@@ -81,7 +80,6 @@ Property detail
 
     Volumetric data export format type.
 
-
 Method detail
 -------------
 
@@ -98,14 +96,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
 
 

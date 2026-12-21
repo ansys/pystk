@@ -26,7 +26,6 @@ Overview
               - Rate of change in radius. Uses Rate Dimension.
 
 
-
 Import detail
 -------------
 

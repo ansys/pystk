@@ -39,7 +39,6 @@ Overview
               - Return the number of elements in a collection.
 
 
-
 Import detail
 -------------
 
@@ -63,7 +62,6 @@ Property detail
 
     Return the number of elements in a collection.
 
-
 Method detail
 -------------
 
@@ -84,7 +82,6 @@ Method detail
     :Returns:
 
         :obj:`~VolumetricGraphics3DSpatialCalculationLevel`
-
 
 .. py:method:: item(self, level: int) -> VolumetricGraphics3DSpatialCalculationLevel
     :canonical: ansys.stk.core.stkobjects.VolumetricGraphics3DSpatialCalculationLevelCollection.item

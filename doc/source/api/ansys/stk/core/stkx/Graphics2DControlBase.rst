@@ -85,7 +85,6 @@ Overview
               - Window identifier (for Connect commands).
 
 
-
 Import detail
 -------------
 
@@ -205,14 +204,8 @@ Property detail
 
     Window identifier (for Connect commands).
 
-
 Method detail
 -------------
-
-
-
-
-
 
 .. py:method:: copy_from_window_id(self, win_id: int) -> None
     :canonical: ansys.stk.core.stkx.Graphics2DControlBase.copy_from_window_id
@@ -248,15 +241,6 @@ Method detail
 
         :obj:`~WindowProjectionPosition`
 
-
-
-
-
-
-
-
-
-
 .. py:method:: pick_info(self, x: int, y: int) -> PickInfoData
     :canonical: ansys.stk.core.stkx.Graphics2DControlBase.pick_info
 
@@ -273,10 +257,6 @@ Method detail
 
         :obj:`~PickInfoData`
 
-
-
-
-
 .. py:method:: picture_put_reference(self, picture: IPictureDisp) -> None
     :canonical: ansys.stk.core.stkx.Graphics2DControlBase.picture_put_reference
 
@@ -290,17 +270,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: restore_mouse_cursor(self) -> None
     :canonical: ansys.stk.core.stkx.Graphics2DControlBase.restore_mouse_cursor
@@ -359,10 +328,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
 .. py:method:: zoom_in(self) -> None
     :canonical: ansys.stk.core.stkx.Graphics2DControlBase.zoom_in
 
@@ -380,4 +345,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

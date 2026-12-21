@@ -24,7 +24,6 @@ Overview
               - Get or set the name of the ground ellipse.
 
 
-
 Import detail
 -------------
 

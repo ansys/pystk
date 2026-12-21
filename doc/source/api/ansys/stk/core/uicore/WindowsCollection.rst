@@ -41,7 +41,6 @@ Overview
               - Return a total number of window objects in the collection.
 
 
-
 Import detail
 -------------
 
@@ -64,7 +63,6 @@ Property detail
     :type: int
 
     Return a total number of window objects in the collection.
-
 
 Method detail
 -------------
@@ -98,7 +96,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: get_item_by_index(self, index: int) -> Window
     :canonical: ansys.stk.core.uicore.WindowsCollection.get_item_by_index

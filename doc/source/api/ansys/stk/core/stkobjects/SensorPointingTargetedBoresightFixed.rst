@@ -24,7 +24,6 @@ Overview
               - Get the orientation of the sensor.
 
 
-
 Import detail
 -------------
 

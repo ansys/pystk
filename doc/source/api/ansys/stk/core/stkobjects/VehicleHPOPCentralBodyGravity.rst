@@ -41,7 +41,6 @@ Overview
               - Opt whether to include or ignore secular variations defined by the gravity field model.
 
 
-
 Import detail
 -------------
 
@@ -89,15 +88,8 @@ Property detail
 
     Opt whether to include or ignore secular variations defined by the gravity field model.
 
-
 Method detail
 -------------
-
-
-
-
-
-
 
 .. py:method:: set_maximum_degree_and_order(self, maximum_degree: int, maximum_order: int) -> None
     :canonical: ansys.stk.core.stkobjects.VehicleHPOPCentralBodyGravity.set_maximum_degree_and_order
@@ -114,10 +106,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
 
 

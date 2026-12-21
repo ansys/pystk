@@ -49,8 +49,6 @@ Import detail
 
     from ansys.stk.core.stkobjects import DataProviderTimeVarying
 
-
-
 Method detail
 -------------
 
@@ -225,4 +223,5 @@ Method detail
     :Returns:
 
         :obj:`~DataProviderResultTimeArrayElements`
+
 

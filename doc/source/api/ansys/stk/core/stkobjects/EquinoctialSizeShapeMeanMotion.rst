@@ -24,7 +24,6 @@ Overview
               - Get or set the average angular rate of the satellite based on 2-body motion. Uses AngleRate Dimension.
 
 
-
 Import detail
 -------------
 

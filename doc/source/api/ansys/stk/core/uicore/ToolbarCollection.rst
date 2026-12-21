@@ -39,7 +39,6 @@ Overview
               - Return a total number of toolbars in the collection.
 
 
-
 Import detail
 -------------
 
@@ -63,10 +62,8 @@ Property detail
 
     Return a total number of toolbars in the collection.
 
-
 Method detail
 -------------
-
 
 .. py:method:: get_item_by_index(self, index: int) -> Toolbar
     :canonical: ansys.stk.core.uicore.ToolbarCollection.get_item_by_index

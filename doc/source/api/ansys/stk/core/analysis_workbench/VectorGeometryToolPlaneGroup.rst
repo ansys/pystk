@@ -45,7 +45,6 @@ Overview
               - Return a Factory object used to create custom planes.
 
 
-
 Import detail
 -------------
 
@@ -81,7 +80,6 @@ Property detail
 
     Return a Factory object used to create custom planes.
 
-
 Method detail
 -------------
 
@@ -98,9 +96,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
 
 .. py:method:: get_item_by_index(self, index: int) -> IVectorGeometryToolPlane
     :canonical: ansys.stk.core.analysis_workbench.VectorGeometryToolPlaneGroup.get_item_by_index

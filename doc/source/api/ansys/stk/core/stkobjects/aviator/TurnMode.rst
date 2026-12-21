@@ -5,7 +5,6 @@ TurnMode
 
    IntEnum
 
-
 .. py:currentmodule:: TurnMode
 
 Overview

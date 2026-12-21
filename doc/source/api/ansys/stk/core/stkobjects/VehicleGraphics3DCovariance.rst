@@ -47,7 +47,6 @@ Overview
               - Get the sigma scale type.
 
 
-
 Import detail
 -------------
 
@@ -95,12 +94,8 @@ Property detail
 
     Get the sigma scale type.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: is_attributes_type_supported(self, attributes: VehicleGraphics3DAttributeType) -> bool
     :canonical: ansys.stk.core.stkobjects.VehicleGraphics3DCovariance.is_attributes_type_supported
@@ -157,7 +152,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 

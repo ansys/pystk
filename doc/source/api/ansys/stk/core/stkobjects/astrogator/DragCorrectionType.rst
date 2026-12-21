@@ -5,7 +5,6 @@ DragCorrectionType
 
    IntEnum
 
-
 .. py:currentmodule:: DragCorrectionType
 
 Overview

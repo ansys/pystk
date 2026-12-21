@@ -47,7 +47,6 @@ Overview
               - Return a Factory object used to create custom VGT systems.
 
 
-
 Import detail
 -------------
 
@@ -89,10 +88,8 @@ Property detail
 
     Return a Factory object used to create custom VGT systems.
 
-
 Method detail
 -------------
-
 
 .. py:method:: contains(self, name: str) -> bool
     :canonical: ansys.stk.core.analysis_workbench.VectorGeometryToolSystemGroup.contains
@@ -107,9 +104,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
 
 .. py:method:: get_item_by_index(self, index: int) -> IVectorGeometryToolSystem
     :canonical: ansys.stk.core.analysis_workbench.VectorGeometryToolSystemGroup.get_item_by_index

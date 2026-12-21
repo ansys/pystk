@@ -5,7 +5,6 @@ CommSystemReferenceBandwidth
 
    IntEnum
 
-
 .. py:currentmodule:: CommSystemReferenceBandwidth
 
 Overview

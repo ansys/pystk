@@ -49,7 +49,6 @@ Overview
               - Get or set the amount of time that the aircraft will spend transitioning from the altitude offset to a zero altitude offset.
 
 
-
 Import detail
 -------------
 
@@ -115,19 +114,8 @@ Property detail
 
     Get or set the amount of time that the aircraft will spend transitioning from the altitude offset to a zero altitude offset.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: get_as_procedure(self) -> IProcedure
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureInFormation.get_as_procedure
@@ -137,12 +125,5 @@ Method detail
     :Returns:
 
         :obj:`~IProcedure`
-
-
-
-
-
-
-
 
 

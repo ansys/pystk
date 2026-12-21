@@ -5,7 +5,6 @@ DataProviderResultCategory
 
    IntEnum
 
-
 .. py:currentmodule:: DataProviderResultCategory
 
 Overview

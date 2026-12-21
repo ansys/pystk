@@ -26,7 +26,6 @@ Overview
               - Get or set the pointing target.
 
 
-
 Import detail
 -------------
 
@@ -46,7 +45,7 @@ Property detail
 
 .. py:property:: target_object
     :canonical: ansys.stk.core.stkobjects.PointingStrategyTargeted.target_object
-    :type: None
+    :type: str
 
     Get or set the pointing target.
 

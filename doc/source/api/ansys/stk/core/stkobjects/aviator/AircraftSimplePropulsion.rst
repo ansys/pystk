@@ -37,7 +37,6 @@ Overview
               - Opt whether to scale the accel/decel performance by the density ratio.
 
 
-
 Examples
 --------
 
@@ -48,7 +47,7 @@ Configure the basic acceleration performance model of an aircraft
     # AircraftModel aviatorAircraft: Aviator Aircraft object
     # Get the acceleration type
     acceleration = aviatorAircraft.acceleration
-    # Get the build in performance model
+    # Get the built-in performance model
     basicAccModel = acceleration.get_built_in_model()
 
     # Get the level turns options
@@ -123,14 +122,8 @@ Property detail
 
     Opt whether to scale the accel/decel performance by the density ratio.
 
-
 Method detail
 -------------
-
-
-
-
-
 
 .. py:method:: set_density_scaling(self, use_scaling: bool, exponent: float) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.AircraftSimplePropulsion.set_density_scaling

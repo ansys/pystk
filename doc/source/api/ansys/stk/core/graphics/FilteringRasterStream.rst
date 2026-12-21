@@ -26,7 +26,6 @@ Overview
               - Get the raster stream that will have the raster filter applied on each update.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ SearchPatternCourseMode
 
    IntEnum
 
-
 .. py:currentmodule:: SearchPatternCourseMode
 
 Overview

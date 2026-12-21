@@ -28,7 +28,6 @@ Overview
               - Get the chain's 2D static graphics properties.
 
 
-
 Import detail
 -------------
 

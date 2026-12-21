@@ -29,9 +29,9 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkobjects.IAccessConstraint.is_plugin`
               - Return true if the access constraint is a plugin.
             * - :py:attr:`~ansys.stk.core.stkobjects.IAccessConstraint.maximum_relative_motion`
-              - Maximum relative motion used in adaptive sampling.
+              - Do not use this property, as it is deprecated. Maximum relative motion used in adaptive sampling. Value is in radians.
             * - :py:attr:`~ansys.stk.core.stkobjects.IAccessConstraint.maximum_time_step`
-              - Maximum time step used in adaptive sampling.
+              - Do not use this property, as it is deprecated. Maximum time step used in adaptive sampling. Value is in seconds.
 
 
 Examples
@@ -54,7 +54,7 @@ Get access between objects by path using the existing accesses
     access = scenario.get_access_between_objects_by_path(object1, object2)
 
 
-Configure the access interval to the availability time span of the object where access is being computed to
+Configure the access interval to the availability time span of the object for which access is being computed
 
 .. code-block:: python
 
@@ -128,7 +128,7 @@ Add and configure an altitude access constraint
     # AccessConstraintCollection accessConstraints: Access Constraint collection
 
     # To make this more efficient, wrap this method between calls to root.BeginUpdate() and root.EndUpdate()
-    # Attitude constraint
+    # Altitude constraint
     altitude = accessConstraints.add_constraint(AccessConstraintType.ALTITUDE)
     altitude.enable_minimum = True
     altitude.minimum = 20.5  # km
@@ -267,12 +267,12 @@ Property detail
     :canonical: ansys.stk.core.stkobjects.IAccessConstraint.maximum_relative_motion
     :type: float
 
-    Maximum relative motion used in adaptive sampling.
+    Do not use this property, as it is deprecated. Maximum relative motion used in adaptive sampling. Value is in radians.
 
 .. py:property:: maximum_time_step
     :canonical: ansys.stk.core.stkobjects.IAccessConstraint.maximum_time_step
     :type: float
 
-    Maximum time step used in adaptive sampling.
+    Do not use this property, as it is deprecated. Maximum time step used in adaptive sampling. Value is in seconds.
 
 

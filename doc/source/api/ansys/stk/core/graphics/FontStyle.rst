@@ -5,7 +5,6 @@ FontStyle
 
    IntEnum
 
-
 .. py:currentmodule:: FontStyle
 
 Overview

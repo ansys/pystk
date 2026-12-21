@@ -5,7 +5,6 @@ MinificationFilter
 
    IntEnum
 
-
 .. py:currentmodule:: MinificationFilter
 
 Overview

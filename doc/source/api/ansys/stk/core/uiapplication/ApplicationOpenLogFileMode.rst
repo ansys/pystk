@@ -5,7 +5,6 @@ ApplicationOpenLogFileMode
 
    IntEnum
 
-
 .. py:currentmodule:: ApplicationOpenLogFileMode
 
 Overview

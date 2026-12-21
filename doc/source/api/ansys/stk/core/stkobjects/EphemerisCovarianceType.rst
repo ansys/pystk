@@ -5,7 +5,6 @@ EphemerisCovarianceType
 
    IntEnum
 
-
 .. py:currentmodule:: EphemerisCovarianceType
 
 Overview

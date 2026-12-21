@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -47,7 +47,7 @@ class EarlyBoundTests(TestBase):
         EarlyBoundTests.AG_AC = Aircraft(
             (EarlyBoundTests.AG_Scenario.children.new(STKObjectType.AIRCRAFT, "AviatorAC"))
         )
-        # Set to Propagator to Aviator
+        # Set Propagator to Aviator
         EarlyBoundTests.AG_AC.set_route_type(PropagatorType.AVIATOR)
         # Get the aircrafts route (still on the STKObjects side)
         aircraftRoute: "PropagatorAviator" = clr.CastAs(EarlyBoundTests.AG_AC.route, PropagatorAviator)

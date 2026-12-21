@@ -20,6 +20,8 @@ Overview
 
             * - :py:attr:`~ansys.stk.core.stkobjects.ReceiverGraphics.boresight_color`
               - The color in which boresight graphics display.
+            * - :py:attr:`~ansys.stk.core.stkobjects.ReceiverGraphics.boresight_graphics`
+              - Get the 2D Boresight Graphics properties for the receiver.
             * - :py:attr:`~ansys.stk.core.stkobjects.ReceiverGraphics.boresight_marker_style`
               - The marker style used to represent the boresight graphically.
             * - :py:attr:`~ansys.stk.core.stkobjects.ReceiverGraphics.contour_graphics`
@@ -28,7 +30,6 @@ Overview
               - Opt whether to display graphics for the receiver object.
             * - :py:attr:`~ansys.stk.core.stkobjects.ReceiverGraphics.show_boresight`
               - Opt whether to display boresight graphics for the receiver's antenna.
-
 
 
 Import detail
@@ -47,6 +48,12 @@ Property detail
     :type: Color
 
     The color in which boresight graphics display.
+
+.. py:property:: boresight_graphics
+    :canonical: ansys.stk.core.stkobjects.ReceiverGraphics.boresight_graphics
+    :type: BoresightGraphics
+
+    Get the 2D Boresight Graphics properties for the receiver.
 
 .. py:property:: boresight_marker_style
     :canonical: ansys.stk.core.stkobjects.ReceiverGraphics.boresight_marker_style

@@ -26,7 +26,6 @@ Overview
               - Animation Translucency Percentage: the translucency of the static graphics when grid points are filled. Dimensionless.
 
 
-
 Import detail
 -------------
 

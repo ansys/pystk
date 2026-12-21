@@ -5,7 +5,6 @@ SurfaceShapeType
 
    IntEnum
 
-
 .. py:currentmodule:: SurfaceShapeType
 
 Overview

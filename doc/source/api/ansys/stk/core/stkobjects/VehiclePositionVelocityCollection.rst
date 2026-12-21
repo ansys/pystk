@@ -33,7 +33,6 @@ Overview
               - Return the number of elements in a collection.
 
 
-
 Import detail
 -------------
 
@@ -57,10 +56,8 @@ Property detail
 
     Return the number of elements in a collection.
 
-
 Method detail
 -------------
-
 
 .. py:method:: item(self, index: int) -> VehiclePositionVelocityElement
     :canonical: ansys.stk.core.stkobjects.VehiclePositionVelocityCollection.item

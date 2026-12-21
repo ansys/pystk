@@ -5,7 +5,6 @@ PrimitiveIndicesOrderHint
 
    IntEnum
 
-
 .. py:currentmodule:: PrimitiveIndicesOrderHint
 
 Overview

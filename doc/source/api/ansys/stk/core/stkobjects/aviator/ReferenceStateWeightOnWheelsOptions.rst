@@ -49,7 +49,6 @@ Overview
               - Get the true airspeed acceleration.
 
 
-
 Import detail
 -------------
 
@@ -115,20 +114,8 @@ Property detail
 
     Get the true airspeed acceleration.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_lateral_acceleration(self, accel_type: ReferenceStateLateralAccelerationMode, value: typing.Any) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.ReferenceStateWeightOnWheelsOptions.set_lateral_acceleration

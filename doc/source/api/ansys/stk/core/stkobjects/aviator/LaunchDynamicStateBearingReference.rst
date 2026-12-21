@@ -5,7 +5,6 @@ LaunchDynamicStateBearingReference
 
    IntEnum
 
-
 .. py:currentmodule:: LaunchDynamicStateBearingReference
 
 Overview

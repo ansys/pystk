@@ -37,7 +37,6 @@ Overview
               - Get or set the name of the MATLAB function.
 
 
-
 Import detail
 -------------
 
@@ -67,15 +66,8 @@ Property detail
 
     Get or set the name of the MATLAB function.
 
-
 Method detail
 -------------
-
-
-
-
-
-
 
 .. py:method:: is_function_path_valid(self) -> bool
     :canonical: ansys.stk.core.stkobjects.aviator.matlab.StrategyMATLABNavigation.is_function_path_valid
@@ -85,4 +77,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
+
 

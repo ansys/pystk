@@ -29,8 +29,6 @@ Import detail
 
     from ansys.stk.core.graphics import AxesPrimitiveFactory
 
-
-
 Method detail
 -------------
 
@@ -51,4 +49,5 @@ Method detail
     :Returns:
 
         :obj:`~AxesPrimitive`
+
 

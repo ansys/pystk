@@ -5,7 +5,6 @@ RouteGraphics3DMarkerType
 
    IntEnum
 
-
 .. py:currentmodule:: RouteGraphics3DMarkerType
 
 Overview

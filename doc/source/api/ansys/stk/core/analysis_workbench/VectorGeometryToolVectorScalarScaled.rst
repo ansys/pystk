@@ -32,7 +32,8 @@ Overview
               - Whether to normalize the input vector before applying constant and variable scales.
             * - :py:attr:`~ansys.stk.core.analysis_workbench.VectorGeometryToolVectorScalarScaled.scale_factor`
               - A constant scale applied to the input vector.
-
+            * - :py:attr:`~ansys.stk.core.analysis_workbench.VectorGeometryToolVectorScalarScaled.use_scalar_scale`
+              - Whether to use the scale of the input scalar.
 
 
 Import detail
@@ -81,5 +82,11 @@ Property detail
     :type: float
 
     A constant scale applied to the input vector.
+
+.. py:property:: use_scalar_scale
+    :canonical: ansys.stk.core.analysis_workbench.VectorGeometryToolVectorScalarScaled.use_scalar_scale
+    :type: bool
+
+    Whether to use the scale of the input scalar.
 
 

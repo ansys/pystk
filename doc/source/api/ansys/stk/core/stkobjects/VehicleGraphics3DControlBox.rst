@@ -40,7 +40,6 @@ Overview
               - Get or set the distance to offset the box (up or down). A positive value moves the box down, towards the ground. Uses Distance Dimension.
 
 
-
 Import detail
 -------------
 

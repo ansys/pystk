@@ -28,7 +28,6 @@ Overview
               - Get the y position, in wavelengths.
 
 
-
 Import detail
 -------------
 

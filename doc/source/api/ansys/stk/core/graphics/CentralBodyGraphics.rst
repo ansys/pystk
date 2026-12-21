@@ -46,7 +46,6 @@ Overview
               - Get the collection of terrain overlay associated with the central body in the scene.
 
 
-
 Examples
 --------
 

@@ -5,7 +5,6 @@ PreferencesFilesMode
 
    IntEnum
 
-
 .. py:currentmodule:: PreferencesFilesMode
 
 Overview

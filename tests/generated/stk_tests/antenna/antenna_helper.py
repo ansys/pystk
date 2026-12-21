@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -28,7 +28,7 @@ from display_times_helper import *
 from math2 import *
 from orientation_helper import *
 from stk_util_helper import *
-
+from ansys.stk.core.utilities.colors import *
 from ansys.stk.core.stkobjects import *
 
 
@@ -403,13 +403,24 @@ class AntennaHelper(object):
 
     # region Antenna Model Interface tests
 
+    @staticmethod
+    def SetTestFile(antenna: "AntennaModelANSYSffdFormat"):
+        FilePath: str = TestBase.PathCombine("CommRad", "RCHP_Ant_phi_0-180_theta_-180-180.ffd")
+        antenna.filename = TestBase.GetScenarioFile(FilePath)
+        return FilePath
+
     def Test_IAgAntennaModelANSYSffdFormat(self, ansys: "AntennaModelANSYSffdFormat"):
         with pytest.raises(Exception, match=RegexSubstringMatch("does not exist")):
             ansys.filename = r"C:\bogus.ffd"
 
-        FilePath: str = TestBase.PathCombine("CommRad", "RCHP_Ant_phi_0-180_theta_-180-180.ffd")
-        ansys.filename = TestBase.GetScenarioFile(FilePath)
-        Assert.assertEqual(FilePath, ansys.filename)
+        filePath: str = AntennaHelper.SetTestFile(ansys)
+        Assert.assertEqual(filePath, ansys.filename)
+
+    @staticmethod
+    def SetTestFile2(antenna: "AntennaModelScriptPlugin"):
+        filePath: str = TestBase.PathCombine("CommRad", "VB_GaussianAntennaGain.vbs")
+        antenna.filename = TestBase.GetScenarioFile(filePath)
+        return filePath
 
     def Test_IAgAntennaModelScriptPlugin(self, scriptPlugin: "AntennaModelScriptPlugin"):
         with pytest.raises(Exception, match=RegexSubstringMatch("does not exist")):
@@ -417,8 +428,8 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("Could not initialize")):
             scriptPlugin.filename = r"ChainTest\ChainTest.sc"
 
-        scriptPlugin.filename = TestBase.GetScenarioFile("CommRad", "VB_GaussianAntennaGain.vbs")
-        Assert.assertEqual(r"CommRad\VB_GaussianAntennaGain.vbs", scriptPlugin.filename)
+        filePath: str = AntennaHelper.SetTestFile2(scriptPlugin)
+        Assert.assertEqual(filePath, scriptPlugin.filename)
 
     def Test_IAgAntennaModelApertureCircularBessel(self, acb: "AntennaModelApertureCircularBessel"):
         acb.function_power = 0
@@ -465,10 +476,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             acb.beamwidth = 45.0
 
-        acb.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(acb.use_backlobe_as_mainlobe_atten)
-        acb.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(acb.use_backlobe_as_mainlobe_atten)
+        acb.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(acb.use_backlobe_as_mainlobe_attenuation)
+        acb.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(acb.use_backlobe_as_mainlobe_attenuation)
 
         acb.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, acb.backlobe_gain)
@@ -563,10 +574,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             acbe.beamwidth = 45.0
 
-        acbe.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(acbe.use_backlobe_as_mainlobe_atten)
-        acbe.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(acbe.use_backlobe_as_mainlobe_atten)
+        acbe.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(acbe.use_backlobe_as_mainlobe_attenuation)
+        acbe.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(acbe.use_backlobe_as_mainlobe_attenuation)
 
         acbe.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, acbe.backlobe_gain)
@@ -696,10 +707,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             acc.beamwidth = 45.0
 
-        acc.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(acc.use_backlobe_as_mainlobe_atten)
-        acc.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(acc.use_backlobe_as_mainlobe_atten)
+        acc.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(acc.use_backlobe_as_mainlobe_attenuation)
+        acc.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(acc.use_backlobe_as_mainlobe_attenuation)
 
         acc.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, acc.backlobe_gain)
@@ -802,10 +813,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             arc.y_dimension = 50.0
 
-        arc.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(arc.use_backlobe_as_mainlobe_atten)
-        arc.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(arc.use_backlobe_as_mainlobe_atten)
+        arc.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(arc.use_backlobe_as_mainlobe_attenuation)
+        arc.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(arc.use_backlobe_as_mainlobe_attenuation)
 
         arc.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, arc.backlobe_gain)
@@ -891,10 +902,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             accp.beamwidth = 45.0
 
-        accp.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(accp.use_backlobe_as_mainlobe_atten)
-        accp.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(accp.use_backlobe_as_mainlobe_atten)
+        accp.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(accp.use_backlobe_as_mainlobe_attenuation)
+        accp.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(accp.use_backlobe_as_mainlobe_attenuation)
 
         accp.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, accp.backlobe_gain)
@@ -1008,10 +1019,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             arcp.y_dimension = 50.0
 
-        arcp.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(arcp.use_backlobe_as_mainlobe_atten)
-        arcp.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(arcp.use_backlobe_as_mainlobe_atten)
+        arcp.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(arcp.use_backlobe_as_mainlobe_attenuation)
+        arcp.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(arcp.use_backlobe_as_mainlobe_attenuation)
 
         arcp.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, arcp.backlobe_gain)
@@ -1088,10 +1099,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             accs.beamwidth = 45.0
 
-        accs.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(accs.use_backlobe_as_mainlobe_atten)
-        accs.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(accs.use_backlobe_as_mainlobe_atten)
+        accs.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(accs.use_backlobe_as_mainlobe_attenuation)
+        accs.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(accs.use_backlobe_as_mainlobe_attenuation)
 
         accs.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, accs.backlobe_gain)
@@ -1196,10 +1207,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             arcs.y_dimension = 50.0
 
-        arcs.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(arcs.use_backlobe_as_mainlobe_atten)
-        arcs.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(arcs.use_backlobe_as_mainlobe_atten)
+        arcs.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(arcs.use_backlobe_as_mainlobe_attenuation)
+        arcs.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(arcs.use_backlobe_as_mainlobe_attenuation)
 
         arcs.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, arcs.backlobe_gain)
@@ -1287,10 +1298,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             ccsp.beamwidth = 45.0
 
-        ccsp.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(ccsp.use_backlobe_as_mainlobe_atten)
-        ccsp.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(ccsp.use_backlobe_as_mainlobe_atten)
+        ccsp.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(ccsp.use_backlobe_as_mainlobe_attenuation)
+        ccsp.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(ccsp.use_backlobe_as_mainlobe_attenuation)
 
         ccsp.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, ccsp.backlobe_gain)
@@ -1404,10 +1415,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             rcsp.y_dimension = 50.0
 
-        rcsp.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(rcsp.use_backlobe_as_mainlobe_atten)
-        rcsp.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(rcsp.use_backlobe_as_mainlobe_atten)
+        rcsp.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(rcsp.use_backlobe_as_mainlobe_attenuation)
+        rcsp.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(rcsp.use_backlobe_as_mainlobe_attenuation)
 
         rcsp.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, rcsp.backlobe_gain)
@@ -1485,14 +1496,26 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("is invalid")):
             dipole.efficiency = 101.0
 
+    @staticmethod
+    def SetTestFile3(antenna: "AntennaModelExternal"):
+        filePath: str = TestBase.PathCombine("CommRad", "SymmetricAntenna.ant")
+        antenna.filename = TestBase.GetScenarioFile(filePath)
+        return filePath
+
     def Test_IAgAntennaModelExternal(self, external: "AntennaModelExternal"):
         with pytest.raises(Exception, match=RegexSubstringMatch("does not exist")):
             external.filename = r"C:\bogus.ant"
         with pytest.raises(Exception, match=RegexSubstringMatch("Error loading external")):
             external.filename = TestBase.PathCombine("ChainTest", "ChainTest.sc")
 
-        external.filename = TestBase.GetScenarioFile("CommRad", "SymmetricAntenna.ant")
-        Assert.assertEqual(TestBase.PathCombine("CommRad", "SymmetricAntenna.ant"), external.filename)
+        filePath: str = AntennaHelper.SetTestFile3(external)
+        Assert.assertEqual(filePath, external.filename)
+
+    @staticmethod
+    def SetTestFile4(antenna: "AntennaModelGIMROC"):
+        filePath: str = TestBase.PathCombine("CommRad", "Gimconc_Test_4-30dbgain_HiRes.gxt")
+        antenna.filename = TestBase.GetScenarioFile(filePath)
+        return filePath
 
     def Test_IAgAntennaModelGimroc(self, gimroc: "AntennaModelGIMROC"):
         with pytest.raises(Exception, match=RegexSubstringMatch("does not exist")):
@@ -1500,8 +1523,8 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("data parsing error")):
             gimroc.filename = TestBase.PathCombine("ChainTest", "ChainTest.sc")
 
-        gimroc.filename = TestBase.GetScenarioFile("CommRad", "Gimconc_Test_4-30dbgain_HiRes.gxt")
-        Assert.assertEqual(TestBase.PathCombine("CommRad", "Gimconc_Test_4-30dbgain_HiRes.gxt"), gimroc.filename)
+        filePath: str = AntennaHelper.SetTestFile4(gimroc)
+        Assert.assertEqual(filePath, gimroc.filename)
 
     def Test_IAgAntennaModelGpsFrpa(self, gpsFrpa: "AntennaModelGPSFRPA"):
         gpsFrpa.efficiency = 0.0
@@ -1575,10 +1598,10 @@ class AntennaHelper(object):
                 Assert.fail(("Unknown BlockType: " + gpsGlobal.block_type))
 
     def Test_IAgAntennaModelHelix(self, helix: "AntennaModelHelix"):
-        helix.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(helix.use_backlobe_as_mainlobe_atten)
-        helix.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(helix.use_backlobe_as_mainlobe_atten)
+        helix.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(helix.use_backlobe_as_mainlobe_attenuation)
+        helix.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(helix.use_backlobe_as_mainlobe_attenuation)
 
         helix.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, helix.backlobe_gain)
@@ -1725,10 +1748,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("is invalid")):
             gaussian.backlobe_gain = 1001.0
 
-        gaussian.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(gaussian.use_backlobe_as_mainlobe_atten)
-        gaussian.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(gaussian.use_backlobe_as_mainlobe_atten)
+        gaussian.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(gaussian.use_backlobe_as_mainlobe_attenuation)
+        gaussian.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(gaussian.use_backlobe_as_mainlobe_attenuation)
 
     def Test_IAgAntennaModelOpticalSimple(self, opticalSimple: "IAntennaModelOpticalSimple"):
         opticalSimple.compute_gain = True
@@ -1771,14 +1794,20 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("is invalid")):
             opticalSimple.maximum_gain = 2891.0
 
+    @staticmethod
+    def SetTestFile5(antenna: "AntennaModelIEEE1979"):
+        filePath: str = TestBase.PathCombine("CommRad", "IEEE1979.ant")
+        antenna.filename = TestBase.GetScenarioFile(filePath)
+        return filePath
+
     def Test_IAgAntennaModelIeee1979(self, ieee1979: "AntennaModelIEEE1979"):
         with pytest.raises(Exception, match=RegexSubstringMatch("does not exist")):
             ieee1979.filename = r"C:\bogus.ant"
         with pytest.raises(Exception, match=RegexSubstringMatch("Error loading")):
             ieee1979.filename = TestBase.PathCombine("ChainTest", "ChainTest.sc")
 
-        ieee1979.filename = TestBase.GetScenarioFile("CommRad", "IEEE1979.ant")
-        Assert.assertEqual(TestBase.PathCombine("CommRad", "IEEE1979.ant"), ieee1979.filename)
+        filePath: str = AntennaHelper.SetTestFile5(ieee1979)
+        Assert.assertEqual(filePath, ieee1979.filename)
 
     def Test_IAgAntennaModelItuBO1213CoPolar(self, ItuBO1213CoPolar: "AntennaModelITUBO1213CoPolar"):
         # Depends on Design Frequency
@@ -2501,14 +2530,20 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("is invalid")):
             ItuS731.efficiency = 101
 
+    @staticmethod
+    def SetTestFile6(antenna: "AntennaModelIntelSat"):
+        filePath: str = TestBase.PathCombine("CommRad", "trga0c.f03")
+        antenna.filename = TestBase.GetScenarioFile(filePath)
+        return filePath
+
     def Test_IAgAntennaModelIntelSat(self, intelSat: "AntennaModelIntelSat"):
         with pytest.raises(Exception, match=RegexSubstringMatch("does not exist")):
             intelSat.filename = r"C:\bogus.ant"
         with pytest.raises(Exception, match=RegexSubstringMatch("Aborting file load")):
             intelSat.filename = TestBase.PathCombine("ChainTest", "ChainTest.sc")
 
-        intelSat.filename = TestBase.GetScenarioFile("CommRad", "trga0c.f03")
-        Assert.assertEqual(TestBase.PathCombine("CommRad", "trga0c.f03"), intelSat.filename)
+        filePath: str = AntennaHelper.SetTestFile6(intelSat)
+        Assert.assertEqual(filePath, intelSat.filename)
 
     def Test_IAgAntennaModelIsotropic(self, isotropic: "AntennaModelIsotropic"):
         Assert.assertEqual(0, isotropic.mainlobe_gain)  # read only
@@ -2603,10 +2638,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("is invalid")):
             parabolic.backlobe_gain = 1001.0
 
-        parabolic.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(parabolic.use_backlobe_as_mainlobe_atten)
-        parabolic.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(parabolic.use_backlobe_as_mainlobe_atten)
+        parabolic.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(parabolic.use_backlobe_as_mainlobe_attenuation)
+        parabolic.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(parabolic.use_backlobe_as_mainlobe_attenuation)
 
     # /////////////////////////////////////////////////////////////////////////////////////
 
@@ -3236,6 +3271,18 @@ class AntennaHelper(object):
         Assert.assertEqual(AntennaHFSSDesignStatus.NOT_GENERATED, hfssDesign.status)
         designCommon: "IAntennaHFSSDesign" = hfssDesign.design
 
+        # Auto-Compute
+        Assert.assertTrue(hfssDesign.auto_compute_parameters)
+        hfssDesign.set_design_type(AntennaHFSSDesignType.WIRE_DIPOLE)
+        Assert.assertEqual(AntennaHFSSDesignType.WIRE_DIPOLE, hfssDesign.design.type)
+        designWireDipoleAutoCompute: "AntennaHFSSDesignWireDipole" = clr.CastAs(
+            hfssDesign.design, AntennaHFSSDesignWireDipole
+        )
+        with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
+            designWireDipoleAutoCompute.dipole_length = 111.111
+        hfssDesign.auto_compute_parameters = False
+        Assert.assertFalse(hfssDesign.auto_compute_parameters)
+
         # Wire Dipole
         hfssDesign.set_design_type(AntennaHFSSDesignType.WIRE_DIPOLE)
         Assert.assertEqual(AntennaHFSSDesignType.WIRE_DIPOLE, hfssDesign.design.type)
@@ -3310,22 +3357,77 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("must be in")):
             designHelixQuadrifilarShort.turn_direction = AntennaHFSSDesignHelixTurnDirection.UNKNOWN
 
+        # Blade Monopole
+        hfssDesign.set_design_type(AntennaHFSSDesignType.BLADE_MONOPOLE)
+        Assert.assertEqual(AntennaHFSSDesignType.BLADE_MONOPOLE, hfssDesign.design.type)
+        Assert.assertEqual(PolarizationReferenceAxis.Z, designCommon.polarization_reference_axis)
+        designBladeMonopole: "AntennaHFSSDesignBladeMonopole" = clr.CastAs(
+            hfssDesign.design, AntennaHFSSDesignBladeMonopole
+        )
+        designBladeMonopole.flare_angle = 111.111
+        Assert.assertEqual(111.111, designBladeMonopole.flare_angle)
+        designBladeMonopole.width_blade_base = 222.222
+        Assert.assertEqual(222.222, designBladeMonopole.width_blade_base)
+        designBladeMonopole.width_blade_top = 333.333
+        Assert.assertEqual(333.333, designBladeMonopole.width_blade_top)
+        designBladeMonopole.height_blade = 444.444
+        Assert.assertEqual(444.444, designBladeMonopole.height_blade)
+        designBladeMonopole.thickness_blade = 555.555
+        Assert.assertEqual(555.555, designBladeMonopole.thickness_blade)
+        designBladeMonopole.width_feed_base = 666.666
+        Assert.assertEqual(666.666, designBladeMonopole.width_feed_base)
+        designBladeMonopole.width_feed_top = 777.777
+        Assert.assertEqual(777.777, designBladeMonopole.width_feed_top)
+        designBladeMonopole.height_feed = 888.888
+        Assert.assertEqual(888.888, designBladeMonopole.height_feed)
+        designBladeMonopole.spacing_feed = 999.999
+        Assert.assertEqual(999.999, designBladeMonopole.spacing_feed)
+        designBladeMonopole.height_port = 1111.1111
+        Assert.assertEqual(1111.1111, designBladeMonopole.height_port)
+        designBladeMonopole.spacing_port = 2222.2222
+        Assert.assertEqual(2222.2222, designBladeMonopole.spacing_port)
+        designBladeMonopole.width_slot1 = 3333.3333
+        Assert.assertEqual(3333.3333, designBladeMonopole.width_slot1)
+        designBladeMonopole.height_slot1 = 4444.4444
+        Assert.assertEqual(4444.4444, designBladeMonopole.height_slot1)
+        designBladeMonopole.width_slot2 = 5555.5555
+        Assert.assertEqual(5555.5555, designBladeMonopole.width_slot2)
+        designBladeMonopole.height_slot2 = 6666.6666
+        Assert.assertEqual(6666.6666, designBladeMonopole.height_slot2)
+        designBladeMonopole.width_slot3 = 7777.7777
+        Assert.assertEqual(7777.7777, designBladeMonopole.width_slot3)
+        designBladeMonopole.height_slot3 = 8888.8888
+        Assert.assertEqual(8888.8888, designBladeMonopole.height_slot3)
+        designBladeMonopole.thickness_slots = 9999.9999
+        Assert.assertEqual(9999.9999, designBladeMonopole.thickness_slots)
+        designBladeMonopole.ground_x_dimension = 11111.11111
+        Assert.assertEqual(11111.11111, designBladeMonopole.ground_x_dimension)
+        designBladeMonopole.ground_y_dimension = 22222.22222
+        Assert.assertEqual(22222.22222, designBladeMonopole.ground_y_dimension)
+
+    @staticmethod
+    def SetLinearTestFile(antenna: "AntennaModelHfssEepArray"):
+        filePath: str = TestBase.PathCombine("CommRad", "eepFiles", "v1", "linear", "square_lattice_1x5_E_plane.xml")
+        antenna.element_configuration.filename = TestBase.GetScenarioFile(filePath)
+        return filePath
+
+    @staticmethod
+    def SetPlanarTestFile(antenna: "AntennaModelHfssEepArray"):
+        filePath: str = TestBase.PathCombine("CommRad", "eepFiles", "v1", "planar", "square_lattice_5x5.xml")
+        antenna.element_configuration.filename = TestBase.GetScenarioFile(filePath)
+        return filePath
+
     def Test_IAgAntennaModelHfssEepArray(self, hfssEepArray: "AntennaModelHfssEepArray"):
         # Initial State
         Assert.assertEqual(0, hfssEepArray.number_of_elements)
         Assert.assertEqual(0, hfssEepArray.width)
         Assert.assertEqual(0, hfssEepArray.height)
 
+        filePath: str = AntennaHelper.SetLinearTestFile(hfssEepArray)
+
         # Element Configuration sub-tab
-
         hfssEepFile: "ElementConfigurationHfssEepFile" = hfssEepArray.element_configuration
-
-        # hfssEepFile.Filename = @"D:\Misc\4PatM\eepFiles\v1\linear\square_lattice_1x5_E_plane.xml";
-        eepFilename: str = TestBase.GetScenarioFile(
-            "CommRad", "eepFiles", "v1", "linear", "square_lattice_1x5_E_plane.xml"
-        )
-        hfssEepFile.filename = eepFilename
-        Assert.assertTrue(("square_lattice_1x5_E_plane.xml" in hfssEepFile.filename))
+        Assert.assertEqual(filePath, hfssEepFile.filename)
         with pytest.raises(Exception, match=RegexSubstringMatch("does not exist")):
             hfssEepFile.filename = "bogus"
 
@@ -3526,11 +3628,8 @@ class AntennaHelper(object):
         Assert.assertEqual(BeamformerType.UNIFORM, hfssEepArray.beamformer_type)
 
         # Use a different file
-
-        # hfssEepFile.Filename = @"D:\Misc\4PatM\eepFiles\v1\planar\square_lattice_5x5.xml";
-        eepFilename = TestBase.GetScenarioFile("CommRad", "eepFiles", "v1", "planar", "square_lattice_5x5.xml")
-        hfssEepFile.filename = eepFilename
-        Assert.assertTrue(("square_lattice_5x5.xml" in hfssEepFile.filename))
+        filePath = AntennaHelper.SetPlanarTestFile(hfssEepArray)
+        Assert.assertEqual(filePath, hfssEepFile.filename)
         with pytest.raises(Exception, match=RegexSubstringMatch("does not exist")):
             hfssEepFile.filename = "bogus"
 
@@ -3582,14 +3681,20 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("is invalid")):
             pencilBeam.mainlobe_gain = 1001
 
+    @staticmethod
+    def SetTestFile7(antenna: "AntennaModelElevationAzimuthCuts"):
+        filePath: str = TestBase.PathCombine("CommRad", "azelCutsPattern.ant")
+        antenna.filename = TestBase.GetScenarioFile(filePath)
+        return filePath
+
     def Test_IAgAntennaModelElevationAzimuthCuts(self, cuts: "AntennaModelElevationAzimuthCuts"):
         with pytest.raises(Exception, match=RegexSubstringMatch("does not exist")):
             cuts.filename = r"C:\bogus.vbs"
         with pytest.raises(Exception, match=RegexSubstringMatch("Error loading")):
             cuts.filename = TestBase.PathCombine("ChainTest", "ChainTest.sc")
 
-        cuts.filename = TestBase.GetScenarioFile("CommRad", "azelCutsPattern.ant")
-        Assert.assertEqual(TestBase.PathCombine("CommRad", "azelCutsPattern.ant"), cuts.filename)
+        filePath: str = AntennaHelper.SetTestFile7(cuts)
+        Assert.assertEqual(filePath, cuts.filename)
 
     def Test_IAgAntennaModelRectangularPattern(self, rp: "AntennaModelRectangularPattern"):
         Assert.assertEqual(20.0, rp.mainlobe_gain)
@@ -3615,23 +3720,33 @@ class AntennaHelper(object):
         Assert.assertEqual(5.0, rp.theta_angle)
         Assert.assertAlmostEqual(-0.2, rp.sidelobe_gain, delta=0.1)
 
+    @staticmethod
+    def SetTestFile8(antenna: "AntennaModelRemcomUanFormat"):
+        filePath: str = TestBase.PathCombine(
+            "CommRad", "helical_rhcp_exported_calcprop_fMagPhase_pGain_mDB_pDeg_aDeg.uan"
+        )
+        antenna.filename = TestBase.GetScenarioFile(filePath)
+        return filePath
+
     def Test_IAgAntennaModelRemcomUanFormat(self, remcom: "AntennaModelRemcomUanFormat"):
         with pytest.raises(Exception, match=RegexSubstringMatch("does not exist")):
             remcom.filename = r"C:\bogus.uan"
 
-        FilePath: str = TestBase.PathCombine(
-            "CommRad", "helical_rhcp_exported_calcprop_fMagPhase_pGain_mDB_pDeg_aDeg.uan"
-        )
-        remcom.filename = TestBase.GetScenarioFile(FilePath)
-        Assert.assertEqual(FilePath, remcom.filename)
+        filePath: str = AntennaHelper.SetTestFile8(remcom)
+        Assert.assertEqual(filePath, remcom.filename)
+
+    @staticmethod
+    def SetTestFile9(antenna: "AntennaModelTicraGRASPFormat"):
+        filePath: str = TestBase.PathCombine("CommRad", "uv-file.grd")
+        antenna.filename = TestBase.GetScenarioFile(filePath)
+        return filePath
 
     def Test_IAgAntennaModelTicraGRASPFormat(self, ticra: "AntennaModelTicraGRASPFormat"):
         with pytest.raises(Exception, match=RegexSubstringMatch("does not exist")):
             ticra.filename = r"C:\bogus.grd"
 
-        FilePath: str = TestBase.PathCombine("CommRad", "uv-file.grd")
-        ticra.filename = TestBase.GetScenarioFile(FilePath)
-        Assert.assertEqual(FilePath, ticra.filename)
+        filePath: str = AntennaHelper.SetTestFile9(ticra)
+        Assert.assertEqual(filePath, ticra.filename)
 
     def Test_IAgAntennaModelApertureCircularSincIntPower(self, acsip: "AntennaModelApertureCircularSincIntegerPower"):
         acsip.function_power = 1
@@ -3669,10 +3784,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             acsip.beamwidth = 45.0
 
-        acsip.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(acsip.use_backlobe_as_mainlobe_atten)
-        acsip.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(acsip.use_backlobe_as_mainlobe_atten)
+        acsip.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(acsip.use_backlobe_as_mainlobe_attenuation)
+        acsip.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(acsip.use_backlobe_as_mainlobe_attenuation)
 
         acsip.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, acsip.backlobe_gain)
@@ -3786,10 +3901,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             arsip.y_dimension = 50.0
 
-        arsip.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(arsip.use_backlobe_as_mainlobe_atten)
-        arsip.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(arsip.use_backlobe_as_mainlobe_atten)
+        arsip.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(arsip.use_backlobe_as_mainlobe_attenuation)
+        arsip.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(arsip.use_backlobe_as_mainlobe_attenuation)
 
         arsip.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, arsip.backlobe_gain)
@@ -3875,10 +3990,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             acsrp.beamwidth = 45.0
 
-        acsrp.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(acsrp.use_backlobe_as_mainlobe_atten)
-        acsrp.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(acsrp.use_backlobe_as_mainlobe_atten)
+        acsrp.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(acsrp.use_backlobe_as_mainlobe_attenuation)
+        acsrp.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(acsrp.use_backlobe_as_mainlobe_attenuation)
 
         acsrp.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, acsrp.backlobe_gain)
@@ -3992,10 +4107,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             arsrp.y_dimension = 50.0
 
-        arsrp.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(arsrp.use_backlobe_as_mainlobe_atten)
-        arsrp.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(arsrp.use_backlobe_as_mainlobe_atten)
+        arsrp.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(arsrp.use_backlobe_as_mainlobe_attenuation)
+        arsrp.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(arsrp.use_backlobe_as_mainlobe_attenuation)
 
         arsrp.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, arsrp.backlobe_gain)
@@ -4126,10 +4241,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("is invalid")):
             squareHorn.backlobe_gain = 1001.0
 
-        squareHorn.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(squareHorn.use_backlobe_as_mainlobe_atten)
-        squareHorn.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(squareHorn.use_backlobe_as_mainlobe_atten)
+        squareHorn.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(squareHorn.use_backlobe_as_mainlobe_attenuation)
+        squareHorn.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(squareHorn.use_backlobe_as_mainlobe_attenuation)
 
     def Test_IAgAntennaModelApertureCircularUniform(self, acu: "AntennaModelApertureCircularUniform"):
         acu.input_type = CircularApertureInputType.BEAMWIDTH
@@ -4158,10 +4273,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             acu.beamwidth = 45.0
 
-        acu.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(acu.use_backlobe_as_mainlobe_atten)
-        acu.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(acu.use_backlobe_as_mainlobe_atten)
+        acu.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(acu.use_backlobe_as_mainlobe_attenuation)
+        acu.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(acu.use_backlobe_as_mainlobe_attenuation)
 
         acu.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, acu.backlobe_gain)
@@ -4264,10 +4379,10 @@ class AntennaHelper(object):
         with pytest.raises(Exception, match=RegexSubstringMatch("read only")):
             aru.y_dimension = 50.0
 
-        aru.use_backlobe_as_mainlobe_atten = True
-        Assert.assertTrue(aru.use_backlobe_as_mainlobe_atten)
-        aru.use_backlobe_as_mainlobe_atten = False
-        Assert.assertFalse(aru.use_backlobe_as_mainlobe_atten)
+        aru.use_backlobe_as_mainlobe_attenuation = True
+        Assert.assertTrue(aru.use_backlobe_as_mainlobe_attenuation)
+        aru.use_backlobe_as_mainlobe_attenuation = False
+        Assert.assertFalse(aru.use_backlobe_as_mainlobe_attenuation)
 
         aru.backlobe_gain = -1000.0
         Assert.assertEqual(-1000.0, aru.backlobe_gain)
@@ -7299,8 +7414,17 @@ class RFPropagationChannelHelper(object):
         Assert.assertTrue(self.m_propagationChannel.enable_urban_terrestrial_loss)
 
         numModels: int = 1
+        insiteMustBePresent: bool = False
+        insiteFound: bool = False
         if allowUprop and OSHelper.SupportsInSite64():
             numModels += 1
+            insiteMustBePresent = True
+
+        pemmMustBePresent: bool = False
+        pemmFound: bool = False
+        if OSHelper.SupportsPemm():
+            numModels += 1
+            pemmMustBePresent = True
 
         STKUtilHelper.TestComponentLinking(
             self.m_propagationChannel.urban_terrestrial_loss_model_component_linking, numModels
@@ -7327,12 +7451,19 @@ class RFPropagationChannelHelper(object):
                 self.Test_IAgUrbanTerrestrialLossModelWirelessInSite64(
                     clr.CastAs(utModel, UrbanTerrestrialLossModelWirelessInSite64)
                 )
+                insiteFound = True
+            elif utModelName == "SynopsysMultipath":
+
+                pemmFound = True
             else:
                 Assert.fail("Unknown model type")
 
         with pytest.raises(Exception, match=RegexSubstringMatch("Invalid component name")):
             self.m_propagationChannel.urban_terrestrial_loss_model_component_linking.set_component("bogus")
         self.m_root.units_preferences.set_current_unit("Temperature", holdUnit)
+
+        Assert.assertEqual(insiteMustBePresent, insiteFound)
+        Assert.assertEqual(pemmMustBePresent, pemmFound)
 
     @staticmethod
     def Test_IAgUrbanTerrestrialLossModelTwoRay(twoRay: "UrbanTerrestrialLossModelTwoRay"):
@@ -7615,6 +7746,288 @@ class RFPropagationChannelHelper(object):
                 customModel.filename = TestBase.PathCombine("ChainTest", "ChainTest.sc")
             customModel.filename = TestBase.GetScenarioFile("CommRad", "VB_AbsorpModel.vbs")
             Assert.assertEqual(TestBase.PathCombine("CommRad", "VB_AbsorpModel.vbs"), customModel.filename)
+
+
+# endregion
+
+
+# region AntennaVolumeGenerator
+class AntennaVolumeGeneratorHelper(object):
+    def __init__(self, root: "STKObjectRoot"):
+        self.m_root: "STKObjectRoot" = root
+
+    # endregion
+
+    # region Run
+    def Run(self, generatorFactory: "IAntennaVolumeGeneratorFactory"):
+        Assert.assertIsNotNone(generatorFactory)
+
+        generator: "AntennaVolumeGenerator" = generatorFactory.construct_generator()
+        Assert.assertEqual(generator.size_scale_factor, 0.004)
+
+        generator.size_scale_factor = 52.0
+        Assert.assertEqual(generator.size_scale_factor, 52.0)
+
+        def code1():
+            nonlocal generator
+            generator.size_scale_factor = 0.0
+
+        ex = ExceptionAssert.Throws(code1)
+        StringAssert.Contains("Invalid size scale factor value", str(ex), "Exception message mismatch")
+
+        Assert.assertEqual(generator.minimum_displayed_gain, -30.0)
+
+        generator.minimum_displayed_gain = 0.0
+        Assert.assertEqual(generator.minimum_displayed_gain, 0.0)
+
+        ratioUnitAbbrev: str = self.m_root.units_preferences.get_current_unit_abbrv("RatioUnit")
+        self.m_root.units_preferences.set_current_unit("RatioUnit", "units")
+
+        def code2():
+            nonlocal generator
+            generator.minimum_displayed_gain = 0.0
+
+        ex = ExceptionAssert.Throws(code2)
+        StringAssert.Contains("Invalid minimum displayed gain value", str(ex), "Exception message mismatch")
+        self.m_root.units_preferences.set_current_unit("RatioUnit", ratioUnitAbbrev)
+
+        colorMethod: "IAntennaVolumeColoringMethod" = generator.coloring_method
+        Assert.assertEqual(colorMethod.type, AntennaVolumeColoringMethodType.COLOR_RAMP)
+
+        colorRampMethod: "AntennaVolumeColoringMethodColorRamp" = AntennaVolumeColoringMethodColorRamp(colorMethod)
+        Assert.assertIsNotNone(colorRampMethod)
+        Assert.assertEqual(colorRampMethod.start_color, Colors.Blue)
+        Assert.assertEqual(colorRampMethod.stop_color, Colors.Red)
+        Assert.assertEqual(colorRampMethod.color_level_count, 64)
+
+        colorRampMethod.start_color = Colors.Green
+        Assert.assertEqual(colorRampMethod.start_color, Colors.Green)
+
+        colorRampMethod.stop_color = Colors.Yellow
+        Assert.assertEqual(colorRampMethod.stop_color, Colors.Yellow)
+
+        colorRampMethod.color_level_count = 128
+        Assert.assertEqual(colorRampMethod.color_level_count, 128)
+
+        def code3():
+            nonlocal colorRampMethod
+            colorRampMethod.color_level_count = 1
+
+        ex = ExceptionAssert.Throws(code3)
+        StringAssert.Contains("The color level count must be greater than 1", str(ex), "Exception message mismatch")
+
+        gridDefinition: "IAntennaVolumeGridDefinitionMethod" = generator.grid_definition
+        Assert.assertEqual(gridDefinition.type, AntennaVolumeGridDefinitionMethodType.POLAR)
+        gridDefinitionPolar: "AntennaVolumeGridDefinitionMethodPolar" = AntennaVolumeGridDefinitionMethodPolar(
+            gridDefinition
+        )
+        Assert.assertIsNotNone(gridDefinitionPolar)
+
+        Assert.assertEqual(gridDefinitionPolar.phi_start, -180.0)
+        Assert.assertEqual(gridDefinitionPolar.phi_stop, 180.0)
+        Assert.assertEqual(gridDefinitionPolar.phi_count, 361)
+        Assert.assertEqual(gridDefinitionPolar.theta_start, 0.0)
+        Assert.assertEqual(gridDefinitionPolar.theta_stop, 180.0)
+        Assert.assertEqual(gridDefinitionPolar.theta_count, 181)
+
+        gridDefinitionPolar.set_angle_ranges(5.2, 92.0, 43, -12, 13, 100)
+        Assert.assertEqual(gridDefinitionPolar.phi_start, -12.0)
+        Assert.assertEqual(gridDefinitionPolar.phi_stop, 13.0)
+        Assert.assertEqual(gridDefinitionPolar.phi_count, 100)
+        Assert.assertEqual(gridDefinitionPolar.theta_start, 5.2)
+        Assert.assertEqual(gridDefinitionPolar.theta_stop, 92.0)
+        Assert.assertEqual(gridDefinitionPolar.theta_count, 43)
+
+        def code4():
+            nonlocal gridDefinitionPolar
+            gridDefinitionPolar.set_angle_ranges(-5.2, 92.0, 43, -12, 13, 100)
+
+        # Check Theta Start value
+        ex = ExceptionAssert.Throws(code4)
+        StringAssert.Contains("Invalid thetaStart value", str(ex), "Exception message mismatch")
+
+        def code5():
+            nonlocal gridDefinitionPolar
+            gridDefinitionPolar.set_angle_ranges(181.0, 92.0, 43, -12, 13, 100)
+
+        ex = ExceptionAssert.Throws(code5)
+        StringAssert.Contains("Invalid thetaStart value", str(ex), "Exception message mismatch")
+
+        def code6():
+            nonlocal gridDefinitionPolar
+            gridDefinitionPolar.set_angle_ranges(5.2, -92.0, 43, -12, 13, 100)
+
+        # Check Theta Stop value
+        ex = ExceptionAssert.Throws(code6)
+        StringAssert.Contains("Invalid thetaStop value", str(ex), "Exception message mismatch")
+
+        def code7():
+            nonlocal gridDefinitionPolar
+            gridDefinitionPolar.set_angle_ranges(5.2, 181.0, 43, -12, 13, 100)
+
+        ex = ExceptionAssert.Throws(code7)
+        StringAssert.Contains("Invalid thetaStop value", str(ex), "Exception message mismatch")
+
+        def code8():
+            nonlocal gridDefinitionPolar
+            gridDefinitionPolar.set_angle_ranges(5.2, 5.2, 43, -12, 13, 100)
+
+        # Check Theta Start less than Theta Stop
+        ex = ExceptionAssert.Throws(code8)
+        StringAssert.Contains("Invalid thetaStart and thetaStop value", str(ex), "Exception message mismatch")
+
+        def code9():
+            nonlocal gridDefinitionPolar
+            gridDefinitionPolar.set_angle_ranges(5.2, 4.2, 43, -12, 13, 100)
+
+        ex = ExceptionAssert.Throws(code9)
+        StringAssert.Contains("Invalid thetaStart and thetaStop value", str(ex), "Exception message mismatch")
+
+        def code10():
+            nonlocal gridDefinitionPolar
+            gridDefinitionPolar.set_angle_ranges(5.2, 6.2, 1, -12, 13, 100)
+
+        ex = ExceptionAssert.Throws(code10)
+        StringAssert.Contains("Invalid thetaCount value", str(ex), "Exception message mismatch")
+
+        def code11():
+            nonlocal gridDefinitionPolar
+            gridDefinitionPolar.set_angle_ranges(5.2, 92.0, 43, -181, 13, 100)
+
+        # Check Phi Start value
+        ex = ExceptionAssert.Throws(code11)
+        StringAssert.Contains("Invalid phiStart value", str(ex), "Exception message mismatch")
+
+        def code12():
+            nonlocal gridDefinitionPolar
+            gridDefinitionPolar.set_angle_ranges(5.2, 92.0, 43, 181, 13, 100)
+
+        ex = ExceptionAssert.Throws(code12)
+        StringAssert.Contains("Invalid phiStart value", str(ex), "Exception message mismatch")
+
+        def code13():
+            nonlocal gridDefinitionPolar
+            gridDefinitionPolar.set_angle_ranges(5.2, 92.0, 43, -12, -181, 100)
+
+        # Check Phi Stop value
+        ex = ExceptionAssert.Throws(code13)
+        StringAssert.Contains("Invalid phiStop value", str(ex), "Exception message mismatch")
+
+        def code14():
+            nonlocal gridDefinitionPolar
+            gridDefinitionPolar.set_angle_ranges(5.2, 92.0, 43, -12, 181, 100)
+
+        ex = ExceptionAssert.Throws(code14)
+        StringAssert.Contains("Invalid phiStop value", str(ex), "Exception message mismatch")
+
+        def code15():
+            nonlocal gridDefinitionPolar
+            gridDefinitionPolar.set_angle_ranges(5.2, 92.0, 43, -12, -12, 100)
+
+        # Check Phi Start less than Phi Stop
+        ex = ExceptionAssert.Throws(code15)
+        StringAssert.Contains("Invalid phiStart and phiStop value", str(ex), "Exception message mismatch")
+
+        def code16():
+            nonlocal gridDefinitionPolar
+            gridDefinitionPolar.set_angle_ranges(5.2, 92.0, 43, 12, 11, 100)
+
+        ex = ExceptionAssert.Throws(code16)
+        StringAssert.Contains("Invalid phiStart and phiStop value", str(ex), "Exception message mismatch")
+
+        def code17():
+            nonlocal gridDefinitionPolar
+            gridDefinitionPolar.set_angle_ranges(5.2, 92.0, 43, -12, 13, 1)
+
+        ex = ExceptionAssert.Throws(code17)
+        StringAssert.Contains("Invalid phiCount value", str(ex), "Exception message mismatch")
+
+        gridDefinitionPolar.set_angle_ranges(0.0, 180.0, 181, -180, 180, 361)
+
+        earthFixedSystem: "STKVgt.IVectorGeometryToolSystem" = (
+            self.m_root.analysis_workbench_components_root.well_known_systems.earth.fixed
+        )
+        gltfArray = generator.generate_gltf_in_system(0.0, earthFixedSystem)
+        defaultLengthWithSystem: int = Array.Length(gltfArray)
+        Assert.assertTrue((defaultLengthWithSystem > 0))
+
+        def code18():
+            nonlocal generator
+            generator.generate_gltf_in_system(0.0, None)
+
+        ex = ExceptionAssert.Throws(code18)
+        StringAssert.Contains(
+            "pDesiredSystem was null and not set to an instance", str(ex), "Exception message mismatch"
+        )
+
+        gltfArray = generator.generate_gltf(0.0)
+        defaultLengthNoSystem: int = Array.Length(gltfArray)
+        Assert.assertTrue((defaultLengthNoSystem > 0))
+
+        gridDefinitionPolar.set_angle_ranges(0.0, 10.0, 11, -11, 11, 23)
+
+        gltfArray = generator.generate_gltf_in_system(0.0, earthFixedSystem)
+        Assert.assertTrue((Array.Length(gltfArray) > 0))
+        Assert.assertTrue((defaultLengthWithSystem > Array.Length(gltfArray)))
+
+        gltfArray = generator.generate_gltf(0.0)
+        Assert.assertTrue((Array.Length(gltfArray) > 0))
+        Assert.assertTrue((defaultLengthNoSystem > Array.Length(gltfArray)))
+
+        def code19():
+            nonlocal earthFixedSystem, generator
+            generator.generate_gltf_in_system_to_file(0.0, earthFixedSystem, "Foo")
+
+        ex = ExceptionAssert.Throws(code19)
+        StringAssert.Contains("Invalid file path", str(ex), "Exception message mismatch")
+
+        def code20():
+            nonlocal generator
+            generator.generate_gltf_to_file(0.0, "Foo")
+
+        ex = ExceptionAssert.Throws(code20)
+        StringAssert.Contains("Invalid file path", str(ex), "Exception message mismatch")
+
+        invalid: str = TestBase.PathCombine(Path.GetTempPath(), Guid.NewGuid().ToString(), "Foo.glb")
+
+        def code21():
+            nonlocal earthFixedSystem, generator, invalid
+            generator.generate_gltf_in_system_to_file(0.0, earthFixedSystem, invalid)
+
+        ex = ExceptionAssert.Throws(code21)
+        StringAssert.Contains("does not exist", str(ex), "Exception message mismatch")
+
+        def code22():
+            nonlocal generator, invalid
+            generator.generate_gltf_to_file(0.0, invalid)
+
+        ex = ExceptionAssert.Throws(code22)
+        StringAssert.Contains("does not exist", str(ex), "Exception message mismatch")
+
+        validPath1: str = TestBase.PathCombine(Path.GetTempPath(), "Foo1.glb")
+        if File.Exists(validPath1):
+            File.Delete(validPath1)
+
+        Assert.assertFalse(File.Exists(validPath1))
+        generator.generate_gltf_in_system_to_file(0.0, earthFixedSystem, validPath1)
+        Assert.assertTrue(File.Exists(validPath1))
+        File.Delete(validPath1)
+
+        generator.generate_gltf_to_file(0.0, validPath1)
+        Assert.assertTrue(File.Exists(validPath1))
+        File.Delete(validPath1)
+
+        Assert.assertFalse(File.Exists(validPath1))
+
+        def code23():
+            nonlocal generator, validPath1
+            generator.generate_gltf_in_system_to_file(0.0, None, validPath1)
+
+        ex = ExceptionAssert.Throws(code23)
+        StringAssert.Contains(
+            "pDesiredSystem was null and not set to an instance", str(ex), "Exception message mismatch"
+        )
+        Assert.assertFalse(File.Exists(validPath1))
 
     # endregion
 

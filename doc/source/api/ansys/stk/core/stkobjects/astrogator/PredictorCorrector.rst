@@ -5,7 +5,6 @@ PredictorCorrector
 
    IntEnum
 
-
 .. py:currentmodule:: PredictorCorrector
 
 Overview

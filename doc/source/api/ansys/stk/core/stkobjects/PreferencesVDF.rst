@@ -24,7 +24,6 @@ Overview
               - Get or set the SaveScenarioAsVDF property determines whether a scenario will be saved as a scenario file or as a VDF file when the Save method is called. If a VDF file is loaded, then the SaveScenarioAsVDF property has no effect when Save is called.
 
 
-
 Import detail
 -------------
 

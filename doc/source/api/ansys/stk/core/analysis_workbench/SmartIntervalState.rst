@@ -5,7 +5,6 @@ SmartIntervalState
 
    IntEnum
 
-
 .. py:currentmodule:: SmartIntervalState
 
 Overview

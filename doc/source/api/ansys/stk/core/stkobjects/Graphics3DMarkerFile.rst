@@ -30,7 +30,6 @@ Overview
               - Whether to use soft transparency.  Soft transparency shows smoother edges for images with a transparency channel.
 
 
-
 Import detail
 -------------
 

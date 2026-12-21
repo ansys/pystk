@@ -35,8 +35,6 @@ Import detail
 
     from ansys.stk.core.graphics import TextOverlayFactory
 
-
-
 Method detail
 -------------
 
@@ -115,4 +113,5 @@ Method detail
     :Returns:
 
         :obj:`~TextOverlay`
+
 

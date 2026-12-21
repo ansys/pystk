@@ -26,7 +26,6 @@ Overview
               - Return a type of the element.
 
 
-
 Import detail
 -------------
 

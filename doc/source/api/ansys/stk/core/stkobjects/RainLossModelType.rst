@@ -5,7 +5,6 @@ RainLossModelType
 
    IntEnum
 
-
 .. py:currentmodule:: RainLossModelType
 
 Overview

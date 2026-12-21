@@ -5,7 +5,6 @@ OutlineAppearance
 
    IntEnum
 
-
 .. py:currentmodule:: OutlineAppearance
 
 Overview

@@ -28,7 +28,6 @@ Overview
               - A base axes defining the orientation. Can be any VGT axes.
 
 
-
 Import detail
 -------------
 

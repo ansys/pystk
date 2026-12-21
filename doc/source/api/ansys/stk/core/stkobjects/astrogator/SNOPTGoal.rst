@@ -5,7 +5,6 @@ SNOPTGoal
 
    IntEnum
 
-
 .. py:currentmodule:: SNOPTGoal
 
 Overview
@@ -24,6 +23,9 @@ Overview
 
             * - :py:attr:`~BOUND`
               - Bound.
+
+            * - :py:attr:`~MAXIMIZE`
+              - Maximize.
 
 
 Import detail

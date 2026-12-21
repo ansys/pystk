@@ -5,7 +5,6 @@ ConstraintSign
 
    IntEnum
 
-
 .. py:currentmodule:: ConstraintSign
 
 Overview

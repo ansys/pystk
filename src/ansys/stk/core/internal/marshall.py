@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -19,7 +19,6 @@
 # LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 # OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 # SOFTWARE.
-
 
 import typing
 
@@ -802,7 +801,7 @@ class InterfaceInArg(object):
         """
         Initialize an InterfaceInArg object.
 
-        val should be a python CoClass object (e.g. Facility)
+        val should be a python CoClass object (e.g. AgFacility)
         as_interface is the argument interface class
         """
         new_inst = InterfaceInArg(self.as_interface)

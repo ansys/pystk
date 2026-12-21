@@ -26,7 +26,6 @@ Overview
               - Get or set the satellite's cross-sectional area to be used in solar radiation pressure calculations. Uses Area Dimension.
 
 
-
 Import detail
 -------------
 
