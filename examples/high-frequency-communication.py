@@ -63,11 +63,11 @@ root.rewind()
 # %% [markdown]
 # ## Configure the scenario units
 #
-# Set `DateFormat` to `UTCG`, `Frequency` to `GHz`, and `Power` to `dBW`:
+# Set `DateFormat` to `UTCG`, `Frequency` to `MHz`, and `Power` to `dBW`:
 
 # %%
 root.units_preferences.set_current_unit("DateFormat", "UTCG")
-root.units_preferences.set_current_unit("Frequency", "GHz")
+root.units_preferences.set_current_unit("Frequency", "MHz")
 root.units_preferences.set_current_unit("Power", "dBW")
 
 # %% [markdown]
@@ -154,10 +154,10 @@ near_vertical_skywave_transmitter_model = (
 
 # %% [markdown]
 #
-# Set the NVIS transmitter to transmit at $0.010~\mathrm{GHz}$, $0~\mathrm{dBW}$, and $5~\mathrm{Mb/s}$:
+# Set the NVIS transmitter to transmit at $10.0~\mathrm{MHz}$, $0~\mathrm{dBW}$, and $5~\mathrm{Mb/s}$:
 
 # %%
-near_vertical_skywave_transmitter_model.frequency = 0.010
+near_vertical_skywave_transmitter_model.frequency = 10.0
 near_vertical_skywave_transmitter_model.power = 0.0
 near_vertical_skywave_transmitter_model.data_rate = 5.0
 
@@ -178,10 +178,10 @@ near_vertical_skywave_transmit_dipole = (
 
 # %% [markdown]
 #
-# Set the NVIS transmitter dipole to $0.0065~\mathrm{GHz}$ design frequency, $23~\mathrm{m}$ length, and $80\%$ efficiency:
+# Set the NVIS transmitter dipole to $6.5~\mathrm{MHz}$ design frequency, $23~\mathrm{m}$ length, and $80\%$ efficiency:
 
 # %%
-near_vertical_skywave_transmit_dipole.design_frequency = 0.0065
+near_vertical_skywave_transmit_dipole.design_frequency = 6.5
 near_vertical_skywave_transmit_dipole.length = 23.0
 near_vertical_skywave_transmit_dipole.efficiency = 80.0
 
@@ -234,10 +234,10 @@ near_vertical_skywave_receive_dipole = (
 
 # %% [markdown]
 #
-# Set the NVIS receiver dipole to $0.0065~\mathrm{GHz}$ design frequency, $23~\mathrm{m}$ length, and $80\%$ efficiency to match the transmitter antenna:
+# Set the NVIS receiver dipole to $6.5~\mathrm{MHz}$ design frequency, $23~\mathrm{m}$ length, and $80\%$ efficiency to match the transmitter antenna:
 
 # %%
-near_vertical_skywave_receive_dipole.design_frequency = 0.0065
+near_vertical_skywave_receive_dipole.design_frequency = 6.5
 near_vertical_skywave_receive_dipole.length = 23.0
 near_vertical_skywave_receive_dipole.efficiency = 80.0
 
@@ -380,10 +380,10 @@ near_vertical_skywave_alternative_frequency_results.data_sets.item(0).get_values
 
 # %% [markdown]
 #
-# Set the NVIS transmitter frequency to $0.0067~\mathrm{GHz}$ ($6.7~\mathrm{MHz}$) and recompute access:
+# Set the NVIS transmitter frequency to $6.7~\mathrm{MHz}$ and recompute access:
 
 # %%
-near_vertical_skywave_transmitter_model.frequency = 0.0067
+near_vertical_skywave_transmitter_model.frequency = 6.7
 near_vertical_skywave_access.compute_access()
 
 # %% [markdown]
@@ -454,10 +454,10 @@ long_range_transmitter_model = long_range_transmitter.model_component_linking.co
 
 # %% [markdown]
 #
-# Configure the long-range transmitter to transmit at $0.020~\mathrm{GHz}$, $20~\mathrm{dBW}$, and $1~\mathrm{Mb/s}$:
+# Configure the long-range transmitter to transmit at $20.0~\mathrm{MHz}$, $20~\mathrm{dBW}$, and $1~\mathrm{Mb/s}$:
 
 # %%
-long_range_transmitter_model.frequency = 0.020
+long_range_transmitter_model.frequency = 20.0
 long_range_transmitter_model.power = 20.0
 long_range_transmitter_model.data_rate = 1.0
 
@@ -475,7 +475,7 @@ long_range_transmit_pattern = (
 
 # %% [markdown]
 #
-# Load the `VOACAP.pattern` from the STK training-samples directory and set its design frequency to $0.015~\mathrm{GHz}$:
+# Load the `VOACAP.pattern` from the STK training-samples directory and set its design frequency to $15.0~\mathrm{MHz}$:
 
 # %%
 from pathlib import Path
@@ -491,7 +491,7 @@ antenna_pattern_file_path = (
     / "VOACAP.pattern"
 )
 long_range_transmit_pattern.filename = str(antenna_pattern_file_path)
-long_range_transmit_pattern.design_frequency = 0.015
+long_range_transmit_pattern.design_frequency = 15.0
 
 # %% [markdown]
 #
@@ -536,10 +536,10 @@ long_range_receive_dipole = (
 
 # %% [markdown]
 #
-# Set the long-range receiver dipole to $0.020~\mathrm{GHz}$ design frequency, $9~\mathrm{m}$ length, and $80\%$ efficiency:
+# Set the long-range receiver dipole to $20.0~\mathrm{MHz}$ design frequency, $9~\mathrm{m}$ length, and $80\%$ efficiency:
 
 # %%
-long_range_receive_dipole.design_frequency = 0.020
+long_range_receive_dipole.design_frequency = 20.0
 long_range_receive_dipole.length = 9.0
 long_range_receive_dipole.efficiency = 80.0
 
@@ -635,10 +635,10 @@ long_range_alternative_results.data_sets.item(0).get_values()
 
 # %% [markdown]
 #
-# Set the long-range transmitter frequency to $0.010~\mathrm{GHz}$ ($10~\mathrm{MHz}$) and recompute access:
+# Set the long-range transmitter frequency to $10.0~\mathrm{MHz}$ and recompute access:
 
 # %%
-long_range_transmitter_model.frequency = 0.010
+long_range_transmitter_model.frequency = 10.0
 long_range_access.compute_access()
 
 # %% [markdown]
