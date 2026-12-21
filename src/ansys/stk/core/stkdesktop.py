@@ -180,7 +180,7 @@ class STKDesktopApplication(UiApplication):
         return batcher
 
     def shutdown(self) -> None:
-        """Close this STK Desktop instance (or detach if the instance was obtained through STKDesktop.AttachToApplication())."""
+        """Close this STK Desktop instance."""
         if self._root is not None:
             root : STKObjectRoot = self._root
             root.close_scenario()
@@ -191,6 +191,12 @@ class STKDesktopApplication(UiApplication):
         else:
             self.quit()
             self.__dict__["_intf"] = InterfaceProxy()
+
+    def _disconnect_com(self) -> None:
+        """Safely disconnect from STK."""
+        EventSubscriptionManager.unsubscribe_all()
+        ObjectLifetimeManager.release_all()
+        self.__dict__["_intf"] = InterfaceProxy()
 
     def _disconnect_grpc(self) -> None:
         """Safely disconnect from STK."""
@@ -327,6 +333,7 @@ class STKDesktop(object):
                     app._private_init(unknown)
                     app.visible = visible
                     app.user_control = user_control
+                    atexit.register(app._disconnect_com)
                     return app
             raise RuntimeError("Failed to create STK Desktop application.  Check for successful install and registration.")
 
@@ -404,6 +411,7 @@ class STKDesktop(object):
                     unknown.take_ownership(is_application=True)
                     app = STKDesktopApplication()
                     app._private_init(unknown)
+                    atexit.register(app._disconnect_com)
                     return app
                 else:
                     raise RuntimeError("Failed to attach to an active STK 13 Application instance.")

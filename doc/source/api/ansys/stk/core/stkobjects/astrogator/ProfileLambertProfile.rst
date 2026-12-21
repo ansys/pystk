@@ -30,7 +30,9 @@ Overview
             :widths: auto
 
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.central_body_collision_altitude_padding`
-              - Get or set the minimum altitude below which the Lambert algorithm will consider the spacecraft to have hit the central body.
+              - Do not use this property, as it is deprecated. Gets or sets the minimum altitude below which the Lambert algorithm will consider the spacecraft to have hit the central body. Value is in meters.
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.central_body_collision_altitude_padding2`
+              - Get or set the minimum altitude below which the Lambert algorithm will consider the spacecraft to have hit the central body. Uses Distance Dimension.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.coord_system_name`
               - Get or set the coordinate system.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.direction_of_motion`
@@ -58,33 +60,57 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.solution_option`
               - Lambert solution calculation type.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_argument_of_periapsis`
-              - Get or set the target argument of periapsis for the end of the Lambert transfer.
+              - Do not use this property, as it is deprecated. Gets or sets the target argument of periapsis for the end of the Lambert transfer. Value is in radians.
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_argument_of_periapsis2`
+              - Get or set the target argument of periapsis for the end of the Lambert transfer. Uses Angle Dimension.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_coordinate_type`
               - Get the target coordinate type.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_eccentricity`
               - Get or set the target eccentricity for the end of the Lambert transfer.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_inclination`
-              - Get or set the target inclination for the end of the Lambert transfer.
+              - Do not use this property, as it is deprecated. Gets or sets the target inclination for the end of the Lambert transfer. Value is in radians.
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_inclination2`
+              - Get or set the target inclination for the end of the Lambert transfer. Uses Angle Dimension.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_position_x`
-              - Get or set the X component of the target position for the end of the Lambert transfer.
+              - Do not use this property, as it is deprecated. Gets or sets the X component of the target position for the end of the Lambert transfer. Value is in meters.
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_position_x2`
+              - Get or set the X component of the target position for the end of the Lambert transfer. Uses Distance Dimension.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_position_y`
-              - Get or set the Y component of the target position for the end of the Lambert transfer.
+              - Do not use this property, as it is deprecated. Gets or sets the Y component of the target position for the end of the Lambert transfer. Value is in meters.
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_position_y2`
+              - Get or set the Y component of the target position for the end of the Lambert transfer. Uses Distance Dimension.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_position_z`
-              - Get or set the Z component of the target position for the end of the Lambert transfer.
+              - Do not use this property, as it is deprecated. Gets or sets the Z component of the target position for the end of the Lambert transfer. Value is in meters.
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_position_z2`
+              - Get or set the Z component of the target position for the end of the Lambert transfer. Uses Distance Dimension.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_right_ascension_of_ascending_node`
-              - Get or set the target right ascension of the ascending node for the end of the Lambert transfer.
+              - Do not use this property, as it is deprecated. Gets or sets the target right ascension of the ascending node for the end of the Lambert transfer. Value is in radians.
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_right_ascension_of_ascending_node2`
+              - Get or set the target right ascension of the ascending node for the end of the Lambert transfer. Uses Angle Dimension.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_semimajor_axis`
-              - Get or set the target semimajor axis for the end of the Lambert transfer.
+              - Do not use this property, as it is deprecated. Gets or sets the target semimajor axis for the end of the Lambert transfer. Value is in meters.
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_semimajor_axis2`
+              - Get or set the target semimajor axis for the end of the Lambert transfer. Uses Distance Dimension.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_true_anomaly`
-              - Get or set the target true anomaly for the end of the Lambert transfer.
+              - Do not use this property, as it is deprecated. Gets or sets the target true anomaly for the end of the Lambert transfer. Value is in radians.
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_true_anomaly2`
+              - Get or set the target true anomaly for the end of the Lambert transfer. Uses Angle Dimension.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_velocity_x`
-              - Get or set the X component of the target velocity for the end of the Lambert transfer.
+              - Do not use this property, as it is deprecated. Gets or sets the X component of the target velocity for the end of the Lambert transfer. Value is in m/s.
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_velocity_x2`
+              - Get or set the X component of the target velocity for the end of the Lambert transfer. Uses Rate Dimension.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_velocity_y`
-              - Get or set the Y component of the target velocity for the end of the Lambert transfer.
+              - Do not use this property, as it is deprecated. Gets or sets the Y component of the target velocity for the end of the Lambert transfer. Value is in m/s.
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_velocity_y2`
+              - Get or set the Y component of the target velocity for the end of the Lambert transfer. Uses Rate Dimension.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_velocity_z`
-              - Get or set the Z component of the target velocity for the end of the Lambert transfer.
+              - Do not use this property, as it is deprecated. Gets or sets the Z component of the target velocity for the end of the Lambert transfer. Value is in m/s.
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_velocity_z2`
+              - Get or set the Z component of the target velocity for the end of the Lambert transfer. Uses Rate Dimension.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.time_of_flight`
-              - Get or set the time of flight between departure and arrival for the Lambert solution.
+              - Do not use this property, as it is deprecated. Gets or sets the time of flight between departure and arrival for the Lambert solution. Value is in seconds.
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.time_of_flight2`
+              - Get or set the time of flight between departure and arrival for the Lambert solution. Uses Time Dimension.
 
 
 Import detail
@@ -102,7 +128,13 @@ Property detail
     :canonical: ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.central_body_collision_altitude_padding
     :type: float
 
-    Get or set the minimum altitude below which the Lambert algorithm will consider the spacecraft to have hit the central body.
+    Do not use this property, as it is deprecated. Gets or sets the minimum altitude below which the Lambert algorithm will consider the spacecraft to have hit the central body. Value is in meters.
+
+.. py:property:: central_body_collision_altitude_padding2
+    :canonical: ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.central_body_collision_altitude_padding2
+    :type: float
+
+    Get or set the minimum altitude below which the Lambert algorithm will consider the spacecraft to have hit the central body. Uses Distance Dimension.
 
 .. py:property:: coord_system_name
     :canonical: ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.coord_system_name
@@ -186,7 +218,13 @@ Property detail
     :canonical: ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_argument_of_periapsis
     :type: float
 
-    Get or set the target argument of periapsis for the end of the Lambert transfer.
+    Do not use this property, as it is deprecated. Gets or sets the target argument of periapsis for the end of the Lambert transfer. Value is in radians.
+
+.. py:property:: target_argument_of_periapsis2
+    :canonical: ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_argument_of_periapsis2
+    :type: float
+
+    Get or set the target argument of periapsis for the end of the Lambert transfer. Uses Angle Dimension.
 
 .. py:property:: target_coordinate_type
     :canonical: ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_coordinate_type
@@ -204,67 +242,133 @@ Property detail
     :canonical: ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_inclination
     :type: float
 
-    Get or set the target inclination for the end of the Lambert transfer.
+    Do not use this property, as it is deprecated. Gets or sets the target inclination for the end of the Lambert transfer. Value is in radians.
+
+.. py:property:: target_inclination2
+    :canonical: ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_inclination2
+    :type: float
+
+    Get or set the target inclination for the end of the Lambert transfer. Uses Angle Dimension.
 
 .. py:property:: target_position_x
     :canonical: ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_position_x
     :type: float
 
-    Get or set the X component of the target position for the end of the Lambert transfer.
+    Do not use this property, as it is deprecated. Gets or sets the X component of the target position for the end of the Lambert transfer. Value is in meters.
+
+.. py:property:: target_position_x2
+    :canonical: ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_position_x2
+    :type: float
+
+    Get or set the X component of the target position for the end of the Lambert transfer. Uses Distance Dimension.
 
 .. py:property:: target_position_y
     :canonical: ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_position_y
     :type: float
 
-    Get or set the Y component of the target position for the end of the Lambert transfer.
+    Do not use this property, as it is deprecated. Gets or sets the Y component of the target position for the end of the Lambert transfer. Value is in meters.
+
+.. py:property:: target_position_y2
+    :canonical: ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_position_y2
+    :type: float
+
+    Get or set the Y component of the target position for the end of the Lambert transfer. Uses Distance Dimension.
 
 .. py:property:: target_position_z
     :canonical: ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_position_z
     :type: float
 
-    Get or set the Z component of the target position for the end of the Lambert transfer.
+    Do not use this property, as it is deprecated. Gets or sets the Z component of the target position for the end of the Lambert transfer. Value is in meters.
+
+.. py:property:: target_position_z2
+    :canonical: ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_position_z2
+    :type: float
+
+    Get or set the Z component of the target position for the end of the Lambert transfer. Uses Distance Dimension.
 
 .. py:property:: target_right_ascension_of_ascending_node
     :canonical: ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_right_ascension_of_ascending_node
     :type: float
 
-    Get or set the target right ascension of the ascending node for the end of the Lambert transfer.
+    Do not use this property, as it is deprecated. Gets or sets the target right ascension of the ascending node for the end of the Lambert transfer. Value is in radians.
+
+.. py:property:: target_right_ascension_of_ascending_node2
+    :canonical: ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_right_ascension_of_ascending_node2
+    :type: float
+
+    Get or set the target right ascension of the ascending node for the end of the Lambert transfer. Uses Angle Dimension.
 
 .. py:property:: target_semimajor_axis
     :canonical: ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_semimajor_axis
     :type: float
 
-    Get or set the target semimajor axis for the end of the Lambert transfer.
+    Do not use this property, as it is deprecated. Gets or sets the target semimajor axis for the end of the Lambert transfer. Value is in meters.
+
+.. py:property:: target_semimajor_axis2
+    :canonical: ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_semimajor_axis2
+    :type: float
+
+    Get or set the target semimajor axis for the end of the Lambert transfer. Uses Distance Dimension.
 
 .. py:property:: target_true_anomaly
     :canonical: ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_true_anomaly
     :type: float
 
-    Get or set the target true anomaly for the end of the Lambert transfer.
+    Do not use this property, as it is deprecated. Gets or sets the target true anomaly for the end of the Lambert transfer. Value is in radians.
+
+.. py:property:: target_true_anomaly2
+    :canonical: ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_true_anomaly2
+    :type: float
+
+    Get or set the target true anomaly for the end of the Lambert transfer. Uses Angle Dimension.
 
 .. py:property:: target_velocity_x
     :canonical: ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_velocity_x
     :type: float
 
-    Get or set the X component of the target velocity for the end of the Lambert transfer.
+    Do not use this property, as it is deprecated. Gets or sets the X component of the target velocity for the end of the Lambert transfer. Value is in m/s.
+
+.. py:property:: target_velocity_x2
+    :canonical: ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_velocity_x2
+    :type: float
+
+    Get or set the X component of the target velocity for the end of the Lambert transfer. Uses Rate Dimension.
 
 .. py:property:: target_velocity_y
     :canonical: ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_velocity_y
     :type: float
 
-    Get or set the Y component of the target velocity for the end of the Lambert transfer.
+    Do not use this property, as it is deprecated. Gets or sets the Y component of the target velocity for the end of the Lambert transfer. Value is in m/s.
+
+.. py:property:: target_velocity_y2
+    :canonical: ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_velocity_y2
+    :type: float
+
+    Get or set the Y component of the target velocity for the end of the Lambert transfer. Uses Rate Dimension.
 
 .. py:property:: target_velocity_z
     :canonical: ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_velocity_z
     :type: float
 
-    Get or set the Z component of the target velocity for the end of the Lambert transfer.
+    Do not use this property, as it is deprecated. Gets or sets the Z component of the target velocity for the end of the Lambert transfer. Value is in m/s.
+
+.. py:property:: target_velocity_z2
+    :canonical: ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.target_velocity_z2
+    :type: float
+
+    Get or set the Z component of the target velocity for the end of the Lambert transfer. Uses Rate Dimension.
 
 .. py:property:: time_of_flight
     :canonical: ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.time_of_flight
     :type: float
 
-    Get or set the time of flight between departure and arrival for the Lambert solution.
+    Do not use this property, as it is deprecated. Gets or sets the time of flight between departure and arrival for the Lambert solution. Value is in seconds.
+
+.. py:property:: time_of_flight2
+    :canonical: ansys.stk.core.stkobjects.astrogator.ProfileLambertProfile.time_of_flight2
+    :type: float
+
+    Get or set the time of flight between departure and arrival for the Lambert solution. Uses Time Dimension.
 
 Method detail
 -------------

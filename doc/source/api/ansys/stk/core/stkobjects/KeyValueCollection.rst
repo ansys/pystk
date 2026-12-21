@@ -24,12 +24,20 @@ Overview
               - Given a key, returns read-only flag.
             * - :py:attr:`~ansys.stk.core.stkobjects.KeyValueCollection.item`
               - Given a key, returns associated element.
+            * - :py:attr:`~ansys.stk.core.stkobjects.KeyValueCollection.modify_key_by_index`
+              - Replace the key at the specified index.
+            * - :py:attr:`~ansys.stk.core.stkobjects.KeyValueCollection.modify_key_by_name`
+              - Replace the specified key with a new one.
+            * - :py:attr:`~ansys.stk.core.stkobjects.KeyValueCollection.modify_value_by_index`
+              - Replace the value at the specified index.
             * - :py:attr:`~ansys.stk.core.stkobjects.KeyValueCollection.remove_all`
               - Remove all elements.
+            * - :py:attr:`~ansys.stk.core.stkobjects.KeyValueCollection.remove_by_index`
+              - Remove the element at the specified index.
             * - :py:attr:`~ansys.stk.core.stkobjects.KeyValueCollection.remove_key`
               - Remove an element associated with specified key.
             * - :py:attr:`~ansys.stk.core.stkobjects.KeyValueCollection.set`
-              - Set the value associated with specified key.
+              - Set or modify the value associated with specified key.
             * - :py:attr:`~ansys.stk.core.stkobjects.KeyValueCollection.set_read_only`
               - Given a key, sets read-only flag.
 
@@ -121,10 +129,72 @@ Method detail
 
         :obj:`~str`
 
+.. py:method:: modify_key_by_index(self, index: int, new_key: str) -> None
+    :canonical: ansys.stk.core.stkobjects.KeyValueCollection.modify_key_by_index
+
+    Replace the key at the specified index.
+
+    :Parameters:
+
+        **index** : :obj:`~int`
+
+        **new_key** : :obj:`~str`
+
+
+    :Returns:
+
+        :obj:`~None`
+
+.. py:method:: modify_key_by_name(self, key: str, new_key: str) -> None
+    :canonical: ansys.stk.core.stkobjects.KeyValueCollection.modify_key_by_name
+
+    Replace the specified key with a new one.
+
+    :Parameters:
+
+        **key** : :obj:`~str`
+
+        **new_key** : :obj:`~str`
+
+
+    :Returns:
+
+        :obj:`~None`
+
+.. py:method:: modify_value_by_index(self, index: int, new_value: str) -> None
+    :canonical: ansys.stk.core.stkobjects.KeyValueCollection.modify_value_by_index
+
+    Replace the value at the specified index.
+
+    :Parameters:
+
+        **index** : :obj:`~int`
+
+        **new_value** : :obj:`~str`
+
+
+    :Returns:
+
+        :obj:`~None`
+
 .. py:method:: remove_all(self) -> None
     :canonical: ansys.stk.core.stkobjects.KeyValueCollection.remove_all
 
     Remove all elements.
+
+    :Returns:
+
+        :obj:`~None`
+
+.. py:method:: remove_by_index(self, index: int) -> None
+    :canonical: ansys.stk.core.stkobjects.KeyValueCollection.remove_by_index
+
+    Remove the element at the specified index.
+
+    :Parameters:
+
+        **index** : :obj:`~int`
+
 
     :Returns:
 
@@ -147,7 +217,7 @@ Method detail
 .. py:method:: set(self, key: str, value: str) -> None
     :canonical: ansys.stk.core.stkobjects.KeyValueCollection.set
 
-    Set the value associated with specified key.
+    Set or modify the value associated with specified key.
 
     :Parameters:
 

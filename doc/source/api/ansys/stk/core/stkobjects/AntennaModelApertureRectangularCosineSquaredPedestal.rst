@@ -3,7 +3,7 @@ AntennaModelApertureRectangularCosineSquaredPedestal
 
 .. py:class:: ansys.stk.core.stkobjects.AntennaModelApertureRectangularCosineSquaredPedestal
 
-   Bases: :py:class:`~ansys.stk.core.stkobjects.IAntennaModel`, :py:class:`~ansys.stk.core.stkobjects.IComponentInfo`, :py:class:`~ansys.stk.core.stkobjects.ICloneable`
+   Bases: :py:class:`~ansys.stk.core.stkobjects.IAntennaModel`, :py:class:`~ansys.stk.core.stkobjects.IAntennaFarFieldDataPatternSource`, :py:class:`~ansys.stk.core.stkobjects.IComponentInfo`, :py:class:`~ansys.stk.core.stkobjects.ICloneable`
 
    Class defining a rectangular cosine squared pedestal aperture antenna model.
 
@@ -32,7 +32,7 @@ Overview
               - Get or set the mainlobe gain.
             * - :py:attr:`~ansys.stk.core.stkobjects.AntennaModelApertureRectangularCosineSquaredPedestal.pedestal_level`
               - Get or set the pedestal level.
-            * - :py:attr:`~ansys.stk.core.stkobjects.AntennaModelApertureRectangularCosineSquaredPedestal.use_backlobe_as_mainlobe_atten`
+            * - :py:attr:`~ansys.stk.core.stkobjects.AntennaModelApertureRectangularCosineSquaredPedestal.use_backlobe_as_mainlobe_attenuation`
               - Get or set the option for using the back lobe gain as a main lobe gain attenuation.
             * - :py:attr:`~ansys.stk.core.stkobjects.AntennaModelApertureRectangularCosineSquaredPedestal.x_beamwidth`
               - Get or set the x beamwidth.
@@ -91,8 +91,8 @@ Property detail
 
     Get or set the pedestal level.
 
-.. py:property:: use_backlobe_as_mainlobe_atten
-    :canonical: ansys.stk.core.stkobjects.AntennaModelApertureRectangularCosineSquaredPedestal.use_backlobe_as_mainlobe_atten
+.. py:property:: use_backlobe_as_mainlobe_attenuation
+    :canonical: ansys.stk.core.stkobjects.AntennaModelApertureRectangularCosineSquaredPedestal.use_backlobe_as_mainlobe_attenuation
     :type: bool
 
     Get or set the option for using the back lobe gain as a main lobe gain attenuation.

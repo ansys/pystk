@@ -36,6 +36,8 @@ Overview
               - The color in which the marker for the object is displayed.
             * - :py:attr:`~ansys.stk.core.stkobjects.IGroundLocationGraphics.marker_style`
               - The style of the marker representing the object in the 2D Graphics window. A member of the MarkerStyle enumeration.
+            * - :py:attr:`~ansys.stk.core.stkobjects.IGroundLocationGraphics.marker_visible`
+              - Specify whether marker of the ground location is visible in 2D and 3D windows.
             * - :py:attr:`~ansys.stk.core.stkobjects.IGroundLocationGraphics.radar_cross_section`
               - Get the radar cross section graphics interface.
             * - :py:attr:`~ansys.stk.core.stkobjects.IGroundLocationGraphics.show_graphics`
@@ -110,6 +112,12 @@ Property detail
     :type: str
 
     The style of the marker representing the object in the 2D Graphics window. A member of the MarkerStyle enumeration.
+
+.. py:property:: marker_visible
+    :canonical: ansys.stk.core.stkobjects.IGroundLocationGraphics.marker_visible
+    :type: bool
+
+    Specify whether marker of the ground location is visible in 2D and 3D windows.
 
 .. py:property:: radar_cross_section
     :canonical: ansys.stk.core.stkobjects.IGroundLocationGraphics.radar_cross_section

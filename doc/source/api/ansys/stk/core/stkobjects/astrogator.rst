@@ -39,9 +39,6 @@ Summary
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.ICentralBodyComponentEphemeris`
               - The central body ephemeris source.
 
-            * - :py:class:`~ansys.stk.core.stkobjects.astrogator.ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides`
-              - Properties for the JPL DE ephemeris source.
-
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.ICentralBodyComponentShape`
               - The central body shape.
 
@@ -205,7 +202,7 @@ Summary
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.CentralBodyComponentEphemerisFile`
               - Central Body Ephemeris - File.
 
-            * - :py:class:`~ansys.stk.core.stkobjects.astrogator.CentralBodyComponentEphemerisJPLDesignExplorerOptimizer`
+            * - :py:class:`~ansys.stk.core.stkobjects.astrogator.CentralBodyComponentEphemerisJPLDE`
               - Central Body Ephemeris - JPL DE.
 
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.CentralBodyComponentEphemerisJPLSpice`
@@ -416,7 +413,7 @@ Summary
               - Properties for the list of IPOPT control parameters.
 
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.IPOPTResult`
-              - Properties for objecvtive and constraints of a IPOPT profile.
+              - Properties for objective and constraints of a IPOPT profile.
 
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.IPOPTResultCollection`
               - IPOPT result collection.
@@ -698,7 +695,7 @@ Summary
               - SNOPT control collection.
 
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.SNOPTResult`
-              - Properties for objecvtive and constraints of a SNOPT profile.
+              - Properties for objective and constraints of a SNOPT profile.
 
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.SNOPTResultCollection`
               - SNOPT result collection.
@@ -1694,6 +1691,9 @@ Summary
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.SNOPTGoal`
               - The Goal types for a SNOPT profile.
 
+            * - :py:class:`~ansys.stk.core.stkobjects.astrogator.SNOPTScaling`
+              - SNOPT scaling option.
+
             * - :py:class:`~ansys.stk.core.stkobjects.astrogator.SolarForceMethod`
               - The solar force method type for a spherical or N-plate SRP model.
 
@@ -1773,7 +1773,6 @@ Object Model components specifically designed to support STK Astrogator.
      IBurnout<astrogator/IBurnout>
      ICentralBodyComponentAttitude<astrogator/ICentralBodyComponentAttitude>
      ICentralBodyComponentEphemeris<astrogator/ICentralBodyComponentEphemeris>
-     ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides<astrogator/ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides>
      ICentralBodyComponentShape<astrogator/ICentralBodyComponentShape>
      IDisplaySystem<astrogator/IDisplaySystem>
      IElement<astrogator/IElement>
@@ -1832,7 +1831,7 @@ Object Model components specifically designed to support STK Astrogator.
      CentralBodyComponentCollection<astrogator/CentralBodyComponentCollection>
      CentralBodyComponentEphemerisAnalyticOrbit<astrogator/CentralBodyComponentEphemerisAnalyticOrbit>
      CentralBodyComponentEphemerisFile<astrogator/CentralBodyComponentEphemerisFile>
-     CentralBodyComponentEphemerisJPLDesignExplorerOptimizer<astrogator/CentralBodyComponentEphemerisJPLDesignExplorerOptimizer>
+     CentralBodyComponentEphemerisJPLDE<astrogator/CentralBodyComponentEphemerisJPLDE>
      CentralBodyComponentEphemerisJPLSpice<astrogator/CentralBodyComponentEphemerisJPLSpice>
      CentralBodyComponentEphemerisPlanetary<astrogator/CentralBodyComponentEphemerisPlanetary>
      CentralBodyComponentGravityModel<astrogator/CentralBodyComponentGravityModel>
@@ -2332,6 +2331,7 @@ Object Model components specifically designed to support STK Astrogator.
     ≔ ShadowModel<astrogator/ShadowModel>
     ≔ SmartRunMode<astrogator/SmartRunMode>
     ≔ SNOPTGoal<astrogator/SNOPTGoal>
+    ≔ SNOPTScaling<astrogator/SNOPTScaling>
     ≔ SolarForceMethod<astrogator/SolarForceMethod>
     ≔ SquaredType<astrogator/SquaredType>
     ≔ SRPCorrectionType<astrogator/SRPCorrectionType>

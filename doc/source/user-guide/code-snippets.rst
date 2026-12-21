@@ -3806,7 +3806,7 @@ Save the current scenario as a vdf
     scenario = root.current_scenario
     root.preferences.vdf_preferences.save_scenario_as_vdf = True
 
-.. _ScenarioFont:
+.. _SetScenarioFont:
 
 Change the scenario font
 ^^^^^^^^^^^^^^^^^^^^^^^^

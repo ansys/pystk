@@ -39,18 +39,18 @@ __all__ = ["AccessCriterion", "AccessStoppingCondition", "AsTriggerCondition", "
 "CalculationObjectRelativePosition", "CalculationObjectSunPosition", "CentralBodyAttitude", "CentralBodyComponent",
 "CentralBodyComponentAttitudeIAU1994", "CentralBodyComponentAttitudeRotationCoefficientsFile",
 "CentralBodyComponentCollection", "CentralBodyComponentEphemerisAnalyticOrbit", "CentralBodyComponentEphemerisFile",
-"CentralBodyComponentEphemerisJPLDesignExplorerOptimizer", "CentralBodyComponentEphemerisJPLSpice",
-"CentralBodyComponentEphemerisPlanetary", "CentralBodyComponentGravityModel", "CentralBodyComponentShapeOblateSpheroid",
-"CentralBodyComponentShapeSphere", "CentralBodyComponentShapeTriaxialEllipsoid", "CentralBodyEphemeris",
-"CentralBodyGravityModel", "CentralBodyShape", "Cira72Function", "ClearEphemerisDirection",
-"CoefficientRungeKuttaV8th9th", "ComplexNumber", "ConstraintCollection", "ConstraintSign", "ControlAdvanced",
-"ControlEngineConstant", "ControlEngineConstantAcceleration", "ControlEngineCustom", "ControlEngineIon",
-"ControlEngineModelPolynomial", "ControlEngineThrottleTable", "ControlFollow", "ControlInitState", "ControlLaunch",
-"ControlManeuver", "ControlOrbitStateValue", "ControlPowerInternal", "ControlPowerProcessed", "ControlPowerSolarArray",
-"ControlRepeatingGroundTrackErr", "ControlStoppingCondition", "ControlThrusters", "ControlUpdate",
-"ConvergenceCriteria", "Criteria", "Criterion", "CustomFunction", "CustomFunctionScriptEngine", "DTM2012", "DTM2020",
-"DensityModelPlugin", "DerivativeCalculationMethod", "DesignCR3BPObject", "DesignCR3BPObjectCollection",
-"DesignCR3BPSetup", "DesignER3BPObject", "DesignER3BPObjectCollection", "DesignER3BPSetup", "DifferenceOrder",
+"CentralBodyComponentEphemerisJPLDE", "CentralBodyComponentEphemerisJPLSpice", "CentralBodyComponentEphemerisPlanetary",
+"CentralBodyComponentGravityModel", "CentralBodyComponentShapeOblateSpheroid", "CentralBodyComponentShapeSphere",
+"CentralBodyComponentShapeTriaxialEllipsoid", "CentralBodyEphemeris", "CentralBodyGravityModel", "CentralBodyShape",
+"Cira72Function", "ClearEphemerisDirection", "CoefficientRungeKuttaV8th9th", "ComplexNumber", "ConstraintCollection",
+"ConstraintSign", "ControlAdvanced", "ControlEngineConstant", "ControlEngineConstantAcceleration",
+"ControlEngineCustom", "ControlEngineIon", "ControlEngineModelPolynomial", "ControlEngineThrottleTable",
+"ControlFollow", "ControlInitState", "ControlLaunch", "ControlManeuver", "ControlOrbitStateValue",
+"ControlPowerInternal", "ControlPowerProcessed", "ControlPowerSolarArray", "ControlRepeatingGroundTrackErr",
+"ControlStoppingCondition", "ControlThrusters", "ControlUpdate", "ConvergenceCriteria", "Criteria", "Criterion",
+"CustomFunction", "CustomFunctionScriptEngine", "DTM2012", "DTM2020", "DensityModelPlugin",
+"DerivativeCalculationMethod", "DesignCR3BPObject", "DesignCR3BPObjectCollection", "DesignCR3BPSetup",
+"DesignER3BPObject", "DesignER3BPObjectCollection", "DesignER3BPSetup", "DifferenceOrder",
 "DifferentialCorrectorControl", "DifferentialCorrectorControlCollection", "DifferentialCorrectorResult",
 "DifferentialCorrectorResultCollection", "DifferentialCorrectorScalingMethod", "DisplaySystemGeocentric",
 "DisplaySystemGeodetic", "DragCorrectionType", "DragModelPlugin", "DragModelType", "DrawPerturbation",
@@ -70,15 +70,15 @@ __all__ = ["AccessCriterion", "AccessStoppingCondition", "AsTriggerCondition", "
 "GridSearchControlCollection", "GridSearchDesiredOperation", "GridSearchResult", "GridSearchResultCollection",
 "HPOPPluginFunction", "HarrisPriester", "IAttitudeControl", "IAttitudeControlFinite", "IAttitudeControlImpulsive",
 "IAttitudeControlOptimalFinite", "IBurnout", "ICentralBodyComponentAttitude", "ICentralBodyComponentEphemeris",
-"ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides", "ICentralBodyComponentShape", "IDisplaySystem", "IElement",
-"IMCSSegment", "IMCSSequence", "IManeuver", "INumericalIntegrator", "IPOPTControl", "IPOPTControlCollection",
-"IPOPTGoal", "IPOPTResult", "IPOPTResultCollection", "IProfile", "IStoppingConditionComponent", "IdealOrbitRadius",
-"ImpulsiveDeltaVRepresentation", "Jacchia1960", "Jacchia1970", "Jacchia1971", "JacchiaBowman2008", "JacchiaRoberts",
-"LambertDirectionOfMotionType", "LambertOrbitalEnergyType", "LambertSolutionOptionType", "LambertTargetCoordinateType",
-"Language", "LaunchDisplaySystem", "LightingCondition", "LightingStoppingCondition", "MCSBackwardSequence", "MCSDriver",
-"MCSEnd", "MCSFollow", "MCSHold", "MCSInitialState", "MCSLaunch", "MCSManeuver", "MCSOptions", "MCSPropagate",
-"MCSReturn", "MCSSegmentCollection", "MCSSegmentProperties", "MCSSequence", "MCSStop", "MCSTargetSequence", "MCSUpdate",
-"MSIS1986", "MSISE1990", "ManeuverFinite", "ManeuverFinitePropagator", "ManeuverImpulsive", "ManeuverOptimalFinite",
+"ICentralBodyComponentShape", "IDisplaySystem", "IElement", "IMCSSegment", "IMCSSequence", "IManeuver",
+"INumericalIntegrator", "IPOPTControl", "IPOPTControlCollection", "IPOPTGoal", "IPOPTResult", "IPOPTResultCollection",
+"IProfile", "IStoppingConditionComponent", "IdealOrbitRadius", "ImpulsiveDeltaVRepresentation", "Jacchia1960",
+"Jacchia1970", "Jacchia1971", "JacchiaBowman2008", "JacchiaRoberts", "LambertDirectionOfMotionType",
+"LambertOrbitalEnergyType", "LambertSolutionOptionType", "LambertTargetCoordinateType", "Language",
+"LaunchDisplaySystem", "LightingCondition", "LightingStoppingCondition", "MCSBackwardSequence", "MCSDriver", "MCSEnd",
+"MCSFollow", "MCSHold", "MCSInitialState", "MCSLaunch", "MCSManeuver", "MCSOptions", "MCSPropagate", "MCSReturn",
+"MCSSegmentCollection", "MCSSegmentProperties", "MCSSequence", "MCSStop", "MCSTargetSequence", "MCSUpdate", "MSIS1986",
+"MSISE1990", "ManeuverFinite", "ManeuverFinitePropagator", "ManeuverImpulsive", "ManeuverOptimalFinite",
 "ManeuverOptimalFiniteBounds", "ManeuverOptimalFiniteFinalBoundaryConditions",
 "ManeuverOptimalFiniteInitialBoundaryConditions", "ManeuverOptimalFinitePathBoundaryConditions",
 "ManeuverOptimalFiniteSNOPTOptimizer", "ManeuverOptimalFiniteSteeringNodeCollection",
@@ -97,35 +97,35 @@ __all__ = ["AccessCriterion", "AccessStoppingCondition", "AsTriggerCondition", "
 "ProfileSearchPlugin", "ProfileSeedFiniteManeuver", "ProfilesFinish", "PropagatorFunctionCollection",
 "PropulsionMethod", "RadiationPressureFunction", "ReferenceRadiusSource", "ReturnControl", "RootFindingAlgorithm",
 "RotatingCoordinateSystem", "RunCode", "RungeKutta4th", "RungeKutta4th5th", "RungeKuttaF7th8th", "RungeKuttaV8th9th",
-"SNOPTControl", "SNOPTControlCollection", "SNOPTGoal", "SNOPTResult", "SNOPTResultCollection", "SRPAerospaceT20",
-"SRPAerospaceT30", "SRPCorrectionType", "SRPGSPM04aIIA", "SRPGSPM04aIIR", "SRPGSPM04aeIIA", "SRPGSPM04aeIIR",
-"SRPNPlate", "SRPReflectionPlugin", "SRPSpherical", "SRPTabulatedAreaVector", "SRPVariableArea", "STMEigenNumber",
-"STMPerturbationVariables", "ScriptingCalculationObject", "ScriptingCalculationObjectCollection", "ScriptingParameter",
-"ScriptingParameterCollection", "ScriptingParameterEnumerationChoice", "ScriptingParameterEnumerationChoiceCollection",
-"ScriptingParameterType", "ScriptingSegment", "ScriptingSegmentCollection", "ScriptingTool", "SearchPluginControl",
-"SearchPluginControlCollection", "SearchPluginResult", "SearchPluginResultCollection", "SegmentDifferenceOrder",
-"SegmentState", "SegmentType", "SequenceStateToPass", "ShadowModel", "SmartRunMode", "SolarForceMethod",
-"SpacecraftParameters", "SquaredType", "State", "StateCalcAbsoluteValue", "StateCalcAltitudeOfApoapsis",
-"StateCalcAltitudeOfPeriapsis", "StateCalcAngle", "StateCalcApparentSolarTime", "StateCalcArgumentOfLatitude",
-"StateCalcArgumentOfPeriapsis", "StateCalcBetaAngle", "StateCalcC3Energy", "StateCalcCartSTMElem",
-"StateCalcCartesianElem", "StateCalcCd", "StateCalcCloseApproachBearing", "StateCalcCloseApproachCosBearing",
-"StateCalcCloseApproachMagnitude", "StateCalcCloseApproachTheta", "StateCalcCloseApproachX", "StateCalcCloseApproachY",
-"StateCalcCosOfVerticalFlightPathAngle", "StateCalcCr", "StateCalcCurvilinearRelativeMotion", "StateCalcCustomFunction",
-"StateCalcDamageFlux", "StateCalcDamageMassFlux", "StateCalcDec", "StateCalcDecRate", "StateCalcDeltaDec",
-"StateCalcDeltaFromMaster", "StateCalcDeltaRA", "StateCalcDeltaV", "StateCalcDeltaVSquared", "StateCalcDensity",
-"StateCalcDifference", "StateCalcDifferenceAcrossSegmentsOtherSatellite", "StateCalcDifferenceOtherSegment",
-"StateCalcDotProduct", "StateCalcDragArea", "StateCalcDriftRateFactor", "StateCalcDuration",
-"StateCalcEarthMeanLocalTimeOfAscendingNode", "StateCalcEarthMeanSolarTime", "StateCalcEccentricity",
-"StateCalcEccentricityAnomaly", "StateCalcEccentricityX", "StateCalcEccentricityY", "StateCalcEnvironment",
-"StateCalcEpoch", "StateCalcEquinoctialElem", "StateCalcFlightPathAngle", "StateCalcFuelMass", "StateCalcGeodeticElem",
-"StateCalcGeodeticMeanRightAscension", "StateCalcGeodeticTrueLongitude",
-"StateCalcGeodeticTrueLongitudeAtTimeOfPerigee", "StateCalcGravCoefficient", "StateCalcGravitationalParameter",
-"StateCalcHeightAboveTerrain", "StateCalcImpactFlux", "StateCalcImpactMassFlux", "StateCalcInAsympDec",
-"StateCalcInAsympRA", "StateCalcInVelocityAzAtPeriapsis", "StateCalcInclination", "StateCalcInclinationX",
-"StateCalcInclinationY", "StateCalcInertialDeltaVMagnitude", "StateCalcInertialDeltaVx", "StateCalcInertialDeltaVy",
-"StateCalcInertialDeltaVz", "StateCalcJacobiConstant", "StateCalcJacobiOsculating", "StateCalcLocalApparentSolarLon",
-"StateCalcLonDriftRate", "StateCalcLonOfAscNode", "StateCalcLonOfPeriapsis", "StateCalcMCSDeltaV",
-"StateCalcMCSDeltaVSquared", "StateCalcMagneticFieldDipoleL", "StateCalcManeuverSpecificImpulse",
+"SNOPTControl", "SNOPTControlCollection", "SNOPTGoal", "SNOPTResult", "SNOPTResultCollection", "SNOPTScaling",
+"SRPAerospaceT20", "SRPAerospaceT30", "SRPCorrectionType", "SRPGSPM04aIIA", "SRPGSPM04aIIR", "SRPGSPM04aeIIA",
+"SRPGSPM04aeIIR", "SRPNPlate", "SRPReflectionPlugin", "SRPSpherical", "SRPTabulatedAreaVector", "SRPVariableArea",
+"STMEigenNumber", "STMPerturbationVariables", "ScriptingCalculationObject", "ScriptingCalculationObjectCollection",
+"ScriptingParameter", "ScriptingParameterCollection", "ScriptingParameterEnumerationChoice",
+"ScriptingParameterEnumerationChoiceCollection", "ScriptingParameterType", "ScriptingSegment",
+"ScriptingSegmentCollection", "ScriptingTool", "SearchPluginControl", "SearchPluginControlCollection",
+"SearchPluginResult", "SearchPluginResultCollection", "SegmentDifferenceOrder", "SegmentState", "SegmentType",
+"SequenceStateToPass", "ShadowModel", "SmartRunMode", "SolarForceMethod", "SpacecraftParameters", "SquaredType",
+"State", "StateCalcAbsoluteValue", "StateCalcAltitudeOfApoapsis", "StateCalcAltitudeOfPeriapsis", "StateCalcAngle",
+"StateCalcApparentSolarTime", "StateCalcArgumentOfLatitude", "StateCalcArgumentOfPeriapsis", "StateCalcBetaAngle",
+"StateCalcC3Energy", "StateCalcCartSTMElem", "StateCalcCartesianElem", "StateCalcCd", "StateCalcCloseApproachBearing",
+"StateCalcCloseApproachCosBearing", "StateCalcCloseApproachMagnitude", "StateCalcCloseApproachTheta",
+"StateCalcCloseApproachX", "StateCalcCloseApproachY", "StateCalcCosOfVerticalFlightPathAngle", "StateCalcCr",
+"StateCalcCurvilinearRelativeMotion", "StateCalcCustomFunction", "StateCalcDamageFlux", "StateCalcDamageMassFlux",
+"StateCalcDec", "StateCalcDecRate", "StateCalcDeltaDec", "StateCalcDeltaFromMaster", "StateCalcDeltaRA",
+"StateCalcDeltaV", "StateCalcDeltaVSquared", "StateCalcDensity", "StateCalcDifference",
+"StateCalcDifferenceAcrossSegmentsOtherSatellite", "StateCalcDifferenceOtherSegment", "StateCalcDotProduct",
+"StateCalcDragArea", "StateCalcDriftRateFactor", "StateCalcDuration", "StateCalcEarthMeanLocalTimeOfAscendingNode",
+"StateCalcEarthMeanSolarTime", "StateCalcEccentricity", "StateCalcEccentricityAnomaly", "StateCalcEccentricityX",
+"StateCalcEccentricityY", "StateCalcEnvironment", "StateCalcEpoch", "StateCalcEquinoctialElem",
+"StateCalcFlightPathAngle", "StateCalcFuelMass", "StateCalcGeodeticElem", "StateCalcGeodeticMeanRightAscension",
+"StateCalcGeodeticTrueLongitude", "StateCalcGeodeticTrueLongitudeAtTimeOfPerigee", "StateCalcGravCoefficient",
+"StateCalcGravitationalParameter", "StateCalcHeightAboveTerrain", "StateCalcImpactFlux", "StateCalcImpactMassFlux",
+"StateCalcInAsympDec", "StateCalcInAsympRA", "StateCalcInVelocityAzAtPeriapsis", "StateCalcInclination",
+"StateCalcInclinationX", "StateCalcInclinationY", "StateCalcInertialDeltaVMagnitude", "StateCalcInertialDeltaVx",
+"StateCalcInertialDeltaVy", "StateCalcInertialDeltaVz", "StateCalcJacobiConstant", "StateCalcJacobiOsculating",
+"StateCalcLocalApparentSolarLon", "StateCalcLonDriftRate", "StateCalcLonOfAscNode", "StateCalcLonOfPeriapsis",
+"StateCalcMCSDeltaV", "StateCalcMCSDeltaVSquared", "StateCalcMagneticFieldDipoleL", "StateCalcManeuverSpecificImpulse",
 "StateCalcManeuverTotalMassFlowRate", "StateCalcMass", "StateCalcMaxValue", "StateCalcMeanAnomaly",
 "StateCalcMeanEarthLon", "StateCalcMeanMotion", "StateCalcMeanRightAscension", "StateCalcMeanValue",
 "StateCalcMedianValue", "StateCalcMinValue", "StateCalcNegative", "StateCalcNumRevs", "StateCalcOnePointAccess",
@@ -1758,11 +1758,30 @@ class SNOPTGoal(IntEnum):
     """Minimize."""
     BOUND = 1
     """Bound."""
+    MAXIMIZE = 2
+    """Maximize."""
 
 SNOPTGoal.MINIMIZE.__doc__ = "Minimize."
 SNOPTGoal.BOUND.__doc__ = "Bound."
+SNOPTGoal.MAXIMIZE.__doc__ = "Maximize."
 
 agcls.AgTypeNameMap["SNOPTGoal"] = SNOPTGoal
+
+class SNOPTScaling(IntEnum):
+    """SNOPT scaling option."""
+
+    NONE = 0
+    """No scaling."""
+    LINEAR = 1
+    """Scale linear constraints and variables."""
+    ALL = 2
+    """Scale all constraints and variables."""
+
+SNOPTScaling.NONE.__doc__ = "No scaling."
+SNOPTScaling.LINEAR.__doc__ = "Scale linear constraints and variables."
+SNOPTScaling.ALL.__doc__ = "Scale all constraints and variables."
+
+agcls.AgTypeNameMap["SNOPTScaling"] = SNOPTScaling
 
 class IPOPTGoal(IntEnum):
     """The Goal types for a IPOPT profile."""
@@ -2245,14 +2264,14 @@ class GravitationalParameterSource(IntEnum):
     """Cb File."""
     CENTRAL_BODY_FILE_SYSTEM = 1
     """Cb File -  System."""
-    DESIGN_EXPLORER_OPTIMIZER_FILE = 2
+    DE_FILE = 2
     """DE File."""
     GRAVITY_FILE = 3
     """Gravity File."""
 
 GravitationalParameterSource.CENTRAL_BODY_FILE.__doc__ = "Cb File."
 GravitationalParameterSource.CENTRAL_BODY_FILE_SYSTEM.__doc__ = "Cb File -  System."
-GravitationalParameterSource.DESIGN_EXPLORER_OPTIMIZER_FILE.__doc__ = "DE File."
+GravitationalParameterSource.DE_FILE.__doc__ = "DE File."
 GravitationalParameterSource.GRAVITY_FILE.__doc__ = "Gravity File."
 
 agcls.AgTypeNameMap["GravitationalParameterSource"] = GravitationalParameterSource
@@ -2651,7 +2670,7 @@ class GravParameterSource(IntEnum):
 
     CENTRAL_BODY_FILE = 0
     """The Cb file provided with STK; uses the default, body centered gravity source for the central body."""
-    DESIGN_EXPLORER_OPTIMIZER_FILE = 1
+    DE_FILE = 1
     """A DE file; body centered for the inner planets and barycentered for the outer planets."""
     USER = 2
     """User defined; requires you to specify the mu value of the Gravitational Parameter."""
@@ -2659,7 +2678,7 @@ class GravParameterSource(IntEnum):
     """The Cb file provided with STK; uses the default, barycentered gravity source for the central body."""
 
 GravParameterSource.CENTRAL_BODY_FILE.__doc__ = "The Cb file provided with STK; uses the default, body centered gravity source for the central body."
-GravParameterSource.DESIGN_EXPLORER_OPTIMIZER_FILE.__doc__ = "A DE file; body centered for the inner planets and barycentered for the outer planets."
+GravParameterSource.DE_FILE.__doc__ = "A DE file; body centered for the inner planets and barycentered for the outer planets."
 GravParameterSource.USER.__doc__ = "User defined; requires you to specify the mu value of the Gravitational Parameter."
 GravParameterSource.CENTRAL_BODY_FILE_SYSTEM.__doc__ = "The Cb file provided with STK; uses the default, barycentered gravity source for the central body."
 
@@ -2670,7 +2689,7 @@ class EphemerisSource(IntEnum):
 
     CENTRAL_BODY_FILE = 0
     """The Cb file provided with STK; uses the default ephemeris source for that central body."""
-    DESIGN_EXPLORER_OPTIMIZER_FILE = 1
+    DE_FILE = 1
     """A DE file; body centered for the inner planets and barycentered for the outer planets."""
     SPICE_BARY = 2
     """A SPICE file, barycentered; uses the entire planetary system as a single effect, with the system center as the point mass."""
@@ -2678,7 +2697,7 @@ class EphemerisSource(IntEnum):
     """A SPICE file, body centered; uses only the planet as the effect, with the planet's center as the point mass."""
 
 EphemerisSource.CENTRAL_BODY_FILE.__doc__ = "The Cb file provided with STK; uses the default ephemeris source for that central body."
-EphemerisSource.DESIGN_EXPLORER_OPTIMIZER_FILE.__doc__ = "A DE file; body centered for the inner planets and barycentered for the outer planets."
+EphemerisSource.DE_FILE.__doc__ = "A DE file; body centered for the inner planets and barycentered for the outer planets."
 EphemerisSource.SPICE_BARY.__doc__ = "A SPICE file, barycentered; uses the entire planetary system as a single effect, with the system center as the point mass."
 EphemerisSource.SPICE_BODY.__doc__ = "A SPICE file, body centered; uses only the planet as the effect, with the planet's center as the point mass."
 
@@ -4200,54 +4219,6 @@ class ICentralBodyComponentAttitude(object):
 agcls.AgClassCatalog.add_catalog_entry((4865912021769373822, 14691633511075142555), ICentralBodyComponentAttitude)
 agcls.AgTypeNameMap["ICentralBodyComponentAttitude"] = ICentralBodyComponentAttitude
 
-class ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides(ICentralBodyComponentEphemeris):
-    """Properties for the JPL DE ephemeris source."""
-
-    _num_methods = 2
-    _vtable_offset = ICentralBodyComponentEphemeris._vtable_offset + ICentralBodyComponentEphemeris._num_methods
-    _get_jplde_filename_method_offset = 1
-    _set_jplde_filename_method_offset = 2
-    _metadata = {
-        "iid_data" : (4675848925889480937, 7499602249794597506),
-        "vtable_reference" : ICentralBodyComponentEphemeris._vtable_offset + ICentralBodyComponentEphemeris._num_methods - 1,
-    }
-    _property_names = {}
-    def __init__(self, source_object=None):
-        """Construct an object of type ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides."""
-        initialize_from_source_object(self, source_object, ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides)
-    def _private_init(self, intf:InterfaceProxy):
-        self.__dict__["_intf"] = intf
-        ICentralBodyComponentEphemeris._private_init(self, intf)
-    def __eq__(self, other):
-        """Check equality of the underlying STK references."""
-        return agcls.compare_com_objects(self, other)
-    def _get_property(self, attrname):
-        return get_interface_property(attrname, ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides)
-    def __setattr__(self, attrname, value):
-        """Attempt to assign an attribute."""
-        set_interface_attribute(self, attrname, value, ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides, ICentralBodyComponentEphemeris)
-
-    _get_jplde_filename_metadata = { "offset" : _get_jplde_filename_method_offset,
-            "arg_types" : (POINTER(agcom.BSTR),),
-            "marshallers" : (agmarshall.BStrArg,) }
-    @property
-    def jplde_filename(self) -> str:
-        """Get or set the DE file name."""
-        return self._intf.get_property(ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides._metadata, ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides._get_jplde_filename_metadata)
-
-    _set_jplde_filename_metadata = { "offset" : _set_jplde_filename_method_offset,
-            "arg_types" : (agcom.BSTR,),
-            "marshallers" : (agmarshall.BStrArg,) }
-    @jplde_filename.setter
-    def jplde_filename(self, value:str) -> None:
-        return self._intf.set_property(ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides._metadata, ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides._set_jplde_filename_metadata, value)
-
-    _property_names[jplde_filename] = "jplde_filename"
-
-
-agcls.AgClassCatalog.add_catalog_entry((4675848925889480937, 7499602249794597506), ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides)
-agcls.AgTypeNameMap["ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides"] = ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides
-
 class INumericalIntegrator(object):
     """The type of numerical integrator to be used by the propagator."""
 
@@ -4297,7 +4268,7 @@ class MCSDriver(IPropagator, SupportsDeleteCallback):
     >>> driver.run_mcs()
     """
 
-    _num_methods = 21
+    _num_methods = 22
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_main_sequence_method_offset = 1
     _get_options_method_offset = 2
@@ -4320,6 +4291,7 @@ class MCSDriver(IPropagator, SupportsDeleteCallback):
     _get_set_all_profile_modes_to_method_offset = 19
     _set_set_all_profile_modes_to_method_offset = 20
     _set_all_profile_modes_method_offset = 21
+    _run_and_check_mcs_method_offset = 22
     _metadata = {
         "iid_data" : (4994733263183903758, 17552885387466519222),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -4413,7 +4385,7 @@ class MCSDriver(IPropagator, SupportsDeleteCallback):
             "arg_types" : (POINTER(agcom.LONG),),
             "marshallers" : (agmarshall.EnumArg(RunCode),) }
     def run_mcs(self) -> "RunCode":
-        """Run the current MCS and returns an error code."""
+        """Do not use this method, as it is deprecated. Use RunAndCheckMCS instead. Runs the current MCS and returns an error code."""
         return self._intf.invoke(MCSDriver._metadata, MCSDriver._run_mcs_metadata, OutArg())
 
     _get_calculation_graphs_metadata = { "offset" : _get_calculation_graphs_method_offset,
@@ -4475,6 +4447,13 @@ class MCSDriver(IPropagator, SupportsDeleteCallback):
     def set_all_profile_modes(self) -> None:
         """Set the mode for all profiles in all target sequences to the value held by the SetAllProfileModesTo property."""
         return self._intf.invoke(MCSDriver._metadata, MCSDriver._set_all_profile_modes_metadata, )
+
+    _run_and_check_mcs_metadata = { "offset" : _run_and_check_mcs_method_offset,
+            "arg_types" : (POINTER(agcom.LONG),),
+            "marshallers" : (agmarshall.EnumArg(RunCode),) }
+    def run_and_check_mcs(self) -> "RunCode":
+        """Run the current MCS and returns an error code."""
+        return self._intf.invoke(MCSDriver._metadata, MCSDriver._run_and_check_mcs_metadata, OutArg())
 
     _property_names[main_sequence] = "main_sequence"
     _property_names[options] = "options"
@@ -30017,26 +29996,55 @@ class CentralBodyComponentEphemerisFile(ICentralBodyComponentEphemeris, Supports
 agcls.AgClassCatalog.add_catalog_entry((4673733037759683581, 3003111933080893320), CentralBodyComponentEphemerisFile)
 agcls.AgTypeNameMap["CentralBodyComponentEphemerisFile"] = CentralBodyComponentEphemerisFile
 
-class CentralBodyComponentEphemerisJPLDesignExplorerOptimizer(ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides, ICentralBodyComponentEphemeris, SupportsDeleteCallback):
-    """Central Body Ephemeris - JPL DE."""
+class CentralBodyComponentEphemerisJPLDE(ICentralBodyComponentEphemeris, SupportsDeleteCallback):
+    """Properties for the JPL DE ephemeris source."""
+
+    _num_methods = 2
+    _vtable_offset = ICentralBodyComponentEphemeris._vtable_offset + ICentralBodyComponentEphemeris._num_methods
+    _get_jplde_filename_method_offset = 1
+    _set_jplde_filename_method_offset = 2
+    _metadata = {
+        "iid_data" : (4675848925889480937, 7499602249794597506),
+        "vtable_reference" : ICentralBodyComponentEphemeris._vtable_offset + ICentralBodyComponentEphemeris._num_methods - 1,
+    }
+    _property_names = {}
+    def _get_property(self, attrname):
+        return get_interface_property(attrname, CentralBodyComponentEphemerisJPLDE)
+
+    _get_jplde_filename_metadata = { "offset" : _get_jplde_filename_method_offset,
+            "arg_types" : (POINTER(agcom.BSTR),),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @property
+    def jplde_filename(self) -> str:
+        """Get or set the DE file name."""
+        return self._intf.get_property(CentralBodyComponentEphemerisJPLDE._metadata, CentralBodyComponentEphemerisJPLDE._get_jplde_filename_metadata)
+
+    _set_jplde_filename_metadata = { "offset" : _set_jplde_filename_method_offset,
+            "arg_types" : (agcom.BSTR,),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @jplde_filename.setter
+    def jplde_filename(self, value:str) -> None:
+        return self._intf.set_property(CentralBodyComponentEphemerisJPLDE._metadata, CentralBodyComponentEphemerisJPLDE._set_jplde_filename_metadata, value)
+
+    _property_names[jplde_filename] = "jplde_filename"
+
     def __init__(self, source_object=None):
-        """Construct an object of type CentralBodyComponentEphemerisJPLDesignExplorerOptimizer."""
+        """Construct an object of type CentralBodyComponentEphemerisJPLDE."""
         SupportsDeleteCallback.__init__(self)
-        ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides.__init__(self, source_object)
+        initialize_from_source_object(self, source_object, CentralBodyComponentEphemerisJPLDE)
         ICentralBodyComponentEphemeris.__init__(self, source_object)
     def _private_init(self, intf:InterfaceProxy):
         self.__dict__["_intf"] = intf
-        ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides._private_init(self, intf)
         ICentralBodyComponentEphemeris._private_init(self, intf)
     def __eq__(self, other):
         """Check equality of the underlying STK references."""
         return agcls.compare_com_objects(self, other)
     def __setattr__(self, attrname, value):
         """Attempt to assign an attribute."""
-        set_class_attribute(self, attrname, value, CentralBodyComponentEphemerisJPLDesignExplorerOptimizer, [ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides, ICentralBodyComponentEphemeris])
+        set_class_attribute(self, attrname, value, CentralBodyComponentEphemerisJPLDE, [CentralBodyComponentEphemerisJPLDE, ICentralBodyComponentEphemeris])
 
-agcls.AgClassCatalog.add_catalog_entry((5242555844992367940, 899264810017828265), CentralBodyComponentEphemerisJPLDesignExplorerOptimizer)
-agcls.AgTypeNameMap["CentralBodyComponentEphemerisJPLDesignExplorerOptimizer"] = CentralBodyComponentEphemerisJPLDesignExplorerOptimizer
+agcls.AgClassCatalog.add_catalog_entry((5242555844992367940, 899264810017828265), CentralBodyComponentEphemerisJPLDE)
+agcls.AgTypeNameMap["CentralBodyComponentEphemerisJPLDE"] = CentralBodyComponentEphemerisJPLDE
 
 class CentralBodyComponentEphemerisPlanetary(ICentralBodyComponentEphemeris, SupportsDeleteCallback):
     """Properties for the Planetary Ephemeris file ephemeris source."""
@@ -49191,7 +49199,7 @@ agcls.AgTypeNameMap["ScriptingParameterEnumerationChoiceCollection"] = Scripting
 class ProfileSNOPTOptimizer(IProfile, IRuntimeTypeInfoProvider, SupportsDeleteCallback):
     """Properties of SNOPT Optimizer profile."""
 
-    _num_methods = 22
+    _num_methods = 24
     _vtable_offset = IProfile._vtable_offset + IProfile._num_methods
     _get_control_parameters_method_offset = 1
     _get_results_method_offset = 2
@@ -49215,6 +49223,8 @@ class ProfileSNOPTOptimizer(IProfile, IRuntimeTypeInfoProvider, SupportsDeleteCa
     _set_options_filename_method_offset = 20
     _get_allow_internal_primal_infeasibility_measure_normalization_method_offset = 21
     _set_allow_internal_primal_infeasibility_measure_normalization_method_offset = 22
+    _get_snopt_scaling_method_offset = 23
+    _set_snopt_scaling_method_offset = 24
     _metadata = {
         "iid_data" : (4761566514231544336, 16440334854811012758),
         "vtable_reference" : IProfile._vtable_offset + IProfile._num_methods - 1,
@@ -49390,6 +49400,21 @@ class ProfileSNOPTOptimizer(IProfile, IRuntimeTypeInfoProvider, SupportsDeleteCa
     def allow_internal_primal_infeasibility_measure_normalization(self, value:bool) -> None:
         return self._intf.set_property(ProfileSNOPTOptimizer._metadata, ProfileSNOPTOptimizer._set_allow_internal_primal_infeasibility_measure_normalization_metadata, value)
 
+    _get_snopt_scaling_metadata = { "offset" : _get_snopt_scaling_method_offset,
+            "arg_types" : (POINTER(agcom.LONG),),
+            "marshallers" : (agmarshall.EnumArg(SNOPTScaling),) }
+    @property
+    def snopt_scaling(self) -> "SNOPTScaling":
+        """SNOPT scaling option."""
+        return self._intf.get_property(ProfileSNOPTOptimizer._metadata, ProfileSNOPTOptimizer._get_snopt_scaling_metadata)
+
+    _set_snopt_scaling_metadata = { "offset" : _set_snopt_scaling_method_offset,
+            "arg_types" : (agcom.LONG,),
+            "marshallers" : (agmarshall.EnumArg(SNOPTScaling),) }
+    @snopt_scaling.setter
+    def snopt_scaling(self, value:"SNOPTScaling") -> None:
+        return self._intf.set_property(ProfileSNOPTOptimizer._metadata, ProfileSNOPTOptimizer._set_snopt_scaling_metadata, value)
+
     _property_names[control_parameters] = "control_parameters"
     _property_names[results] = "results"
     _property_names[targeter_graphs] = "targeter_graphs"
@@ -49403,6 +49428,7 @@ class ProfileSNOPTOptimizer(IProfile, IRuntimeTypeInfoProvider, SupportsDeleteCa
     _property_names[tolerance_on_minor_optimality] = "tolerance_on_minor_optimality"
     _property_names[options_filename] = "options_filename"
     _property_names[allow_internal_primal_infeasibility_measure_normalization] = "allow_internal_primal_infeasibility_measure_normalization"
+    _property_names[snopt_scaling] = "snopt_scaling"
 
     def __init__(self, source_object=None):
         """Construct an object of type ProfileSNOPTOptimizer."""
@@ -49611,7 +49637,7 @@ agcls.AgClassCatalog.add_catalog_entry((5078094421024728428, 1312304034006289935
 agcls.AgTypeNameMap["SNOPTControl"] = SNOPTControl
 
 class SNOPTResult(SupportsDeleteCallback):
-    """Properties for objecvtive and constraints of a SNOPT profile."""
+    """Properties for objective and constraints of a SNOPT profile."""
 
     _num_methods = 19
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
@@ -50365,7 +50391,7 @@ agcls.AgClassCatalog.add_catalog_entry((5414100775063398666, 1532891905150507959
 agcls.AgTypeNameMap["IPOPTControl"] = IPOPTControl
 
 class IPOPTResult(SupportsDeleteCallback):
-    """Properties for objecvtive and constraints of a IPOPT profile."""
+    """Properties for objective and constraints of a IPOPT profile."""
 
     _num_methods = 19
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
@@ -51475,7 +51501,7 @@ agcls.AgTypeNameMap["ManeuverOptimalFiniteInitialBoundaryConditions"] = Maneuver
 class ManeuverOptimalFiniteFinalBoundaryConditions(SupportsDeleteCallback):
     """Properties of final boundary conditions for optimal finite maneuver."""
 
-    _num_methods = 13
+    _num_methods = 17
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_set_from_final_guess_method_offset = 1
     _set_set_from_final_guess_method_offset = 2
@@ -51490,6 +51516,10 @@ class ManeuverOptimalFiniteFinalBoundaryConditions(SupportsDeleteCallback):
     _get_upper_delta_final_time_method_offset = 11
     _set_upper_delta_final_time_method_offset = 12
     _get_provide_runtime_type_info_method_offset = 13
+    _get_lower_delta_final_time2_method_offset = 14
+    _set_lower_delta_final_time2_method_offset = 15
+    _get_upper_delta_final_time2_method_offset = 16
+    _set_upper_delta_final_time2_method_offset = 17
     _metadata = {
         "iid_data" : (5468631753845386558, 13463304990405471162),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -51566,7 +51596,7 @@ class ManeuverOptimalFiniteFinalBoundaryConditions(SupportsDeleteCallback):
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def lower_delta_final_time(self) -> float:
-        """Lower delta for final time."""
+        """Do not use this property, as it is deprecated. Lower delta for final time. Value is in seconds."""
         return self._intf.get_property(ManeuverOptimalFiniteFinalBoundaryConditions._metadata, ManeuverOptimalFiniteFinalBoundaryConditions._get_lower_delta_final_time_metadata)
 
     _set_lower_delta_final_time_metadata = { "offset" : _set_lower_delta_final_time_method_offset,
@@ -51581,7 +51611,7 @@ class ManeuverOptimalFiniteFinalBoundaryConditions(SupportsDeleteCallback):
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def upper_delta_final_time(self) -> float:
-        """Upper delta for final time."""
+        """Do not use this property, as it is deprecated. Upper delta for final time. Value is in seconds."""
         return self._intf.get_property(ManeuverOptimalFiniteFinalBoundaryConditions._metadata, ManeuverOptimalFiniteFinalBoundaryConditions._get_upper_delta_final_time_metadata)
 
     _set_upper_delta_final_time_metadata = { "offset" : _set_upper_delta_final_time_method_offset,
@@ -51599,6 +51629,36 @@ class ManeuverOptimalFiniteFinalBoundaryConditions(SupportsDeleteCallback):
         """Return the RuntimeTypeInfo interface to access properties at runtime."""
         return self._intf.get_property(ManeuverOptimalFiniteFinalBoundaryConditions._metadata, ManeuverOptimalFiniteFinalBoundaryConditions._get_provide_runtime_type_info_metadata)
 
+    _get_lower_delta_final_time2_metadata = { "offset" : _get_lower_delta_final_time2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def lower_delta_final_time2(self) -> float:
+        """Lower delta for final time. Uses Time Dimension."""
+        return self._intf.get_property(ManeuverOptimalFiniteFinalBoundaryConditions._metadata, ManeuverOptimalFiniteFinalBoundaryConditions._get_lower_delta_final_time2_metadata)
+
+    _set_lower_delta_final_time2_metadata = { "offset" : _set_lower_delta_final_time2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @lower_delta_final_time2.setter
+    def lower_delta_final_time2(self, value:float) -> None:
+        return self._intf.set_property(ManeuverOptimalFiniteFinalBoundaryConditions._metadata, ManeuverOptimalFiniteFinalBoundaryConditions._set_lower_delta_final_time2_metadata, value)
+
+    _get_upper_delta_final_time2_metadata = { "offset" : _get_upper_delta_final_time2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def upper_delta_final_time2(self) -> float:
+        """Upper delta for final time. Uses Time Dimension."""
+        return self._intf.get_property(ManeuverOptimalFiniteFinalBoundaryConditions._metadata, ManeuverOptimalFiniteFinalBoundaryConditions._get_upper_delta_final_time2_metadata)
+
+    _set_upper_delta_final_time2_metadata = { "offset" : _set_upper_delta_final_time2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @upper_delta_final_time2.setter
+    def upper_delta_final_time2(self, value:float) -> None:
+        return self._intf.set_property(ManeuverOptimalFiniteFinalBoundaryConditions._metadata, ManeuverOptimalFiniteFinalBoundaryConditions._set_upper_delta_final_time2_metadata, value)
+
     _property_names[set_from_final_guess] = "set_from_final_guess"
     _property_names[a] = "a"
     _property_names[h] = "h"
@@ -51609,6 +51669,8 @@ class ManeuverOptimalFiniteFinalBoundaryConditions(SupportsDeleteCallback):
     _property_names[lower_delta_final_time] = "lower_delta_final_time"
     _property_names[upper_delta_final_time] = "upper_delta_final_time"
     _property_names[provide_runtime_type_info] = "provide_runtime_type_info"
+    _property_names[lower_delta_final_time2] = "lower_delta_final_time2"
+    _property_names[upper_delta_final_time2] = "upper_delta_final_time2"
 
     def __init__(self, source_object=None):
         """Construct an object of type ManeuverOptimalFiniteFinalBoundaryConditions."""
@@ -51629,7 +51691,7 @@ agcls.AgTypeNameMap["ManeuverOptimalFiniteFinalBoundaryConditions"] = ManeuverOp
 class ManeuverOptimalFinitePathBoundaryConditions(SupportsDeleteCallback):
     """Properties of path boundary conditions for optimal finite maneuver."""
 
-    _num_methods = 17
+    _num_methods = 25
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_compute_from_initial_guess_method_offset = 1
     _set_compute_from_initial_guess_method_offset = 2
@@ -51648,6 +51710,14 @@ class ManeuverOptimalFinitePathBoundaryConditions(SupportsDeleteCallback):
     _get_upper_bound_elevation_method_offset = 15
     _set_upper_bound_elevation_method_offset = 16
     _get_provide_runtime_type_info_method_offset = 17
+    _get_lower_bound_azimuth2_method_offset = 18
+    _set_lower_bound_azimuth2_method_offset = 19
+    _get_upper_bound_azimuth2_method_offset = 20
+    _set_upper_bound_azimuth2_method_offset = 21
+    _get_lower_bound_elevation2_method_offset = 22
+    _set_lower_bound_elevation2_method_offset = 23
+    _get_upper_bound_elevation2_method_offset = 24
+    _set_upper_bound_elevation2_method_offset = 25
     _metadata = {
         "iid_data" : (5337222061703426409, 500557084289977517),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -51724,7 +51794,7 @@ class ManeuverOptimalFinitePathBoundaryConditions(SupportsDeleteCallback):
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def lower_bound_azimuth(self) -> float:
-        """Thrust direction azimuth lower bound along the path."""
+        """Do not use this property, as it is deprecated. Thrust direction azimuth lower bound along the path. Value is in radians."""
         return self._intf.get_property(ManeuverOptimalFinitePathBoundaryConditions._metadata, ManeuverOptimalFinitePathBoundaryConditions._get_lower_bound_azimuth_metadata)
 
     _set_lower_bound_azimuth_metadata = { "offset" : _set_lower_bound_azimuth_method_offset,
@@ -51739,7 +51809,7 @@ class ManeuverOptimalFinitePathBoundaryConditions(SupportsDeleteCallback):
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def upper_bound_azimuth(self) -> float:
-        """Thrust direction azimuth upper bound along the path."""
+        """Do not use this property, as it is deprecated. Thrust direction azimuth upper bound along the path. Value is in radians."""
         return self._intf.get_property(ManeuverOptimalFinitePathBoundaryConditions._metadata, ManeuverOptimalFinitePathBoundaryConditions._get_upper_bound_azimuth_metadata)
 
     _set_upper_bound_azimuth_metadata = { "offset" : _set_upper_bound_azimuth_method_offset,
@@ -51754,7 +51824,7 @@ class ManeuverOptimalFinitePathBoundaryConditions(SupportsDeleteCallback):
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def lower_bound_elevation(self) -> float:
-        """Thrust direction elevation lower bound along the path."""
+        """Do not use this property, as it is deprecated. Thrust direction elevation lower bound along the path. Value is in radians."""
         return self._intf.get_property(ManeuverOptimalFinitePathBoundaryConditions._metadata, ManeuverOptimalFinitePathBoundaryConditions._get_lower_bound_elevation_metadata)
 
     _set_lower_bound_elevation_metadata = { "offset" : _set_lower_bound_elevation_method_offset,
@@ -51769,7 +51839,7 @@ class ManeuverOptimalFinitePathBoundaryConditions(SupportsDeleteCallback):
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def upper_bound_elevation(self) -> float:
-        """Thrust direction elevation upper bound along the path."""
+        """Do not use this property, as it is deprecated. Thrust direction elevation upper bound along the path. Value is in radians."""
         return self._intf.get_property(ManeuverOptimalFinitePathBoundaryConditions._metadata, ManeuverOptimalFinitePathBoundaryConditions._get_upper_bound_elevation_metadata)
 
     _set_upper_bound_elevation_metadata = { "offset" : _set_upper_bound_elevation_method_offset,
@@ -51787,6 +51857,66 @@ class ManeuverOptimalFinitePathBoundaryConditions(SupportsDeleteCallback):
         """Return the RuntimeTypeInfo interface to access properties at runtime."""
         return self._intf.get_property(ManeuverOptimalFinitePathBoundaryConditions._metadata, ManeuverOptimalFinitePathBoundaryConditions._get_provide_runtime_type_info_metadata)
 
+    _get_lower_bound_azimuth2_metadata = { "offset" : _get_lower_bound_azimuth2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def lower_bound_azimuth2(self) -> float:
+        """Thrust direction azimuth lower bound along the path. Uses Angle Dimension."""
+        return self._intf.get_property(ManeuverOptimalFinitePathBoundaryConditions._metadata, ManeuverOptimalFinitePathBoundaryConditions._get_lower_bound_azimuth2_metadata)
+
+    _set_lower_bound_azimuth2_metadata = { "offset" : _set_lower_bound_azimuth2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @lower_bound_azimuth2.setter
+    def lower_bound_azimuth2(self, value:float) -> None:
+        return self._intf.set_property(ManeuverOptimalFinitePathBoundaryConditions._metadata, ManeuverOptimalFinitePathBoundaryConditions._set_lower_bound_azimuth2_metadata, value)
+
+    _get_upper_bound_azimuth2_metadata = { "offset" : _get_upper_bound_azimuth2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def upper_bound_azimuth2(self) -> float:
+        """Thrust direction azimuth upper bound along the path. Uses Angle Dimension."""
+        return self._intf.get_property(ManeuverOptimalFinitePathBoundaryConditions._metadata, ManeuverOptimalFinitePathBoundaryConditions._get_upper_bound_azimuth2_metadata)
+
+    _set_upper_bound_azimuth2_metadata = { "offset" : _set_upper_bound_azimuth2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @upper_bound_azimuth2.setter
+    def upper_bound_azimuth2(self, value:float) -> None:
+        return self._intf.set_property(ManeuverOptimalFinitePathBoundaryConditions._metadata, ManeuverOptimalFinitePathBoundaryConditions._set_upper_bound_azimuth2_metadata, value)
+
+    _get_lower_bound_elevation2_metadata = { "offset" : _get_lower_bound_elevation2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def lower_bound_elevation2(self) -> float:
+        """Thrust direction elevation lower bound along the path. Uses Angle Dimension."""
+        return self._intf.get_property(ManeuverOptimalFinitePathBoundaryConditions._metadata, ManeuverOptimalFinitePathBoundaryConditions._get_lower_bound_elevation2_metadata)
+
+    _set_lower_bound_elevation2_metadata = { "offset" : _set_lower_bound_elevation2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @lower_bound_elevation2.setter
+    def lower_bound_elevation2(self, value:float) -> None:
+        return self._intf.set_property(ManeuverOptimalFinitePathBoundaryConditions._metadata, ManeuverOptimalFinitePathBoundaryConditions._set_lower_bound_elevation2_metadata, value)
+
+    _get_upper_bound_elevation2_metadata = { "offset" : _get_upper_bound_elevation2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def upper_bound_elevation2(self) -> float:
+        """Thrust direction elevation upper bound along the path. Uses Angle Dimension."""
+        return self._intf.get_property(ManeuverOptimalFinitePathBoundaryConditions._metadata, ManeuverOptimalFinitePathBoundaryConditions._get_upper_bound_elevation2_metadata)
+
+    _set_upper_bound_elevation2_metadata = { "offset" : _set_upper_bound_elevation2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @upper_bound_elevation2.setter
+    def upper_bound_elevation2(self, value:float) -> None:
+        return self._intf.set_property(ManeuverOptimalFinitePathBoundaryConditions._metadata, ManeuverOptimalFinitePathBoundaryConditions._set_upper_bound_elevation2_metadata, value)
+
     _property_names[compute_from_initial_guess] = "compute_from_initial_guess"
     _property_names[a] = "a"
     _property_names[h] = "h"
@@ -51799,6 +51929,10 @@ class ManeuverOptimalFinitePathBoundaryConditions(SupportsDeleteCallback):
     _property_names[lower_bound_elevation] = "lower_bound_elevation"
     _property_names[upper_bound_elevation] = "upper_bound_elevation"
     _property_names[provide_runtime_type_info] = "provide_runtime_type_info"
+    _property_names[lower_bound_azimuth2] = "lower_bound_azimuth2"
+    _property_names[upper_bound_azimuth2] = "upper_bound_azimuth2"
+    _property_names[lower_bound_elevation2] = "lower_bound_elevation2"
+    _property_names[upper_bound_elevation2] = "upper_bound_elevation2"
 
     def __init__(self, source_object=None):
         """Construct an object of type ManeuverOptimalFinitePathBoundaryConditions."""
@@ -52129,7 +52263,7 @@ agcls.AgTypeNameMap["ManeuverOptimalFiniteBounds"] = ManeuverOptimalFiniteBounds
 class ProfileLambertProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDeleteCallback):
     """Properties for a Lambert profile."""
 
-    _num_methods = 56
+    _num_methods = 82
     _vtable_offset = IProfile._vtable_offset + IProfile._num_methods
     _get_coord_system_name_method_offset = 1
     _set_coord_system_name_method_offset = 2
@@ -52187,6 +52321,32 @@ class ProfileLambertProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDeleteCa
     _set_enable_write_to_second_maneuver_method_offset = 54
     _get_second_maneuver_segment_method_offset = 55
     _set_second_maneuver_segment_method_offset = 56
+    _get_target_position_x2_method_offset = 57
+    _set_target_position_x2_method_offset = 58
+    _get_target_position_y2_method_offset = 59
+    _set_target_position_y2_method_offset = 60
+    _get_target_position_z2_method_offset = 61
+    _set_target_position_z2_method_offset = 62
+    _get_target_velocity_x2_method_offset = 63
+    _set_target_velocity_x2_method_offset = 64
+    _get_target_velocity_y2_method_offset = 65
+    _set_target_velocity_y2_method_offset = 66
+    _get_target_velocity_z2_method_offset = 67
+    _set_target_velocity_z2_method_offset = 68
+    _get_target_semimajor_axis2_method_offset = 69
+    _set_target_semimajor_axis2_method_offset = 70
+    _get_target_inclination2_method_offset = 71
+    _set_target_inclination2_method_offset = 72
+    _get_target_right_ascension_of_ascending_node2_method_offset = 73
+    _set_target_right_ascension_of_ascending_node2_method_offset = 74
+    _get_target_argument_of_periapsis2_method_offset = 75
+    _set_target_argument_of_periapsis2_method_offset = 76
+    _get_target_true_anomaly2_method_offset = 77
+    _set_target_true_anomaly2_method_offset = 78
+    _get_time_of_flight2_method_offset = 79
+    _set_time_of_flight2_method_offset = 80
+    _get_central_body_collision_altitude_padding2_method_offset = 81
+    _set_central_body_collision_altitude_padding2_method_offset = 82
     _metadata = {
         "iid_data" : (4989433513908954449, 3497397823221873854),
         "vtable_reference" : IProfile._vtable_offset + IProfile._num_methods - 1,
@@ -52245,7 +52405,7 @@ class ProfileLambertProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDeleteCa
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def target_position_x(self) -> float:
-        """Get or set the X component of the target position for the end of the Lambert transfer."""
+        """Do not use this property, as it is deprecated. Gets or sets the X component of the target position for the end of the Lambert transfer. Value is in meters."""
         return self._intf.get_property(ProfileLambertProfile._metadata, ProfileLambertProfile._get_target_position_x_metadata)
 
     _set_target_position_x_metadata = { "offset" : _set_target_position_x_method_offset,
@@ -52260,7 +52420,7 @@ class ProfileLambertProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDeleteCa
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def target_position_y(self) -> float:
-        """Get or set the Y component of the target position for the end of the Lambert transfer."""
+        """Do not use this property, as it is deprecated. Gets or sets the Y component of the target position for the end of the Lambert transfer. Value is in meters."""
         return self._intf.get_property(ProfileLambertProfile._metadata, ProfileLambertProfile._get_target_position_y_metadata)
 
     _set_target_position_y_metadata = { "offset" : _set_target_position_y_method_offset,
@@ -52275,7 +52435,7 @@ class ProfileLambertProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDeleteCa
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def target_position_z(self) -> float:
-        """Get or set the Z component of the target position for the end of the Lambert transfer."""
+        """Do not use this property, as it is deprecated. Gets or sets the Z component of the target position for the end of the Lambert transfer. Value is in meters."""
         return self._intf.get_property(ProfileLambertProfile._metadata, ProfileLambertProfile._get_target_position_z_metadata)
 
     _set_target_position_z_metadata = { "offset" : _set_target_position_z_method_offset,
@@ -52290,7 +52450,7 @@ class ProfileLambertProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDeleteCa
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def target_velocity_x(self) -> float:
-        """Get or set the X component of the target velocity for the end of the Lambert transfer."""
+        """Do not use this property, as it is deprecated. Gets or sets the X component of the target velocity for the end of the Lambert transfer. Value is in m/s."""
         return self._intf.get_property(ProfileLambertProfile._metadata, ProfileLambertProfile._get_target_velocity_x_metadata)
 
     _set_target_velocity_x_metadata = { "offset" : _set_target_velocity_x_method_offset,
@@ -52305,7 +52465,7 @@ class ProfileLambertProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDeleteCa
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def target_velocity_y(self) -> float:
-        """Get or set the Y component of the target velocity for the end of the Lambert transfer."""
+        """Do not use this property, as it is deprecated. Gets or sets the Y component of the target velocity for the end of the Lambert transfer. Value is in m/s."""
         return self._intf.get_property(ProfileLambertProfile._metadata, ProfileLambertProfile._get_target_velocity_y_metadata)
 
     _set_target_velocity_y_metadata = { "offset" : _set_target_velocity_y_method_offset,
@@ -52320,7 +52480,7 @@ class ProfileLambertProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDeleteCa
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def target_velocity_z(self) -> float:
-        """Get or set the Z component of the target velocity for the end of the Lambert transfer."""
+        """Do not use this property, as it is deprecated. Gets or sets the Z component of the target velocity for the end of the Lambert transfer. Value is in m/s."""
         return self._intf.get_property(ProfileLambertProfile._metadata, ProfileLambertProfile._get_target_velocity_z_metadata)
 
     _set_target_velocity_z_metadata = { "offset" : _set_target_velocity_z_method_offset,
@@ -52335,7 +52495,7 @@ class ProfileLambertProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDeleteCa
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def target_semimajor_axis(self) -> float:
-        """Get or set the target semimajor axis for the end of the Lambert transfer."""
+        """Do not use this property, as it is deprecated. Gets or sets the target semimajor axis for the end of the Lambert transfer. Value is in meters."""
         return self._intf.get_property(ProfileLambertProfile._metadata, ProfileLambertProfile._get_target_semimajor_axis_metadata)
 
     _set_target_semimajor_axis_metadata = { "offset" : _set_target_semimajor_axis_method_offset,
@@ -52365,7 +52525,7 @@ class ProfileLambertProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDeleteCa
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def target_inclination(self) -> float:
-        """Get or set the target inclination for the end of the Lambert transfer."""
+        """Do not use this property, as it is deprecated. Gets or sets the target inclination for the end of the Lambert transfer. Value is in radians."""
         return self._intf.get_property(ProfileLambertProfile._metadata, ProfileLambertProfile._get_target_inclination_metadata)
 
     _set_target_inclination_metadata = { "offset" : _set_target_inclination_method_offset,
@@ -52380,7 +52540,7 @@ class ProfileLambertProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDeleteCa
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def target_right_ascension_of_ascending_node(self) -> float:
-        """Get or set the target right ascension of the ascending node for the end of the Lambert transfer."""
+        """Do not use this property, as it is deprecated. Gets or sets the target right ascension of the ascending node for the end of the Lambert transfer. Value is in radians."""
         return self._intf.get_property(ProfileLambertProfile._metadata, ProfileLambertProfile._get_target_right_ascension_of_ascending_node_metadata)
 
     _set_target_right_ascension_of_ascending_node_metadata = { "offset" : _set_target_right_ascension_of_ascending_node_method_offset,
@@ -52395,7 +52555,7 @@ class ProfileLambertProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDeleteCa
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def target_argument_of_periapsis(self) -> float:
-        """Get or set the target argument of periapsis for the end of the Lambert transfer."""
+        """Do not use this property, as it is deprecated. Gets or sets the target argument of periapsis for the end of the Lambert transfer. Value is in radians."""
         return self._intf.get_property(ProfileLambertProfile._metadata, ProfileLambertProfile._get_target_argument_of_periapsis_metadata)
 
     _set_target_argument_of_periapsis_metadata = { "offset" : _set_target_argument_of_periapsis_method_offset,
@@ -52410,7 +52570,7 @@ class ProfileLambertProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDeleteCa
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def target_true_anomaly(self) -> float:
-        """Get or set the target true anomaly for the end of the Lambert transfer."""
+        """Do not use this property, as it is deprecated. Gets or sets the target true anomaly for the end of the Lambert transfer. Value is in radians."""
         return self._intf.get_property(ProfileLambertProfile._metadata, ProfileLambertProfile._get_target_true_anomaly_metadata)
 
     _set_target_true_anomaly_metadata = { "offset" : _set_target_true_anomaly_method_offset,
@@ -52440,7 +52600,7 @@ class ProfileLambertProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDeleteCa
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def time_of_flight(self) -> float:
-        """Get or set the time of flight between departure and arrival for the Lambert solution."""
+        """Do not use this property, as it is deprecated. Gets or sets the time of flight between departure and arrival for the Lambert solution. Value is in seconds."""
         return self._intf.get_property(ProfileLambertProfile._metadata, ProfileLambertProfile._get_time_of_flight_metadata)
 
     _set_time_of_flight_metadata = { "offset" : _set_time_of_flight_method_offset,
@@ -52500,7 +52660,7 @@ class ProfileLambertProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDeleteCa
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def central_body_collision_altitude_padding(self) -> float:
-        """Get or set the minimum altitude below which the Lambert algorithm will consider the spacecraft to have hit the central body."""
+        """Do not use this property, as it is deprecated. Gets or sets the minimum altitude below which the Lambert algorithm will consider the spacecraft to have hit the central body. Value is in meters."""
         return self._intf.get_property(ProfileLambertProfile._metadata, ProfileLambertProfile._get_central_body_collision_altitude_padding_metadata)
 
     _set_central_body_collision_altitude_padding_metadata = { "offset" : _set_central_body_collision_altitude_padding_method_offset,
@@ -52615,6 +52775,201 @@ class ProfileLambertProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDeleteCa
     def second_maneuver_segment(self, value:str) -> None:
         return self._intf.set_property(ProfileLambertProfile._metadata, ProfileLambertProfile._set_second_maneuver_segment_metadata, value)
 
+    _get_target_position_x2_metadata = { "offset" : _get_target_position_x2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def target_position_x2(self) -> float:
+        """Get or set the X component of the target position for the end of the Lambert transfer. Uses Distance Dimension."""
+        return self._intf.get_property(ProfileLambertProfile._metadata, ProfileLambertProfile._get_target_position_x2_metadata)
+
+    _set_target_position_x2_metadata = { "offset" : _set_target_position_x2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @target_position_x2.setter
+    def target_position_x2(self, value:float) -> None:
+        return self._intf.set_property(ProfileLambertProfile._metadata, ProfileLambertProfile._set_target_position_x2_metadata, value)
+
+    _get_target_position_y2_metadata = { "offset" : _get_target_position_y2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def target_position_y2(self) -> float:
+        """Get or set the Y component of the target position for the end of the Lambert transfer. Uses Distance Dimension."""
+        return self._intf.get_property(ProfileLambertProfile._metadata, ProfileLambertProfile._get_target_position_y2_metadata)
+
+    _set_target_position_y2_metadata = { "offset" : _set_target_position_y2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @target_position_y2.setter
+    def target_position_y2(self, value:float) -> None:
+        return self._intf.set_property(ProfileLambertProfile._metadata, ProfileLambertProfile._set_target_position_y2_metadata, value)
+
+    _get_target_position_z2_metadata = { "offset" : _get_target_position_z2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def target_position_z2(self) -> float:
+        """Get or set the Z component of the target position for the end of the Lambert transfer. Uses Distance Dimension."""
+        return self._intf.get_property(ProfileLambertProfile._metadata, ProfileLambertProfile._get_target_position_z2_metadata)
+
+    _set_target_position_z2_metadata = { "offset" : _set_target_position_z2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @target_position_z2.setter
+    def target_position_z2(self, value:float) -> None:
+        return self._intf.set_property(ProfileLambertProfile._metadata, ProfileLambertProfile._set_target_position_z2_metadata, value)
+
+    _get_target_velocity_x2_metadata = { "offset" : _get_target_velocity_x2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def target_velocity_x2(self) -> float:
+        """Get or set the X component of the target velocity for the end of the Lambert transfer. Uses Rate Dimension."""
+        return self._intf.get_property(ProfileLambertProfile._metadata, ProfileLambertProfile._get_target_velocity_x2_metadata)
+
+    _set_target_velocity_x2_metadata = { "offset" : _set_target_velocity_x2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @target_velocity_x2.setter
+    def target_velocity_x2(self, value:float) -> None:
+        return self._intf.set_property(ProfileLambertProfile._metadata, ProfileLambertProfile._set_target_velocity_x2_metadata, value)
+
+    _get_target_velocity_y2_metadata = { "offset" : _get_target_velocity_y2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def target_velocity_y2(self) -> float:
+        """Get or set the Y component of the target velocity for the end of the Lambert transfer. Uses Rate Dimension."""
+        return self._intf.get_property(ProfileLambertProfile._metadata, ProfileLambertProfile._get_target_velocity_y2_metadata)
+
+    _set_target_velocity_y2_metadata = { "offset" : _set_target_velocity_y2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @target_velocity_y2.setter
+    def target_velocity_y2(self, value:float) -> None:
+        return self._intf.set_property(ProfileLambertProfile._metadata, ProfileLambertProfile._set_target_velocity_y2_metadata, value)
+
+    _get_target_velocity_z2_metadata = { "offset" : _get_target_velocity_z2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def target_velocity_z2(self) -> float:
+        """Get or set the Z component of the target velocity for the end of the Lambert transfer. Uses Rate Dimension."""
+        return self._intf.get_property(ProfileLambertProfile._metadata, ProfileLambertProfile._get_target_velocity_z2_metadata)
+
+    _set_target_velocity_z2_metadata = { "offset" : _set_target_velocity_z2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @target_velocity_z2.setter
+    def target_velocity_z2(self, value:float) -> None:
+        return self._intf.set_property(ProfileLambertProfile._metadata, ProfileLambertProfile._set_target_velocity_z2_metadata, value)
+
+    _get_target_semimajor_axis2_metadata = { "offset" : _get_target_semimajor_axis2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def target_semimajor_axis2(self) -> float:
+        """Get or set the target semimajor axis for the end of the Lambert transfer. Uses Distance Dimension."""
+        return self._intf.get_property(ProfileLambertProfile._metadata, ProfileLambertProfile._get_target_semimajor_axis2_metadata)
+
+    _set_target_semimajor_axis2_metadata = { "offset" : _set_target_semimajor_axis2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @target_semimajor_axis2.setter
+    def target_semimajor_axis2(self, value:float) -> None:
+        return self._intf.set_property(ProfileLambertProfile._metadata, ProfileLambertProfile._set_target_semimajor_axis2_metadata, value)
+
+    _get_target_inclination2_metadata = { "offset" : _get_target_inclination2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def target_inclination2(self) -> float:
+        """Get or set the target inclination for the end of the Lambert transfer. Uses Angle Dimension."""
+        return self._intf.get_property(ProfileLambertProfile._metadata, ProfileLambertProfile._get_target_inclination2_metadata)
+
+    _set_target_inclination2_metadata = { "offset" : _set_target_inclination2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @target_inclination2.setter
+    def target_inclination2(self, value:float) -> None:
+        return self._intf.set_property(ProfileLambertProfile._metadata, ProfileLambertProfile._set_target_inclination2_metadata, value)
+
+    _get_target_right_ascension_of_ascending_node2_metadata = { "offset" : _get_target_right_ascension_of_ascending_node2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def target_right_ascension_of_ascending_node2(self) -> float:
+        """Get or set the target right ascension of the ascending node for the end of the Lambert transfer. Uses Angle Dimension."""
+        return self._intf.get_property(ProfileLambertProfile._metadata, ProfileLambertProfile._get_target_right_ascension_of_ascending_node2_metadata)
+
+    _set_target_right_ascension_of_ascending_node2_metadata = { "offset" : _set_target_right_ascension_of_ascending_node2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @target_right_ascension_of_ascending_node2.setter
+    def target_right_ascension_of_ascending_node2(self, value:float) -> None:
+        return self._intf.set_property(ProfileLambertProfile._metadata, ProfileLambertProfile._set_target_right_ascension_of_ascending_node2_metadata, value)
+
+    _get_target_argument_of_periapsis2_metadata = { "offset" : _get_target_argument_of_periapsis2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def target_argument_of_periapsis2(self) -> float:
+        """Get or set the target argument of periapsis for the end of the Lambert transfer. Uses Angle Dimension."""
+        return self._intf.get_property(ProfileLambertProfile._metadata, ProfileLambertProfile._get_target_argument_of_periapsis2_metadata)
+
+    _set_target_argument_of_periapsis2_metadata = { "offset" : _set_target_argument_of_periapsis2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @target_argument_of_periapsis2.setter
+    def target_argument_of_periapsis2(self, value:float) -> None:
+        return self._intf.set_property(ProfileLambertProfile._metadata, ProfileLambertProfile._set_target_argument_of_periapsis2_metadata, value)
+
+    _get_target_true_anomaly2_metadata = { "offset" : _get_target_true_anomaly2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def target_true_anomaly2(self) -> float:
+        """Get or set the target true anomaly for the end of the Lambert transfer. Uses Angle Dimension."""
+        return self._intf.get_property(ProfileLambertProfile._metadata, ProfileLambertProfile._get_target_true_anomaly2_metadata)
+
+    _set_target_true_anomaly2_metadata = { "offset" : _set_target_true_anomaly2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @target_true_anomaly2.setter
+    def target_true_anomaly2(self, value:float) -> None:
+        return self._intf.set_property(ProfileLambertProfile._metadata, ProfileLambertProfile._set_target_true_anomaly2_metadata, value)
+
+    _get_time_of_flight2_metadata = { "offset" : _get_time_of_flight2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def time_of_flight2(self) -> float:
+        """Get or set the time of flight between departure and arrival for the Lambert solution. Uses Time Dimension."""
+        return self._intf.get_property(ProfileLambertProfile._metadata, ProfileLambertProfile._get_time_of_flight2_metadata)
+
+    _set_time_of_flight2_metadata = { "offset" : _set_time_of_flight2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @time_of_flight2.setter
+    def time_of_flight2(self, value:float) -> None:
+        return self._intf.set_property(ProfileLambertProfile._metadata, ProfileLambertProfile._set_time_of_flight2_metadata, value)
+
+    _get_central_body_collision_altitude_padding2_metadata = { "offset" : _get_central_body_collision_altitude_padding2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def central_body_collision_altitude_padding2(self) -> float:
+        """Get or set the minimum altitude below which the Lambert algorithm will consider the spacecraft to have hit the central body. Uses Distance Dimension."""
+        return self._intf.get_property(ProfileLambertProfile._metadata, ProfileLambertProfile._get_central_body_collision_altitude_padding2_metadata)
+
+    _set_central_body_collision_altitude_padding2_metadata = { "offset" : _set_central_body_collision_altitude_padding2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @central_body_collision_altitude_padding2.setter
+    def central_body_collision_altitude_padding2(self, value:float) -> None:
+        return self._intf.set_property(ProfileLambertProfile._metadata, ProfileLambertProfile._set_central_body_collision_altitude_padding2_metadata, value)
+
     _property_names[coord_system_name] = "coord_system_name"
     _property_names[target_coordinate_type] = "target_coordinate_type"
     _property_names[enable_second_maneuver] = "enable_second_maneuver"
@@ -52643,6 +52998,19 @@ class ProfileLambertProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDeleteCa
     _property_names[propagate_segment] = "propagate_segment"
     _property_names[enable_write_to_second_maneuver] = "enable_write_to_second_maneuver"
     _property_names[second_maneuver_segment] = "second_maneuver_segment"
+    _property_names[target_position_x2] = "target_position_x2"
+    _property_names[target_position_y2] = "target_position_y2"
+    _property_names[target_position_z2] = "target_position_z2"
+    _property_names[target_velocity_x2] = "target_velocity_x2"
+    _property_names[target_velocity_y2] = "target_velocity_y2"
+    _property_names[target_velocity_z2] = "target_velocity_z2"
+    _property_names[target_semimajor_axis2] = "target_semimajor_axis2"
+    _property_names[target_inclination2] = "target_inclination2"
+    _property_names[target_right_ascension_of_ascending_node2] = "target_right_ascension_of_ascending_node2"
+    _property_names[target_argument_of_periapsis2] = "target_argument_of_periapsis2"
+    _property_names[target_true_anomaly2] = "target_true_anomaly2"
+    _property_names[time_of_flight2] = "time_of_flight2"
+    _property_names[central_body_collision_altitude_padding2] = "central_body_collision_altitude_padding2"
 
     def __init__(self, source_object=None):
         """Construct an object of type ProfileLambertProfile."""
@@ -52667,7 +53035,7 @@ agcls.AgTypeNameMap["ProfileLambertProfile"] = ProfileLambertProfile
 class ProfileLambertSearchProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDeleteCallback):
     """Properties for a Lambert Search Profile."""
 
-    _num_methods = 64
+    _num_methods = 96
     _vtable_offset = IProfile._vtable_offset + IProfile._num_methods
     _get_coord_system_name_method_offset = 1
     _set_coord_system_name_method_offset = 2
@@ -52733,6 +53101,38 @@ class ProfileLambertSearchProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDe
     _set_enable_write_to_second_maneuver_method_offset = 62
     _get_second_maneuver_segment_method_offset = 63
     _set_second_maneuver_segment_method_offset = 64
+    _get_target_position_x2_method_offset = 65
+    _set_target_position_x2_method_offset = 66
+    _get_target_position_y2_method_offset = 67
+    _set_target_position_y2_method_offset = 68
+    _get_target_position_z2_method_offset = 69
+    _set_target_position_z2_method_offset = 70
+    _get_target_velocity_x2_method_offset = 71
+    _set_target_velocity_x2_method_offset = 72
+    _get_target_velocity_y2_method_offset = 73
+    _set_target_velocity_y2_method_offset = 74
+    _get_target_velocity_z2_method_offset = 75
+    _set_target_velocity_z2_method_offset = 76
+    _get_target_semimajor_axis2_method_offset = 77
+    _set_target_semimajor_axis2_method_offset = 78
+    _get_target_inclination2_method_offset = 79
+    _set_target_inclination2_method_offset = 80
+    _get_target_right_ascension_of_ascending_node2_method_offset = 81
+    _set_target_right_ascension_of_ascending_node2_method_offset = 82
+    _get_target_argument_of_periapsis2_method_offset = 83
+    _set_target_argument_of_periapsis2_method_offset = 84
+    _get_target_true_anomaly2_method_offset = 85
+    _set_target_true_anomaly2_method_offset = 86
+    _get_latest_departure_time2_method_offset = 87
+    _set_latest_departure_time2_method_offset = 88
+    _get_earliest_arrival_time2_method_offset = 89
+    _set_earliest_arrival_time2_method_offset = 90
+    _get_latest_arrival_time2_method_offset = 91
+    _set_latest_arrival_time2_method_offset = 92
+    _get_grid_search_time_step2_method_offset = 93
+    _set_grid_search_time_step2_method_offset = 94
+    _get_central_body_collision_altitude_padding2_method_offset = 95
+    _set_central_body_collision_altitude_padding2_method_offset = 96
     _metadata = {
         "iid_data" : (4730569925118037699, 3613407439076994960),
         "vtable_reference" : IProfile._vtable_offset + IProfile._num_methods - 1,
@@ -52806,7 +53206,7 @@ class ProfileLambertSearchProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDe
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def target_position_x(self) -> float:
-        """Get or set the X component of the target position for the end of the Lambert transfer."""
+        """Do not use this property, as it is deprecated. Gets or sets the X component of the target position for the end of the Lambert transfer. Value is in meters."""
         return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_target_position_x_metadata)
 
     _set_target_position_x_metadata = { "offset" : _set_target_position_x_method_offset,
@@ -52821,7 +53221,7 @@ class ProfileLambertSearchProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDe
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def target_position_y(self) -> float:
-        """Get or set the Y component of the target position for the end of the Lambert transfer."""
+        """Do not use this property, as it is deprecated. Gets or sets the Y component of the target position for the end of the Lambert transfer. Value is in meters."""
         return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_target_position_y_metadata)
 
     _set_target_position_y_metadata = { "offset" : _set_target_position_y_method_offset,
@@ -52836,7 +53236,7 @@ class ProfileLambertSearchProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDe
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def target_position_z(self) -> float:
-        """Get or set the Z component of the target position for the end of the Lambert transfer."""
+        """Do not use this property, as it is deprecated. Gets or sets the Z component of the target position for the end of the Lambert transfer. Value is in meters."""
         return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_target_position_z_metadata)
 
     _set_target_position_z_metadata = { "offset" : _set_target_position_z_method_offset,
@@ -52851,7 +53251,7 @@ class ProfileLambertSearchProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDe
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def target_velocity_x(self) -> float:
-        """Get or set the X component of the target velocity for the end of the Lambert transfer."""
+        """Do not use this property, as it is deprecated. Gets or sets the X component of the target velocity for the end of the Lambert transfer. Value is in m/s."""
         return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_target_velocity_x_metadata)
 
     _set_target_velocity_x_metadata = { "offset" : _set_target_velocity_x_method_offset,
@@ -52866,7 +53266,7 @@ class ProfileLambertSearchProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDe
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def target_velocity_y(self) -> float:
-        """Get or set the Y component of the target velocity for the end of the Lambert transfer."""
+        """Do not use this property, as it is deprecated. Gets or sets the Y component of the target velocity for the end of the Lambert transfer. Value is in m/s."""
         return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_target_velocity_y_metadata)
 
     _set_target_velocity_y_metadata = { "offset" : _set_target_velocity_y_method_offset,
@@ -52881,7 +53281,7 @@ class ProfileLambertSearchProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDe
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def target_velocity_z(self) -> float:
-        """Get or set the Z component of the target velocity for the end of the Lambert transfer."""
+        """Do not use this property, as it is deprecated. Gets or sets the Z component of the target velocity for the end of the Lambert transfer. Value is in m/s."""
         return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_target_velocity_z_metadata)
 
     _set_target_velocity_z_metadata = { "offset" : _set_target_velocity_z_method_offset,
@@ -52896,7 +53296,7 @@ class ProfileLambertSearchProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDe
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def target_semimajor_axis(self) -> float:
-        """Get or set the target semimajor axis for the end of the Lambert transfer."""
+        """Do not use this property, as it is deprecated. Gets or sets the target semimajor axis for the end of the Lambert transfer. Value is in meters."""
         return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_target_semimajor_axis_metadata)
 
     _set_target_semimajor_axis_metadata = { "offset" : _set_target_semimajor_axis_method_offset,
@@ -52926,7 +53326,7 @@ class ProfileLambertSearchProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDe
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def target_inclination(self) -> float:
-        """Get or set the target inclination for the end of the Lambert transfer."""
+        """Do not use this property, as it is deprecated. Gets or sets the target inclination for the end of the Lambert transfer. Value is in radians."""
         return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_target_inclination_metadata)
 
     _set_target_inclination_metadata = { "offset" : _set_target_inclination_method_offset,
@@ -52941,7 +53341,7 @@ class ProfileLambertSearchProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDe
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def target_right_ascension_of_ascending_node(self) -> float:
-        """Get or set the target right ascension of the ascending node for the end of the Lambert transfer."""
+        """Do not use this property, as it is deprecated. Gets or sets the target right ascension of the ascending node for the end of the Lambert transfer. Value is in radians."""
         return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_target_right_ascension_of_ascending_node_metadata)
 
     _set_target_right_ascension_of_ascending_node_metadata = { "offset" : _set_target_right_ascension_of_ascending_node_method_offset,
@@ -52956,7 +53356,7 @@ class ProfileLambertSearchProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDe
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def target_argument_of_periapsis(self) -> float:
-        """Get or set the target argument of periapsis for the end of the Lambert transfer."""
+        """Do not use this property, as it is deprecated. Gets or sets the target argument of periapsis for the end of the Lambert transfer. Value is in radians."""
         return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_target_argument_of_periapsis_metadata)
 
     _set_target_argument_of_periapsis_metadata = { "offset" : _set_target_argument_of_periapsis_method_offset,
@@ -52971,7 +53371,7 @@ class ProfileLambertSearchProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDe
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def target_true_anomaly(self) -> float:
-        """Get or set the target true anomaly for the end of the Lambert transfer."""
+        """Do not use this property, as it is deprecated. Gets or sets the target true anomaly for the end of the Lambert transfer. Value is in radians."""
         return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_target_true_anomaly_metadata)
 
     _set_target_true_anomaly_metadata = { "offset" : _set_target_true_anomaly_method_offset,
@@ -53061,7 +53461,7 @@ class ProfileLambertSearchProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDe
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def latest_departure_time(self) -> float:
-        """Get or set the latest time from the start of the target sequence for the first Lambert maneuver to occur."""
+        """Do not use this property, as it is deprecated. Gets or sets the latest time from the start of the target sequence for the first Lambert maneuver to occur. Value is in seconds."""
         return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_latest_departure_time_metadata)
 
     _set_latest_departure_time_metadata = { "offset" : _set_latest_departure_time_method_offset,
@@ -53076,7 +53476,7 @@ class ProfileLambertSearchProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDe
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def earliest_arrival_time(self) -> float:
-        """Get or set the earliest time from the start of the target sequence that the satellite should arrive at its destination."""
+        """Do not use this property, as it is deprecated. Gets or sets the earliest time from the start of the target sequence that the satellite should arrive at its destination. Value is in seconds."""
         return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_earliest_arrival_time_metadata)
 
     _set_earliest_arrival_time_metadata = { "offset" : _set_earliest_arrival_time_method_offset,
@@ -53091,7 +53491,7 @@ class ProfileLambertSearchProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDe
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def latest_arrival_time(self) -> float:
-        """Get or set the latest time from the start of the target sequence that the satellite should arrive at its destination."""
+        """Do not use this property, as it is deprecated. Gets or sets the latest time from the start of the target sequence that the satellite should arrive at its destination. Value is in seconds."""
         return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_latest_arrival_time_metadata)
 
     _set_latest_arrival_time_metadata = { "offset" : _set_latest_arrival_time_method_offset,
@@ -53106,7 +53506,7 @@ class ProfileLambertSearchProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDe
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def grid_search_time_step(self) -> float:
-        """Get or set the time step between Lambert evaluations for searching over both the departure window and arrival window of time."""
+        """Do not use this property, as it is deprecated. Gets or sets the time step between Lambert evaluations for searching over both the departure window and arrival window of time. Value is in seconds."""
         return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_grid_search_time_step_metadata)
 
     _set_grid_search_time_step_metadata = { "offset" : _set_grid_search_time_step_method_offset,
@@ -53136,7 +53536,7 @@ class ProfileLambertSearchProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDe
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def central_body_collision_altitude_padding(self) -> float:
-        """Get or set the minimum altitude below which the Lambert algorithm will consider the spacecraft to have hit the central body."""
+        """Do not use this property, as it is deprecated. Gets or sets the minimum altitude below which the Lambert algorithm will consider the spacecraft to have hit the central body. Value is in meters."""
         return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_central_body_collision_altitude_padding_metadata)
 
     _set_central_body_collision_altitude_padding_metadata = { "offset" : _set_central_body_collision_altitude_padding_method_offset,
@@ -53221,6 +53621,246 @@ class ProfileLambertSearchProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDe
     def second_maneuver_segment(self, value:str) -> None:
         return self._intf.set_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._set_second_maneuver_segment_metadata, value)
 
+    _get_target_position_x2_metadata = { "offset" : _get_target_position_x2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def target_position_x2(self) -> float:
+        """Get or set the X component of the target position for the end of the Lambert transfer. Uses Distance Dimension."""
+        return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_target_position_x2_metadata)
+
+    _set_target_position_x2_metadata = { "offset" : _set_target_position_x2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @target_position_x2.setter
+    def target_position_x2(self, value:float) -> None:
+        return self._intf.set_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._set_target_position_x2_metadata, value)
+
+    _get_target_position_y2_metadata = { "offset" : _get_target_position_y2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def target_position_y2(self) -> float:
+        """Get or set the Y component of the target position for the end of the Lambert transfer. Uses Distance Dimension."""
+        return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_target_position_y2_metadata)
+
+    _set_target_position_y2_metadata = { "offset" : _set_target_position_y2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @target_position_y2.setter
+    def target_position_y2(self, value:float) -> None:
+        return self._intf.set_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._set_target_position_y2_metadata, value)
+
+    _get_target_position_z2_metadata = { "offset" : _get_target_position_z2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def target_position_z2(self) -> float:
+        """Get or set the Z component of the target position for the end of the Lambert transfer. Uses Distance Dimension."""
+        return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_target_position_z2_metadata)
+
+    _set_target_position_z2_metadata = { "offset" : _set_target_position_z2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @target_position_z2.setter
+    def target_position_z2(self, value:float) -> None:
+        return self._intf.set_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._set_target_position_z2_metadata, value)
+
+    _get_target_velocity_x2_metadata = { "offset" : _get_target_velocity_x2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def target_velocity_x2(self) -> float:
+        """Get or set the X component of the target velocity for the end of the Lambert transfer. Uses Rate Dimension."""
+        return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_target_velocity_x2_metadata)
+
+    _set_target_velocity_x2_metadata = { "offset" : _set_target_velocity_x2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @target_velocity_x2.setter
+    def target_velocity_x2(self, value:float) -> None:
+        return self._intf.set_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._set_target_velocity_x2_metadata, value)
+
+    _get_target_velocity_y2_metadata = { "offset" : _get_target_velocity_y2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def target_velocity_y2(self) -> float:
+        """Get or set the Y component of the target velocity for the end of the Lambert transfer. Uses Rate Dimension."""
+        return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_target_velocity_y2_metadata)
+
+    _set_target_velocity_y2_metadata = { "offset" : _set_target_velocity_y2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @target_velocity_y2.setter
+    def target_velocity_y2(self, value:float) -> None:
+        return self._intf.set_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._set_target_velocity_y2_metadata, value)
+
+    _get_target_velocity_z2_metadata = { "offset" : _get_target_velocity_z2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def target_velocity_z2(self) -> float:
+        """Get or set the Z component of the target velocity for the end of the Lambert transfer. Uses Rate Dimension."""
+        return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_target_velocity_z2_metadata)
+
+    _set_target_velocity_z2_metadata = { "offset" : _set_target_velocity_z2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @target_velocity_z2.setter
+    def target_velocity_z2(self, value:float) -> None:
+        return self._intf.set_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._set_target_velocity_z2_metadata, value)
+
+    _get_target_semimajor_axis2_metadata = { "offset" : _get_target_semimajor_axis2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def target_semimajor_axis2(self) -> float:
+        """Get or set the target semimajor axis for the end of the Lambert transfer. Uses Distance Dimension."""
+        return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_target_semimajor_axis2_metadata)
+
+    _set_target_semimajor_axis2_metadata = { "offset" : _set_target_semimajor_axis2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @target_semimajor_axis2.setter
+    def target_semimajor_axis2(self, value:float) -> None:
+        return self._intf.set_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._set_target_semimajor_axis2_metadata, value)
+
+    _get_target_inclination2_metadata = { "offset" : _get_target_inclination2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def target_inclination2(self) -> float:
+        """Get or set the target inclination for the end of the Lambert transfer. Uses Angle Dimension."""
+        return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_target_inclination2_metadata)
+
+    _set_target_inclination2_metadata = { "offset" : _set_target_inclination2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @target_inclination2.setter
+    def target_inclination2(self, value:float) -> None:
+        return self._intf.set_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._set_target_inclination2_metadata, value)
+
+    _get_target_right_ascension_of_ascending_node2_metadata = { "offset" : _get_target_right_ascension_of_ascending_node2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def target_right_ascension_of_ascending_node2(self) -> float:
+        """Get or set the target right ascension of the ascending node for the end of the Lambert transfer. Uses Angle Dimension."""
+        return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_target_right_ascension_of_ascending_node2_metadata)
+
+    _set_target_right_ascension_of_ascending_node2_metadata = { "offset" : _set_target_right_ascension_of_ascending_node2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @target_right_ascension_of_ascending_node2.setter
+    def target_right_ascension_of_ascending_node2(self, value:float) -> None:
+        return self._intf.set_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._set_target_right_ascension_of_ascending_node2_metadata, value)
+
+    _get_target_argument_of_periapsis2_metadata = { "offset" : _get_target_argument_of_periapsis2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def target_argument_of_periapsis2(self) -> float:
+        """Get or set the target argument of periapsis for the end of the Lambert transfer. Uses Angle Dimension."""
+        return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_target_argument_of_periapsis2_metadata)
+
+    _set_target_argument_of_periapsis2_metadata = { "offset" : _set_target_argument_of_periapsis2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @target_argument_of_periapsis2.setter
+    def target_argument_of_periapsis2(self, value:float) -> None:
+        return self._intf.set_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._set_target_argument_of_periapsis2_metadata, value)
+
+    _get_target_true_anomaly2_metadata = { "offset" : _get_target_true_anomaly2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def target_true_anomaly2(self) -> float:
+        """Get or set the target true anomaly for the end of the Lambert transfer. Uses Angle Dimension."""
+        return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_target_true_anomaly2_metadata)
+
+    _set_target_true_anomaly2_metadata = { "offset" : _set_target_true_anomaly2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @target_true_anomaly2.setter
+    def target_true_anomaly2(self, value:float) -> None:
+        return self._intf.set_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._set_target_true_anomaly2_metadata, value)
+
+    _get_latest_departure_time2_metadata = { "offset" : _get_latest_departure_time2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def latest_departure_time2(self) -> float:
+        """Get or set the latest time from the start of the target sequence for the first Lambert maneuver to occur. Uses Time Dimension."""
+        return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_latest_departure_time2_metadata)
+
+    _set_latest_departure_time2_metadata = { "offset" : _set_latest_departure_time2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @latest_departure_time2.setter
+    def latest_departure_time2(self, value:float) -> None:
+        return self._intf.set_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._set_latest_departure_time2_metadata, value)
+
+    _get_earliest_arrival_time2_metadata = { "offset" : _get_earliest_arrival_time2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def earliest_arrival_time2(self) -> float:
+        """Get or set the earliest time from the start of the target sequence that the satellite should arrive at its destination. Uses Time Dimension."""
+        return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_earliest_arrival_time2_metadata)
+
+    _set_earliest_arrival_time2_metadata = { "offset" : _set_earliest_arrival_time2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @earliest_arrival_time2.setter
+    def earliest_arrival_time2(self, value:float) -> None:
+        return self._intf.set_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._set_earliest_arrival_time2_metadata, value)
+
+    _get_latest_arrival_time2_metadata = { "offset" : _get_latest_arrival_time2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def latest_arrival_time2(self) -> float:
+        """Get or set the latest time from the start of the target sequence that the satellite should arrive at its destination. Uses Time Dimension."""
+        return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_latest_arrival_time2_metadata)
+
+    _set_latest_arrival_time2_metadata = { "offset" : _set_latest_arrival_time2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @latest_arrival_time2.setter
+    def latest_arrival_time2(self, value:float) -> None:
+        return self._intf.set_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._set_latest_arrival_time2_metadata, value)
+
+    _get_grid_search_time_step2_metadata = { "offset" : _get_grid_search_time_step2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def grid_search_time_step2(self) -> float:
+        """Get or set the time step between Lambert evaluations for searching over both the departure window and arrival window of time. Uses Time Dimension."""
+        return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_grid_search_time_step2_metadata)
+
+    _set_grid_search_time_step2_metadata = { "offset" : _set_grid_search_time_step2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @grid_search_time_step2.setter
+    def grid_search_time_step2(self, value:float) -> None:
+        return self._intf.set_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._set_grid_search_time_step2_metadata, value)
+
+    _get_central_body_collision_altitude_padding2_metadata = { "offset" : _get_central_body_collision_altitude_padding2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def central_body_collision_altitude_padding2(self) -> float:
+        """Get or set the minimum altitude below which the Lambert algorithm will consider the spacecraft to have hit the central body. Uses Distance Dimension."""
+        return self._intf.get_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._get_central_body_collision_altitude_padding2_metadata)
+
+    _set_central_body_collision_altitude_padding2_metadata = { "offset" : _set_central_body_collision_altitude_padding2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @central_body_collision_altitude_padding2.setter
+    def central_body_collision_altitude_padding2(self, value:float) -> None:
+        return self._intf.set_property(ProfileLambertSearchProfile._metadata, ProfileLambertSearchProfile._set_central_body_collision_altitude_padding2_metadata, value)
+
     _property_names[coord_system_name] = "coord_system_name"
     _property_names[target_coordinate_type] = "target_coordinate_type"
     _property_names[enable_second_maneuver] = "enable_second_maneuver"
@@ -53253,6 +53893,22 @@ class ProfileLambertSearchProfile(IProfile, IRuntimeTypeInfoProvider, SupportsDe
     _property_names[second_propagate_segment] = "second_propagate_segment"
     _property_names[enable_write_to_second_maneuver] = "enable_write_to_second_maneuver"
     _property_names[second_maneuver_segment] = "second_maneuver_segment"
+    _property_names[target_position_x2] = "target_position_x2"
+    _property_names[target_position_y2] = "target_position_y2"
+    _property_names[target_position_z2] = "target_position_z2"
+    _property_names[target_velocity_x2] = "target_velocity_x2"
+    _property_names[target_velocity_y2] = "target_velocity_y2"
+    _property_names[target_velocity_z2] = "target_velocity_z2"
+    _property_names[target_semimajor_axis2] = "target_semimajor_axis2"
+    _property_names[target_inclination2] = "target_inclination2"
+    _property_names[target_right_ascension_of_ascending_node2] = "target_right_ascension_of_ascending_node2"
+    _property_names[target_argument_of_periapsis2] = "target_argument_of_periapsis2"
+    _property_names[target_true_anomaly2] = "target_true_anomaly2"
+    _property_names[latest_departure_time2] = "latest_departure_time2"
+    _property_names[earliest_arrival_time2] = "earliest_arrival_time2"
+    _property_names[latest_arrival_time2] = "latest_arrival_time2"
+    _property_names[grid_search_time_step2] = "grid_search_time_step2"
+    _property_names[central_body_collision_altitude_padding2] = "central_body_collision_altitude_padding2"
 
     def __init__(self, source_object=None):
         """Construct an object of type ProfileLambertSearchProfile."""
@@ -55149,7 +55805,7 @@ agcls.AgTypeNameMap["BisectionResultCollection"] = BisectionResultCollection
 class FlightDynamicsRecordCreator(SupportsDeleteCallback):
     """Flight dynamics record creator."""
 
-    _num_methods = 13
+    _num_methods = 15
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_segment_name_method_offset = 1
     _set_segment_name_method_offset = 2
@@ -55164,6 +55820,8 @@ class FlightDynamicsRecordCreator(SupportsDeleteCallback):
     _get_record_name_method_offset = 11
     _set_record_name_method_offset = 12
     _reset_method_offset = 13
+    _get_record_notes_method_offset = 14
+    _set_record_notes_method_offset = 15
     _metadata = {
         "iid_data" : (5520453339668107661, 5640035844857452949),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -55269,12 +55927,28 @@ class FlightDynamicsRecordCreator(SupportsDeleteCallback):
         """Reset the flight dynamics record creator parameters to default values."""
         return self._intf.invoke(FlightDynamicsRecordCreator._metadata, FlightDynamicsRecordCreator._reset_metadata, )
 
+    _get_record_notes_metadata = { "offset" : _get_record_notes_method_offset,
+            "arg_types" : (POINTER(agcom.BSTR),),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @property
+    def record_notes(self) -> str:
+        """Get or set the flight dynamics record notes."""
+        return self._intf.get_property(FlightDynamicsRecordCreator._metadata, FlightDynamicsRecordCreator._get_record_notes_metadata)
+
+    _set_record_notes_metadata = { "offset" : _set_record_notes_method_offset,
+            "arg_types" : (agcom.BSTR,),
+            "marshallers" : (agmarshall.BStrArg,) }
+    @record_notes.setter
+    def record_notes(self, value:str) -> None:
+        return self._intf.set_property(FlightDynamicsRecordCreator._metadata, FlightDynamicsRecordCreator._set_record_notes_metadata, value)
+
     _property_names[segment_name] = "segment_name"
     _property_names[desired_epoch_type] = "desired_epoch_type"
     _property_names[epoch] = "epoch"
     _property_names[preview] = "preview"
     _property_names[use_default_record_name] = "use_default_record_name"
     _property_names[record_name] = "record_name"
+    _property_names[record_notes] = "record_notes"
 
     def __init__(self, source_object=None):
         """Construct an object of type FlightDynamicsRecordCreator."""
@@ -55655,7 +56329,7 @@ agcls.AgTypeNameMap["StateConfigurationCollection"] = StateConfigurationCollecti
 class NPlateStochasticParameter(SupportsDeleteCallback):
     """Properties for individual NPlate Stochastic Parameter."""
 
-    _num_methods = 11
+    _num_methods = 13
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_name_method_offset = 1
     _get_nominal_value_method_offset = 2
@@ -55668,6 +56342,8 @@ class NPlateStochasticParameter(SupportsDeleteCallback):
     _set_sigma_method_offset = 9
     _get_long_term_sigma_method_offset = 10
     _set_long_term_sigma_method_offset = 11
+    _get_half_life2_method_offset = 12
+    _set_half_life2_method_offset = 13
     _metadata = {
         "iid_data" : (5315915602862323331, 5980694002638308227),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -55719,7 +56395,7 @@ class NPlateStochasticParameter(SupportsDeleteCallback):
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def half_life(self) -> float:
-        """Half life of the parameter."""
+        """Do not use this property, as it is deprecated. Half-life of the parameter. Value is in seconds."""
         return self._intf.get_property(NPlateStochasticParameter._metadata, NPlateStochasticParameter._get_half_life_metadata)
 
     _set_half_life_metadata = { "offset" : _set_half_life_method_offset,
@@ -55759,12 +56435,28 @@ class NPlateStochasticParameter(SupportsDeleteCallback):
     def long_term_sigma(self, value:float) -> None:
         return self._intf.set_property(NPlateStochasticParameter._metadata, NPlateStochasticParameter._set_long_term_sigma_metadata, value)
 
+    _get_half_life2_metadata = { "offset" : _get_half_life2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def half_life2(self) -> float:
+        """Half-life of the parameter. Uses Time Dimension."""
+        return self._intf.get_property(NPlateStochasticParameter._metadata, NPlateStochasticParameter._get_half_life2_metadata)
+
+    _set_half_life2_metadata = { "offset" : _set_half_life2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @half_life2.setter
+    def half_life2(self, value:float) -> None:
+        return self._intf.set_property(NPlateStochasticParameter._metadata, NPlateStochasticParameter._set_half_life2_metadata, value)
+
     _property_names[name] = "name"
     _property_names[nominal_value] = "nominal_value"
     _property_names[estimate_parameter] = "estimate_parameter"
     _property_names[half_life] = "half_life"
     _property_names[sigma] = "sigma"
     _property_names[long_term_sigma] = "long_term_sigma"
+    _property_names[half_life2] = "half_life2"
 
     def __init__(self, source_object=None):
         """Construct an object of type NPlateStochasticParameter."""
@@ -55875,7 +56567,7 @@ agcls.AgTypeNameMap["NPlateStochasticParametersCollection"] = NPlateStochasticPa
 class StochasticDensityCorrection(SupportsDeleteCallback):
     """Properties for Stochastic Density Corrections."""
 
-    _num_methods = 10
+    _num_methods = 12
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_half_life_method_offset = 1
     _set_half_life_method_offset = 2
@@ -55887,6 +56579,8 @@ class StochasticDensityCorrection(SupportsDeleteCallback):
     _set_density_ratio_root_method_offset = 8
     _get_density_increase_threshold_method_offset = 9
     _set_density_increase_threshold_method_offset = 10
+    _get_half_life2_method_offset = 11
+    _set_half_life2_method_offset = 12
     _metadata = {
         "iid_data" : (5160946642463797400, 11588875655508637096),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -55900,7 +56594,7 @@ class StochasticDensityCorrection(SupportsDeleteCallback):
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def half_life(self) -> float:
-        """Density Correction Half-life."""
+        """Do not use this property, as it is deprecated. Density Correction Half-life. Value is in seconds."""
         return self._intf.get_property(StochasticDensityCorrection._metadata, StochasticDensityCorrection._get_half_life_metadata)
 
     _set_half_life_metadata = { "offset" : _set_half_life_method_offset,
@@ -55970,11 +56664,27 @@ class StochasticDensityCorrection(SupportsDeleteCallback):
     def density_increase_threshold(self, value:float) -> None:
         return self._intf.set_property(StochasticDensityCorrection._metadata, StochasticDensityCorrection._set_density_increase_threshold_metadata, value)
 
+    _get_half_life2_metadata = { "offset" : _get_half_life2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def half_life2(self) -> float:
+        """Density Correction Half-life. Uses Time Dimension."""
+        return self._intf.get_property(StochasticDensityCorrection._metadata, StochasticDensityCorrection._get_half_life2_metadata)
+
+    _set_half_life2_metadata = { "offset" : _set_half_life2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @half_life2.setter
+    def half_life2(self, value:float) -> None:
+        return self._intf.set_property(StochasticDensityCorrection._metadata, StochasticDensityCorrection._set_half_life2_metadata, value)
+
     _property_names[half_life] = "half_life"
     _property_names[sigma] = "sigma"
     _property_names[sigma_scale] = "sigma_scale"
     _property_names[density_ratio_root] = "density_ratio_root"
     _property_names[density_increase_threshold] = "density_increase_threshold"
+    _property_names[half_life2] = "half_life2"
 
     def __init__(self, source_object=None):
         """Construct an object of type StochasticDensityCorrection."""
@@ -55995,7 +56705,7 @@ agcls.AgTypeNameMap["StochasticDensityCorrection"] = StochasticDensityCorrection
 class StochasticModelParameters(SupportsDeleteCallback):
     """Properties for Stochastic Model Parameters."""
 
-    _num_methods = 14
+    _num_methods = 16
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _get_model_type_method_offset = 1
     _set_model_type_method_offset = 2
@@ -56011,6 +56721,8 @@ class StochasticModelParameters(SupportsDeleteCallback):
     _set_process_noise_step_method_offset = 12
     _get_diffusion_coefficient_method_offset = 13
     _set_diffusion_coefficient_method_offset = 14
+    _get_half_life2_method_offset = 15
+    _set_half_life2_method_offset = 16
     _metadata = {
         "iid_data" : (4809890025149670810, 15837781490732927126),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -56039,7 +56751,7 @@ class StochasticModelParameters(SupportsDeleteCallback):
             "marshallers" : (agmarshall.DoubleArg,) }
     @property
     def half_life(self) -> float:
-        """Half life value for Gauss Markov stochastic process."""
+        """Do not use this property, as it is deprecated. Half-life value for Gauss Markov stochastic process. Value is in seconds."""
         return self._intf.get_property(StochasticModelParameters._metadata, StochasticModelParameters._get_half_life_metadata)
 
     _set_half_life_metadata = { "offset" : _set_half_life_method_offset,
@@ -56124,6 +56836,21 @@ class StochasticModelParameters(SupportsDeleteCallback):
     def diffusion_coefficient(self, value:float) -> None:
         return self._intf.set_property(StochasticModelParameters._metadata, StochasticModelParameters._set_diffusion_coefficient_metadata, value)
 
+    _get_half_life2_metadata = { "offset" : _get_half_life2_method_offset,
+            "arg_types" : (POINTER(agcom.DOUBLE),),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @property
+    def half_life2(self) -> float:
+        """Half-life value for Gauss Markov stochastic process. Uses Time Dimension."""
+        return self._intf.get_property(StochasticModelParameters._metadata, StochasticModelParameters._get_half_life2_metadata)
+
+    _set_half_life2_metadata = { "offset" : _set_half_life2_method_offset,
+            "arg_types" : (agcom.DOUBLE,),
+            "marshallers" : (agmarshall.DoubleArg,) }
+    @half_life2.setter
+    def half_life2(self, value:float) -> None:
+        return self._intf.set_property(StochasticModelParameters._metadata, StochasticModelParameters._set_half_life2_metadata, value)
+
     _property_names[model_type] = "model_type"
     _property_names[half_life] = "half_life"
     _property_names[sigma] = "sigma"
@@ -56131,6 +56858,7 @@ class StochasticModelParameters(SupportsDeleteCallback):
     _property_names[error_threshold] = "error_threshold"
     _property_names[process_noise_step] = "process_noise_step"
     _property_names[diffusion_coefficient] = "diffusion_coefficient"
+    _property_names[half_life2] = "half_life2"
 
     def __init__(self, source_object=None):
         """Construct an object of type StochasticModelParameters."""

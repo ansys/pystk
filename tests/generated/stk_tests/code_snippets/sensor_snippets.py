@@ -125,6 +125,24 @@ class SensorSnippets(CodeSnippetsTestBase):
 
     # endregion
 
+    # region DefineSARProjectionSensor
+    def test_DefineSARProjectionSensor(self):
+        self.DefineSARProjectionSensor(SensorSnippets.m_Object)
+
+    def DefineSARProjectionSensor(self, sensor: "Sensor"):
+        # Configure pattern
+        pattern: "SensorSARProjectionPattern" = sensor.common_tasks.set_pattern_sar_projection(
+            SensorSARProjectionSideEnabled.SAR_PROJECTION_SIDE_ENABLED_LEFT_ONLY,
+            10.0,
+            60.0,
+            40.0,
+            30.0,
+            SensorSARProjectionReferenceDirection.SAR_PROJECTION_REFERENCE_DIRECTION_SUB_POINT_VELOCITY,
+            0.0,
+        )
+
+    # endregion
+
     # region DefineSensorPointingFixedAzEl
     def test_DefineSensorPointingFixedAzEl(self):
         self.DefineSensorPointingFixedAzEl(SensorSnippets.m_Object)

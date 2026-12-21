@@ -21,7 +21,9 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.NPlateStochasticParameter.estimate_parameter`
               - True if estimating this parameter.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.NPlateStochasticParameter.half_life`
-              - Half life of the parameter.
+              - Do not use this property, as it is deprecated. Half-life of the parameter. Value is in seconds.
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.NPlateStochasticParameter.half_life2`
+              - Half-life of the parameter. Uses Time Dimension.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.NPlateStochasticParameter.long_term_sigma`
               - Long term Sigma value for the parameter.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.NPlateStochasticParameter.name`
@@ -53,7 +55,13 @@ Property detail
     :canonical: ansys.stk.core.stkobjects.astrogator.NPlateStochasticParameter.half_life
     :type: float
 
-    Half life of the parameter.
+    Do not use this property, as it is deprecated. Half-life of the parameter. Value is in seconds.
+
+.. py:property:: half_life2
+    :canonical: ansys.stk.core.stkobjects.astrogator.NPlateStochasticParameter.half_life2
+    :type: float
+
+    Half-life of the parameter. Uses Time Dimension.
 
 .. py:property:: long_term_sigma
     :canonical: ansys.stk.core.stkobjects.astrogator.NPlateStochasticParameter.long_term_sigma

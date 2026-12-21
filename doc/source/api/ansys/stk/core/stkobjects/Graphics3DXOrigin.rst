@@ -24,6 +24,9 @@ Overview
             * - :py:attr:`~X_ORIGIN_RIGHT`
               - X position offset from the right.
 
+            * - :py:attr:`~X_ORIGIN_CENTER`
+              - Center position offset.
+
 
 Import detail
 -------------

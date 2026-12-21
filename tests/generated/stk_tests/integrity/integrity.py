@@ -3758,7 +3758,7 @@ class Attitude(TestBase):
         trajAttStandard.pointing.target_slew.set_slew_mode_type(VehicleSlewMode.FIXED_RATE)
 
         realtimeCompare = ReportComparison(self.Units)
-        # realtimeCompare.AddReport(miss as ISTKObject, "\"Attitude Quaternions\" \"1 Jul 1999 00:00:00.00\" \"2 Jul 1999 00:00:00.00\" 60.0");
+        # realtimeCompare.AddReport(miss as IAgStkObject, "\"Attitude Quaternions\" \"1 Jul 1999 00:00:00.00\" \"2 Jul 1999 00:00:00.00\" 60.0");
         realtimeCompare.AddReport(
             clr.CastAs(miss, ISTKObject),
             '"Attitude Schedule"    "1 Jul 1999 00:00:00.00" "2 Jul 1999 00:00:00.00" 60.0',
@@ -5367,7 +5367,7 @@ class Definition(TestBase):
 
         Definition.AG_PL.position_source = PlanetPositionSourceType.CENTRAL_BODY
         body.central_body = "Mercury"
-        ephemSource: "EphemSourceType" = EphemSourceType.JPL_DEVELOPMENTAL_EPHEMERIS
+        ephemSource: "EphemSourceType" = EphemSourceType.JPLDE
         body.ephemeris_source = ephemSource
 
         CompareUtility.TakeOMSnapshot(TestBase.Application)
@@ -5664,7 +5664,28 @@ class Definition(TestBase):
 
         CompareUtility.TakeOMSnapshot(TestBase.Application)
 
-        TestBase.Application.execute_command("Define */Facility/Facility1/Sensor/Sensor1 SAR 10.0 60.0 40.0 30.0 700.0")
+        TestBase.Application.execute_command(
+            "Define */Satellite/Satellite1/Sensor/Sensor2 SARProjection Side Right Enabled False Side Left Enabled True MinElevation 10.0 MaxElevation 60.0 ForwardExclusion 40.0 AftExclusion 30.0 RefDirection LocalHorizontalVelocity"
+        )
+        CompareUtility.TakeConnectSnapshot(TestBase.Application)
+
+        Definition.AG_SN2.set_pattern_type(SensorPattern.SAR_PROJECTION)
+        patterndata6: "SensorSARProjectionPattern" = SensorSARProjectionPattern(Definition.AG_SN2.pattern)
+        leftSide: "SensorSARProjectionSide" = patterndata6.leftside_settings
+        leftSide.enabled = True
+        leftSide.min_elevation_angle = 10.0
+        leftSide.max_elevation_angle = 60.0
+        leftSide.forward_exclusion_angle = 40.0
+        leftSide.aft_exclusion_angle = 30.0
+        rightSide: "SensorSARProjectionSide" = patterndata6.rightside_settings
+        rightSide.enabled = False
+        patterndata6.reference_direction = (
+            SensorSARProjectionReferenceDirection.SAR_PROJECTION_REFERENCE_DIRECTION_LOCAL_HORIZONTAL_VELOCITY
+        )
+        patterndata6.offset_azimuth = 0.0
+
+        CompareUtility.TakeOMSnapshot(TestBase.Application)
+
         TestBase.Application.execute_command(
             "Define */Satellite/Satellite1/Sensor/Sensor2 SAR 10.0 60.0 40.0 30.0 700.0"
         )
@@ -5687,6 +5708,7 @@ class Definition(TestBase):
         patterndata5.parent_altitude = 700.0
 
         CompareUtility.TakeOMSnapshot(TestBase.Application)
+
         CompareUtility.CompareReportSnapshots()
 
     # endregion

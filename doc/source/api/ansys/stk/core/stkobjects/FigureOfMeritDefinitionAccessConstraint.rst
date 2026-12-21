@@ -27,7 +27,9 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkobjects.FigureOfMeritDefinitionAccessConstraint.constraint_name`
               - Name of the access constraint as an enumeration. If the constraint is not in FigureOfMeritConstraintName then use Constraint instead.
             * - :py:attr:`~ansys.stk.core.stkobjects.FigureOfMeritDefinitionAccessConstraint.time_step`
-              - Get or set the value to be used during the sampling of the dynamic definition for use in the static definition.
+              - Do not use this property, as it is deprecated. The value to be used during the sampling of the dynamic definition for use in the static definition. Value is in seconds.
+            * - :py:attr:`~ansys.stk.core.stkobjects.FigureOfMeritDefinitionAccessConstraint.time_step2`
+              - The value to be used during the sampling of the dynamic definition for use in the static definition. Uses Time Dimension.
 
 
 Import detail
@@ -63,6 +65,12 @@ Property detail
     :canonical: ansys.stk.core.stkobjects.FigureOfMeritDefinitionAccessConstraint.time_step
     :type: float
 
-    Get or set the value to be used during the sampling of the dynamic definition for use in the static definition.
+    Do not use this property, as it is deprecated. The value to be used during the sampling of the dynamic definition for use in the static definition. Value is in seconds.
+
+.. py:property:: time_step2
+    :canonical: ansys.stk.core.stkobjects.FigureOfMeritDefinitionAccessConstraint.time_step2
+    :type: float
+
+    The value to be used during the sampling of the dynamic definition for use in the static definition. Uses Time Dimension.
 
 
