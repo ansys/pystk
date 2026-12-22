@@ -574,15 +574,6 @@ Regenerate the API reference from the repository root:
 
     python -m tox -e extract-api-reference
 
-Confirm the checked-in file still matches the public sources:
-
-.. code-block:: text
-
-    python -m tox -e check-api-reference
-
-The check regenerates the API reference and fails when the result differs from
-``api_reference.json``. It does not modify the file.
-
 
 .. _run-pipelines:
 

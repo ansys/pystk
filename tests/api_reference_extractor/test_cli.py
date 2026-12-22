@@ -150,43 +150,6 @@ def test_cli_prints_json_to_stdout_without_an_output_file(tmp_path, capsys):
     assert document[1]["parents"] == ["pkg.shapes.Shape"]
 
 
-def test_cli_check_accepts_a_matching_file(tmp_path, capsys):
-    library = _library(tmp_path / "library")
-    output = tmp_path / "api.json"
-    main([str(library), "-o", str(output)])
-    capsys.readouterr()
-
-    main([str(library), "--check", str(output)])
-
-    assert capsys.readouterr().err == ""
-
-
-def test_cli_check_rejects_a_different_file(tmp_path, capsys):
-    library = _library(tmp_path / "library")
-    output = tmp_path / "api.json"
-    output.write_text("{}\n", encoding="utf-8")
-
-    with pytest.raises(SystemExit) as exc:
-        main([str(library), "--check", str(output)])
-
-    assert exc.value.code == 1
-    assert "does not match" in capsys.readouterr().err
-
-
-def test_cli_check_rejects_a_missing_file_and_conflicting_options(tmp_path, capsys):
-    library = _library(tmp_path / "library")
-
-    with pytest.raises(SystemExit) as missing:
-        main([str(library), "--check", str(tmp_path / "missing.json")])
-    assert missing.value.code == 1
-    assert "does not exist" in capsys.readouterr().err
-
-    with pytest.raises(SystemExit) as combined:
-        main([str(library), "--check", str(tmp_path / "api.json"), "-o", str(tmp_path / "other.json")])
-    assert combined.value.code == 1
-    assert "cannot be combined" in capsys.readouterr().err
-
-
 def test_cli_reports_the_script_version():
     with pytest.raises(SystemExit) as exc:
         main(["--version"])

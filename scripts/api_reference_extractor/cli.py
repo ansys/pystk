@@ -50,7 +50,7 @@ def _build_parser() -> argparse.ArgumentParser:
             "\n"
             "exit codes:\n"
             "  0  Success\n"
-            "  1  Input error (path not found, invalid filter, API reference mismatch)\n"
+            "  1  Input error (path not found, invalid filter)\n"
             "  2  Invalid command-line arguments, or an unexpected runtime failure\n"
         ),
         formatter_class=argparse.RawDescriptionHelpFormatter,
@@ -91,13 +91,6 @@ def _build_parser() -> argparse.ArgumentParser:
         help="Print a human-readable type summary instead of JSON.",
     )
     parser.add_argument(
-        "--check",
-        metavar="FILE",
-        type=Path,
-        default=None,
-        help="Regenerate the API JSON and exit 1 if FILE differs. FILE is not modified.",
-    )
-    parser.add_argument(
         "-V",
         "--version",
         action="version",
@@ -109,16 +102,11 @@ def _build_parser() -> argparse.ArgumentParser:
 def main(argv: list[str] | None = None) -> None:
     """Run the CLI: validate paths, extract the API, then emit JSON or a summary.
 
-    Exits with status 1 for a missing path, an invalid filter, or a failed API
-    reference check. Exits with status 2 for invalid command-line arguments and
-    unexpected errors.
+    Exits with status 1 for a missing path or an invalid filter. Exits with
+    status 2 for invalid command-line arguments and unexpected errors.
     """
     parser = _build_parser()
     args = parser.parse_args(argv)
-
-    if args.check is not None and (args.output is not None or args.summary):
-        print("error: --check cannot be combined with -o or --summary", file=sys.stderr)
-        sys.exit(1)
 
     library_path: Path = args.library_path
 
@@ -145,9 +133,7 @@ def main(argv: list[str] | None = None) -> None:
             _print_summary(types)
         else:
             document = serialize(types)
-            if args.check is not None:
-                _check_api_reference(document, args.check)
-            elif args.output is None:
+            if args.output is None:
                 print(document)
             else:
                 args.output.parent.mkdir(parents=True, exist_ok=True)
@@ -171,19 +157,6 @@ def _compile_filters(patterns: list[str]) -> list[re.Pattern[str]]:
             print(f"error: invalid --filter regex {pattern!r}: {exc}", file=sys.stderr)
             sys.exit(1)
     return compiled_filters
-
-
-def _check_api_reference(document: str, path: Path) -> None:
-    """Exit 1 when ``path`` is missing or its text differs from ``document``."""
-    if not path.is_file():
-        print(f"error: API reference file does not exist: {path}", file=sys.stderr)
-        sys.exit(1)
-    if path.read_text(encoding="utf-8") != document:
-        print(
-            f"error: {path} does not match the extracted API. Regenerate it with the command in the developer guide.",
-            file=sys.stderr,
-        )
-        sys.exit(1)
 
 
 def _print_summary(types: list[TypeInfo]) -> None:
