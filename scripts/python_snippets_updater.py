@@ -6,7 +6,6 @@ import inspect
 import logging
 from pathlib import Path
 import re
-import stat
 import textwrap
 
 import libcst
@@ -166,6 +165,7 @@ class SnippetsRSTGenerator(object):
             snippet_tree = self._build_snippet_tree()
             for category_name, category_tree in snippet_tree["sub_cats"].items():
                 self._write_category(out_file, category_name, category_tree, depth=0)
+
 
 class SnippetsRSTInjector(object):
     """A utility for making changes to docstrings in .rst files based on the state of the doc_snippets_tests directory."""
