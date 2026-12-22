@@ -47,6 +47,7 @@ precessing
 Python
 sidelobe
 SEET
+skywave
 STK
 STK Desktop
 STKEngine
