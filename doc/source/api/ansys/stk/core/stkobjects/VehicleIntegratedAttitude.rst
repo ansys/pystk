@@ -47,7 +47,6 @@ Overview
               - Body fixed wz rate:  initial angular velocity rate about the satellite's Z axis. Uses AngleRate Dimension.
 
 
-
 Import detail
 -------------
 
@@ -107,11 +106,8 @@ Property detail
 
     Body fixed wz rate:  initial angular velocity rate about the satellite's Z axis. Uses AngleRate Dimension.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: initialize_from_attitude(self) -> None
     :canonical: ansys.stk.core.stkobjects.VehicleIntegratedAttitude.initialize_from_attitude
@@ -121,7 +117,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: save_to_file(self, filename: str) -> None
     :canonical: ansys.stk.core.stkobjects.VehicleIntegratedAttitude.save_to_file
@@ -136,15 +131,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
-
 
 

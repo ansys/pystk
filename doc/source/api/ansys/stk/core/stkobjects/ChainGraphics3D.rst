@@ -22,7 +22,6 @@ Overview
               - Get the chains's 3D data display properties.
 
 
-
 Import detail
 -------------
 

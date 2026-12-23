@@ -33,7 +33,6 @@ Overview
               - Return the size of the collection.
 
 
-
 Import detail
 -------------
 
@@ -57,10 +56,8 @@ Property detail
 
     Return the size of the collection.
 
-
 Method detail
 -------------
-
 
 .. py:method:: item(self, index: int) -> ManeuverOptimalFiniteSteeringNodeElement
     :canonical: ansys.stk.core.stkobjects.astrogator.ManeuverOptimalFiniteSteeringNodeCollection.item

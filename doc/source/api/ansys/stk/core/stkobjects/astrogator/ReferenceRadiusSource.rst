@@ -5,7 +5,6 @@ ReferenceRadiusSource
 
    IntEnum
 
-
 .. py:currentmodule:: ReferenceRadiusSource
 
 Overview

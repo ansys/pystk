@@ -49,7 +49,6 @@ Overview
               - If set to true, selected data provider is presampled over its entire availability span using sampling method specified in Advanced options...
 
 
-
 Import detail
 -------------
 
@@ -109,20 +108,8 @@ Property detail
 
     If set to true, selected data provider is presampled over its entire availability span using sampling method specified in Advanced options...
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set(self, data_provider: str, element_name: str) -> None
     :canonical: ansys.stk.core.analysis_workbench.CalculationToolScalarDataElement.set
@@ -157,6 +144,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

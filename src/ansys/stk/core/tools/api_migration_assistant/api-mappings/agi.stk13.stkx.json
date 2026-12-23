@@ -217,7 +217,7 @@
         {
             "ParentScope": "IAgSTKXApplication",
             "OldName": "ConnectAuthMode",
-            "NewName": "connect_auth_mode"
+            "NewName": "connect_authentication_mode"
         },
         {
             "ParentScope": "IAgSTKXApplication",
@@ -955,14 +955,6 @@
             "NewName": "ProgressImageYOrigin"
         },
         {
-            "OldName": "AgELogMsgType",
-            "NewName": "LogMessageType"
-        },
-        {
-            "OldName": "AgELogMsgDispID",
-            "NewName": "LogMessageDisplayID"
-        },
-        {
             "OldName": "AgESTKXApplicationAuthMode",
             "NewName": "STKXConnectAuthenticationMode"
         },
@@ -973,6 +965,14 @@
         {
             "OldName": "AgELineStyle",
             "NewName": "LineStyle"
+        },
+        {
+            "OldName": "AgELogMsgType",
+            "NewName": "LogMessageType"
+        },
+        {
+            "OldName": "AgELogMsgDispID",
+            "NewName": "LogMessageDisplayID"
         }
     ],
     "EnumValueMappings": [

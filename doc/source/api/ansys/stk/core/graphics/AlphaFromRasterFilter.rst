@@ -24,7 +24,6 @@ Overview
               - Get or set the raster that the source raster will use to derive an alpha band.
 
 
-
 Import detail
 -------------
 

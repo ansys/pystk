@@ -22,6 +22,8 @@ Overview
               - Get the radar's access graphics interface.
             * - :py:attr:`~ansys.stk.core.stkobjects.RadarGraphics.boresight_color`
               - The color in which boresight graphics display.
+            * - :py:attr:`~ansys.stk.core.stkobjects.RadarGraphics.boresight_graphics`
+              - Get the 2D Boresight Graphics properties for the radar.
             * - :py:attr:`~ansys.stk.core.stkobjects.RadarGraphics.boresight_marker_style`
               - The marker style used to represent the boresight graphically.
             * - :py:attr:`~ansys.stk.core.stkobjects.RadarGraphics.contour_graphics`
@@ -32,7 +34,6 @@ Overview
               - Opt whether to display graphics for the radar object.
             * - :py:attr:`~ansys.stk.core.stkobjects.RadarGraphics.show_boresight`
               - Opt whether to display boresight graphics for the radar's antenna.
-
 
 
 Import detail
@@ -57,6 +58,12 @@ Property detail
     :type: Color
 
     The color in which boresight graphics display.
+
+.. py:property:: boresight_graphics
+    :canonical: ansys.stk.core.stkobjects.RadarGraphics.boresight_graphics
+    :type: BoresightGraphics
+
+    Get the 2D Boresight Graphics properties for the radar.
 
 .. py:property:: boresight_marker_style
     :canonical: ansys.stk.core.stkobjects.RadarGraphics.boresight_marker_style

@@ -5,7 +5,6 @@ BinaryLogicOperation
 
    IntEnum
 
-
 .. py:currentmodule:: BinaryLogicOperation
 
 Overview

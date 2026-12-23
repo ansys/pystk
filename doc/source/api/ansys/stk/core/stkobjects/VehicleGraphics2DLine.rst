@@ -20,9 +20,10 @@ Overview
 
             * - :py:attr:`~ansys.stk.core.stkobjects.VehicleGraphics2DLine.style`
               - Line style to use in displaying vehicle tracks.
+            * - :py:attr:`~ansys.stk.core.stkobjects.VehicleGraphics2DLine.translucency`
+              - Line translucency to use in displaying vehicle tracks.
             * - :py:attr:`~ansys.stk.core.stkobjects.VehicleGraphics2DLine.width`
               - Line width to use in displaying vehicle tracks.
-
 
 
 Import detail
@@ -41,6 +42,12 @@ Property detail
     :type: LineStyle
 
     Line style to use in displaying vehicle tracks.
+
+.. py:property:: translucency
+    :canonical: ansys.stk.core.stkobjects.VehicleGraphics2DLine.translucency
+    :type: float
+
+    Line translucency to use in displaying vehicle tracks.
 
 .. py:property:: width
     :canonical: ansys.stk.core.stkobjects.VehicleGraphics2DLine.width

@@ -43,7 +43,6 @@ Overview
               - The number of items in the collection.
 
 
-
 Import detail
 -------------
 
@@ -67,7 +66,6 @@ Property detail
 
     The number of items in the collection.
 
-
 Method detail
 -------------
 
@@ -88,7 +86,6 @@ Method detail
     :Returns:
 
         :obj:`~ScheduleTime`
-
 
 .. py:method:: deconflict(self) -> None
     :canonical: ansys.stk.core.stkobjects.ScheduleTimeCollection.deconflict

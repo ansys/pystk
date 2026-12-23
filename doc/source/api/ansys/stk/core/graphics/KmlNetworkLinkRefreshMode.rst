@@ -5,7 +5,6 @@ KmlNetworkLinkRefreshMode
 
    IntEnum
 
-
 .. py:currentmodule:: KmlNetworkLinkRefreshMode
 
 Overview

@@ -5,7 +5,6 @@ EphemShiftRotateAltitudeMode
 
    IntEnum
 
-
 .. py:currentmodule:: EphemShiftRotateAltitudeMode
 
 Overview

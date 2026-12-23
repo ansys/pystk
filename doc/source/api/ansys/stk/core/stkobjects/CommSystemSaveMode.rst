@@ -5,7 +5,6 @@ CommSystemSaveMode
 
    IntEnum
 
-
 .. py:currentmodule:: CommSystemSaveMode
 
 Overview

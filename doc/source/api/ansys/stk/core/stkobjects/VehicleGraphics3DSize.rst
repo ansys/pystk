@@ -24,7 +24,6 @@ Overview
               - A scale value for the vector (either absolute or relative to the model scale). Dimensionless.
 
 
-
 Import detail
 -------------
 

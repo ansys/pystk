@@ -5,7 +5,6 @@ SensorPointing
 
    IntEnum
 
-
 .. py:currentmodule:: SensorPointing
 
 Overview

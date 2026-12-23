@@ -5,7 +5,6 @@ JetEngineIntakeType
 
    IntEnum
 
-
 .. py:currentmodule:: JetEngineIntakeType
 
 Overview

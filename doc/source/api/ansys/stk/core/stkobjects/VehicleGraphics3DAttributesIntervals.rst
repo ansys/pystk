@@ -26,7 +26,6 @@ Overview
               - Get the 3D graphics properties based on intervals.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ EOIRShapeType
 
    IntEnum
 
-
 .. py:currentmodule:: EOIRShapeType
 
 Overview

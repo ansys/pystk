@@ -5,7 +5,6 @@ VehicleGraphics2DOptionType
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleGraphics2DOptionType
 
 Overview

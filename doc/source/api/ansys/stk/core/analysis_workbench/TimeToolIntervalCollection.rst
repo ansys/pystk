@@ -33,7 +33,6 @@ Overview
               - Return a number of elements in the collection.
 
 
-
 Import detail
 -------------
 
@@ -57,10 +56,8 @@ Property detail
 
     Return a number of elements in the collection.
 
-
 Method detail
 -------------
-
 
 .. py:method:: item(self, index: int) -> TimeToolInterval
     :canonical: ansys.stk.core.analysis_workbench.TimeToolIntervalCollection.item

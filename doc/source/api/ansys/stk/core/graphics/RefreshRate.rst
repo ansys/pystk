@@ -5,7 +5,6 @@ RefreshRate
 
    IntEnum
 
-
 .. py:currentmodule:: RefreshRate
 
 Overview

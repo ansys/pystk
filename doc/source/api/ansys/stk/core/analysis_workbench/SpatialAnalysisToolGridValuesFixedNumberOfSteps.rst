@@ -28,7 +28,6 @@ Overview
               - The number of steps between coordinate values.
 
 
-
 Import detail
 -------------
 

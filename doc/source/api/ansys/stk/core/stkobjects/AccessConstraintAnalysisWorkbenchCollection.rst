@@ -3,7 +3,7 @@ AccessConstraintAnalysisWorkbenchCollection
 
 .. py:class:: ansys.stk.core.stkobjects.AccessConstraintAnalysisWorkbenchCollection
 
-   Bases: :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`
+   Bases: :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`, :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint2`
 
    Collection of Analysis Workbench constraints.
 
@@ -45,7 +45,6 @@ Overview
               - Number of items in the collection.
 
 
-
 Import detail
 -------------
 
@@ -69,7 +68,6 @@ Property detail
 
     Number of items in the collection.
 
-
 Method detail
 -------------
 
@@ -88,7 +86,6 @@ Method detail
     :Returns:
 
         :obj:`~IAccessConstraint`
-
 
 .. py:method:: get_available_references(self, type: AnalysisWorkbenchAccessConstraintType) -> list
     :canonical: ansys.stk.core.stkobjects.AccessConstraintAnalysisWorkbenchCollection.get_available_references

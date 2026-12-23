@@ -47,7 +47,6 @@ Overview
               - Get the option to use a magnetic heading for the course.
 
 
-
 Import detail
 -------------
 
@@ -89,12 +88,8 @@ Property detail
 
     Get the option to use a magnetic heading for the course.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: get_as_procedure(self) -> IProcedure
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureTransitionToForwardFlight.get_as_procedure
@@ -104,7 +99,6 @@ Method detail
     :Returns:
 
         :obj:`~IProcedure`
-
 
 .. py:method:: set_absolute_course(self, course: typing.Any, use_magnetic_course: bool) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.ProcedureTransitionToForwardFlight.set_absolute_course
@@ -144,6 +138,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

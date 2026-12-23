@@ -24,7 +24,6 @@ Overview
               - Get or set the method used to detect edges in the source raster.
 
 
-
 Import detail
 -------------
 

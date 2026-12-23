@@ -3,7 +3,7 @@ AntennaModelGIMROC
 
 .. py:class:: ansys.stk.core.stkobjects.AntennaModelGIMROC
 
-   Bases: :py:class:`~ansys.stk.core.stkobjects.IAntennaModel`, :py:class:`~ansys.stk.core.stkobjects.IComponentInfo`, :py:class:`~ansys.stk.core.stkobjects.ICloneable`
+   Bases: :py:class:`~ansys.stk.core.stkobjects.IAntennaModel`, :py:class:`~ansys.stk.core.stkobjects.IAntennaFarFieldDataPatternSource`, :py:class:`~ansys.stk.core.stkobjects.IComponentInfo`, :py:class:`~ansys.stk.core.stkobjects.ICloneable`
 
    Class defining a GIMROC antenna model.
 
@@ -22,7 +22,6 @@ Overview
 
             * - :py:attr:`~ansys.stk.core.stkobjects.AntennaModelGIMROC.filename`
               - Get or set the user antenna data filename.
-
 
 
 Import detail

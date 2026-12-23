@@ -31,8 +31,6 @@ Import detail
 
     from ansys.stk.core.stkobjects import PropagatorRealtimeCartesianPoints
 
-
-
 Method detail
 -------------
 
@@ -81,4 +79,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

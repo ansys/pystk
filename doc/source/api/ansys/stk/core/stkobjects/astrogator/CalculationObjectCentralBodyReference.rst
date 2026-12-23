@@ -5,7 +5,6 @@ CalculationObjectCentralBodyReference
 
    IntEnum
 
-
 .. py:currentmodule:: CalculationObjectCentralBodyReference
 
 Overview

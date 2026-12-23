@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -364,8 +364,8 @@ class BugFixes(TestBase):
         accStop: typing.Any = None
 
         # these values computed from Fac to Satellite usingFac as ClockHost, Receive sense
-        SatFacStartA: str = "1 Jul 1999 11:08:25.658"
-        SatFacStopA: str = "1 Jul 1999 11:14:48.079"
+        SatFacStartA: str = "1 Jul 1999 11:08:25.644"
+        SatFacStopA: str = "1 Jul 1999 11:14:48.128"
 
         oAccess: "Access" = oFacility.get_access_to_object(oSatellite)
         advanced: "AccessAdvancedSettings" = oAccess.advanced
@@ -423,17 +423,17 @@ class BugFixes(TestBase):
 
             # /////////////////////////////////////////////////////////////////////////////////////////////////////
             # /////////////////////////////////////////////////////////////////////////////////////////////////////
-            SatFacStartA: str = "1 Jul 1999 11:08:25.658"
-            SatFacStopA: str = "1 Jul 1999 11:14:48.079"
+            SatFacStartA: str = "1 Jul 1999 11:08:25.644"
+            SatFacStopA: str = "1 Jul 1999 11:14:48.128"
 
-            SatFacStartB: str = "1 Jul 1999 11:08:25.641"
-            SatFacStopB: str = "1 Jul 1999 11:14:48.060"
+            SatFacStartB: str = "1 Jul 1999 11:08:25.627"
+            SatFacStopB: str = "1 Jul 1999 11:14:48.109"
 
-            SatFacStartC: str = "1 Jul 1999 11:08:25.649"
-            SatFacStopC: str = "1 Jul 1999 11:14:48.070"
+            SatFacStartC: str = "1 Jul 1999 11:08:25.635"
+            SatFacStopC: str = "1 Jul 1999 11:14:48.120"
 
-            SatFacStartD: str = "1 Jul 1999 11:08:25.650"
-            SatFacStopD: str = "1 Jul 1999 11:14:48.068"
+            SatFacStartD: str = "1 Jul 1999 11:08:25.636"
+            SatFacStopD: str = "1 Jul 1999 11:14:48.118"
 
             agAssert = None
 

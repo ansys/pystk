@@ -24,7 +24,6 @@ Overview
               - Specify the direction of the Sun for SRP computations.
 
 
-
 Import detail
 -------------
 

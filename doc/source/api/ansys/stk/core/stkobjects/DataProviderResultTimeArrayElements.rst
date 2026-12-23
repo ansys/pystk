@@ -33,7 +33,6 @@ Overview
               - Return true if the result is valid, false otherwise.
 
 
-
 Import detail
 -------------
 
@@ -57,10 +56,8 @@ Property detail
 
     Return true if the result is valid, false otherwise.
 
-
 Method detail
 -------------
-
 
 .. py:method:: get_array(self, index_or_name: typing.Any) -> list
     :canonical: ansys.stk.core.stkobjects.DataProviderResultTimeArrayElements.get_array

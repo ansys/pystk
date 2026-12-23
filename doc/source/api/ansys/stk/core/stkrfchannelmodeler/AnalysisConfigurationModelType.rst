@@ -5,7 +5,6 @@ AnalysisConfigurationModelType
 
    IntEnum
 
-
 .. py:currentmodule:: AnalysisConfigurationModelType
 
 Overview

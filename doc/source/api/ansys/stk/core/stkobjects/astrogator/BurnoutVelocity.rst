@@ -30,7 +30,6 @@ Overview
               - Get or set the inertial velocity azimuth. Inertial velocity azimuth is the angle from the projection of north in the local horizontal plane to the inertial velocity vector, right handed. Uses Angle Dimension.
 
 
-
 Import detail
 -------------
 

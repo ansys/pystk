@@ -5,7 +5,6 @@ WindingOrder
 
    IntEnum
 
-
 .. py:currentmodule:: WindingOrder
 
 Overview

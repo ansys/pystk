@@ -43,7 +43,6 @@ Overview
               - Get or set the speed error property.
 
 
-
 Import detail
 -------------
 
@@ -79,7 +78,6 @@ Property detail
 
     Get or set the speed error property.
 
-
 Method detail
 -------------
 
@@ -101,10 +99,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
 .. py:method:: new_random_engine_seed(self) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.BasicManeuverTargetPositionVelocityNoisySurfTarget.new_random_engine_seed
 
@@ -113,8 +107,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 .. py:method:: set_base_dynamic_state_link_name(self, value: str) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.BasicManeuverTargetPositionVelocityNoisySurfTarget.set_base_dynamic_state_link_name
@@ -129,6 +121,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

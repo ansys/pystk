@@ -5,7 +5,6 @@ STMPerturbationVariables
 
    IntEnum
 
-
 .. py:currentmodule:: STMPerturbationVariables
 
 Overview

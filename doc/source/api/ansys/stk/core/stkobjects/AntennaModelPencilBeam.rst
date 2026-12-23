@@ -3,7 +3,7 @@ AntennaModelPencilBeam
 
 .. py:class:: ansys.stk.core.stkobjects.AntennaModelPencilBeam
 
-   Bases: :py:class:`~ansys.stk.core.stkobjects.IAntennaModel`, :py:class:`~ansys.stk.core.stkobjects.IComponentInfo`, :py:class:`~ansys.stk.core.stkobjects.ICloneable`
+   Bases: :py:class:`~ansys.stk.core.stkobjects.IAntennaModel`, :py:class:`~ansys.stk.core.stkobjects.IAntennaFarFieldDataPatternSource`, :py:class:`~ansys.stk.core.stkobjects.IComponentInfo`, :py:class:`~ansys.stk.core.stkobjects.ICloneable`
 
    Class defining a pencil beam antenna model.
 
@@ -26,7 +26,6 @@ Overview
               - Get or set the mainlobe gain.
             * - :py:attr:`~ansys.stk.core.stkobjects.AntennaModelPencilBeam.sidelobe_gain`
               - Get or set the sidelobe gain.
-
 
 
 Import detail

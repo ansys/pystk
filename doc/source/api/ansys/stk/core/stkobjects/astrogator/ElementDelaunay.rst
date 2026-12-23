@@ -40,7 +40,6 @@ Overview
               - One-half the distance along the long axis of the elliptical orbit. Uses Distance Dimension.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ ThrustType
 
    IntEnum
 
-
 .. py:currentmodule:: ThrustType
 
 Overview

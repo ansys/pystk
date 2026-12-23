@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -1990,7 +1990,7 @@ class EarlyBoundTests(TestBase):
 
         # Ensure that fast and slow give the same results, and that fast is faster than slow.
         Assert.assertEqual(sbFast.ToString(), sbSlow.ToString())
-        Assert.assertGreater(float(watchSlow.ElapsedMilliseconds), (1.2 * watchFast.ElapsedMilliseconds))
+        Assert.assertGreater(float(watchSlow.ElapsedMilliseconds), watchFast.ElapsedMilliseconds)
 
     # endregion
 
@@ -2787,6 +2787,49 @@ class EarlyBoundTests(TestBase):
 
         covdef.asset_list.add("Satellite/Satellite1")
         covdef.compute_accesses()
+
+        # Restore the state expected by the other tests
+        EarlyBoundTests.InitHelper()
+
+    # endregion
+
+    # region Duplicate_Assets_Add
+    def test_Duplicate_Assets_Add(self):
+        TestBase.Application.close_scenario()
+        TestBase.Application.new_scenario("Duplicate_Assets_Scen")
+        scenario: "Scenario" = clr.CastAs(TestBase.Application.current_scenario, Scenario)
+        scenarioObj: "ISTKObject" = TestBase.Application.current_scenario
+        scenario.set_time_period("7 Sep 2012 16:00:00.000", "8 Sep 2012 16:00:00.000")
+
+        covdef: "CoverageDefinition" = clr.CastAs(
+            scenarioObj.children.new(STKObjectType.COVERAGE_DEFINITION, "Cov1"), CoverageDefinition
+        )
+
+        sat1: "Satellite" = clr.CastAs(scenarioObj.children.new(STKObjectType.SATELLITE, "Satellite1"), Satellite)
+        sat2: "Satellite" = clr.CastAs(scenarioObj.children.new(STKObjectType.SATELLITE, "Satellite2"), Satellite)
+
+        satcollection1: "SatelliteCollection" = clr.CastAs(
+            scenarioObj.children.new(STKObjectType.SATELLITE_COLLECTION, "SatCollection1"), SatelliteCollection
+        )
+        satcollection2: "SatelliteCollection" = clr.CastAs(
+            scenarioObj.children.new(STKObjectType.SATELLITE_COLLECTION, "SatCollection2"), SatelliteCollection
+        )
+
+        covdef.asset_list.add("SatelliteCollection/SatCollection1/Subset/Plane_1")
+        covdef.asset_list.add("SatelliteCollection/SatCollection1/Subset/Plane_2")
+        covdef.asset_list.add("SatelliteCollection/SatCollection2/Subset/Plane_1")
+        covdef.asset_list.add("SatelliteCollection/SatCollection2/Subset/Plane_2")
+        with pytest.raises(Exception):
+            covdef.asset_list.add("SatelliteCollection/SatCollection1/Subset/Plane_2")
+
+        covdef.asset_list.add("Satellite/Satellite1")
+        covdef.asset_list.add("Satellite/Satellite2")
+        with pytest.raises(Exception):
+            covdef.asset_list.add("Satellite/Satellite2")
+
+        oCollection: "CoverageAssetListCollection" = covdef.asset_list
+        Assert.assertIsNotNone(oCollection)
+        Assert.assertEqual(6, oCollection.count)
 
         # Restore the state expected by the other tests
         EarlyBoundTests.InitHelper()

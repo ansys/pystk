@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -86,7 +86,7 @@ class FigureOfMeritSnipets(CodeSnippetsTestBase):
         self.CreateFigureOfMeritOnCoverageDefinition(self.m_CovDefObject)
 
     def CreateFigureOfMeritOnCoverageDefinition(self, covdef: "CoverageDefinition"):
-        # Get the coverage definition as a ISTKObject interface
+        # Get the coverage definition as a IAgStkObject interface
         covdefObject: "ISTKObject" = clr.CastAs(covdef, ISTKObject)
 
         # Create the figure of merit

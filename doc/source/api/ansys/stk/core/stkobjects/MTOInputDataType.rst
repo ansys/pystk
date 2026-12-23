@@ -5,7 +5,6 @@ MTOInputDataType
 
    IntEnum
 
-
 .. py:currentmodule:: MTOInputDataType
 
 Overview

@@ -34,7 +34,6 @@ Overview
               - Order of the coefficient.
 
 
-
 Import detail
 -------------
 

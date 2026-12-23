@@ -24,7 +24,6 @@ Overview
               - The time that the display switches between models. Uses DateFormat Dimension.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ LimitsExceededBehaviorType
 
    IntEnum
 
-
 .. py:currentmodule:: LimitsExceededBehaviorType
 
 Overview

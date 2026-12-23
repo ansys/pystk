@@ -5,7 +5,6 @@ RadarSearchTrackPRFMode
 
    IntEnum
 
-
 .. py:currentmodule:: RadarSearchTrackPRFMode
 
 Overview

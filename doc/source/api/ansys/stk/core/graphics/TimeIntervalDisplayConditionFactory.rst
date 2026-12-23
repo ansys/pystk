@@ -33,8 +33,6 @@ Import detail
 
     from ansys.stk.core.graphics import TimeIntervalDisplayConditionFactory
 
-
-
 Method detail
 -------------
 
@@ -76,4 +74,5 @@ Method detail
     :Returns:
 
         :obj:`~TimeIntervalDisplayCondition`
+
 

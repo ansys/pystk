@@ -41,7 +41,6 @@ Overview
               - Get the time of the waypoint.
 
 
-
 Import detail
 -------------
 
@@ -89,17 +88,8 @@ Property detail
 
     Get the time of the waypoint.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
 
 .. py:method:: set_image_file(self, marker_file: str) -> None
     :canonical: ansys.stk.core.stkobjects.VehicleGraphics3DWaypointMarkersElement.set_image_file
@@ -114,7 +104,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 

@@ -66,7 +66,6 @@ Property detail
 
     Return the number of elements in the collection.
 
-
 Method detail
 -------------
 
@@ -97,7 +96,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
 
 .. py:method:: item(self, index: int) -> SceneContributor
     :canonical: ansys.stk.core.stkrfchannelmodeler.ISceneContributorCollection.item

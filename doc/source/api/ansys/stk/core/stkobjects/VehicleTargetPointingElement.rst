@@ -47,7 +47,6 @@ Overview
               - Get a reference to the targeted object.
 
 
-
 Import detail
 -------------
 
@@ -113,18 +112,8 @@ Property detail
 
     Get a reference to the targeted object.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
 
 .. py:method:: reset_constrained_vector_reference(self) -> bool
     :canonical: ansys.stk.core.stkobjects.VehicleTargetPointingElement.reset_constrained_vector_reference

@@ -36,7 +36,6 @@ Overview
               - Opt whether to use the aircraft's default cruise altitude.
 
 
-
 Import detail
 -------------
 

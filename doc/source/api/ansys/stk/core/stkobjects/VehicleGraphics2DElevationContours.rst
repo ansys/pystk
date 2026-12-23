@@ -32,7 +32,6 @@ Overview
               - Opt whether to display elevation contours.
 
 
-
 Examples
 --------
 

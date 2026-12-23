@@ -43,7 +43,6 @@ Overview
               - Get or set the specific impulse for this engine. Uses SpecificImpulse Dimension.
 
 
-
 Import detail
 -------------
 
@@ -79,12 +78,8 @@ Property detail
 
     Get or set the specific impulse for this engine. Uses SpecificImpulse Dimension.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: disable_control_parameter(self, param: ControlEngineConstantAcceleration) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.EngineConstantAcceleration.disable_control_parameter
@@ -127,8 +122,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
 
 

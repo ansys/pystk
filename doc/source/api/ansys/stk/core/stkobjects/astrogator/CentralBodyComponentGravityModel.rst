@@ -30,7 +30,6 @@ Overview
               - Distance from the center of mass of the central body to its surface. Typically defaults to the Maximum Radius entered in the Shape frame of the Central Body parameters window. Uses Distance Dimension.
 
 
-
 Import detail
 -------------
 

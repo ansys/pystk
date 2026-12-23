@@ -51,7 +51,6 @@ Overview
               - Opt whether to take account of atmospheric drag.
 
 
-
 Import detail
 -------------
 
@@ -117,16 +116,8 @@ Property detail
 
     Opt whether to take account of atmospheric drag.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
 
 .. py:method:: is_drag_model_type_supported(self, drag_model: DragModel) -> bool
     :canonical: ansys.stk.core.stkobjects.VehicleHPOPForceModelDrag.is_drag_model_type_supported
@@ -141,8 +132,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
 
 .. py:method:: set_drag_model_type(self, drag_model: DragModel) -> None
     :canonical: ansys.stk.core.stkobjects.VehicleHPOPForceModelDrag.set_drag_model_type
@@ -171,8 +160,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 

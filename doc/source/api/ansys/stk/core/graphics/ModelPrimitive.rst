@@ -47,7 +47,6 @@ Overview
               - Get the URI of the file used to load the file.
 
 
-
 Import detail
 -------------
 
@@ -89,7 +88,6 @@ Property detail
 
     Get the URI of the file used to load the file.
 
-
 Method detail
 -------------
 
@@ -106,7 +104,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: load_with_string_uri(self, uri: str) -> None
     :canonical: ansys.stk.core.graphics.ModelPrimitive.load_with_string_uri
@@ -137,12 +134,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
 
 .. py:method:: set_position_cartographic(self, central_body: str, position: list) -> None
     :canonical: ansys.stk.core.graphics.ModelPrimitive.set_position_cartographic

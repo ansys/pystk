@@ -73,7 +73,6 @@ Overview
               - Get or set the aerodynamic reference area for the aircraft.
 
 
-
 Import detail
 -------------
 
@@ -205,46 +204,8 @@ Property detail
 
     Get or set the aerodynamic reference area for the aircraft.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_aoa(self, d_max_aoa: typing.Any, d_max_endurance_aoa: typing.Any, d_max_range_aoa: typing.Any) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.MissileFourPointAerodynamic.set_aoa
@@ -319,4 +280,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
+
 

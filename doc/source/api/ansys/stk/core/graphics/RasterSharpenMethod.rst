@@ -5,7 +5,6 @@ RasterSharpenMethod
 
    IntEnum
 
-
 .. py:currentmodule:: RasterSharpenMethod
 
 Overview

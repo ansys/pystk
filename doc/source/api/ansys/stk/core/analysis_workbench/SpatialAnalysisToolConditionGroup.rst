@@ -45,7 +45,6 @@ Overview
               - Return a factory object used to create spatial condition components.
 
 
-
 Import detail
 -------------
 
@@ -81,7 +80,6 @@ Property detail
 
     Return a factory object used to create spatial condition components.
 
-
 Method detail
 -------------
 
@@ -98,9 +96,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
 
 .. py:method:: get_item_by_index(self, index: int) -> ISpatialAnalysisToolVolume
     :canonical: ansys.stk.core.analysis_workbench.SpatialAnalysisToolConditionGroup.get_item_by_index

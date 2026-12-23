@@ -30,7 +30,6 @@ Overview
               - Get or set the Unique ID is a unique identifier for each time event. The default is TimeEvent<number>. The unique ID is required when modifying time event data using the Graphics TimeEvent Connect command.
 
 
-
 Import detail
 -------------
 

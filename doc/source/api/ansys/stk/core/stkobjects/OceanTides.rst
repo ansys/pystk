@@ -26,7 +26,6 @@ Overview
               - Minimum amplitude: include only those constituents whose tidal amplitude is sufficiently large by specifying the minimum amplitude to include in the computation. Uses SmallDistanceUnit Dimension.
 
 
-
 Import detail
 -------------
 

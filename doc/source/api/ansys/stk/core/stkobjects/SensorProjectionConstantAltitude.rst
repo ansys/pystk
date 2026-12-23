@@ -36,7 +36,6 @@ Overview
               - Specify whether the sensor's field-of-view will extend beyond specified crossings.
 
 
-
 Import detail
 -------------
 

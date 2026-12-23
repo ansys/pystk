@@ -44,7 +44,6 @@ Overview
               - Get or set the width in pixels. As the camera distances changes from this primitive, the geometry will autoscale to maintain this thickness.
 
 
-
 Import detail
 -------------
 

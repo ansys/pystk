@@ -5,7 +5,6 @@ VehicleImpactLocation
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleImpactLocation
 
 Overview

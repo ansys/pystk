@@ -35,8 +35,6 @@ Import detail
 
     from ansys.stk.core.stkobjects import LaunchVehicleExportTools
 
-
-
 Method detail
 -------------
 
@@ -75,4 +73,5 @@ Method detail
     :Returns:
 
         :obj:`~PropagatorDefinitionExportTool`
+
 

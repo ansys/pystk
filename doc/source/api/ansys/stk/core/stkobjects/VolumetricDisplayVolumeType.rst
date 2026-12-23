@@ -5,7 +5,6 @@ VolumetricDisplayVolumeType
 
    IntEnum
 
-
 .. py:currentmodule:: VolumetricDisplayVolumeType
 
 Overview

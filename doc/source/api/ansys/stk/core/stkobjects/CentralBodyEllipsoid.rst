@@ -39,7 +39,6 @@ Overview
               - A volumetric radius of the central body (a*b*c)^(1/3).
 
 
-
 Import detail
 -------------
 
@@ -81,12 +80,8 @@ Property detail
 
     A volumetric radius of the central body (a*b*c)^(1/3).
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: compute_surface_distance(self, start_lat: typing.Any, start_lon: typing.Any, end_lat: typing.Any, end_lon: typing.Any) -> float
     :canonical: ansys.stk.core.stkobjects.CentralBodyEllipsoid.compute_surface_distance
@@ -107,6 +102,5 @@ Method detail
     :Returns:
 
         :obj:`~float`
-
 
 

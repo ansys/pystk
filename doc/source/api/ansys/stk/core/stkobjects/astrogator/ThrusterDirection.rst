@@ -5,7 +5,6 @@ ThrusterDirection
 
    IntEnum
 
-
 .. py:currentmodule:: ThrusterDirection
 
 Overview

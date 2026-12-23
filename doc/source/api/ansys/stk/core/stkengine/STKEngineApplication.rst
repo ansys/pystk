@@ -31,10 +31,6 @@ Overview
               - Create a new object model root for the STK Engine application.
             * - :py:attr:`~ansys.stk.core.stkengine.STKEngineApplication.set_grpc_options`
               - Grpc is not available with STK Engine. Provided for parity with STK Runtime and Desktop.
-
-                Available options include:
-                { "raise exceptions with STK Engine" : bool }. Set to false to suppress exceptions when
-                using SetGrpcOptions and NewGrpcCallBatcher with STK Engine.
             * - :py:attr:`~ansys.stk.core.stkengine.STKEngineApplication.shutdown`
               - Shut down the STK Engine application.
 

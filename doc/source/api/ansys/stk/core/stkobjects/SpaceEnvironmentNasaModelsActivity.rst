@@ -5,7 +5,6 @@ SpaceEnvironmentNasaModelsActivity
 
    IntEnum
 
-
 .. py:currentmodule:: SpaceEnvironmentNasaModelsActivity
 
 Overview

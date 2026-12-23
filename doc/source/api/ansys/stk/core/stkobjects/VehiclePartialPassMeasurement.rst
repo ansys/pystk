@@ -5,7 +5,6 @@ VehiclePartialPassMeasurement
 
    IntEnum
 
-
 .. py:currentmodule:: VehiclePartialPassMeasurement
 
 Overview

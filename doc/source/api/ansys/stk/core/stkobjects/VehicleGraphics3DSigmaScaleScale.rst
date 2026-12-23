@@ -24,7 +24,6 @@ Overview
               - Scale: the contour is sized directly by specifying the scale. Dimensionless.
 
 
-
 Import detail
 -------------
 

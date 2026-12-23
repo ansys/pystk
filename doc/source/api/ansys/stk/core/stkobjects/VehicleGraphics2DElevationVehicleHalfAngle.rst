@@ -24,7 +24,6 @@ Overview
               - Half angle relative to nadir. Range 0-90. Uses Angle Dimension.
 
 
-
 Import detail
 -------------
 

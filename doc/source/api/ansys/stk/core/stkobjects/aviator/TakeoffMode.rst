@@ -5,7 +5,6 @@ TakeoffMode
 
    IntEnum
 
-
 .. py:currentmodule:: TakeoffMode
 
 Overview

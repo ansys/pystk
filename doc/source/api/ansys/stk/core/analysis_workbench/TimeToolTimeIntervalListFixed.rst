@@ -33,8 +33,6 @@ Import detail
 
     from ansys.stk.core.analysis_workbench import TimeToolTimeIntervalListFixed
 
-
-
 Method detail
 -------------
 
@@ -60,4 +58,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

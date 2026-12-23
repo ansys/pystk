@@ -26,7 +26,6 @@ Overview
               - Minimum value: minimum uncertainty at each point over the entire coverage interval.
 
 
-
 Import detail
 -------------
 

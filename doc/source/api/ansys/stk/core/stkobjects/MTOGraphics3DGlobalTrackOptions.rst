@@ -32,7 +32,6 @@ Overview
               - Opt whether to display MTO graphics in the 3D graphics window.
 
 
-
 Import detail
 -------------
 

@@ -34,7 +34,6 @@ Overview
               - Disables or enables one of the two special gridding algorithms triggered when Custom Region grid includes a single small region (longitude span less than 1 deg).
 
 
-
 Import detail
 -------------
 

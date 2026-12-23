@@ -26,7 +26,6 @@ Overview
               - Get or set the segment state to use in the calculation.
 
 
-
 Import detail
 -------------
 

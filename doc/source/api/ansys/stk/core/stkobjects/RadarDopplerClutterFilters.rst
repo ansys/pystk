@@ -28,7 +28,6 @@ Overview
               - Get or set the sidelobe filter bandwidth.
 
 
-
 Import detail
 -------------
 

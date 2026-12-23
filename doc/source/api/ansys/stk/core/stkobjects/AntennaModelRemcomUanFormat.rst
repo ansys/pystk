@@ -3,7 +3,7 @@ AntennaModelRemcomUanFormat
 
 .. py:class:: ansys.stk.core.stkobjects.AntennaModelRemcomUanFormat
 
-   Bases: :py:class:`~ansys.stk.core.stkobjects.IAntennaModel`, :py:class:`~ansys.stk.core.stkobjects.IComponentInfo`, :py:class:`~ansys.stk.core.stkobjects.ICloneable`
+   Bases: :py:class:`~ansys.stk.core.stkobjects.IAntennaModel`, :py:class:`~ansys.stk.core.stkobjects.IAntennaFarFieldDataPatternSource`, :py:class:`~ansys.stk.core.stkobjects.IComponentInfo`, :py:class:`~ansys.stk.core.stkobjects.ICloneable`
 
    Class defining an antenna pattern Remcom uan model.
 
@@ -22,7 +22,6 @@ Overview
 
             * - :py:attr:`~ansys.stk.core.stkobjects.AntennaModelRemcomUanFormat.filename`
               - Get or set the user antenna data filename.
-
 
 
 Import detail

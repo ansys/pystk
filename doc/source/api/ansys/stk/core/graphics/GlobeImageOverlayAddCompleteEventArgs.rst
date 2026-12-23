@@ -22,7 +22,6 @@ Overview
               - The overlay object that was added earlier using AddAsync.
 
 
-
 Import detail
 -------------
 

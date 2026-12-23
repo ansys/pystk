@@ -112,23 +112,8 @@ Property detail
 
     Get an array of supported antenna model names.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_polarization_type(self, value: PolarizationType) -> None
     :canonical: ansys.stk.core.stkobjects.IAntennaBeam.set_polarization_type

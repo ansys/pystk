@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -20,11 +20,11 @@
 # OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 # SOFTWARE.
 
-
 from __future__ import annotations
 
 import os
 import typing
+import weakref
 
 from ctypes import c_void_p, c_longlong, c_ulonglong, c_int, c_uint, c_ulong, c_ushort, c_short, c_ubyte, c_wchar_p, c_double, c_float, c_bool
 from ctypes import POINTER, Structure, Union, byref, cast, pointer, addressof
@@ -454,9 +454,14 @@ class _CreateAgObjectLifetimeManager(object):
     """Singleton class for managing the lifetime of COM interfaces."""
 
     def __init__(self):
-        self._objects = set()
-        self._applications = set()
+        self._objects = weakref.WeakSet()
+        self._applications = weakref.WeakSet()
         self._shutting_down = False
+
+    def _object_count(self):
+        import gc
+        gc.collect()
+        return len(self._objects)
 
     def add_application(self, pUnk:"IUnknown"):
         """Add pUnk to the list of applications."""
@@ -478,11 +483,11 @@ class _CreateAgObjectLifetimeManager(object):
         self._shutting_down = True
         for obj in self._objects:
             obj.final_release()
-        self._objects = set()
+        self._objects = weakref.WeakSet()
         if release_applications:
             for app in self._applications:
                 app.final_release()
-            self._applications = set()
+            self._applications = weakref.WeakSet()
         self._shutting_down = False
 
 ObjectLifetimeManager = _CreateAgObjectLifetimeManager()

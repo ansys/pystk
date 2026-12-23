@@ -39,7 +39,6 @@ Overview
               - Get or set the VTOL Point longitude.
 
 
-
 Import detail
 -------------
 
@@ -75,13 +74,8 @@ Property detail
 
     Get or set the VTOL Point longitude.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: get_as_site(self) -> ISite
     :canonical: ansys.stk.core.stkobjects.aviator.SiteVTOLPoint.get_as_site
@@ -91,8 +85,5 @@ Method detail
     :Returns:
 
         :obj:`~ISite`
-
-
-
 
 

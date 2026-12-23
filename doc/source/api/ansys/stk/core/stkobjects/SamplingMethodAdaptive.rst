@@ -26,7 +26,6 @@ Overview
               - Minimum sampling step size used in access calculations. Uses Time Dimension.
 
 
-
 Import detail
 -------------
 

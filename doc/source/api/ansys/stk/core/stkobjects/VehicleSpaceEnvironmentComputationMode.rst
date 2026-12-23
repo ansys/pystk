@@ -5,7 +5,6 @@ VehicleSpaceEnvironmentComputationMode
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleSpaceEnvironmentComputationMode
 
 Overview

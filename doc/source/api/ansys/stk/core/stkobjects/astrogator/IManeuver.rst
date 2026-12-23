@@ -74,13 +74,8 @@ Property detail
 
     Get the specific engine model or thruster set to be used for the maneuver.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: set_attitude_control_type(self, attitude_control_type: AttitudeControl) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.IManeuver.set_attitude_control_type
@@ -111,4 +106,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

@@ -24,7 +24,6 @@ Overview
               - Get the attitude trending controls.
 
 
-
 Import detail
 -------------
 

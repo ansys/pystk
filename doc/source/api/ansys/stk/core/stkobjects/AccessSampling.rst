@@ -37,7 +37,6 @@ Overview
               - Type of sampling method used.
 
 
-
 Import detail
 -------------
 
@@ -66,7 +65,6 @@ Property detail
     :type: SamplingMethod
 
     Type of sampling method used.
-
 
 Method detail
 -------------
@@ -98,7 +96,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 

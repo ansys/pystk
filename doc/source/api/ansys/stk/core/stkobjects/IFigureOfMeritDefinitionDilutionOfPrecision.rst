@@ -44,7 +44,7 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkobjects.IFigureOfMeritDefinitionDilutionOfPrecision.supported_types`
               - Supported compute options.
             * - :py:attr:`~ansys.stk.core.stkobjects.IFigureOfMeritDefinitionDilutionOfPrecision.time_step`
-              - Get or set the value to be used during the sampling of the dynamic definition for use in the static definition.
+              - Do not use this property, as it is deprecated. The value to be used during the sampling of the dynamic definition for use in the static definition. Value is in seconds.
             * - :py:attr:`~ansys.stk.core.stkobjects.IFigureOfMeritDefinitionDilutionOfPrecision.type`
               - Compute options for the DOP Figure of Merit.
             * - :py:attr:`~ansys.stk.core.stkobjects.IFigureOfMeritDefinitionDilutionOfPrecision.type_data`
@@ -90,7 +90,7 @@ Property detail
     :canonical: ansys.stk.core.stkobjects.IFigureOfMeritDefinitionDilutionOfPrecision.time_step
     :type: float
 
-    Get or set the value to be used during the sampling of the dynamic definition for use in the static definition.
+    Do not use this property, as it is deprecated. The value to be used during the sampling of the dynamic definition for use in the static definition. Value is in seconds.
 
 .. py:property:: type
     :canonical: ansys.stk.core.stkobjects.IFigureOfMeritDefinitionDilutionOfPrecision.type
@@ -104,11 +104,8 @@ Property detail
 
     DOP type data.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: is_method_supported(self, method: FigureOfMeritMethod) -> bool
     :canonical: ansys.stk.core.stkobjects.IFigureOfMeritDefinitionDilutionOfPrecision.is_method_supported
@@ -138,7 +135,6 @@ Method detail
 
         :obj:`~bool`
 
-
 .. py:method:: set_method(self, method: FigureOfMeritMethod) -> None
     :canonical: ansys.stk.core.stkobjects.IFigureOfMeritDefinitionDilutionOfPrecision.set_method
 
@@ -166,10 +162,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
 
 

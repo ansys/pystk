@@ -24,7 +24,6 @@ Overview
               - Get the analysis link target object path.
 
 
-
 Import detail
 -------------
 

@@ -28,7 +28,6 @@ Overview
               - Y-axis vector in the specified reference axes.
 
 
-
 Import detail
 -------------
 

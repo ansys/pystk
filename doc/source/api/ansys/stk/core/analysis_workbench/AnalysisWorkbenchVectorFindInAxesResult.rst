@@ -26,7 +26,6 @@ Overview
               - The vector in a specified axes.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ Jpeg2000CompressionProfile
 
    IntEnum
 
-
 .. py:currentmodule:: Jpeg2000CompressionProfile
 
 Overview

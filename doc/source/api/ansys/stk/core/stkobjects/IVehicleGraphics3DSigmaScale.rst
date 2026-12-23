@@ -7,12 +7,12 @@ IVehicleGraphics3DSigmaScale
 
 .. py:currentmodule:: IVehicleGraphics3DSigmaScale
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects import IVehicleGraphics3DSigmaScale
-
 
 

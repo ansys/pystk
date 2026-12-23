@@ -5,7 +5,6 @@ FollowJoin
 
    IntEnum
 
-
 .. py:currentmodule:: FollowJoin
 
 Overview

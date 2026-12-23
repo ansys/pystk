@@ -30,7 +30,6 @@ Overview
               - Get or set the atmosphere profile file.
 
 
-
 Import detail
 -------------
 

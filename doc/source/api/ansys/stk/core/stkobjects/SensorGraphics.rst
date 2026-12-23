@@ -20,6 +20,8 @@ Overview
 
             * - :py:attr:`~ansys.stk.core.stkobjects.SensorGraphics.boresight_color`
               - The color in which boresight graphics display.
+            * - :py:attr:`~ansys.stk.core.stkobjects.SensorGraphics.boresight_graphics`
+              - Get the 2D Boresight Graphics properties for the sensor.
             * - :py:attr:`~ansys.stk.core.stkobjects.SensorGraphics.boresight_marker_style`
               - The marker style used to represent the boresight graphically.
             * - :py:attr:`~ansys.stk.core.stkobjects.SensorGraphics.color`
@@ -44,7 +46,6 @@ Overview
               - Specify whether graphics attributes of the sensor are visible.
 
 
-
 Import detail
 -------------
 
@@ -61,6 +62,12 @@ Property detail
     :type: Color
 
     The color in which boresight graphics display.
+
+.. py:property:: boresight_graphics
+    :canonical: ansys.stk.core.stkobjects.SensorGraphics.boresight_graphics
+    :type: BoresightGraphics
+
+    Get the 2D Boresight Graphics properties for the sensor.
 
 .. py:property:: boresight_marker_style
     :canonical: ansys.stk.core.stkobjects.SensorGraphics.boresight_marker_style

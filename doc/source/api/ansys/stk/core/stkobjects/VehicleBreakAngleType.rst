@@ -5,7 +5,6 @@ VehicleBreakAngleType
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleBreakAngleType
 
 Overview

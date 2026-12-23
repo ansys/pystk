@@ -3,7 +3,7 @@ Antenna
 
 .. py:class:: ansys.stk.core.stkobjects.Antenna
 
-   Bases: :py:class:`~ansys.stk.core.stkobjects.ISTKObject`, :py:class:`~ansys.stk.core.stkobjects.ILifetimeInformation`, :py:class:`~ansys.stk.core.stkobjects.IDisplayTime`
+   Bases: :py:class:`~ansys.stk.core.stkobjects.ISTKObject`, :py:class:`~ansys.stk.core.stkobjects.ILifetimeInformation`, :py:class:`~ansys.stk.core.stkobjects.IDisplayTime`, :py:class:`~ansys.stk.core.stkobjects.IAntennaVolumeGeneratorFactory`
 
    Class defining the antenna object.
 
@@ -51,7 +51,6 @@ Overview
               - Get the object RF environment settings.
             * - :py:attr:`~ansys.stk.core.stkobjects.Antenna.use_refraction_in_access`
               - Flag controls whether refraction is applied when computing relative position in Access.
-
 
 
 Examples
@@ -194,11 +193,8 @@ Property detail
 
     Flag controls whether refraction is applied when computing relative position in Access.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: is_refraction_type_supported(self, model: SensorRefractionType) -> bool
     :canonical: ansys.stk.core.stkobjects.Antenna.is_refraction_type_supported
@@ -213,16 +209,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
-
-
-
-
-
-
-
-
 
 

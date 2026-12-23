@@ -5,7 +5,6 @@ VehicleGPSElementSelectionType
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleGPSElementSelectionType
 
 Overview

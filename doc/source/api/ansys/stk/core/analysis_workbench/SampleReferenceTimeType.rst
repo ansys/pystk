@@ -5,7 +5,6 @@ SampleReferenceTimeType
 
    IntEnum
 
-
 .. py:currentmodule:: SampleReferenceTimeType
 
 Overview

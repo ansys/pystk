@@ -5,7 +5,6 @@ PlaneQuadrantType
 
    IntEnum
 
-
 .. py:currentmodule:: PlaneQuadrantType
 
 Overview

@@ -26,7 +26,6 @@ Overview
               - Get or set the system used to orient an environment map around a glTF model.
 
 
-
 Import detail
 -------------
 

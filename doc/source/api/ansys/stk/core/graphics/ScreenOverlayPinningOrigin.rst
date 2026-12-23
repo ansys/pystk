@@ -5,7 +5,6 @@ ScreenOverlayPinningOrigin
 
    IntEnum
 
-
 .. py:currentmodule:: ScreenOverlayPinningOrigin
 
 Overview

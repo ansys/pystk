@@ -24,7 +24,6 @@ Overview
               - Property used to access the maximum dimension of a custom mesh shape.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ TerrainNormalType
 
    IntEnum
 
-
 .. py:currentmodule:: TerrainNormalType
 
 Overview

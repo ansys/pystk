@@ -5,7 +5,6 @@ SignalPathReferenceSystem
 
    IntEnum
 
-
 .. py:currentmodule:: SignalPathReferenceSystem
 
 Overview

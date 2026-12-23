@@ -6,6 +6,7 @@ import hashlib
 import json
 import os
 import pathlib
+import re
 import shutil
 import subprocess
 import sys
@@ -169,7 +170,7 @@ source_suffix = {
 # The master toctree document.
 master_doc = "index"
 
-# Common content for every RST file such us links
+# Common content for every RST file such as links
 rst_epilog = ""
 links_filepath = pathlib.Path(__file__).parent.absolute() / "links.rst"
 rst_epilog += links_filepath.read_text(encoding="utf-8")
@@ -190,6 +191,9 @@ linkcheck_ignore = [
     # Spurious failures
     r"https://www.khronos.org/collada/",
     r"https://www.khronos.org/gltf/",
+    # New example not yet published. Remove after the next documentation deploy.
+    rf"https://{cname}/version/.*/examples/high-frequency-communication\.(py|ipynb|pdf)",
+    rf"https://{cname}/version/.*/examples/(inclination-maneuver|low-thrust-spiral-transfer)\.(py|ipynb|pdf)",
 ]
 
 # -- Declare the Jinja context -----------------------------------------------
@@ -213,7 +217,7 @@ if not BUILD_EXAMPLES:
     )
 else:
     extensions.extend(["myst_parser", "nbsphinx"])
-    nbsphinx_execute = "always"
+    nbsphinx_execute = "auto"
     nbsphinx_custom_formats = {
         ".mystnb": ["jupytext.reads", {"fmt": "mystnb"}],
         ".py": ["jupytext.reads", {"fmt": ""}],
@@ -270,6 +274,9 @@ PYPROJECT_CONTENT = toml.loads(PYPROJECT_FILE.read_text(encoding="utf-8"))
 OPTIONAL_DEPENDENCIES = PYPROJECT_CONTENT["project"]["optional-dependencies"]
 PROJECT_ROOT = pathlib.Path(__file__).resolve().parents[2]
 EXAMPLES_ROOT_DIRECTORY = PROJECT_ROOT / "examples"
+
+sys.path.insert(0, str(PROJECT_ROOT / "scripts"))
+import examples_cache  # noqa: E402
 
 
 def zip_directory(directory_path: pathlib.Path, zip_filename: pathlib.Path, ignore_patterns=None):
@@ -380,7 +387,7 @@ jinja_globals = {
     "SUPPORTED_PYTHON_VERSIONS": ["3.11", "3.12", "3.13", "3.14"],
     "SUPPORTED_PLATFORMS": ["windows", "ubuntu"],
     "PYSTK_VERSION": version,
-    "STK_VERSION": "13.1.0",
+    "STK_VERSION": "13.2.0",
 }
 
 jinja_contexts = {
@@ -447,12 +454,12 @@ latex_elements = {
 
 def copy_docker_files_to_static_dir(app: sphinx.application.Sphinx):
     """
-    Copy the examples directory to the source directory of the documentation.
+    Copy the docker images to the source directory of the documentation.
 
     Parameters
     ----------
     app : sphinx.application.Sphinx
-        Sphinx application instance containing the all the doc build configuration.
+        Sphinx application instance containing all the doc build configuration.
 
     """
     SOURCE_DIR = pathlib.Path(app.srcdir)
@@ -494,7 +501,7 @@ def copy_examples_to_output_dir(app: sphinx.application.Sphinx, exception: Excep
     Parameters
     ----------
     app : sphinx.application.Sphinx
-        Sphinx application instance containing the all the doc build configuration.
+        Sphinx application instance containing all the doc build configuration.
     exception : Exception
         Exception encountered during the building of the documentation.
 
@@ -562,7 +569,7 @@ def copy_examples_files_to_source_dir(app: sphinx.application.Sphinx):
     Parameters
     ----------
     app : sphinx.application.Sphinx
-        Sphinx application instance containing the all the doc build configuration.
+        Sphinx application instance containing all the doc build configuration.
 
     """
     if app.builder.name == "linkcheck":
@@ -581,6 +588,7 @@ def copy_examples_files_to_source_dir(app: sphinx.application.Sphinx):
     IMAGES_DIRECTORY = EXAMPLES_DIRECTORY / "img"
 
     # Copy the examples
+    global_hash = examples_cache.global_key()
     all_examples = list(EXAMPLES_DIRECTORY.glob("*.py"))
     examples = [file for file in all_examples if f"{file.name}" not in exclude_examples]
     for file in status_iterator(
@@ -591,6 +599,18 @@ def copy_examples_files_to_source_dir(app: sphinx.application.Sphinx):
         verbosity=1,
         stringify_func=(lambda file: file.name),
     ):
+        # A valid executed notebook replaces the example, so nbsphinx doesn't run it again
+        cached_notebook = examples_cache.cached_notebook(file, global_hash)
+        if cached_notebook is not None:
+            notebook = json.loads(cached_notebook.read_text(encoding="utf-8"))
+            for cell in notebook["cells"]:
+                if cell["cell_type"] == "markdown":
+                    # Links to other examples must target the notebooks that replace the .py files
+                    cell["source"] = re.sub(r"(\]\(\./[\w-]+)\.py(#|\))", r"\1.ipynb\2", "".join(cell["source"]))
+            (SOURCE_EXAMPLES / f"{file.stem}.ipynb").write_text(
+                json.dumps(notebook, indent=1, ensure_ascii=False), encoding="utf-8"
+            )
+            continue
         destination_file = SOURCE_EXAMPLES / file.name
         destination_file.write_text(file.read_text(encoding="utf-8"), encoding="utf-8")
 
@@ -629,7 +649,7 @@ def remove_examples_from_source_dir(app: sphinx.application.Sphinx, exception: E
     Parameters
     ----------
     app : sphinx.application.Sphinx
-        Sphinx application instance containing the all the doc build configuration.
+        Sphinx application instance containing all the doc build configuration.
     exception : Exception
         Exception encountered during the building of the documentation.
 
@@ -646,12 +666,11 @@ def render_examples_as_pdf(app: sphinx.application.Sphinx, exception: Exception)
 
     Quarto needs to be installed in the system to render the PDF files. See
     https://quarto.org/docs/get-started/.
-    Artifact
 
     Parameters
     ----------
     app : sphinx.application.Sphinx
-        Sphinx application instance containing the all the doc build configuration.
+        Sphinx application instance containing all the doc build configuration.
     exception : Exception
         Exception encountered during the building of the documentation.
 
@@ -699,7 +718,7 @@ def copy_graph_images_to_source_dir(app: sphinx.application.Sphinx):
     Parameters
     ----------
     app : sphinx.application.Sphinx
-        Sphinx application instance containing the all the doc build configuration.
+        Sphinx application instance containing all the doc build configuration.
 
     """
     SOURCE_GRAPHS = pathlib.Path(app.srcdir) / "graph_images_temp"
@@ -731,7 +750,7 @@ def remove_graph_images_from_source_dir(app: sphinx.application.Sphinx, exceptio
     Parameters
     ----------
     app : sphinx.application.Sphinx
-        Sphinx application instance containing the all the doc build configuration.
+        Sphinx application instance containing all the doc build configuration.
     exception : Exception
         Exception encountered during the building of the documentation.
 
@@ -762,7 +781,7 @@ def read_migration_tables(app: sphinx.application.Sphinx):
     Parameters
     ----------
     app : sphinx.application.Sphinx
-        Sphinx application instance containing the all the doc build configuration.
+        Sphinx application instance containing all the doc build configuration.
 
     """
     ROOT_DIR = pathlib.Path(app.srcdir).parent.parent
@@ -815,14 +834,14 @@ def run_autoapi(app: sphinx.application.Sphinx):
     Parameters
     ----------
     app : sphinx.application.Sphinx
-        Sphinx application instance containing the all the doc build configuration.
+        Sphinx application instance containing all the doc build configuration.
 
     """
     logger = logging.getLogger(__name__)
     logger.info("\nWriting reST files for API documentation...", color="green")
 
-    scritps_dir = pathlib.Path(app.srcdir).parent.parent / "scripts"
-    sys.path.append(str(scritps_dir.resolve()))
+    scripts_dir = pathlib.Path(app.srcdir).parent.parent / "scripts"
+    sys.path.append(str(scripts_dir.resolve()))
 
     from autoapi import autodoc_extensions
     autodoc_extensions()
@@ -836,7 +855,7 @@ def setup(app: sphinx.application.Sphinx):
     Parameters
     ----------
     app : sphinx.application.Sphinx
-        Sphinx application instance containing the all the doc build configuration.
+        Sphinx application instance containing all the doc build configuration.
 
     """
     # HACK: rST files are copied to the doc/source directory before the build.

@@ -5,7 +5,6 @@ PerformanceModelOverride
 
    IntEnum
 
-
 .. py:currentmodule:: PerformanceModelOverride
 
 Overview

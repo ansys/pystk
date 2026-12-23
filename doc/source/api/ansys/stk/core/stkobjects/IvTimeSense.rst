@@ -5,7 +5,6 @@ IvTimeSense
 
    IntEnum
 
-
 .. py:currentmodule:: IvTimeSense
 
 Overview

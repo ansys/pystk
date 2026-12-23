@@ -5,7 +5,6 @@ VehicleGraphics3DDropLineType
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleGraphics3DDropLineType
 
 Overview

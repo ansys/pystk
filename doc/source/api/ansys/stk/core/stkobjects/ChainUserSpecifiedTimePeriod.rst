@@ -24,7 +24,6 @@ Overview
               - Allow configuring the time interval.
 
 
-
 Import detail
 -------------
 

@@ -5,7 +5,6 @@ GravParameterSource
 
    IntEnum
 
-
 .. py:currentmodule:: GravParameterSource
 
 Overview
@@ -22,7 +21,7 @@ Overview
             * - :py:attr:`~CENTRAL_BODY_FILE`
               - The Cb file provided with STK; uses the default, body centered gravity source for the central body.
 
-            * - :py:attr:`~DESIGN_EXPLORER_OPTIMIZER_FILE`
+            * - :py:attr:`~DE_FILE`
               - A DE file; body centered for the inner planets and barycentered for the outer planets.
 
             * - :py:attr:`~USER`

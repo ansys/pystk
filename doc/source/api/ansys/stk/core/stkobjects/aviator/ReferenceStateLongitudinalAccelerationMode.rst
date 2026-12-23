@@ -5,7 +5,6 @@ ReferenceStateLongitudinalAccelerationMode
 
    IntEnum
 
-
 .. py:currentmodule:: ReferenceStateLongitudinalAccelerationMode
 
 Overview

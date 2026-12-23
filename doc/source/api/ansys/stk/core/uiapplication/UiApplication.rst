@@ -87,7 +87,6 @@ Overview
               - Return a collection of windows.
 
 
-
 Examples
 --------
 
@@ -218,7 +217,6 @@ Property detail
 
     Return a collection of windows.
 
-
 Method detail
 -------------
 
@@ -271,8 +269,6 @@ Method detail
     :Returns:
 
         :obj:`~str`
-
-
 
 .. py:method:: file_open_dialog(self, default_ext: str, filter: str, initial_dir: str) -> str
     :canonical: ansys.stk.core.uiapplication.UiApplication.file_open_dialog
@@ -330,11 +326,6 @@ Method detail
 
         :obj:`~str`
 
-
-
-
-
-
 .. py:method:: load_personality(self, pers_name: str) -> None
     :canonical: ansys.stk.core.uiapplication.UiApplication.load_personality
 
@@ -348,7 +339,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: log_message(self, msg_type: ApplicationLogMessageType, msg: str) -> None
     :canonical: ansys.stk.core.uiapplication.UiApplication.log_message
@@ -366,9 +356,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
 .. py:method:: open_log_file(self, log_file_name: str, log_file_mode: ApplicationOpenLogFileMode) -> bool
     :canonical: ansys.stk.core.uiapplication.UiApplication.open_log_file
 
@@ -385,12 +372,6 @@ Method detail
 
         :obj:`~bool`
 
-
-
-
-
-
-
 .. py:method:: quit(self) -> None
     :canonical: ansys.stk.core.uiapplication.UiApplication.quit
 
@@ -399,15 +380,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
-
 
 

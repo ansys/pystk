@@ -26,7 +26,6 @@ Overview
               - Get the trajectory tick marks.
 
 
-
 Import detail
 -------------
 

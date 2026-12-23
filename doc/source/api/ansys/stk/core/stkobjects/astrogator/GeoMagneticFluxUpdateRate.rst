@@ -5,7 +5,6 @@ GeoMagneticFluxUpdateRate
 
    IntEnum
 
-
 .. py:currentmodule:: GeoMagneticFluxUpdateRate
 
 Overview

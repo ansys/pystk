@@ -24,7 +24,6 @@ Overview
               - Get the volume level value.
 
 
-
 Import detail
 -------------
 

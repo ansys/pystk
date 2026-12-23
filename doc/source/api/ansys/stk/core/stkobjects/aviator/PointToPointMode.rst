@@ -5,7 +5,6 @@ PointToPointMode
 
    IntEnum
 
-
 .. py:currentmodule:: PointToPointMode
 
 Overview

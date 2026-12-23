@@ -5,7 +5,6 @@ ControlRepeatingGroundTrackErr
 
    IntEnum
 
-
 .. py:currentmodule:: ControlRepeatingGroundTrackErr
 
 Overview

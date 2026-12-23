@@ -31,7 +31,6 @@ Overview
               - Path and file name of articulation file.
 
 
-
 Import detail
 -------------
 
@@ -49,11 +48,8 @@ Property detail
 
     Path and file name of articulation file.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: reload(self) -> None
     :canonical: ansys.stk.core.stkobjects.Graphics3DArticulationFile.reload
@@ -63,4 +59,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

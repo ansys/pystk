@@ -5,7 +5,6 @@ CoverageBounds
 
    IntEnum
 
-
 .. py:currentmodule:: CoverageBounds
 
 Overview

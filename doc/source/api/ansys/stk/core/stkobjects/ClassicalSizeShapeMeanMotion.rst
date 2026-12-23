@@ -26,7 +26,6 @@ Overview
               - Identifies the number of orbits per day (86400 sec/period), based on assumed two-body motion. Uses AngleRate Dimension.
 
 
-
 Import detail
 -------------
 

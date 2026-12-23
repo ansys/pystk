@@ -28,7 +28,6 @@ Overview
               - Control pattern subsampling.
 
 
-
 Import detail
 -------------
 

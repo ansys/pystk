@@ -39,8 +39,6 @@ Import detail
 
     from ansys.stk.core.stkobjects import DisplayTimesTimeComponent
 
-
-
 Method detail
 -------------
 
@@ -98,4 +96,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

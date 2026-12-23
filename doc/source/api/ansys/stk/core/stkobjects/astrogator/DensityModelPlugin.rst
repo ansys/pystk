@@ -56,7 +56,7 @@ Overview
               - Average solar Flux (M10). Dimensionless.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.DensityModelPlugin.n_plate_definition_file`
               - Drag N-Plate definition file.
-            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.DensityModelPlugin.plugin_config`
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.DensityModelPlugin.plugin_configuration`
               - Get the properties of the selected plugin.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.DensityModelPlugin.plugin_identifier`
               - Get or set the plugin name.
@@ -76,7 +76,6 @@ Overview
               - Solar Flux (Y10). Dimensionless.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.DensityModelPlugin.y10_avg`
               - Average solar Flux (Y10). Dimensionless.
-
 
 
 Import detail
@@ -198,8 +197,8 @@ Property detail
 
     Drag N-Plate definition file.
 
-.. py:property:: plugin_config
-    :canonical: ansys.stk.core.stkobjects.astrogator.DensityModelPlugin.plugin_config
+.. py:property:: plugin_configuration
+    :canonical: ansys.stk.core.stkobjects.astrogator.DensityModelPlugin.plugin_configuration
     :type: PluginProperties
 
     Get the properties of the selected plugin.

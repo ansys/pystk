@@ -5,7 +5,6 @@ BasicManeuverStrategy
 
    IntEnum
 
-
 .. py:currentmodule:: BasicManeuverStrategy
 
 Overview

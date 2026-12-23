@@ -28,7 +28,6 @@ Overview
               - Get or set the ripple.
 
 
-
 Import detail
 -------------
 

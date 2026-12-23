@@ -5,7 +5,6 @@ ErrorCodes
 
    IntEnum
 
-
 .. py:currentmodule:: ErrorCodes
 
 Overview

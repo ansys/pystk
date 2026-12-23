@@ -28,7 +28,6 @@ Overview
               - Orbit resolution defined in terms of the ephemeris step. Uses Time Dimension.
 
 
-
 Examples
 --------
 

@@ -24,7 +24,6 @@ Overview
               - Name of the user variable.
 
 
-
 Import detail
 -------------
 

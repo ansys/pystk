@@ -5,7 +5,6 @@ MarkerShape3d
 
    IntEnum
 
-
 .. py:currentmodule:: MarkerShape3d
 
 Overview

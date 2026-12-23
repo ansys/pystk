@@ -5,7 +5,6 @@ RunwayHighLowEnd
 
    IntEnum
 
-
 .. py:currentmodule:: RunwayHighLowEnd
 
 Overview

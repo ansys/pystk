@@ -28,7 +28,6 @@ Overview
               - Choose the point height's reference. Available options are central body ellipsoid (WSG84), terrain or Mean Sea Level.
 
 
-
 Import detail
 -------------
 

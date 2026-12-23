@@ -5,7 +5,6 @@ CloudsAndFogFadingLossModelType
 
    IntEnum
 
-
 .. py:currentmodule:: CloudsAndFogFadingLossModelType
 
 Overview

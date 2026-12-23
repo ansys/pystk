@@ -5,7 +5,6 @@ ExportToolTimePeriodType
 
    IntEnum
 
-
 .. py:currentmodule:: ExportToolTimePeriodType
 
 Overview

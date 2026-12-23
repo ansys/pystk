@@ -24,7 +24,6 @@ Overview
               - Get the sensor's orientation properties.
 
 
-
 Examples
 --------
 

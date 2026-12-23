@@ -24,7 +24,6 @@ Overview
               - Opt whether to display the legend on the 2D map.
 
 
-
 Import detail
 -------------
 

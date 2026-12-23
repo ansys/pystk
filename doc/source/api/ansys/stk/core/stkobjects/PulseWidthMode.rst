@@ -5,7 +5,6 @@ PulseWidthMode
 
    IntEnum
 
-
 .. py:currentmodule:: PulseWidthMode
 
 Overview

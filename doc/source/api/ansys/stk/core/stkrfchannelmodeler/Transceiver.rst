@@ -30,7 +30,6 @@ Overview
               - Get or set the transceiver's parent object path.
 
 
-
 Import detail
 -------------
 

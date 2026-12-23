@@ -5,7 +5,6 @@ EulerDirectionSequence
 
    IntEnum
 
-
 .. py:currentmodule:: EulerDirectionSequence
 
 Overview

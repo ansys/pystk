@@ -5,7 +5,6 @@ VehicleSpaceEnvironmentMaterial
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleSpaceEnvironmentMaterial
 
 Overview

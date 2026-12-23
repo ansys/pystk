@@ -26,7 +26,6 @@ Overview
               - Return the type name.
 
 
-
 Import detail
 -------------
 

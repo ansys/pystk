@@ -3,7 +3,7 @@ AccessConstraintCondition
 
 .. py:class:: ansys.stk.core.stkobjects.AccessConstraintCondition
 
-   Bases: :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`
+   Bases: :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`, :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint2`
 
    Class defining access constraints in terms of lighting conditions.
 
@@ -22,7 +22,6 @@ Overview
 
             * - :py:attr:`~ansys.stk.core.stkobjects.AccessConstraintCondition.condition`
               - Condition uses the ConstraintLighting enum.
-
 
 
 Import detail

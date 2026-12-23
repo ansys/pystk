@@ -32,6 +32,8 @@ Overview
               - Include all chain connection access pairs when computing sample times for strand analytics.
             * - :py:attr:`~ansys.stk.core.stkobjects.ChainStrandAnalysisOpts.link_comparison_type`
               - Strand analysis comparison type (min, max or sum) used when comparing connections of a strand when computing an overall value of the metric for a strand.
+            * - :py:attr:`~ansys.stk.core.stkobjects.ChainStrandAnalysisOpts.network_throughput_type`
+              - Strand analysis network throughput type.
             * - :py:attr:`~ansys.stk.core.stkobjects.ChainStrandAnalysisOpts.num_strands_to_store`
               - Maximum number of objects in all strands for the Chain.
             * - :py:attr:`~ansys.stk.core.stkobjects.ChainStrandAnalysisOpts.sampling_time_step`
@@ -40,7 +42,6 @@ Overview
               - Strand analysis comparison type (min or max) used when comparing strands.
             * - :py:attr:`~ansys.stk.core.stkobjects.ChainStrandAnalysisOpts.type`
               - Strand analysis type.
-
 
 
 Import detail
@@ -95,6 +96,12 @@ Property detail
     :type: ChainOptimalStrandLinkCompareType
 
     Strand analysis comparison type (min, max or sum) used when comparing connections of a strand when computing an overall value of the metric for a strand.
+
+.. py:property:: network_throughput_type
+    :canonical: ansys.stk.core.stkobjects.ChainStrandAnalysisOpts.network_throughput_type
+    :type: ChainNetworkThroughputType
+
+    Strand analysis network throughput type.
 
 .. py:property:: num_strands_to_store
     :canonical: ansys.stk.core.stkobjects.ChainStrandAnalysisOpts.num_strands_to_store

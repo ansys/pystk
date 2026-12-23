@@ -49,7 +49,6 @@ Overview
               - Get an array of supported model names.
 
 
-
 Import detail
 -------------
 
@@ -121,25 +120,8 @@ Property detail
 
     Get an array of supported model names.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_probability_of_detection(self, name: str) -> None
     :canonical: ansys.stk.core.stkobjects.RadarMultifunctionDetectionProcessing.set_probability_of_detection

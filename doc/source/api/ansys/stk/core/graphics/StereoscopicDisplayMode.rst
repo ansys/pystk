@@ -5,7 +5,6 @@ StereoscopicDisplayMode
 
    IntEnum
 
-
 .. py:currentmodule:: StereoscopicDisplayMode
 
 Overview

@@ -5,7 +5,6 @@ GravitationalParameterSource
 
    IntEnum
 
-
 .. py:currentmodule:: GravitationalParameterSource
 
 Overview
@@ -25,7 +24,7 @@ Overview
             * - :py:attr:`~CENTRAL_BODY_FILE_SYSTEM`
               - Cb File -  System.
 
-            * - :py:attr:`~DESIGN_EXPLORER_OPTIMIZER_FILE`
+            * - :py:attr:`~DE_FILE`
               - DE File.
 
             * - :py:attr:`~GRAVITY_FILE`

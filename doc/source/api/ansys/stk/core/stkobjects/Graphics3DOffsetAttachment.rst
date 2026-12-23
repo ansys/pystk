@@ -26,7 +26,6 @@ Overview
               - Opt whether to attach the line to a specific point on the object. Otherwise, the line is attached to the center of the object.
 
 
-
 Import detail
 -------------
 

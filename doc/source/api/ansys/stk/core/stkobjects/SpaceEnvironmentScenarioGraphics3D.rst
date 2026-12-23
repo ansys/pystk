@@ -22,7 +22,6 @@ Overview
               - 3D Graphics settings for the Geomagnetic field.
 
 
-
 Import detail
 -------------
 

@@ -39,7 +39,6 @@ Overview
               - Get or set the area of the lifting surface of the missile.
 
 
-
 Import detail
 -------------
 
@@ -75,14 +74,8 @@ Property detail
 
     Get or set the area of the lifting surface of the missile.
 
-
 Method detail
 -------------
-
-
-
-
-
 
 .. py:method:: reload(self) -> str
     :canonical: ansys.stk.core.stkobjects.aviator.MissileExternalAerodynamic.reload
@@ -106,4 +99,5 @@ Method detail
     :Returns:
 
         :obj:`~str`
+
 

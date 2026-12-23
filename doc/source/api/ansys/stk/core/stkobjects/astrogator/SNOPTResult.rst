@@ -3,7 +3,7 @@ SNOPTResult
 
 .. py:class:: ansys.stk.core.stkobjects.astrogator.SNOPTResult
 
-   Properties for objecvtive and constraints of a SNOPT profile.
+   Properties for objective and constraints of a SNOPT profile.
 
 .. py:currentmodule:: SNOPTResult
 
@@ -40,7 +40,6 @@ Overview
               - If true, allows display of values in another unit.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.SNOPTResult.weight`
               - Get or set the factor by which the constraint error is to be multiplied.
-
 
 
 Import detail

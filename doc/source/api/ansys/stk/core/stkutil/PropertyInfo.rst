@@ -43,7 +43,6 @@ Overview
               - Get the type of property.
 
 
-
 Import detail
 -------------
 
@@ -91,7 +90,6 @@ Property detail
 
     Get the type of property.
 
-
 Method detail
 -------------
 
@@ -103,12 +101,6 @@ Method detail
     :Returns:
 
         :obj:`~typing.Any`
-
-
-
-
-
-
 
 .. py:method:: set_value(self, property_info: typing.Any) -> None
     :canonical: ansys.stk.core.stkutil.PropertyInfo.set_value
@@ -123,4 +115,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

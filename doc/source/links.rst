@@ -5,7 +5,7 @@
 .. _PySTK pull requests: https://github.com/ansys/pystk/pulls
 .. _PySTK discussions: https://github.com/ansys/pystk/discussions
 .. _PySTK labels: https://github.com/ansys/pystk/labels
-.. _docker/ directory: https://github.com/ansys/pystk/tree/docker/
+.. _docker/ directory: https://github.com/ansys/pystk/tree/main/docker/
 .. _code snippet directory: https://github.com/ansys/pystk/tree/main/tests/doc_snippets_tests
 .. _create and load scenarios example: https://github.com/ansys/pystk/blob/main/examples/create-load-scenarios.py
 .. _results and graphs example: https://github.com/ansys/pystk/blob/main/examples/results-graphs.py
@@ -37,6 +37,9 @@
 .. _myst-parser: https://myst-parser.readthedocs.io/en/latest/
 .. _jupytext: https://jupytext.readthedocs.io/en/latest/
 .. _pytest: https://docs.pytest.org/en/stable/
+.. _uv: https://docs.astral.sh/uv/
+.. _fluxbox: http://fluxbox.org/
+.. _noVNC: https://novnc.com/info.html
 
 .. Docker links
 
@@ -57,3 +60,5 @@
 .. _Contributor Covenant Code of Conduct: https://www.contributor-covenant.org/version/2/1/code_of_conduct/
 .. _git: https://git-scm.com/
 .. _IntelliSense: https://code.visualstudio.com/docs/editing/intellisense
+.. _PyAnsys branch naming conventions: https://dev.docs.pyansys.com/how-to/contributing.html#branch-naming
+.. _PyAnsys documentation style: https://dev.docs.pyansys.com/doc-style/index.html#documentation-style

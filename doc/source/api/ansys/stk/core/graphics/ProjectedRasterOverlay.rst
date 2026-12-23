@@ -60,7 +60,6 @@ Overview
               - Get or set whether transparent color should be used.
 
 
-
 Import detail
 -------------
 

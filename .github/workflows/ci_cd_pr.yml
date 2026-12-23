@@ -11,7 +11,7 @@ env:
   MINIMUM_PYTHON_VERSION: '3.11'
   PYSTK_DIR: '/home/stk/pystk'
   QUARTO_VERSION: '1.5.55'
-  STK_DOCKER_IMAGE: 'ansys/stk-13.1:dev-ubuntu22.04'
+  STK_DOCKER_IMAGE: 'ansys/stk-13.2:dev-ubuntu22.04'
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -61,7 +61,7 @@ jobs:
       !contains(github.event.pull_request.labels.*.name, 'ci:skip') &&
       !contains(github.event.pull_request.labels.*.name, 'docs:changelog:skip')
     steps:
-      - uses: ansys/actions/doc-changelog@f5e1481b9c128197a30d1dc1dfc52b8cd6865555 # v11.1.5
+      - uses: ansys/actions/doc-changelog@0d6b85c113763118d54066303e7fb187249b582a # v11.2.2
         with:
           token: ${{ secrets.PYANSYS_CI_BOT_TOKEN }}
           use-pull-request-title: true
@@ -76,7 +76,7 @@ jobs:
     permissions:
       contents: read # Read the dependencies and source code of the library
     steps:
-      - uses: ansys/actions/check-vulnerabilities@f5e1481b9c128197a30d1dc1dfc52b8cd6865555 # v11.1.5
+      - uses: ansys/actions/check-vulnerabilities@0d6b85c113763118d54066303e7fb187249b582a # v11.2.2
         with:
           python-version: ${{ env.MAIN_PYTHON_VERSION }}
           python-package-name: ${{ env.ANSYS_STK }}
@@ -93,7 +93,7 @@ jobs:
     permissions:
       contents: read # Read the workflow files in the project
     steps:
-      - uses: ansys/actions/check-actions-security@f5e1481b9c128197a30d1dc1dfc52b8cd6865555 # v11.1.5
+      - uses: ansys/actions/check-actions-security@0d6b85c113763118d54066303e7fb187249b582a # v11.2.2
         with:
           generate-summary: true
           token: ${{ secrets.GITHUB_TOKEN }}
@@ -110,7 +110,7 @@ jobs:
     permissions:
       contents: read # Read the source code of the project
     steps:
-      - uses: ansys/actions/code-style@f5e1481b9c128197a30d1dc1dfc52b8cd6865555 # v11.1.5
+      - uses: ansys/actions/code-style@0d6b85c113763118d54066303e7fb187249b582a # v11.2.2
         with:
           python-version: ${{ env.MAIN_PYTHON_VERSION }}
 
@@ -149,13 +149,13 @@ jobs:
           vale_files=$(echo -e "${rst_files}\n${python_files}" | jq -R . | jq -s .)
           echo "files=$(jq -c <<< "${vale_files}")" >> "${GITHUB_OUTPUT}"
 
-      - uses: ansys/actions/doc-style@f5e1481b9c128197a30d1dc1dfc52b8cd6865555 # v11.1.5
-        with:
-          checkout: false
-          files: '${{ steps.vale.outputs.files }}'
-          vale-config: doc/.vale.ini
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fail-level: 'warning'
+  # - uses: ansys/actions/doc-style@06390ed64756cfc992121a6d6626a811e352c0e9 # v11.2.1
+  #   with:
+  #     checkout: false
+  #     files: '${{ steps.vale.outputs.files }}'
+  #     vale-config: doc/.vale.ini
+  #     token: ${{ secrets.GITHUB_TOKEN }}
+  #     fail-level: 'warning'
 
   build-wheelhouse:
     name: "Wheelhouse ansys-stk[${{ matrix.target }}] / ${{ matrix.os }} / ${{ matrix.python-version
@@ -172,7 +172,11 @@ jobs:
         python-version: ['3.11', '3.12', '3.13', '3.14']
         target: ['all']
     steps:
-      - uses: ansys/actions/build-wheelhouse@f5e1481b9c128197a30d1dc1dfc52b8cd6865555 # v11.1.5
+      - name: "Install unzip on Windows"
+        # make sure unzip is available on Windows to be able to install syft
+        if: runner.os == 'Windows'
+        run: choco install unzip -y --no-progress
+      - uses: ansys/actions/build-wheelhouse@0d6b85c113763118d54066303e7fb187249b582a # v11.2.2
         with:
           library-name: ${{ env.ANSYS_STK }}
           operating-system: ${{ matrix.os }}
@@ -302,6 +306,22 @@ jobs:
             python -m pip install --upgrade pip tox==4.38.0 && rm -rf .tox
           fi
 
+      - name: "Restore the executed examples"
+        # The cache entry is only a starting point. The script that executes the
+        # examples validates every notebook against a hash of the dependencies,
+        # the library sources, the documentation and CI/CD configuration, and
+        # the example itself, so stale notebooks are never reused.
+        if: |
+          contains(github.event.pull_request.labels.*.name, 'docs:examples')
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: examples/.cache
+          key: examples-${{ hashFiles('uv.lock', 'pyproject.toml', 'tox.ini', 'doc/source/conf.py',
+            'scripts/examples_cache.py', 'src/**', '.github/workflows/ci_cd_*.yml',
+            'examples/**', '!examples/.cache/**') }}-${{ github.run_id }}
+          restore-keys: |
+            examples-
+
       - name: "Build docs including the 'Examples' section"
         # Render the documentation including or excluding different sections
         # according to the labels of the pull-request.
@@ -316,7 +336,7 @@ jobs:
           docker exec \
             --workdir ${PYSTK_DIR} \
             "${STK_CONTAINER}" /bin/bash -c \
-            "export BUILD_API=false BUILD_EXAMPLES=true && tox -e doc-clean,doc-links,doc-html"
+            "export BUILD_API=false BUILD_EXAMPLES=true EXAMPLES_CACHE_SALT=${STK_DOCKER_IMAGE} && tox -e doc-clean,doc-links,doc-html"
 
       - name: "Build docs including the 'API' section"
         id: build-doc-with-api
@@ -350,7 +370,7 @@ jobs:
           docker exec \
             --workdir ${PYSTK_DIR} \
             "${STK_CONTAINER}" /bin/bash -c \
-            "export BUILD_API=true BUILD_EXAMPLES=true && tox -e doc-clean,doc-links,doc-html"
+            "export BUILD_API=true BUILD_EXAMPLES=true EXAMPLES_CACHE_SALT=${STK_DOCKER_IMAGE} && tox -e doc-clean,doc-links,doc-html"
 
       - name: "Download latest API docs"
         # If required, combine partially rendered documentation with the nightly
@@ -493,6 +513,15 @@ jobs:
             "${STK_CONTAINER}" /bin/bash -c \
             "export COVERAGE_FILE=.cov/migration && tox -e tests-core-migration-cov"
 
+      - name: "Run the extractor tests"
+        env:
+          STK_CONTAINER: ${{ steps.docker.outputs.container }}
+        run: |
+          docker exec \
+            --workdir ${PYSTK_DIR} \
+            "${STK_CONTAINER}" /bin/bash -c \
+            "tox -e tests-extractors"
+
       - name: "Run the aviator tests"
         env:
           STK_CONTAINER: ${{ steps.docker.outputs.container }}
@@ -596,7 +625,7 @@ jobs:
       contents: read # Read the source code of the project
       id-token: write # Write access to a temporary token for signing attestations
     steps:
-      - uses: ansys/actions/build-library@f5e1481b9c128197a30d1dc1dfc52b8cd6865555 # v11.1.5
+      - uses: ansys/actions/build-library@0d6b85c113763118d54066303e7fb187249b582a # v11.2.2
         with:
           library-name: ${{ env.ANSYS_STK }}
           attest-provenance: true

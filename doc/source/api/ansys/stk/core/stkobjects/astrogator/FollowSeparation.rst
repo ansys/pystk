@@ -5,7 +5,6 @@ FollowSeparation
 
    IntEnum
 
-
 .. py:currentmodule:: FollowSeparation
 
 Overview

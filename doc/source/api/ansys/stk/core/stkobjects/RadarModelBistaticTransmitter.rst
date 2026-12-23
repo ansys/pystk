@@ -30,7 +30,6 @@ Overview
               - Get the radar transmitter.
 
 
-
 Import detail
 -------------
 

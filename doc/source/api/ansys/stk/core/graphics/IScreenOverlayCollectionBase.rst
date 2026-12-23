@@ -72,7 +72,6 @@ Property detail
 
     Get a value indicating whether the collection is read-only.
 
-
 Method detail
 -------------
 
@@ -112,8 +111,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
 
 .. py:method:: item(self, index: int) -> IScreenOverlay
     :canonical: ansys.stk.core.graphics.IScreenOverlayCollectionBase.item

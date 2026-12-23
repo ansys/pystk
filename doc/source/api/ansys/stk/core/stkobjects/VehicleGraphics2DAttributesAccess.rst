@@ -28,7 +28,6 @@ Overview
               - Return the collection of gfx attributes used when there is no access.
 
 
-
 Import detail
 -------------
 

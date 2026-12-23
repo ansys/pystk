@@ -5,7 +5,6 @@ ScenarioTimeStepType
 
    IntEnum
 
-
 .. py:currentmodule:: ScenarioTimeStepType
 
 Overview

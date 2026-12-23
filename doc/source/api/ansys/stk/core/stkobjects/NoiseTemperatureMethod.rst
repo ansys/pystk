@@ -5,7 +5,6 @@ NoiseTemperatureMethod
 
    IntEnum
 
-
 .. py:currentmodule:: NoiseTemperatureMethod
 
 Overview

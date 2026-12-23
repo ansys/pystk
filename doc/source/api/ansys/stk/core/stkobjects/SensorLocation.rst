@@ -5,7 +5,6 @@ SensorLocation
 
    IntEnum
 
-
 .. py:currentmodule:: SensorLocation
 
 Overview

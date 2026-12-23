@@ -47,7 +47,6 @@ Overview
               - Offset in the Z direction. Uses Distance Dimension.
 
 
-
 Import detail
 -------------
 
@@ -107,16 +106,8 @@ Property detail
 
     Offset in the Z direction. Uses Distance Dimension.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
 
 .. py:method:: get_axis_offset_value(self, offset_type: AxisOffset) -> float
     :canonical: ansys.stk.core.stkobjects.SensorGraphics3DOffset.get_axis_offset_value
@@ -131,8 +122,6 @@ Method detail
     :Returns:
 
         :obj:`~float`
-
-
 
 .. py:method:: set_axis_offset_value(self, offset_type: AxisOffset, axis_offset_value: float) -> None
     :canonical: ansys.stk.core.stkobjects.SensorGraphics3DOffset.set_axis_offset_value
@@ -149,10 +138,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
 
 

@@ -33,7 +33,6 @@ Overview
               - A total number of elements in the collection.
 
 
-
 Import detail
 -------------
 
@@ -57,10 +56,8 @@ Property detail
 
     A total number of elements in the collection.
 
-
 Method detail
 -------------
-
 
 .. py:method:: item(self, index: int) -> IKmlFeature
     :canonical: ansys.stk.core.graphics.KmlFeatureCollection.item

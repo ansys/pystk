@@ -28,7 +28,6 @@ Overview
               - Get or set the minimum pitch angle of the flight path during enroute segments of the procedure.
 
 
-
 Import detail
 -------------
 

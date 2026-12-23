@@ -28,7 +28,6 @@ Overview
               - Elliptical orbit is fit to the current motion of the reference point according to the selected mean theory.
 
 
-
 Import detail
 -------------
 

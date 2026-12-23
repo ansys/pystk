@@ -32,7 +32,6 @@ Overview
               - Opt whether to use non standard atmosphere conditions.
 
 
-
 Examples
 --------
 

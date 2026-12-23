@@ -45,7 +45,6 @@ Overview
               - The number of steps skipped between accepted samples when FilterType is set to Skip Time Steps.
 
 
-
 Import detail
 -------------
 
@@ -87,13 +86,8 @@ Property detail
 
     The number of steps skipped between accepted samples when FilterType is set to Skip Time Steps.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: get_filter_interval_list_or_interval(self) -> IAnalysisWorkbenchComponent
     :canonical: ansys.stk.core.analysis_workbench.TimeToolTimeArrayFiltered.get_filter_interval_list_or_interval
@@ -103,10 +97,6 @@ Method detail
     :Returns:
 
         :obj:`~IAnalysisWorkbenchComponent`
-
-
-
-
 
 .. py:method:: set_filter_interval(self, intvl: ITimeToolTimeInterval) -> None
     :canonical: ansys.stk.core.analysis_workbench.TimeToolTimeArrayFiltered.set_filter_interval
@@ -135,6 +125,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

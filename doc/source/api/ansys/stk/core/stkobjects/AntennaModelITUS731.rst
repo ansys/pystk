@@ -3,7 +3,7 @@ AntennaModelITUS731
 
 .. py:class:: ansys.stk.core.stkobjects.AntennaModelITUS731
 
-   Bases: :py:class:`~ansys.stk.core.stkobjects.IAntennaModel`, :py:class:`~ansys.stk.core.stkobjects.IComponentInfo`, :py:class:`~ansys.stk.core.stkobjects.ICloneable`
+   Bases: :py:class:`~ansys.stk.core.stkobjects.IAntennaModel`, :py:class:`~ansys.stk.core.stkobjects.IAntennaFarFieldDataPatternSource`, :py:class:`~ansys.stk.core.stkobjects.IComponentInfo`, :py:class:`~ansys.stk.core.stkobjects.ICloneable`
 
    Class defining a ITU-R S731 antenna model.
 
@@ -32,7 +32,6 @@ Overview
               - Get or set the flag indicating that the sidelobe mask level is relative to the mainlobe level.
             * - :py:attr:`~ansys.stk.core.stkobjects.AntennaModelITUS731.use_mainlobe_model`
               - Get or set the option for enabling the mainlobe model.
-
 
 
 Import detail

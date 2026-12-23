@@ -5,7 +5,6 @@ CentralBodyShape
 
    IntEnum
 
-
 .. py:currentmodule:: CentralBodyShape
 
 Overview

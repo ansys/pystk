@@ -5,7 +5,6 @@ StationkeepingStopCondition
 
    IntEnum
 
-
 .. py:currentmodule:: StationkeepingStopCondition
 
 Overview

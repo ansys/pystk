@@ -5,7 +5,6 @@ ConditionCombinedOperationType
 
    IntEnum
 
-
 .. py:currentmodule:: ConditionCombinedOperationType
 
 Overview

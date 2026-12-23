@@ -5,7 +5,6 @@ PropulsionMethod
 
    IntEnum
 
-
 .. py:currentmodule:: PropulsionMethod
 
 Overview

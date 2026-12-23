@@ -32,7 +32,6 @@ Overview
               - Get or set the primitive associated with this instance.
 
 
-
 Import detail
 -------------
 

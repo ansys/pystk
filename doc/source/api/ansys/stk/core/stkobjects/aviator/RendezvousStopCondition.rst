@@ -5,7 +5,6 @@ RendezvousStopCondition
 
    IntEnum
 
-
 .. py:currentmodule:: RendezvousStopCondition
 
 Overview

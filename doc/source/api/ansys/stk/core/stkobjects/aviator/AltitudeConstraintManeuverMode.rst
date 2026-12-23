@@ -5,7 +5,6 @@ AltitudeConstraintManeuverMode
 
    IntEnum
 
-
 .. py:currentmodule:: AltitudeConstraintManeuverMode
 
 Overview

@@ -33,7 +33,6 @@ Overview
               - Number of items in the collection.
 
 
-
 Import detail
 -------------
 
@@ -51,10 +50,8 @@ Property detail
 
     Number of items in the collection.
 
-
 Method detail
 -------------
-
 
 .. py:method:: get_interval(self, index: int) -> typing.Tuple[typing.Any, typing.Any]
     :canonical: ansys.stk.core.stkobjects.TimeIntervalCollectionReadOnly.get_interval
@@ -78,4 +75,5 @@ Method detail
     :Returns:
 
         :obj:`~list`
+
 

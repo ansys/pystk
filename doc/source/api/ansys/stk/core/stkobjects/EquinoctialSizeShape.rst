@@ -5,7 +5,6 @@ EquinoctialSizeShape
 
    IntEnum
 
-
 .. py:currentmodule:: EquinoctialSizeShape
 
 Overview

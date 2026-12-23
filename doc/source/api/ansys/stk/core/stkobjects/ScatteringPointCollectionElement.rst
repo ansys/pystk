@@ -28,7 +28,6 @@ Overview
               - Get the scattering point's scattering model component name.
 
 
-
 Import detail
 -------------
 

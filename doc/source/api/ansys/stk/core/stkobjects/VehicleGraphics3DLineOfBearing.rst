@@ -38,7 +38,6 @@ Overview
               - Specify the longitude for the origin of the line of bearing. Uses Angle Dimension.
 
 
-
 Import detail
 -------------
 

@@ -32,11 +32,10 @@ Overview
               - The maximum viewing distance at which a point representing the object is visible. Uses Distance Dimension.
 
 
-
 Examples
 --------
 
-Modify the Detail Thresholds Levels
+Modify the Detail Threshold Levels
 
 .. code-block:: python
 

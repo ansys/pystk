@@ -49,7 +49,6 @@ Overview
               - A user comment.
 
 
-
 Import detail
 -------------
 
@@ -103,10 +102,8 @@ Property detail
 
     A user comment.
 
-
 Method detail
 -------------
-
 
 .. py:method:: copy(self) -> Thruster
     :canonical: ansys.stk.core.stkobjects.astrogator.Thruster.copy
@@ -145,10 +142,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
 .. py:method:: is_control_parameter_enabled(self, param: ControlThrusters) -> bool
     :canonical: ansys.stk.core.stkobjects.astrogator.Thruster.is_control_parameter_enabled
 
@@ -162,11 +155,5 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
-
-
-
-
 
 

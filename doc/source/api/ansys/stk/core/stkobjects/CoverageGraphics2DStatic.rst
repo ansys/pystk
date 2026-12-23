@@ -34,7 +34,6 @@ Overview
               - Specify whether the boundary of each coverage region displays in the 2D Graphics window.
 
 
-
 Import detail
 -------------
 

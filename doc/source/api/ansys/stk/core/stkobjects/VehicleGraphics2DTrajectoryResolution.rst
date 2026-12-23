@@ -28,7 +28,6 @@ Overview
               - Trajectory resolution in terms of the ephemeris step. Uses Time Dimension.
 
 
-
 Import detail
 -------------
 

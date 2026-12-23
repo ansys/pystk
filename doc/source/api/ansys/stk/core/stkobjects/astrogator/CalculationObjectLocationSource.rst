@@ -5,7 +5,6 @@ CalculationObjectLocationSource
 
    IntEnum
 
-
 .. py:currentmodule:: CalculationObjectLocationSource
 
 Overview

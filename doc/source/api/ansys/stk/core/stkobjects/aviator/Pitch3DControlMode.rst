@@ -5,7 +5,6 @@ Pitch3DControlMode
 
    IntEnum
 
-
 .. py:currentmodule:: Pitch3DControlMode
 
 Overview

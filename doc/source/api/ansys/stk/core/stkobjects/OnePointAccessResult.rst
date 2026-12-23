@@ -26,7 +26,6 @@ Overview
               - Get the time of evaluation of the constraints in a OnePointAccess Compute request.
 
 
-
 Import detail
 -------------
 

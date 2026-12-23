@@ -40,7 +40,6 @@ Overview
               - Get or set the cross-sectional area of the spacecraft assumed perpendicular to the direction of solar radiation, used for solar radiation calculations. Uses SmallArea Dimension.
 
 
-
 Import detail
 -------------
 

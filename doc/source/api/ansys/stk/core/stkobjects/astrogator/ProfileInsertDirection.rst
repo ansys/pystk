@@ -5,7 +5,6 @@ ProfileInsertDirection
 
    IntEnum
 
-
 .. py:currentmodule:: ProfileInsertDirection
 
 Overview

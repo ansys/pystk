@@ -69,7 +69,6 @@ Overview
               - Specify whether to use the name of the satellite (as shown in the Object Browser) as its label.
 
 
-
 Examples
 --------
 
@@ -207,15 +206,8 @@ Property detail
 
     Specify whether to use the name of the satellite (as shown in the Object Browser) as its label.
 
-
 Method detail
 -------------
-
-
-
-
-
-
 
 .. py:method:: is_attributes_type_supported(self, attributes: VehicleGraphics2DAttributeType) -> bool
     :canonical: ansys.stk.core.stkobjects.SatelliteGraphics.is_attributes_type_supported
@@ -231,18 +223,6 @@ Method detail
 
         :obj:`~bool`
 
-
-
-
-
-
-
-
-
-
-
-
-
 .. py:method:: set_attributes_type(self, attributes: VehicleGraphics2DAttributeType) -> None
     :canonical: ansys.stk.core.stkobjects.SatelliteGraphics.set_attributes_type
 
@@ -256,8 +236,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 

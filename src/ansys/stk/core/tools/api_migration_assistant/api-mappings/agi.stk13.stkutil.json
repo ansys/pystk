@@ -1703,6 +1703,11 @@
         },
         {
             "ParentScope": "AgECoordinateSystem",
+            "OldName": "eCoordinateSystemPrincipalAxes440",
+            "NewName": "PRINCIPAL_AXES440"
+        },
+        {
+            "ParentScope": "AgECoordinateSystem",
             "OldName": "eCoordinateSystemEclipticJ2000ICRF",
             "NewName": "ECLIPTIC_J2000ICRF"
         },

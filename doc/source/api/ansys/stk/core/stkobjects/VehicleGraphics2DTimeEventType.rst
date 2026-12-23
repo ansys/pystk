@@ -5,7 +5,6 @@ VehicleGraphics2DTimeEventType
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleGraphics2DTimeEventType
 
 Overview

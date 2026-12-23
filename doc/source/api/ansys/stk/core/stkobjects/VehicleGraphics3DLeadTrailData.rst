@@ -49,7 +49,6 @@ Overview
               - Get display option for the trailing portion of the vehicle's tracks.
 
 
-
 Import detail
 -------------
 
@@ -103,11 +102,8 @@ Property detail
 
     Get display option for the trailing portion of the vehicle's tracks.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: is_data_type_supported(self, data: LeadTrailData) -> bool
     :canonical: ansys.stk.core.stkobjects.VehicleGraphics3DLeadTrailData.is_data_type_supported
@@ -122,8 +118,6 @@ Method detail
     :Returns:
 
         :obj:`~bool`
-
-
 
 .. py:method:: set_lead_data_type(self, lead_data: LeadTrailData) -> None
     :canonical: ansys.stk.core.stkobjects.VehicleGraphics3DLeadTrailData.set_lead_data_type
@@ -161,7 +155,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
 
 

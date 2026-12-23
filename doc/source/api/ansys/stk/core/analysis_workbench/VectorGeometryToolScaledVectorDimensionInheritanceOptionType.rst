@@ -5,7 +5,6 @@ VectorGeometryToolScaledVectorDimensionInheritanceOptionType
 
    IntEnum
 
-
 .. py:currentmodule:: VectorGeometryToolScaledVectorDimensionInheritanceOptionType
 
 Overview

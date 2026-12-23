@@ -5,7 +5,6 @@ UrbanTerrestrialLossModelType
 
    IntEnum
 
-
 .. py:currentmodule:: UrbanTerrestrialLossModelType
 
 Overview

@@ -32,7 +32,6 @@ Overview
               - Get the wind direction.
 
 
-
 Import detail
 -------------
 

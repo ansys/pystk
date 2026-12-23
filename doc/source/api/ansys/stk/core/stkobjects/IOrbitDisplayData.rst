@@ -7,12 +7,12 @@ IOrbitDisplayData
 
 .. py:currentmodule:: IOrbitDisplayData
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects import IOrbitDisplayData
-
 
 

@@ -24,7 +24,6 @@ Overview
               - True if the mass of the spacecraft will be updated on the basis of fuel usage.
 
 
-
 Import detail
 -------------
 

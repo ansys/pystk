@@ -5,7 +5,6 @@ ProjectionHorizontalDatumType
 
    IntEnum
 
-
 .. py:currentmodule:: ProjectionHorizontalDatumType
 
 Overview

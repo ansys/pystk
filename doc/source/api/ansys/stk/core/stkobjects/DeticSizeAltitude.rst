@@ -26,7 +26,6 @@ Overview
               - Rate of change of altitude. Uses Rate Dimension.
 
 
-
 Import detail
 -------------
 

@@ -25,8 +25,9 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkobjects.FigureOfMeritDefinitionScalarCalculation.should_update_accesses`
               - Update Accesses computed outside Coverage.
             * - :py:attr:`~ansys.stk.core.stkobjects.FigureOfMeritDefinitionScalarCalculation.time_step`
-              - Get or set the value to be used during the sampling of the dynamic definition for use in the static definition.
-
+              - Do not use this property, as it is deprecated. The value to be used during the sampling of the dynamic definition for use in the static definition. Value is in seconds.
+            * - :py:attr:`~ansys.stk.core.stkobjects.FigureOfMeritDefinitionScalarCalculation.time_step2`
+              - The value to be used during the sampling of the dynamic definition for use in the static definition. Uses Time Dimension.
 
 
 Import detail
@@ -56,6 +57,12 @@ Property detail
     :canonical: ansys.stk.core.stkobjects.FigureOfMeritDefinitionScalarCalculation.time_step
     :type: float
 
-    Get or set the value to be used during the sampling of the dynamic definition for use in the static definition.
+    Do not use this property, as it is deprecated. The value to be used during the sampling of the dynamic definition for use in the static definition. Value is in seconds.
+
+.. py:property:: time_step2
+    :canonical: ansys.stk.core.stkobjects.FigureOfMeritDefinitionScalarCalculation.time_step2
+    :type: float
+
+    The value to be used during the sampling of the dynamic definition for use in the static definition. Uses Time Dimension.
 
 

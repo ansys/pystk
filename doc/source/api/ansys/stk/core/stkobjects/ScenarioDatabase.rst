@@ -30,7 +30,6 @@ Overview
               - The type of objects in the database.
 
 
-
 Import detail
 -------------
 

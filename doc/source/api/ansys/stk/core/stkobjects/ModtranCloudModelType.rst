@@ -5,7 +5,6 @@ ModtranCloudModelType
 
    IntEnum
 
-
 .. py:currentmodule:: ModtranCloudModelType
 
 Overview

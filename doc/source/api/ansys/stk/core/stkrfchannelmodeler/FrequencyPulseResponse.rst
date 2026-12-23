@@ -28,7 +28,6 @@ Overview
               - Get the pulse count.
 
 
-
 Import detail
 -------------
 

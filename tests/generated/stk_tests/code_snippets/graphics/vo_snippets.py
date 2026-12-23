@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -68,14 +68,16 @@ class VOSnippets(CodeSnippetsTestBase):
         satellite: "Satellite" = clr.CastAs(root.current_scenario.children["Satellite1"], Satellite)
         voElt: "Graphics3DDataDisplayElement" = satellite.graphics_3d.data_display[0]
 
-        root.begin_update()  # Suspend updates
+        try:
+            root.begin_update()  # Suspend updates
 
-        # Put modifications here
-        voElt.show_graphics = True
-        voElt.use_background = True
-        voElt.background_color = Colors.Green
-        voElt.use_background = False
+            # Put modifications here
+            voElt.show_graphics = True
+            voElt.use_background = True
+            voElt.background_color = Colors.Green
+            voElt.use_background = False
 
-        root.end_update()  # Resume updates now
+        finally:
+            root.end_update()  # Resume updates now
 
     # endregion

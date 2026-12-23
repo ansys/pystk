@@ -38,7 +38,6 @@ Overview
               - Get or set the roll rate mode for the aileron roll.
 
 
-
 Import detail
 -------------
 

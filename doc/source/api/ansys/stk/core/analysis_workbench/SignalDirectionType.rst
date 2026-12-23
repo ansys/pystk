@@ -5,7 +5,6 @@ SignalDirectionType
 
    IntEnum
 
-
 .. py:currentmodule:: SignalDirectionType
 
 Overview

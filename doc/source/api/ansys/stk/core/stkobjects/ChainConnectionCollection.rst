@@ -45,7 +45,6 @@ Overview
               - Return the number of elements in the collection.
 
 
-
 Import detail
 -------------
 
@@ -68,7 +67,6 @@ Property detail
     :type: int
 
     Return the number of elements in the collection.
-
 
 Method detail
 -------------
@@ -123,7 +121,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: item(self, index: int) -> ChainConnection
     :canonical: ansys.stk.core.stkobjects.ChainConnectionCollection.item

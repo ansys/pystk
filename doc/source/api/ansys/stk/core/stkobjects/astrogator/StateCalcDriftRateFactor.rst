@@ -26,7 +26,6 @@ Overview
               - Get or set the gravity model used to compute drift rate.
 
 
-
 Import detail
 -------------
 

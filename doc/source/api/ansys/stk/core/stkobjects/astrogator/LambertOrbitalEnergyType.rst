@@ -5,7 +5,6 @@ LambertOrbitalEnergyType
 
    IntEnum
 
-
 .. py:currentmodule:: LambertOrbitalEnergyType
 
 Overview

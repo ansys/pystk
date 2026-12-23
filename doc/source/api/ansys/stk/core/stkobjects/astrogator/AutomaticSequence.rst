@@ -35,7 +35,6 @@ Overview
               - Get or set the user comment.
 
 
-
 Import detail
 -------------
 
@@ -65,7 +64,6 @@ Property detail
 
     Get or set the user comment.
 
-
 Method detail
 -------------
 
@@ -82,9 +80,5 @@ Method detail
     :Returns:
 
         :obj:`~AutomaticSequence`
-
-
-
-
 
 

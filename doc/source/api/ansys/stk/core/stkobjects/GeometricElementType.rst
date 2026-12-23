@@ -5,7 +5,6 @@ GeometricElementType
 
    IntEnum
 
-
 .. py:currentmodule:: GeometricElementType
 
 Overview

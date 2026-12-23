@@ -26,7 +26,6 @@ Overview
               - Cross correlation value. Dimensionless.
 
 
-
 Import detail
 -------------
 

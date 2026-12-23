@@ -67,7 +67,6 @@ Overview
               - Get the option to stop the maneuver if a specified altitude rate is achieved.
 
 
-
 Import detail
 -------------
 
@@ -175,24 +174,8 @@ Property detail
 
     Get the option to stop the maneuver if a specified altitude rate is achieved.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_stop_airspeed(self, enable: bool, airspeed_type: AirspeedType, airspeed: float) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.BasicManeuverStrategyPushPull.set_stop_airspeed
@@ -243,13 +226,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
 
 

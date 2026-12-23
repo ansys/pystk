@@ -45,7 +45,6 @@ Overview
               - Get or set the saturated power.
 
 
-
 Import detail
 -------------
 
@@ -99,19 +98,8 @@ Property detail
 
     Get or set the saturated power.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_polarization_type(self, value: PolarizationType) -> None
     :canonical: ansys.stk.core.stkobjects.ReTransmitterModelComplex.set_polarization_type
@@ -126,4 +114,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

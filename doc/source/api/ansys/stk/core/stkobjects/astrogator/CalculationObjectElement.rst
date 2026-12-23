@@ -5,7 +5,6 @@ CalculationObjectElement
 
    IntEnum
 
-
 .. py:currentmodule:: CalculationObjectElement
 
 Overview

@@ -43,7 +43,6 @@ Overview
               - Get or set the saturated eirp.
 
 
-
 Import detail
 -------------
 
@@ -91,18 +90,8 @@ Property detail
 
     Get or set the saturated eirp.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_polarization_type(self, value: PolarizationType) -> None
     :canonical: ansys.stk.core.stkobjects.ReTransmitterModelSimple.set_polarization_type
@@ -117,4 +106,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

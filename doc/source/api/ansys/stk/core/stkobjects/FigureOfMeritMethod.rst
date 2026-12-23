@@ -5,7 +5,6 @@ FigureOfMeritMethod
 
    IntEnum
 
-
 .. py:currentmodule:: FigureOfMeritMethod
 
 Overview

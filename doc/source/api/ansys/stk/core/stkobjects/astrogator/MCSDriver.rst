@@ -36,8 +36,10 @@ Overview
               - End an individual segment mode run.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.MCSDriver.reset_all_profiles`
               - Reset all active profiles in all target sequences.
-            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.MCSDriver.run_mcs`
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.MCSDriver.run_and_check_mcs`
               - Run the current MCS and returns an error code.
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.MCSDriver.run_mcs`
+              - Do not use this method, as it is deprecated. Use RunAndCheckMCS instead. Runs the current MCS and returns an error code.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.MCSDriver.set_all_profile_modes`
               - Set the mode for all profiles in all target sequences to the value held by the SetAllProfileModesTo property.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.MCSDriver.set_all_sequence_actions`
@@ -63,7 +65,6 @@ Overview
               - The mode setting that will be applied to all profiles in all target sequences in the MCS when the SetAllProfileModes method is invoked.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.MCSDriver.set_all_target_sequence_actions_to`
               - The action setting that will be applied to all target sequences in the MCS when the SetAllSequenceActions method is invoked.
-
 
 
 Examples
@@ -141,7 +142,6 @@ Property detail
 
     The action setting that will be applied to all target sequences in the MCS when the SetAllSequenceActions method is invoked.
 
-
 Method detail
 -------------
 
@@ -195,7 +195,6 @@ Method detail
 
         :obj:`~None`
 
-
 .. py:method:: begin_run(self) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSDriver.begin_run
 
@@ -204,7 +203,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: clear_draw_while_calculating_graphics(self) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSDriver.clear_draw_while_calculating_graphics
@@ -224,9 +222,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
 .. py:method:: reset_all_profiles(self) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSDriver.reset_all_profiles
 
@@ -236,11 +231,19 @@ Method detail
 
         :obj:`~None`
 
+.. py:method:: run_and_check_mcs(self) -> RunCode
+    :canonical: ansys.stk.core.stkobjects.astrogator.MCSDriver.run_and_check_mcs
+
+    Run the current MCS and returns an error code.
+
+    :Returns:
+
+        :obj:`~RunCode`
 
 .. py:method:: run_mcs(self) -> RunCode
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSDriver.run_mcs
 
-    Run the current MCS and returns an error code.
+    Do not use this method, as it is deprecated. Use RunAndCheckMCS instead. Runs the current MCS and returns an error code.
 
     :Returns:
 
@@ -255,8 +258,6 @@ Method detail
 
         :obj:`~None`
 
-
-
 .. py:method:: set_all_sequence_actions(self) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.MCSDriver.set_all_sequence_actions
 
@@ -265,6 +266,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

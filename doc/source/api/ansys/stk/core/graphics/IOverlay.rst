@@ -358,16 +358,8 @@ Property detail
 
     Get or set the unit of the y property.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
 
 .. py:method:: bring_to_front(self) -> None
     :canonical: ansys.stk.core.graphics.IOverlay.bring_to_front
@@ -377,13 +369,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
 
 .. py:method:: control_to_overlay(self, x: float, y: float) -> list
     :canonical: ansys.stk.core.graphics.IOverlay.control_to_overlay
@@ -401,24 +386,6 @@ Method detail
 
         :obj:`~list`
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 .. py:method:: overlay_to_control(self, x: float, y: float) -> list
     :canonical: ansys.stk.core.graphics.IOverlay.overlay_to_control
 
@@ -435,24 +402,6 @@ Method detail
 
         :obj:`~list`
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 .. py:method:: send_to_back(self) -> None
     :canonical: ansys.stk.core.graphics.IOverlay.send_to_back
 
@@ -461,26 +410,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 

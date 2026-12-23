@@ -26,7 +26,6 @@ Overview
               - A value which can be in any STK supported unit available for selected dimension.
 
 
-
 Import detail
 -------------
 

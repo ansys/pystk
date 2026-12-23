@@ -5,7 +5,6 @@ ClosureMode
 
    IntEnum
 
-
 .. py:currentmodule:: ClosureMode
 
 Overview

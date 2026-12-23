@@ -5,7 +5,6 @@ VehicleInterpolationMethod
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleInterpolationMethod
 
 Overview

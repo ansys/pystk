@@ -21,14 +21,13 @@ Overview
             * - :py:attr:`~ansys.stk.core.graphics.IPathPrimitiveUpdatePolicy.update`
               - Update the pathPrimitive at the specified date.
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.graphics import IPathPrimitiveUpdatePolicy
-
-
 
 Method detail
 -------------
@@ -48,4 +47,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

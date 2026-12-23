@@ -35,7 +35,6 @@ Overview
               - Return the size of the collection.
 
 
-
 Import detail
 -------------
 
@@ -59,10 +58,8 @@ Property detail
 
     Return the size of the collection.
 
-
 Method detail
 -------------
-
 
 .. py:method:: get_control_by_paths(self, object_path: str, control_path: str) -> BisectionControl
     :canonical: ansys.stk.core.stkobjects.astrogator.BisectionControlCollection.get_control_by_paths

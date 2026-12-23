@@ -5,7 +5,6 @@ ChainConstellationConstraintsMode
 
    IntEnum
 
-
 .. py:currentmodule:: ChainConstellationConstraintsMode
 
 Overview

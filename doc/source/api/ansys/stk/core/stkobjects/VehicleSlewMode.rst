@@ -5,7 +5,6 @@ VehicleSlewMode
 
    IntEnum
 
-
 .. py:currentmodule:: VehicleSlewMode
 
 Overview

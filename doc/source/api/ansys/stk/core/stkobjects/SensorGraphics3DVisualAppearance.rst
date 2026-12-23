@@ -5,7 +5,6 @@ SensorGraphics3DVisualAppearance
 
    IntEnum
 
-
 .. py:currentmodule:: SensorGraphics3DVisualAppearance
 
 Overview

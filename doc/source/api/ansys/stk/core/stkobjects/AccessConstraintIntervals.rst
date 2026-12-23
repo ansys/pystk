@@ -3,7 +3,7 @@ AccessConstraintIntervals
 
 .. py:class:: ansys.stk.core.stkobjects.AccessConstraintIntervals
 
-   Bases: :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`
+   Bases: :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint`, :py:class:`~ansys.stk.core.stkobjects.IAccessConstraint2`
 
    Class defining the Intervals constraint.
 
@@ -26,7 +26,6 @@ Overview
               - Name of file containing the intervals data.
             * - :py:attr:`~ansys.stk.core.stkobjects.AccessConstraintIntervals.intervals`
               - Get the collection of intervals.
-
 
 
 Import detail

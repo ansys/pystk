@@ -5,7 +5,6 @@ IntervalDurationType
 
    IntEnum
 
-
 .. py:currentmodule:: IntervalDurationType
 
 Overview

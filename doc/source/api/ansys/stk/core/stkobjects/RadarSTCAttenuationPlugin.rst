@@ -26,7 +26,6 @@ Overview
               - Get the raw plugin IUnknown interface.
 
 
-
 Import detail
 -------------
 

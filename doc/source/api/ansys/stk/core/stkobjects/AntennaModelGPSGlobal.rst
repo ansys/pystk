@@ -3,7 +3,7 @@ AntennaModelGPSGlobal
 
 .. py:class:: ansys.stk.core.stkobjects.AntennaModelGPSGlobal
 
-   Bases: :py:class:`~ansys.stk.core.stkobjects.IAntennaModel`, :py:class:`~ansys.stk.core.stkobjects.IComponentInfo`, :py:class:`~ansys.stk.core.stkobjects.ICloneable`
+   Bases: :py:class:`~ansys.stk.core.stkobjects.IAntennaModel`, :py:class:`~ansys.stk.core.stkobjects.IAntennaFarFieldDataPatternSource`, :py:class:`~ansys.stk.core.stkobjects.IComponentInfo`, :py:class:`~ansys.stk.core.stkobjects.ICloneable`
 
    Class defining a GPS global antenna model.
 
@@ -30,7 +30,6 @@ Overview
               - Get the maximum gain.
             * - :py:attr:`~ansys.stk.core.stkobjects.AntennaModelGPSGlobal.supported_block_types`
               - Get an array of supported block types.
-
 
 
 Import detail

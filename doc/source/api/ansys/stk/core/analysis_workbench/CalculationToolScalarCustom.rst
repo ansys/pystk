@@ -35,7 +35,6 @@ Overview
               - Specify InvalidOnExecError flag for a custom scalar.
 
 
-
 Import detail
 -------------
 
@@ -59,13 +58,8 @@ Property detail
 
     Specify InvalidOnExecError flag for a custom scalar.
 
-
 Method detail
 -------------
-
-
-
-
 
 .. py:method:: reload(self) -> None
     :canonical: ansys.stk.core.analysis_workbench.CalculationToolScalarCustom.reload
@@ -75,4 +69,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

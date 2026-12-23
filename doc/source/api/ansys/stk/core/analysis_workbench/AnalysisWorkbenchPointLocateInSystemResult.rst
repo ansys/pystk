@@ -26,7 +26,6 @@ Overview
               - The point position in the specified coordinate system.
 
 
-
 Import detail
 -------------
 

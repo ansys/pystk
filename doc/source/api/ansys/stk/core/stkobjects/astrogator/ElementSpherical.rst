@@ -36,7 +36,6 @@ Overview
               - Horizontal (Hor FPA) or vertical (Ver FPA) flight path angle. The angle between the velocity vector and the radius vector (vertical) or the complement of this angle (horizontal). Uses Angle Dimension.
 
 
-
 Import detail
 -------------
 

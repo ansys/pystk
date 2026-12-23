@@ -24,7 +24,7 @@ Overview
               - Get the selected control parameters.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileSearchPlugin.log_file`
               - Name of the log file for this profile.
-            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileSearchPlugin.plugin_config`
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileSearchPlugin.plugin_configuration`
               - Get the properties of the selected plugin.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileSearchPlugin.plugin_identifier`
               - Get the plugin identifier.
@@ -36,7 +36,6 @@ Overview
               - Return the Scripting tool for the sequence.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileSearchPlugin.targeter_graphs`
               - Graphs.
-
 
 
 Import detail
@@ -62,8 +61,8 @@ Property detail
 
     Name of the log file for this profile.
 
-.. py:property:: plugin_config
-    :canonical: ansys.stk.core.stkobjects.astrogator.ProfileSearchPlugin.plugin_config
+.. py:property:: plugin_configuration
+    :canonical: ansys.stk.core.stkobjects.astrogator.ProfileSearchPlugin.plugin_configuration
     :type: PluginProperties
 
     Get the properties of the selected plugin.

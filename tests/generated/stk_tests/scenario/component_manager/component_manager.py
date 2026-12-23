@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -843,10 +843,8 @@ class EarlyBoundTests(TestBase):
         Assert.assertEqual(GravitationalParameterSource.CENTRAL_BODY_FILE_SYSTEM, mu.gravitational_parameter_source)
         with pytest.raises(Exception):
             mu.gravity_filename = gravFilePath
-        mu.gravitational_parameter_source = GravitationalParameterSource.DESIGN_EXPLORER_OPTIMIZER_FILE
-        Assert.assertEqual(
-            GravitationalParameterSource.DESIGN_EXPLORER_OPTIMIZER_FILE, mu.gravitational_parameter_source
-        )
+        mu.gravitational_parameter_source = GravitationalParameterSource.DE_FILE
+        Assert.assertEqual(GravitationalParameterSource.DE_FILE, mu.gravitational_parameter_source)
         with pytest.raises(Exception):
             mu.gravity_filename = gravFilePath
         mu.gravitational_parameter_source = GravitationalParameterSource.GRAVITY_FILE
@@ -3406,16 +3404,15 @@ class EarlyBoundTests(TestBase):
         eFile = clr.CastAs(cb.default_ephemeris_data, CentralBodyComponentEphemerisFile)
         Assert.assertIsNotNone(eFile)
 
-        jplde: "ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides" = clr.CastAs(
-            cb.add_ephemeris(CentralBodyEphemeris.JPLDE, "UniqueJPLDE"),
-            ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides,
+        jplde: "CentralBodyComponentEphemerisJPLDE" = clr.CastAs(
+            cb.add_ephemeris(CentralBodyEphemeris.JPLDE, "UniqueJPLDE"), CentralBodyComponentEphemerisJPLDE
         )
         jpldeFile: str = jplde.jplde_filename
         with pytest.raises(Exception, match=RegexSubstringMatch("read-only")):
             jplde.jplde_filename = "TestFile.e"
         cb.set_default_ephemeris_by_name("UniqueJPLDE")
         Assert.assertEqual("UniqueJPLDE", cb.default_ephemeris_name)
-        jplde = clr.CastAs(cb.default_ephemeris_data, ICentralBodyComponentEphemerisJPLDevelopmentalEphemerides)
+        jplde = clr.CastAs(cb.default_ephemeris_data, CentralBodyComponentEphemerisJPLDE)
         Assert.assertIsNotNone(jplde)
 
         spice: "CentralBodyComponentEphemerisJPLSpice" = clr.CastAs(
@@ -4625,7 +4622,7 @@ class EarlyBoundTests(TestBase):
             dens.variable_area_history_file = r"STKData\Astrogator\Bogus.dat"
 
     def TestCSharpSRPExample(self, hpopPlugin: "HPOPPluginFunction"):
-        pluginProps: "PluginProperties" = hpopPlugin.plugin_config
+        pluginProps: "PluginProperties" = hpopPlugin.plugin_configuration
         arProps = pluginProps.available_properties
         hpopPlugin.plugin_identifier = "TestHPOPPlugin"
         Assert.assertEqual("TestHPOPPlugin", hpopPlugin.plugin_identifier)
@@ -4654,7 +4651,7 @@ class EarlyBoundTests(TestBase):
             pluginProps.get_property("BogusProperty")
 
     def TestForceModelingExample(self, hpopPlugin: "HPOPPluginFunction"):
-        pluginProps: "PluginProperties" = hpopPlugin.plugin_config
+        pluginProps: "PluginProperties" = hpopPlugin.plugin_configuration
         arProps = pluginProps.available_properties
         hpopPlugin.plugin_identifier = "TestForceModelingExample"
         Assert.assertEqual("TestForceModelingExample", hpopPlugin.plugin_identifier)
@@ -4772,7 +4769,7 @@ class EarlyBoundTests(TestBase):
             srpVarArea.solar_radius = -1
 
     def TestSRPReflectionPlugin(self, srpReflectionPlugin: "SRPReflectionPlugin"):
-        properties: "PluginProperties" = srpReflectionPlugin.plugin_config
+        properties: "PluginProperties" = srpReflectionPlugin.plugin_configuration
         srpReflectionPlugin.plugin_identifier = "SRP Example XXX"
         Assert.assertEqual("SRP Example XXX", srpReflectionPlugin.plugin_identifier)
 
@@ -4818,7 +4815,7 @@ class EarlyBoundTests(TestBase):
         with pytest.raises(Exception, match=RegexSubstringMatch("invalid")):
             srpReflectionPlugin.solar_radius = -1
 
-        pluginProps: "PluginProperties" = srpReflectionPlugin.plugin_config
+        pluginProps: "PluginProperties" = srpReflectionPlugin.plugin_configuration
         arProps = pluginProps.available_properties
         # Assert.AreEqual(7, arProps.Length);
         pluginProps.set_property("SRPArea", 1)
@@ -4840,10 +4837,10 @@ class EarlyBoundTests(TestBase):
             pluginProps.get_property("BogusProperty")
 
     def TestCSharpEOMFuncExample(self, eom: "EOMFuncPluginFunction"):
-        properties: "PluginProperties" = eom.plugin_config
+        properties: "PluginProperties" = eom.plugin_configuration
         eom.plugin_identifier = "My EOM"
         Assert.assertEqual("My EOM", eom.plugin_identifier)
-        pluginProps: "PluginProperties" = eom.plugin_config
+        pluginProps: "PluginProperties" = eom.plugin_configuration
         arProps = pluginProps.available_properties
         Assert.assertEqual(1, Array.Length(arProps))
         pluginProps.set_property("DeltaVAxes", "MyDeltaVAxes")
@@ -7446,7 +7443,7 @@ class EarlyBoundTests(TestBase):
         tbf.gravitational_parameter_source = GravParameterSource.CENTRAL_BODY_FILE
         Assert.assertEqual(GravParameterSource.CENTRAL_BODY_FILE, tbf.gravitational_parameter_source)
         with pytest.raises(Exception):
-            tbf.gravitational_parameter_source = GravParameterSource.DESIGN_EXPLORER_OPTIMIZER_FILE
+            tbf.gravitational_parameter_source = GravParameterSource.DE_FILE
         tbf.gravitational_parameter_source = GravParameterSource.USER
         Assert.assertEqual(GravParameterSource.USER, tbf.gravitational_parameter_source)
         tbf.mu = 398601
@@ -7457,8 +7454,8 @@ class EarlyBoundTests(TestBase):
     def TestThirdBodyFunc(self, tbf: "ThirdBodyFunction"):
         tbf.ephemeris_source = EphemerisSource.CENTRAL_BODY_FILE
         Assert.assertEqual(EphemerisSource.CENTRAL_BODY_FILE, tbf.ephemeris_source)
-        tbf.ephemeris_source = EphemerisSource.DESIGN_EXPLORER_OPTIMIZER_FILE
-        Assert.assertEqual(EphemerisSource.DESIGN_EXPLORER_OPTIMIZER_FILE, tbf.ephemeris_source)
+        tbf.ephemeris_source = EphemerisSource.DE_FILE
+        Assert.assertEqual(EphemerisSource.DE_FILE, tbf.ephemeris_source)
         tbf.ephemeris_source = EphemerisSource.SPICE_BARY
         Assert.assertEqual(EphemerisSource.SPICE_BARY, tbf.ephemeris_source)
         tbf.ephemeris_source = EphemerisSource.SPICE_BODY
@@ -7478,15 +7475,15 @@ class EarlyBoundTests(TestBase):
             pmf.mu = 390000.0
         pmf.gravitational_parameter_source = GravParameterSource.CENTRAL_BODY_FILE_SYSTEM
         Assert.assertEqual(GravParameterSource.CENTRAL_BODY_FILE_SYSTEM, pmf.gravitational_parameter_source)
-        pmf.gravitational_parameter_source = GravParameterSource.DESIGN_EXPLORER_OPTIMIZER_FILE
-        Assert.assertEqual(GravParameterSource.DESIGN_EXPLORER_OPTIMIZER_FILE, pmf.gravitational_parameter_source)
+        pmf.gravitational_parameter_source = GravParameterSource.DE_FILE
+        Assert.assertEqual(GravParameterSource.DE_FILE, pmf.gravitational_parameter_source)
         pmf.gravitational_parameter_source = GravParameterSource.USER
         Assert.assertEqual(GravParameterSource.USER, pmf.gravitational_parameter_source)
         pmf.mu = 390000.0
         Assert.assertEqual(390000.0, pmf.mu)
         pmf.mu = 398600.4418
         Assert.assertEqual(398600.4418, pmf.mu)
-        tbf.ephemeris_source = EphemerisSource.DESIGN_EXPLORER_OPTIMIZER_FILE
+        tbf.ephemeris_source = EphemerisSource.DE_FILE
         pmf.gravitational_parameter_source = GravParameterSource.CENTRAL_BODY_FILE_SYSTEM
         Assert.assertNotEqual("", tbf.ephemeris_source_warning)
         TestBase.logger.WriteLine(tbf.ephemeris_source_warning)
@@ -8581,7 +8578,7 @@ class EarlyBoundTests(TestBase):
 
         plugin.g = 0.0097
         Assert.assertEqual(0.0097, plugin.g)
-        pluginProperties: "PluginProperties" = plugin.plugin_config
+        pluginProperties: "PluginProperties" = plugin.plugin_configuration
         plugin.plugin_identifier = "Test"
         Assert.assertEqual("Test", plugin.plugin_identifier)
 
@@ -9609,10 +9606,8 @@ class EarlyBoundTests(TestBase):
         )
         twoBodyFunc.gravitational_parameter_source = GravParameterSource.CENTRAL_BODY_FILE
         Assert.assertEqual(GravParameterSource.CENTRAL_BODY_FILE, twoBodyFunc.gravitational_parameter_source)
-        twoBodyFunc.gravitational_parameter_source = GravParameterSource.DESIGN_EXPLORER_OPTIMIZER_FILE
-        Assert.assertEqual(
-            GravParameterSource.DESIGN_EXPLORER_OPTIMIZER_FILE, twoBodyFunc.gravitational_parameter_source
-        )
+        twoBodyFunc.gravitational_parameter_source = GravParameterSource.DE_FILE
+        Assert.assertEqual(GravParameterSource.DE_FILE, twoBodyFunc.gravitational_parameter_source)
         twoBodyFunc.gravitational_parameter_source = GravParameterSource.USER
         Assert.assertEqual(GravParameterSource.USER, twoBodyFunc.gravitational_parameter_source)
         twoBodyFunc.mu = 398601

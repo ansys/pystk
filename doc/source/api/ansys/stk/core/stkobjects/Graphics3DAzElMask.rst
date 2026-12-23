@@ -32,7 +32,6 @@ Overview
               - Display of compass directions on the outline of the mask.
 
 
-
 Import detail
 -------------
 

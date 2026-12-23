@@ -39,7 +39,6 @@ Overview
               - Get the number of active BPlanes.
 
 
-
 Import detail
 -------------
 
@@ -63,7 +62,6 @@ Property detail
 
     Get the number of active BPlanes.
 
-
 Method detail
 -------------
 
@@ -80,7 +78,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 .. py:method:: item(self, index: int) -> str
     :canonical: ansys.stk.core.stkobjects.astrogator.BPlaneCollection.item

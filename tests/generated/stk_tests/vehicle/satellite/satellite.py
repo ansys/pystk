@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -670,6 +670,8 @@ class EarlyBoundTests(TestBase):
         coordSet.append(CoordinateSystem.FIXED_IAU2003)
         coordSet.append(CoordinateSystem.PRINCIPAL_AXES403)
         coordSet.append(CoordinateSystem.PRINCIPAL_AXES421)
+        coordSet.append(CoordinateSystem.PRINCIPAL_AXES430)
+        coordSet.append(CoordinateSystem.PRINCIPAL_AXES440)
 
         geo = OrbitStateDetic(hpop.initial_state.representation.convert_to(OrbitStateType.GEODETIC))
         supportedCSTypes = geo.supported_coordinate_system_types
@@ -706,6 +708,8 @@ class EarlyBoundTests(TestBase):
         coordSet.append(CoordinateSystem.FIXED_IAU2003)
         coordSet.append(CoordinateSystem.PRINCIPAL_AXES403)
         coordSet.append(CoordinateSystem.PRINCIPAL_AXES421)
+        coordSet.append(CoordinateSystem.PRINCIPAL_AXES430)
+        coordSet.append(CoordinateSystem.PRINCIPAL_AXES440)
         cart = OrbitStateCartesian(hpop.initial_state.representation.convert_to(OrbitStateType.CARTESIAN))
 
         supportedCSTypes = cart.supported_coordinate_system_types
@@ -742,6 +746,8 @@ class EarlyBoundTests(TestBase):
         coordSet.append(CoordinateSystem.FIXED_IAU2003)
         coordSet.append(CoordinateSystem.PRINCIPAL_AXES403)
         coordSet.append(CoordinateSystem.PRINCIPAL_AXES421)
+        coordSet.append(CoordinateSystem.PRINCIPAL_AXES430)
+        coordSet.append(CoordinateSystem.PRINCIPAL_AXES440)
         sph = OrbitStateSpherical(hpop.initial_state.representation.convert_to(OrbitStateType.SPHERICAL))
 
         supportedCSTypes = sph.supported_coordinate_system_types

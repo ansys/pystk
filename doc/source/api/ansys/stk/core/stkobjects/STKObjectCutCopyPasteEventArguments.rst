@@ -26,7 +26,6 @@ Overview
               - Selected Object path that is being cut, copied or pasted.
 
 
-
 Import detail
 -------------
 

@@ -36,6 +36,8 @@ Overview
               - Get the list of results defined for the profile.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileSNOPTOptimizer.scripting_tool`
               - Return the Scripting tool for the sequence.
+            * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileSNOPTOptimizer.snopt_scaling`
+              - SNOPT scaling option.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileSNOPTOptimizer.targeter_graphs`
               - Graphs.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileSNOPTOptimizer.tolerance_on_major_feasibility`
@@ -46,7 +48,6 @@ Overview
               - Get or set the tolerance which the QP subproblem must meet before being considered feasible.
             * - :py:attr:`~ansys.stk.core.stkobjects.astrogator.ProfileSNOPTOptimizer.tolerance_on_minor_optimality`
               - Undocumented in the SNOPT literature, and included here for completeness in terms of tolerance options.
-
 
 
 Import detail
@@ -107,6 +108,12 @@ Property detail
     :type: ScriptingTool
 
     Return the Scripting tool for the sequence.
+
+.. py:property:: snopt_scaling
+    :canonical: ansys.stk.core.stkobjects.astrogator.ProfileSNOPTOptimizer.snopt_scaling
+    :type: SNOPTScaling
+
+    SNOPT scaling option.
 
 .. py:property:: targeter_graphs
     :canonical: ansys.stk.core.stkobjects.astrogator.ProfileSNOPTOptimizer.targeter_graphs

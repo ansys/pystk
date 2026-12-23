@@ -5,7 +5,6 @@ BorderWallUpperLowerEdgeAltitudeReference
 
    IntEnum
 
-
 .. py:currentmodule:: BorderWallUpperLowerEdgeAltitudeReference
 
 Overview

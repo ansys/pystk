@@ -5,7 +5,6 @@ TimeEventType
 
    IntEnum
 
-
 .. py:currentmodule:: TimeEventType
 
 Overview

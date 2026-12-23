@@ -90,11 +90,8 @@ Property detail
 
     Return the type of segment.
 
-
 Method detail
 -------------
-
-
 
 .. py:method:: get_result_value(self, result_name: str) -> typing.Any
     :canonical: ansys.stk.core.stkobjects.astrogator.IMCSSegment.get_result_value
@@ -109,9 +106,6 @@ Method detail
     :Returns:
 
         :obj:`~typing.Any`
-
-
-
 
 .. py:method:: run(self) -> State
     :canonical: ansys.stk.core.stkobjects.astrogator.IMCSSegment.run

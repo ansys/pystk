@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -152,7 +152,7 @@ class ChainSnippets(CodeSnippetsTestBase):
 
     @code_snippet(
         name="ChainStrandIntervals",
-        description="Print the strand intervals of chain object",
+        description="Print the strand intervals of the chain object",
         category="STK Objects | Chain",
         eid="stkobjects~Chain",
     )

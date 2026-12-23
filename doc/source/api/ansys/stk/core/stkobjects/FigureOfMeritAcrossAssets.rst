@@ -5,7 +5,6 @@ FigureOfMeritAcrossAssets
 
    IntEnum
 
-
 .. py:currentmodule:: FigureOfMeritAcrossAssets
 
 Overview

@@ -7,12 +7,12 @@ IVehicleGraphics3DTickData
 
 .. py:currentmodule:: IVehicleGraphics3DTickData
 
+
 Import detail
 -------------
 
 .. code-block:: python
 
     from ansys.stk.core.stkobjects import IVehicleGraphics3DTickData
-
 
 

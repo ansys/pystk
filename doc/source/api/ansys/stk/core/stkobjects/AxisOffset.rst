@@ -5,7 +5,6 @@ AxisOffset
 
    IntEnum
 
-
 .. py:currentmodule:: AxisOffset
 
 Overview

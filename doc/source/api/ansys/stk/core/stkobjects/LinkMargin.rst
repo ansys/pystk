@@ -26,7 +26,6 @@ Overview
               - Get or set the link margin type.
 
 
-
 Import detail
 -------------
 

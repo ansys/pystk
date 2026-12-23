@@ -26,7 +26,6 @@ Overview
               - Projected window Y position.
 
 
-
 Import detail
 -------------
 

@@ -26,7 +26,6 @@ Overview
               - Choice of osculating or mean elements.
 
 
-
 Import detail
 -------------
 

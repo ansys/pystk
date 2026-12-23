@@ -35,7 +35,6 @@ Overview
               - Get the collection of properties.
 
 
-
 Import detail
 -------------
 
@@ -65,10 +64,8 @@ Property detail
 
     Get the collection of properties.
 
-
 Method detail
 -------------
-
 
 .. py:method:: get_item(self, index: int) -> PropertyInfo
     :canonical: ansys.stk.core.stkutil.RuntimeTypeInfo.get_item
@@ -83,6 +80,5 @@ Method detail
     :Returns:
 
         :obj:`~PropertyInfo`
-
 
 

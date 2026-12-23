@@ -5,7 +5,6 @@ RasterBand
 
    IntEnum
 
-
 .. py:currentmodule:: RasterBand
 
 Overview

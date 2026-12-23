@@ -5,7 +5,6 @@ CommSystemAccessSamplingMethodType
 
    IntEnum
 
-
 .. py:currentmodule:: CommSystemAccessSamplingMethodType
 
 Overview

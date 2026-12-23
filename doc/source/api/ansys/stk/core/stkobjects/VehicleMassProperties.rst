@@ -24,7 +24,6 @@ Overview
               - Get or set the satellite mass. Uses Mass Dimension.
 
 
-
 Import detail
 -------------
 

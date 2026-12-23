@@ -39,7 +39,6 @@ Overview
               - The number of items in the collection.
 
 
-
 Import detail
 -------------
 
@@ -63,7 +62,6 @@ Property detail
 
     The number of items in the collection.
 
-
 Method detail
 -------------
 
@@ -82,7 +80,6 @@ Method detail
     :Returns:
 
         :obj:`~Terrain`
-
 
 .. py:method:: item(self, index: int) -> Terrain
     :canonical: ansys.stk.core.stkobjects.TerrainCollection.item

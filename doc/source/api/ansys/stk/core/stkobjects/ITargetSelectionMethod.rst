@@ -35,7 +35,7 @@ Property detail
 
 .. py:property:: type
     :canonical: ansys.stk.core.stkobjects.ITargetSelectionMethod.type
-    :type: TargetSelectionMethod
+    :type: TargetSelectionMethodType
 
     Get the target selection method type enumeration.
 

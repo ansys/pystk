@@ -5,7 +5,6 @@ ADDSForecastType
 
    IntEnum
 
-
 .. py:currentmodule:: ADDSForecastType
 
 Overview

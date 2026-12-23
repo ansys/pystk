@@ -77,6 +77,7 @@ scripts.pystk-migration-assistant = "ansys.stk.core.tools.api_migration_assistan
 dev = [
   { include-group = "doc" },
   { include-group = "docstyle" },
+  { include-group = "extractors" },
   { include-group = "tests" },
   { include-group = "vulnerabilities" },
 ]
@@ -84,17 +85,17 @@ doc = [
   "ansys-sphinx-theme==1.9.0",
   "build==1.6.1",
   "ipykernel==7.4.0",
-  "jupyter-server==2.21.1",
-  "jupyterlab==4.6.6",
-  "jupytext==1.19.6",
+  "jupyter-server==2.21.2",
+  "jupyterlab==4.7.0",
+  "jupytext==1.19.8",
   "libcst==1.9.0",
   "matplotlib==3.11.2",
   "myst-parser==5.2.0",
-  "nbconvert==7.17.2",
+  "nbconvert==7.18.0",
   "nbsphinx==0.9.8",
   "numpydoc==1.11.0",
-  "pandas==3.1.1",
-  "plotly==7.1.0",
+  "pandas==3.1.2",
+  "plotly==7.2.0",
   "scipy==1.17.1",
   "sphinx==9.0.4",
   "sphinx-copybutton==0.5.2",
@@ -105,8 +106,12 @@ doc = [
   "toml==0.10.2",
 ]
 docstyle = [
-  "rst2html==2020.7.4",
-  "vale==3.27.0.0",
+  "vale==3.31.0.0",
+]
+extractors = [
+  "docstring-parser==0.18.0",
+  "tree-sitter==0.27.0",
+  "tree-sitter-python==0.25.0",
 ]
 tests = [
   "numpy==2.4.6",
@@ -170,6 +175,24 @@ lint.isort.known-first-party = [ "ansys" ]
 lint.pep8-naming.extend-ignore-names = [ "leave_*", "visit_*" ]
 # Settings: https://docs.astral.sh/ruff/settings/#lintpydocstyle
 lint.pydocstyle.convention = "numpy"
+
+[tool.interrogate]
+fail-under = 100
+ignore-init-method = true
+ignore-init-module = true
+ignore-magic = true
+ignore-semiprivate = true
+ignore-private = true
+ignore-property-decorators = true
+ignore-module = true
+ignore-nested-functions = true
+exclude = [
+  "doc",
+  "examples",
+  "src/ansys/stk/core/internal",
+  "tests",
+]
+verbose = 1
 
 [tool.coverage]
 run.source = [ "src/ansys/stk" ]

@@ -26,7 +26,6 @@ Overview
               - The edge type. At least one of the two edge types must be selected.
 
 
-
 Import detail
 -------------
 

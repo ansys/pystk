@@ -1,4 +1,4 @@
-# Copyright (C) 2022 - 2026 ANSYS, Inc. and/or its affiliates.
+# Copyright (C) 2022 - 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
 # SPDX-License-Identifier: MIT
 #
 #
@@ -73,7 +73,7 @@ agcls.AgTypeNameMap["IRemoteFrameBufferHost"] = IRemoteFrameBufferHost
 class IRemoteFrameBuffer(object):
     """Expose the control as a remote frame buffer."""
 
-    _num_methods = 16
+    _num_methods = 17
     _vtable_offset = IUnknown._vtable_offset + IUnknown._num_methods
     _snap_to_rbg_raster_method_offset = 1
     _get_rbg_raster_grpc_method_offset = 2
@@ -91,6 +91,7 @@ class IRemoteFrameBuffer(object):
     _render_to_directx_texture_method_offset = 14
     _set_to_directx_rendering_method_offset = 15
     _update_directx_rendering_texture_method_offset = 16
+    _reset_direct_x_interop_method_offset = 17
     _metadata = {
         "iid_data" : (5092725537887735708, 17412474012788944557),
         "vtable_reference" : IUnknown._vtable_offset + IUnknown._num_methods - 1,
@@ -221,6 +222,13 @@ class IRemoteFrameBuffer(object):
     def update_directx_rendering_texture(self, direct_x_texture:agcom.PVOID, direct_x_shared_handle:agcom.PVOID) -> None:
         """Update Dirext X texture (for instance after a resize). Not available on Linux."""
         return self._intf.invoke(IRemoteFrameBuffer._metadata, IRemoteFrameBuffer._update_directx_rendering_texture_metadata, direct_x_texture, direct_x_shared_handle)
+
+    _reset_direct_x_interop_metadata = { "offset" : _reset_direct_x_interop_method_offset,
+            "arg_types" : (),
+            "marshallers" : () }
+    def reset_direct_x_interop(self) -> None:
+        """Reset the DirectX interop. Not available on Linux."""
+        return self._intf.invoke(IRemoteFrameBuffer._metadata, IRemoteFrameBuffer._reset_direct_x_interop_metadata, )
 
 
 

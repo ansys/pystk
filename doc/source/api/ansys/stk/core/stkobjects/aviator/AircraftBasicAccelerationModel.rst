@@ -41,7 +41,6 @@ Overview
               - Get the propulsion interface.
 
 
-
 Examples
 --------
 
@@ -52,7 +51,7 @@ Configure the basic acceleration performance model of an aircraft
     # AircraftModel aviatorAircraft: Aviator Aircraft object
     # Get the acceleration type
     acceleration = aviatorAircraft.acceleration
-    # Get the build in performance model
+    # Get the built-in performance model
     basicAccModel = acceleration.get_built_in_model()
 
     # Get the level turns options
@@ -133,12 +132,8 @@ Property detail
 
     Get the propulsion interface.
 
-
 Method detail
 -------------
-
-
-
 
 .. py:method:: get_as_catalog_item(self) -> ICatalogItem
     :canonical: ansys.stk.core.stkobjects.aviator.AircraftBasicAccelerationModel.get_as_catalog_item
@@ -148,6 +143,5 @@ Method detail
     :Returns:
 
         :obj:`~ICatalogItem`
-
 
 

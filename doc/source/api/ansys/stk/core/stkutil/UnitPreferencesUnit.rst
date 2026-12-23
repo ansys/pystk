@@ -21,12 +21,11 @@ Overview
             * - :py:attr:`~ansys.stk.core.stkutil.UnitPreferencesUnit.abbrv`
               - Return the abbreviation of the unit.
             * - :py:attr:`~ansys.stk.core.stkutil.UnitPreferencesUnit.dimension`
-              - Return the Dimension for this unit.
+              - Return the dimension for this unit.
             * - :py:attr:`~ansys.stk.core.stkutil.UnitPreferencesUnit.full_name`
               - Return the fullname of the unit.
             * - :py:attr:`~ansys.stk.core.stkutil.UnitPreferencesUnit.identifier`
               - Return the ID of the unit.
-
 
 
 Import detail
@@ -50,7 +49,7 @@ Property detail
     :canonical: ansys.stk.core.stkutil.UnitPreferencesUnit.dimension
     :type: UnitPreferencesDimension
 
-    Return the Dimension for this unit.
+    Return the dimension for this unit.
 
 .. py:property:: full_name
     :canonical: ansys.stk.core.stkutil.UnitPreferencesUnit.full_name

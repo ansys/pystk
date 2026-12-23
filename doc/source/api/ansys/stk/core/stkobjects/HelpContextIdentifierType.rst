@@ -5,7 +5,6 @@ HelpContextIdentifierType
 
    IntEnum
 
-
 .. py:currentmodule:: HelpContextIdentifierType
 
 Overview

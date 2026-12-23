@@ -48,7 +48,6 @@ Overview
               - True Anomaly.
 
 
-
 Import detail
 -------------
 

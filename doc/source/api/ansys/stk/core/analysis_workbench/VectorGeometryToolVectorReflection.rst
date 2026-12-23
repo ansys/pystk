@@ -32,7 +32,6 @@ Overview
               - When set to false, resets the direction of the Incident Vector to default.
 
 
-
 Import detail
 -------------
 

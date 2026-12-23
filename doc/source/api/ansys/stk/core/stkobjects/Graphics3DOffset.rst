@@ -28,7 +28,6 @@ Overview
               - Return the translational offset attributes.
 
 
-
 Import detail
 -------------
 

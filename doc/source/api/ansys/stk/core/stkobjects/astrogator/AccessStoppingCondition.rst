@@ -63,7 +63,6 @@ Overview
               - Whether to consider light time delay in access computations.
 
 
-
 Import detail
 -------------
 
@@ -171,27 +170,8 @@ Property detail
 
     Whether to consider light time delay in access computations.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_base_selection(self, selection: BaseSelection) -> None
     :canonical: ansys.stk.core.stkobjects.astrogator.AccessStoppingCondition.set_base_selection
@@ -206,13 +186,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
-
-
-
-
-
 
 

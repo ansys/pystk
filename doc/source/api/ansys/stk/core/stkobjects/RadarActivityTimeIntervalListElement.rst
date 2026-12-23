@@ -26,7 +26,6 @@ Overview
               - Get or set the interval start time.
 
 
-
 Import detail
 -------------
 

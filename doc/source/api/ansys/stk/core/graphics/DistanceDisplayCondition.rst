@@ -30,7 +30,6 @@ Overview
               - Get the squared minimum distance of the inclusive distance interval.
 
 
-
 Import detail
 -------------
 

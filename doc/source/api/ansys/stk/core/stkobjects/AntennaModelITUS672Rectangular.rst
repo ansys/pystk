@@ -3,7 +3,7 @@ AntennaModelITUS672Rectangular
 
 .. py:class:: ansys.stk.core.stkobjects.AntennaModelITUS672Rectangular
 
-   Bases: :py:class:`~ansys.stk.core.stkobjects.IAntennaModel`, :py:class:`~ansys.stk.core.stkobjects.IComponentInfo`, :py:class:`~ansys.stk.core.stkobjects.ICloneable`
+   Bases: :py:class:`~ansys.stk.core.stkobjects.IAntennaModel`, :py:class:`~ansys.stk.core.stkobjects.IAntennaFarFieldDataPatternSource`, :py:class:`~ansys.stk.core.stkobjects.IComponentInfo`, :py:class:`~ansys.stk.core.stkobjects.ICloneable`
 
    Class defining a ITU-R S672-4 rectangular antenna model.
 
@@ -38,7 +38,6 @@ Overview
               - Get or set the option for overriding the half beamwidth.
             * - :py:attr:`~ansys.stk.core.stkobjects.AntennaModelITUS672Rectangular.use_mainlobe_model`
               - Get or set the option for enabling the mainlobe model.
-
 
 
 Import detail

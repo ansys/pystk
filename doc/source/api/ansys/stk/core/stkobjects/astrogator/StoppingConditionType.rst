@@ -5,7 +5,6 @@ StoppingConditionType
 
    IntEnum
 
-
 .. py:currentmodule:: StoppingConditionType
 
 Overview

@@ -5,7 +5,6 @@ ConstraintGroundTrack
 
    IntEnum
 
-
 .. py:currentmodule:: ConstraintGroundTrack
 
 Overview

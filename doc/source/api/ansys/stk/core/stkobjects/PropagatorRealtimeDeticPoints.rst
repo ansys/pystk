@@ -35,8 +35,6 @@ Import detail
 
     from ansys.stk.core.stkobjects import PropagatorRealtimeDeticPoints
 
-
-
 Method detail
 -------------
 
@@ -131,4 +129,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

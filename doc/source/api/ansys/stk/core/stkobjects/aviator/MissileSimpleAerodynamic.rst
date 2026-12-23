@@ -39,7 +39,6 @@ Overview
               - Get or set the area of the lifting surface of the missile.
 
 
-
 Import detail
 -------------
 
@@ -81,17 +80,8 @@ Property detail
 
     Get or set the area of the lifting surface of the missile.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
 
 .. py:method:: set_max_aoa(self, calculate_aoa: bool, max_aoa: typing.Any) -> None
     :canonical: ansys.stk.core.stkobjects.aviator.MissileSimpleAerodynamic.set_max_aoa
@@ -108,4 +98,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

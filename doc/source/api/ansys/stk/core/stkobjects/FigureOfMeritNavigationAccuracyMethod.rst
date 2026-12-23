@@ -5,7 +5,6 @@ FigureOfMeritNavigationAccuracyMethod
 
    IntEnum
 
-
 .. py:currentmodule:: FigureOfMeritNavigationAccuracyMethod
 
 Overview

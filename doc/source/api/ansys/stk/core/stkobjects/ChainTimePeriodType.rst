@@ -5,7 +5,6 @@ ChainTimePeriodType
 
    IntEnum
 
-
 .. py:currentmodule:: ChainTimePeriodType
 
 Overview

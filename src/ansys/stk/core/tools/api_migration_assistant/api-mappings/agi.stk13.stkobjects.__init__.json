@@ -241,16 +241,6 @@
         },
         {
             "ParentScope": "IAgDrDataSetCollection",
-            "OldName": "ToNumpyArray",
-            "NewName": "to_numpy_array"
-        },
-        {
-            "ParentScope": "IAgDrDataSetCollection",
-            "OldName": "ToPandasDataFrame",
-            "NewName": "to_pandas_dataframe"
-        },
-        {
-            "ParentScope": "IAgDrDataSetCollection",
             "OldName": "Count",
             "NewName": "count"
         },
@@ -1100,6 +1090,16 @@
             "NewName": "preferred_maximum_time_step"
         },
         {
+            "ParentScope": "IAgAccessConstraintCollection",
+            "OldName": "RemoveByIndex",
+            "NewName": "remove_by_index"
+        },
+        {
+            "ParentScope": "IAgAccessConstraintCollection",
+            "OldName": "RemoveAll",
+            "NewName": "remove_all"
+        },
+        {
             "ParentScope": "IAgImmutableIntervalCollection",
             "OldName": "Count",
             "NewName": "count"
@@ -1163,6 +1163,11 @@
             "ParentScope": "IAgFmDefAccessConstraint",
             "OldName": "Constraint",
             "NewName": "constraint"
+        },
+        {
+            "ParentScope": "IAgFmDefAccessConstraint",
+            "OldName": "TimeStep2",
+            "NewName": "time_step2"
         },
         {
             "ParentScope": "IAgFmGraphics",
@@ -1303,6 +1308,21 @@
             "ParentScope": "IAgStkPreferences",
             "OldName": "STKPreferencesPythonPlugins",
             "NewName": "python_plugins_preferences"
+        },
+        {
+            "ParentScope": "IAgStkPreferences",
+            "OldName": "STKPreferencesDataServices",
+            "NewName": "stk_preferences_data_services"
+        },
+        {
+            "ParentScope": "IAgStkPreferences",
+            "OldName": "STKPreferencesGrpcServer",
+            "NewName": "stk_preferences_grpc_server"
+        },
+        {
+            "ParentScope": "IAgStkPreferences",
+            "OldName": "STKPreferencesPropagatorDefaults",
+            "NewName": "stk_preferences_propagator_defaults"
         },
         {
             "ParentScope": "IAgOnePtAccessConstraint",
@@ -1463,6 +1483,26 @@
             "ParentScope": "IAgKeyValueCollection",
             "OldName": "SetReadOnly",
             "NewName": "set_read_only"
+        },
+        {
+            "ParentScope": "IAgKeyValueCollection",
+            "OldName": "ModifyKeyByName",
+            "NewName": "modify_key_by_name"
+        },
+        {
+            "ParentScope": "IAgKeyValueCollection",
+            "OldName": "ModifyKeyByIndex",
+            "NewName": "modify_key_by_index"
+        },
+        {
+            "ParentScope": "IAgKeyValueCollection",
+            "OldName": "ModifyValueByIndex",
+            "NewName": "modify_value_by_index"
+        },
+        {
+            "ParentScope": "IAgKeyValueCollection",
+            "OldName": "RemoveByIndex",
+            "NewName": "remove_by_index"
         },
         {
             "ParentScope": "IAgStkObjectElementCollection",
@@ -2450,6 +2490,16 @@
             "NewName": "data_rate"
         },
         {
+            "ParentScope": "IAgChainAnalysisOptions",
+            "OldName": "ProcessingDelayTime2",
+            "NewName": "processing_delay_time2"
+        },
+        {
+            "ParentScope": "IAgChainAnalysisOptions",
+            "OldName": "DataRate2",
+            "NewName": "data_rate2"
+        },
+        {
             "ParentScope": "IAgStkCentralBodyEllipsoid",
             "OldName": "A",
             "NewName": "radius_a"
@@ -2533,6 +2583,16 @@
             "ParentScope": "IAgAccessConstraint",
             "OldName": "Enabled",
             "NewName": "enabled"
+        },
+        {
+            "ParentScope": "IAgAccessConstraint2",
+            "OldName": "MaxTimeStep2",
+            "NewName": "max_time_step2"
+        },
+        {
+            "ParentScope": "IAgAccessConstraint2",
+            "OldName": "MaxRelMotion2",
+            "NewName": "max_relative_motion2"
         },
         {
             "ParentScope": "IAgAccessCnstrTimeSlipRange",
@@ -2648,6 +2708,16 @@
             "ParentScope": "IAgAccessCnstrExclZonesCollection",
             "OldName": "Enabled",
             "NewName": "enabled"
+        },
+        {
+            "ParentScope": "IAgAccessCnstrExclZonesCollection",
+            "OldName": "MaxTimeStep2",
+            "NewName": "max_time_step2"
+        },
+        {
+            "ParentScope": "IAgAccessCnstrExclZonesCollection",
+            "OldName": "MaxRelMotion2",
+            "NewName": "max_relative_motion2"
         },
         {
             "ParentScope": "IAgAccessCnstrIntervals",
@@ -2943,6 +3013,11 @@
             "ParentScope": "IAgAccessCnstrNoiseTemperature",
             "OldName": "Plugin",
             "NewName": "plugin"
+        },
+        {
+            "ParentScope": "IAgAccessCnstrNoiseTemperature",
+            "OldName": "UrbanTerrestrial",
+            "NewName": "urban_terrestrial"
         },
         {
             "ParentScope": "IAgLevelAttribute",
@@ -3252,7 +3327,7 @@
         {
             "ParentScope": "IAgVODataDisplayElement",
             "OldName": "Title",
-            "NewName": "title"
+            "NewName": "show_title"
         },
         {
             "ParentScope": "IAgVODataDisplayElement",
@@ -3358,6 +3433,11 @@
             "ParentScope": "IAgVODataDisplayElement",
             "OldName": "IsShowNameEnabled",
             "NewName": "show_name"
+        },
+        {
+            "ParentScope": "IAgVODataDisplayElement",
+            "OldName": "SetVOWindows",
+            "NewName": "set_graphics_3d_windows"
         },
         {
             "ParentScope": "IAgVOPointableElementsElement",
@@ -5095,6 +5175,21 @@
             "NewName": "propagation_channel"
         },
         {
+            "ParentScope": "IAgScFonts",
+            "OldName": "Small",
+            "NewName": "small"
+        },
+        {
+            "ParentScope": "IAgScFonts",
+            "OldName": "Medium",
+            "NewName": "medium"
+        },
+        {
+            "ParentScope": "IAgScFonts",
+            "OldName": "Large",
+            "NewName": "large"
+        },
+        {
             "ParentScope": "IAgScGraphics",
             "OldName": "LabelsVisible",
             "NewName": "show_label"
@@ -5218,6 +5313,11 @@
             "ParentScope": "IAgScGraphics",
             "OldName": "AccessLineStyle",
             "NewName": "access_line_style"
+        },
+        {
+            "ParentScope": "IAgScGraphics",
+            "OldName": "Fonts",
+            "NewName": "fonts"
         },
         {
             "ParentScope": "IAgScEarthData",
@@ -5570,6 +5670,36 @@
             "NewName": "item"
         },
         {
+            "ParentScope": "IAgScFont",
+            "OldName": "Name",
+            "NewName": "name"
+        },
+        {
+            "ParentScope": "IAgScFont",
+            "OldName": "Bold",
+            "NewName": "bold"
+        },
+        {
+            "ParentScope": "IAgScFont",
+            "OldName": "Italic",
+            "NewName": "italic"
+        },
+        {
+            "ParentScope": "IAgScFont",
+            "OldName": "AvailableFonts",
+            "NewName": "available_fonts"
+        },
+        {
+            "ParentScope": "IAgScFont",
+            "OldName": "IsFontAvailable",
+            "NewName": "is_font_available"
+        },
+        {
+            "ParentScope": "IAgScFont",
+            "OldName": "PointSize",
+            "NewName": "point_size"
+        },
+        {
             "ParentScope": "IAgSc3dFont",
             "OldName": "Name",
             "NewName": "name"
@@ -5601,6 +5731,11 @@
         },
         {
             "ParentScope": "IAgScVO",
+            "OldName": "DrawOnTerrain",
+            "NewName": "draw_on_terrain"
+        },
+        {
+            "ParentScope": "IAgScVO",
             "OldName": "ChunkImageCacheSize",
             "NewName": "chunk_image_cache_size"
         },
@@ -5628,11 +5763,6 @@
             "ParentScope": "IAgScVO",
             "OldName": "SurfaceReference",
             "NewName": "surface_reference"
-        },
-        {
-            "ParentScope": "IAgScVO",
-            "OldName": "DrawOnTerrain",
-            "NewName": "draw_on_terrain"
         },
         {
             "ParentScope": "IAgScVO",
@@ -5683,6 +5813,11 @@
             "ParentScope": "IAgScVO",
             "OldName": "DrawOnTerrainEx",
             "NewName": "draw_on_terrain"
+        },
+        {
+            "ParentScope": "IAgScVO",
+            "OldName": "Fonts",
+            "NewName": "fonts"
         },
         {
             "ParentScope": "IAgTimePeriod",
@@ -5860,6 +5995,21 @@
             "NewName": "use_terrain_server_for_az_el_mask"
         },
         {
+            "ParentScope": "IAgBoresightGraphics",
+            "OldName": "Show",
+            "NewName": "show"
+        },
+        {
+            "ParentScope": "IAgBoresightGraphics",
+            "OldName": "Color",
+            "NewName": "color"
+        },
+        {
+            "ParentScope": "IAgBoresightGraphics",
+            "OldName": "MarkerStyle",
+            "NewName": "marker_style"
+        },
+        {
             "ParentScope": "IAgCelestialBodyInfo",
             "OldName": "Identifier",
             "NewName": "identifier"
@@ -6030,6 +6180,16 @@
             "NewName": "ceiling"
         },
         {
+            "ParentScope": "IAgRfModelEffectiveRadiusMethod",
+            "OldName": "MaxTargetAltitude2",
+            "NewName": "max_target_altitude2"
+        },
+        {
+            "ParentScope": "IAgRfModelEffectiveRadiusMethod",
+            "OldName": "Ceiling2",
+            "NewName": "ceiling2"
+        },
+        {
             "ParentScope": "IAgRfModelITURP8344",
             "OldName": "Ceiling",
             "NewName": "ceiling"
@@ -6083,6 +6243,21 @@
             "ParentScope": "IAgRfModelSCFMethod",
             "OldName": "Coefficients",
             "NewName": "coefficients"
+        },
+        {
+            "ParentScope": "IAgRfModelSCFMethod",
+            "OldName": "MinTargetAltitude2",
+            "NewName": "min_target_altitude2"
+        },
+        {
+            "ParentScope": "IAgRfModelSCFMethod",
+            "OldName": "Ceiling2",
+            "NewName": "ceiling2"
+        },
+        {
+            "ParentScope": "IAgRfModelSCFMethod",
+            "OldName": "AtmosAltitude2",
+            "NewName": "atmosphere_altitude2"
         },
         {
             "ParentScope": "IAgScheduleTime",
@@ -6308,6 +6483,11 @@
             "ParentScope": "IAgSnGraphics",
             "OldName": "IsObjectGraphicsVisible",
             "NewName": "show_graphics"
+        },
+        {
+            "ParentScope": "IAgSnGraphics",
+            "OldName": "BoresightGraphics",
+            "NewName": "boresight_graphics"
         },
         {
             "ParentScope": "IAgSnVOPulse",
@@ -6638,6 +6818,66 @@
             "ParentScope": "IAgSnSARPattern",
             "OldName": "TrackParentAltitude",
             "NewName": "track_parent_altitude"
+        },
+        {
+            "ParentScope": "IAgSnSARProjectionSide",
+            "OldName": "Enabled",
+            "NewName": "enabled"
+        },
+        {
+            "ParentScope": "IAgSnSARProjectionSide",
+            "OldName": "MinElevationAngle",
+            "NewName": "min_elevation_angle"
+        },
+        {
+            "ParentScope": "IAgSnSARProjectionSide",
+            "OldName": "MaxElevationAngle",
+            "NewName": "max_elevation_angle"
+        },
+        {
+            "ParentScope": "IAgSnSARProjectionSide",
+            "OldName": "ForwardExclusionAngle",
+            "NewName": "forward_exclusion_angle"
+        },
+        {
+            "ParentScope": "IAgSnSARProjectionSide",
+            "OldName": "AftExclusionAngle",
+            "NewName": "aft_exclusion_angle"
+        },
+        {
+            "ParentScope": "IAgSnSARProjectionSide",
+            "OldName": "SetElevationAngles",
+            "NewName": "set_elevation_angles"
+        },
+        {
+            "ParentScope": "IAgSnSARProjectionSide",
+            "OldName": "SetExclusionAngles",
+            "NewName": "set_exclusion_angles"
+        },
+        {
+            "ParentScope": "IAgSnSARProjectionPattern",
+            "OldName": "LeftsideSettings",
+            "NewName": "leftside_settings"
+        },
+        {
+            "ParentScope": "IAgSnSARProjectionPattern",
+            "OldName": "RightsideSettings",
+            "NewName": "rightside_settings"
+        },
+        {
+            "ParentScope": "IAgSnSARProjectionPattern",
+            "OldName": "ReferenceDirection",
+            "NewName": "reference_direction"
+        },
+        {
+            "ParentScope": "IAgSnSARProjectionPattern",
+            "OldName": "OffsetAzimuth",
+            "NewName": "offset_azimuth"
+        },
+        {
+            "ParentScope": "IAgSnSARProjectionPattern",
+            "OldName": "AngularResolution",
+            "NewName": "angular_resolution"
         },
         {
             "ParentScope": "IAgSnRectangularPattern",
@@ -7145,6 +7385,16 @@
             "NewName": "scan_mode"
         },
         {
+            "ParentScope": "IAgSnEOIRPattern",
+            "OldName": "UseRenderBoost",
+            "NewName": "use_render_boost"
+        },
+        {
+            "ParentScope": "IAgSnEOIRPattern",
+            "OldName": "OverSampleFactor",
+            "NewName": "over_sample_factor"
+        },
+        {
             "ParentScope": "IAgSnPtTrgtBsightTrack",
             "OldName": "AboutBoresight",
             "NewName": "about_boresight"
@@ -7503,6 +7753,11 @@
             "ParentScope": "IAgSnCommonTasks",
             "OldName": "SetPointingAlongVector",
             "NewName": "set_pointing_along_vector"
+        },
+        {
+            "ParentScope": "IAgSnCommonTasks",
+            "OldName": "SetPatternSARProjection",
+            "NewName": "set_pattern_sar_projection"
         },
         {
             "ParentScope": "IAgLocationCrdnPoint",
@@ -7920,6 +8175,11 @@
             "NewName": "radar_cross_section"
         },
         {
+            "ParentScope": "IAgGroundLocationGraphics",
+            "OldName": "MarkerVisible",
+            "NewName": "marker_visible"
+        },
+        {
             "ParentScope": "IAgGroundLocationVO",
             "OldName": "Model",
             "NewName": "model"
@@ -8148,6 +8408,11 @@
             "ParentScope": "IAgTargetGraphics",
             "OldName": "RadarCrossSection",
             "NewName": "radar_cross_section"
+        },
+        {
+            "ParentScope": "IAgTargetGraphics",
+            "OldName": "MarkerVisible",
+            "NewName": "marker_visible"
         },
         {
             "ParentScope": "IAgTargetVO",
@@ -8955,6 +9220,11 @@
             "NewName": "radar_cross_section"
         },
         {
+            "ParentScope": "IAgFaGraphics",
+            "OldName": "MarkerVisible",
+            "NewName": "marker_visible"
+        },
+        {
             "ParentScope": "IAgFaVO",
             "OldName": "Model",
             "NewName": "model"
@@ -9183,6 +9453,11 @@
             "ParentScope": "IAgPlaceGraphics",
             "OldName": "RadarCrossSection",
             "NewName": "radar_cross_section"
+        },
+        {
+            "ParentScope": "IAgPlaceGraphics",
+            "OldName": "MarkerVisible",
+            "NewName": "marker_visible"
         },
         {
             "ParentScope": "IAgPlaceVO",
@@ -10107,7 +10382,7 @@
         {
             "ParentScope": "IAgAntennaModelGaussian",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelGaussian",
@@ -10142,7 +10417,7 @@
         {
             "ParentScope": "IAgAntennaModelParabolic",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelParabolic",
@@ -10177,7 +10452,7 @@
         {
             "ParentScope": "IAgAntennaModelSquareHorn",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelSquareHorn",
@@ -10350,6 +10625,106 @@
             "NewName": "turn_direction"
         },
         {
+            "ParentScope": "IAgAntennaHFSSDesignBladeMonopole",
+            "OldName": "FlareAngle",
+            "NewName": "flare_angle"
+        },
+        {
+            "ParentScope": "IAgAntennaHFSSDesignBladeMonopole",
+            "OldName": "WidthBladeBase",
+            "NewName": "width_blade_base"
+        },
+        {
+            "ParentScope": "IAgAntennaHFSSDesignBladeMonopole",
+            "OldName": "WidthBladeTop",
+            "NewName": "width_blade_top"
+        },
+        {
+            "ParentScope": "IAgAntennaHFSSDesignBladeMonopole",
+            "OldName": "HeightBlade",
+            "NewName": "height_blade"
+        },
+        {
+            "ParentScope": "IAgAntennaHFSSDesignBladeMonopole",
+            "OldName": "ThicknessBlade",
+            "NewName": "thickness_blade"
+        },
+        {
+            "ParentScope": "IAgAntennaHFSSDesignBladeMonopole",
+            "OldName": "WidthFeedBase",
+            "NewName": "width_feed_base"
+        },
+        {
+            "ParentScope": "IAgAntennaHFSSDesignBladeMonopole",
+            "OldName": "WidthFeedTop",
+            "NewName": "width_feed_top"
+        },
+        {
+            "ParentScope": "IAgAntennaHFSSDesignBladeMonopole",
+            "OldName": "HeightFeed",
+            "NewName": "height_feed"
+        },
+        {
+            "ParentScope": "IAgAntennaHFSSDesignBladeMonopole",
+            "OldName": "SpacingFeed",
+            "NewName": "spacing_feed"
+        },
+        {
+            "ParentScope": "IAgAntennaHFSSDesignBladeMonopole",
+            "OldName": "HeightPort",
+            "NewName": "height_port"
+        },
+        {
+            "ParentScope": "IAgAntennaHFSSDesignBladeMonopole",
+            "OldName": "SpacingPort",
+            "NewName": "spacing_port"
+        },
+        {
+            "ParentScope": "IAgAntennaHFSSDesignBladeMonopole",
+            "OldName": "WidthSlot1",
+            "NewName": "width_slot1"
+        },
+        {
+            "ParentScope": "IAgAntennaHFSSDesignBladeMonopole",
+            "OldName": "HeightSlot1",
+            "NewName": "height_slot1"
+        },
+        {
+            "ParentScope": "IAgAntennaHFSSDesignBladeMonopole",
+            "OldName": "WidthSlot2",
+            "NewName": "width_slot2"
+        },
+        {
+            "ParentScope": "IAgAntennaHFSSDesignBladeMonopole",
+            "OldName": "HeightSlot2",
+            "NewName": "height_slot2"
+        },
+        {
+            "ParentScope": "IAgAntennaHFSSDesignBladeMonopole",
+            "OldName": "WidthSlot3",
+            "NewName": "width_slot3"
+        },
+        {
+            "ParentScope": "IAgAntennaHFSSDesignBladeMonopole",
+            "OldName": "HeightSlot3",
+            "NewName": "height_slot3"
+        },
+        {
+            "ParentScope": "IAgAntennaHFSSDesignBladeMonopole",
+            "OldName": "ThicknessSlots",
+            "NewName": "thickness_slots"
+        },
+        {
+            "ParentScope": "IAgAntennaHFSSDesignBladeMonopole",
+            "OldName": "GroundXDimension",
+            "NewName": "ground_x_dimension"
+        },
+        {
+            "ParentScope": "IAgAntennaHFSSDesignBladeMonopole",
+            "OldName": "GroundYDimension",
+            "NewName": "ground_y_dimension"
+        },
+        {
             "ParentScope": "IAgAntennaModelHFSSDesign",
             "OldName": "Status",
             "NewName": "status"
@@ -10373,6 +10748,11 @@
             "ParentScope": "IAgAntennaModelHFSSDesign",
             "OldName": "Availability",
             "NewName": "availability"
+        },
+        {
+            "ParentScope": "IAgAntennaModelHFSSDesign",
+            "OldName": "AutoComputeParameters",
+            "NewName": "auto_compute_parameters"
         },
         {
             "ParentScope": "IAgAntennaModelTicraGRASPFormat",
@@ -10432,7 +10812,7 @@
         {
             "ParentScope": "IAgAntennaModelHelix",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelCosecantSquared",
@@ -11442,7 +11822,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureCircularCosine",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureCircularCosine",
@@ -11482,7 +11862,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureCircularUniform",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureCircularUniform",
@@ -11522,7 +11902,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureCircularCosineSquared",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureCircularCosineSquared",
@@ -11562,7 +11942,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureCircularBessel",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureCircularBessel",
@@ -11612,7 +11992,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureCircularBesselEnvelope",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureCircularBesselEnvelope",
@@ -11662,7 +12042,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureCircularCosinePedestal",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureCircularCosinePedestal",
@@ -11707,7 +12087,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureCircularCosineSquaredPedestal",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureCircularCosineSquaredPedestal",
@@ -11752,7 +12132,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureCircularSincIntPower",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureCircularSincIntPower",
@@ -11797,7 +12177,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureCircularSincRealPower",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureCircularSincRealPower",
@@ -11842,7 +12222,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureRectangularUniform",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureRectangularUniform",
@@ -11892,7 +12272,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureRectangularCosineSquared",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureRectangularCosineSquared",
@@ -11942,7 +12322,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureRectangularCosine",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureRectangularCosine",
@@ -11992,7 +12372,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureRectangularCosinePedestal",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureRectangularCosinePedestal",
@@ -12047,7 +12427,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureRectangularCosineSquaredPedestal",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureRectangularCosineSquaredPedestal",
@@ -12102,7 +12482,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureRectangularSincIntPower",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureRectangularSincIntPower",
@@ -12157,7 +12537,7 @@
         {
             "ParentScope": "IAgAntennaModelApertureRectangularSincRealPower",
             "OldName": "UseBacklobeAsMainlobeAtten",
-            "NewName": "use_backlobe_as_mainlobe_atten"
+            "NewName": "use_backlobe_as_mainlobe_attenuation"
         },
         {
             "ParentScope": "IAgAntennaModelApertureRectangularSincRealPower",
@@ -12700,6 +13080,116 @@
             "NewName": "contour_graphics"
         },
         {
+            "ParentScope": "IAgAntennaGraphics",
+            "OldName": "BoresightGraphics",
+            "NewName": "boresight_graphics"
+        },
+        {
+            "ParentScope": "IAgAntennaVolumeColoringMethod",
+            "OldName": "Type",
+            "NewName": "type"
+        },
+        {
+            "ParentScope": "IAgAntennaVolumeColoringMethodColorRamp",
+            "OldName": "StartColor",
+            "NewName": "start_color"
+        },
+        {
+            "ParentScope": "IAgAntennaVolumeColoringMethodColorRamp",
+            "OldName": "StopColor",
+            "NewName": "stop_color"
+        },
+        {
+            "ParentScope": "IAgAntennaVolumeColoringMethodColorRamp",
+            "OldName": "ColorLevelCount",
+            "NewName": "color_level_count"
+        },
+        {
+            "ParentScope": "IAgAntennaVolumeGridDefinitionMethod",
+            "OldName": "Type",
+            "NewName": "type"
+        },
+        {
+            "ParentScope": "IAgAntennaVolumeGridDefinitionMethodPolar",
+            "OldName": "PhiStart",
+            "NewName": "phi_start"
+        },
+        {
+            "ParentScope": "IAgAntennaVolumeGridDefinitionMethodPolar",
+            "OldName": "PhiStop",
+            "NewName": "phi_stop"
+        },
+        {
+            "ParentScope": "IAgAntennaVolumeGridDefinitionMethodPolar",
+            "OldName": "PhiCount",
+            "NewName": "phi_count"
+        },
+        {
+            "ParentScope": "IAgAntennaVolumeGridDefinitionMethodPolar",
+            "OldName": "ThetaStart",
+            "NewName": "theta_start"
+        },
+        {
+            "ParentScope": "IAgAntennaVolumeGridDefinitionMethodPolar",
+            "OldName": "ThetaStop",
+            "NewName": "theta_stop"
+        },
+        {
+            "ParentScope": "IAgAntennaVolumeGridDefinitionMethodPolar",
+            "OldName": "ThetaCount",
+            "NewName": "theta_count"
+        },
+        {
+            "ParentScope": "IAgAntennaVolumeGridDefinitionMethodPolar",
+            "OldName": "SetAngleRanges",
+            "NewName": "set_angle_ranges"
+        },
+        {
+            "ParentScope": "IAgAntennaVolumeGenerator",
+            "OldName": "MinimumDisplayedGain",
+            "NewName": "minimum_displayed_gain"
+        },
+        {
+            "ParentScope": "IAgAntennaVolumeGenerator",
+            "OldName": "SizeScaleFactor",
+            "NewName": "size_scale_factor"
+        },
+        {
+            "ParentScope": "IAgAntennaVolumeGenerator",
+            "OldName": "GridDefinition",
+            "NewName": "grid_definition"
+        },
+        {
+            "ParentScope": "IAgAntennaVolumeGenerator",
+            "OldName": "ColoringMethod",
+            "NewName": "coloring_method"
+        },
+        {
+            "ParentScope": "IAgAntennaVolumeGenerator",
+            "OldName": "GenerateGltf",
+            "NewName": "generate_gltf"
+        },
+        {
+            "ParentScope": "IAgAntennaVolumeGenerator",
+            "OldName": "GenerateGltfToFile",
+            "NewName": "generate_gltf_to_file"
+        },
+        {
+            "ParentScope": "IAgAntennaVolumeGenerator",
+            "OldName": "GenerateGltfInSystem",
+            "NewName": "generate_gltf_in_system"
+        },
+        {
+            "ParentScope": "IAgAntennaVolumeGenerator",
+            "OldName": "GenerateGltfInSystemToFile",
+            "NewName": "generate_gltf_in_system_to_file"
+        },
+        {
+            "ParentScope": "IAgAntennaVolumeGeneratorFactory",
+            "OldName": "ConstructGenerator",
+            "NewName": "construct_generator"
+        },
+        {
             "ParentScope": "IAgAntenna",
             "OldName": "Orientation",
             "NewName": "orientation"
@@ -12783,6 +13273,11 @@
             "ParentScope": "IAgAntennaControl",
             "OldName": "EmbeddedModelComponentLinking",
             "NewName": "embedded_model_component_linking"
+        },
+        {
+            "ParentScope": "IAgAntennaFarFieldDataPatternSource",
+            "OldName": "ExportFarFieldDataToFile",
+            "NewName": "export_far_field_data_to_file"
         },
         {
             "ParentScope": "IAgAntennaBeamSelectionStrategy",
@@ -13640,6 +14135,11 @@
             "NewName": "contour_graphics"
         },
         {
+            "ParentScope": "IAgTransmitterGraphics",
+            "OldName": "BoresightGraphics",
+            "NewName": "boresight_graphics"
+        },
+        {
             "ParentScope": "IAgTransmitter",
             "OldName": "Refraction",
             "NewName": "refraction"
@@ -14383,6 +14883,11 @@
             "ParentScope": "IAgReceiverGraphics",
             "OldName": "ContourGraphics",
             "NewName": "contour_graphics"
+        },
+        {
+            "ParentScope": "IAgReceiverGraphics",
+            "OldName": "BoresightGraphics",
+            "NewName": "boresight_graphics"
         },
         {
             "ParentScope": "IAgReceiver",
@@ -15938,6 +16443,11 @@
             "ParentScope": "IAgRadarGraphics",
             "OldName": "Multipath",
             "NewName": "multipath"
+        },
+        {
+            "ParentScope": "IAgRadarGraphics",
+            "OldName": "BoresightGraphics",
+            "NewName": "boresight_graphics"
         },
         {
             "ParentScope": "IAgRadar",
@@ -21060,6 +21570,11 @@
             "NewName": "model_type"
         },
         {
+            "ParentScope": "IAgVeProfileGPS",
+            "OldName": "ModelType2",
+            "NewName": "model_type2"
+        },
+        {
             "ParentScope": "IAgVeAttTrendControlAviator",
             "OldName": "ComputeTrends",
             "NewName": "compute_trends"
@@ -21808,6 +22323,11 @@
             "ParentScope": "IAgVeGfxLine",
             "OldName": "Width",
             "NewName": "width"
+        },
+        {
+            "ParentScope": "IAgVeGfxLine",
+            "OldName": "Translucency",
+            "NewName": "translucency"
         },
         {
             "ParentScope": "IAgVeGfxAttributesBasic",
@@ -27355,6 +27875,21 @@
             "NewName": "network_throughput_one_hundred_pct_contour_color"
         },
         {
+            "ParentScope": "IAgChGfxAnimation",
+            "OldName": "LineTranslucency",
+            "NewName": "line_translucency"
+        },
+        {
+            "ParentScope": "IAgChGfxAnimation",
+            "OldName": "OptimalPathLineTranslucency",
+            "NewName": "optimal_path_line_translucency"
+        },
+        {
+            "ParentScope": "IAgChGfxAnimation",
+            "OldName": "NetworkThroughputLinkLineTranslucency",
+            "NewName": "network_throughput_link_line_translucency"
+        },
+        {
             "ParentScope": "IAgChGraphics",
             "OldName": "Static",
             "NewName": "static"
@@ -27655,6 +28190,11 @@
             "NewName": "compute_type"
         },
         {
+            "ParentScope": "IAgChStrandAnalysisOpts",
+            "OldName": "NetworkThroughputType",
+            "NewName": "network_throughput_type"
+        },
+        {
             "ParentScope": "IAgChain",
             "OldName": "AutoRecompute",
             "NewName": "recompute_automatically"
@@ -27798,6 +28338,21 @@
             "ParentScope": "IAgChain",
             "OldName": "StrandAnalysisOpts",
             "NewName": "strand_analysis_opts"
+        },
+        {
+            "ParentScope": "IAgChain",
+            "OldName": "AllowPlatformRevisiting",
+            "NewName": "allow_platform_revisiting"
+        },
+        {
+            "ParentScope": "IAgChain",
+            "OldName": "LimitNumberSequentialPlatformLinks",
+            "NewName": "limit_number_of_sequential_platform_links"
+        },
+        {
+            "ParentScope": "IAgChain",
+            "OldName": "MaxNumSequentialPlatformLinks",
+            "NewName": "maximum_number_of_sequential_platform_links"
         },
         {
             "ParentScope": "IAgCvGfxStatic",
@@ -28790,6 +29345,11 @@
             "NewName": "line_style"
         },
         {
+            "ParentScope": "IAgFmGfxContours",
+            "OldName": "LineTranslucency",
+            "NewName": "line_translucency"
+        },
+        {
             "ParentScope": "IAgFmGfxAttributes",
             "OldName": "IsVisible",
             "NewName": "show_graphics"
@@ -28873,6 +29433,11 @@
             "ParentScope": "IAgFmDefScalarCalculation",
             "OldName": "ShouldUpdateAccesses",
             "NewName": "should_update_accesses"
+        },
+        {
+            "ParentScope": "IAgFmDefScalarCalculation",
+            "OldName": "TimeStep2",
+            "NewName": "time_step2"
         },
         {
             "ParentScope": "IAgFmGridInspector",
@@ -29130,6 +29695,11 @@
             "NewName": "invalid_value_action"
         },
         {
+            "ParentScope": "IAgFmDefDilutionOfPrecision2",
+            "OldName": "TimeStep2",
+            "NewName": "time_step2"
+        },
+        {
             "ParentScope": "IAgFmDefNavigationAccuracy",
             "OldName": "Uncertainties",
             "NewName": "uncertainties"
@@ -29245,6 +29815,41 @@
             "NewName": "time_step"
         },
         {
+            "ParentScope": "IAgFmDefSystemResponseTime",
+            "OldName": "TimeStep2",
+            "NewName": "time_step2"
+        },
+        {
+            "ParentScope": "IAgFmDefSystemResponseTime",
+            "OldName": "CommandPrepTime2",
+            "NewName": "command_prep_time2"
+        },
+        {
+            "ParentScope": "IAgFmDefSystemResponseTime",
+            "OldName": "CommandingTime2",
+            "NewName": "commanding_time2"
+        },
+        {
+            "ParentScope": "IAgFmDefSystemResponseTime",
+            "OldName": "PreCollectionTime2",
+            "NewName": "pre_collection_time2"
+        },
+        {
+            "ParentScope": "IAgFmDefSystemResponseTime",
+            "OldName": "CollectionTime2",
+            "NewName": "collection_time2"
+        },
+        {
+            "ParentScope": "IAgFmDefSystemResponseTime",
+            "OldName": "PostCollectionTime2",
+            "NewName": "post_collection_time2"
+        },
+        {
+            "ParentScope": "IAgFmDefSystemResponseTime",
+            "OldName": "DownlinkTime2",
+            "NewName": "downlink_time2"
+        },
+        {
             "ParentScope": "IAgFmDefAgeOfData",
             "OldName": "MinAssets",
             "NewName": "minimum_assets"
@@ -29298,6 +29903,41 @@
             "ParentScope": "IAgFmDefSystemAgeOfData",
             "OldName": "TimeStep",
             "NewName": "time_step"
+        },
+        {
+            "ParentScope": "IAgFmDefSystemAgeOfData",
+            "OldName": "TimeStep2",
+            "NewName": "time_step2"
+        },
+        {
+            "ParentScope": "IAgFmDefSystemAgeOfData",
+            "OldName": "CommandPrepTime2",
+            "NewName": "command_prep_time2"
+        },
+        {
+            "ParentScope": "IAgFmDefSystemAgeOfData",
+            "OldName": "CommandingTime2",
+            "NewName": "commanding_time2"
+        },
+        {
+            "ParentScope": "IAgFmDefSystemAgeOfData",
+            "OldName": "PreCollectionTime2",
+            "NewName": "pre_collection_time2"
+        },
+        {
+            "ParentScope": "IAgFmDefSystemAgeOfData",
+            "OldName": "CollectionTime2",
+            "NewName": "collection_time2"
+        },
+        {
+            "ParentScope": "IAgFmDefSystemAgeOfData",
+            "OldName": "PostCollectionTime2",
+            "NewName": "post_collection_time2"
+        },
+        {
+            "ParentScope": "IAgFmDefSystemAgeOfData",
+            "OldName": "DownlinkTime2",
+            "NewName": "downlink_time2"
         },
         {
             "ParentScope": "IAgCnCnstrObjectRestriction",
@@ -30130,6 +30770,356 @@
             "NewName": "remove"
         },
         {
+            "ParentScope": "IAgStkPreferencesDataServices",
+            "OldName": "StandardObjectDataServices",
+            "NewName": "standard_object_data_services"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesDataServices",
+            "OldName": "CesiumionConfigs",
+            "NewName": "cesium_ion_configurations"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesDataServices",
+            "OldName": "GoogleMaps",
+            "NewName": "google_maps"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesDataServices",
+            "OldName": "Minerva",
+            "NewName": "minerva"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesDataServices",
+            "OldName": "TerrainServer",
+            "NewName": "terrain_server"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesTerrainServer",
+            "OldName": "TerrainServer",
+            "NewName": "terrain_server"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesTerrainServer",
+            "OldName": "ServerURL",
+            "NewName": "server_url"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesTerrainServer",
+            "OldName": "Tileset",
+            "NewName": "tileset"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesTerrainServer",
+            "OldName": "AvailableTerrainServers",
+            "NewName": "available_terrain_servers"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesTerrainServer",
+            "OldName": "AvailableTilesets",
+            "NewName": "available_tilesets"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesStandardObjectDataServicesCollection",
+            "OldName": "Count",
+            "NewName": "count"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesStandardObjectDataServicesCollection",
+            "OldName": "_NewEnum",
+            "NewName": "_new_enum"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesStandardObjectDataServicesCollection",
+            "OldName": "Item",
+            "NewName": "item"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesStandardObjectDataServicesCollection",
+            "OldName": "Add",
+            "NewName": "add"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesStandardObjectDataServicesCollection",
+            "OldName": "RemoveAt",
+            "NewName": "remove_at"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesCesiumionConfigsCollection",
+            "OldName": "Count",
+            "NewName": "count"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesCesiumionConfigsCollection",
+            "OldName": "_NewEnum",
+            "NewName": "_new_enum"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesCesiumionConfigsCollection",
+            "OldName": "Item",
+            "NewName": "item"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesCesiumionConfigsCollection",
+            "OldName": "Add",
+            "NewName": "add"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesCesiumionConfigsCollection",
+            "OldName": "RemoveAt",
+            "NewName": "remove_at"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesCesiumionAccessTokensCollection",
+            "OldName": "Count",
+            "NewName": "count"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesCesiumionAccessTokensCollection",
+            "OldName": "_NewEnum",
+            "NewName": "_new_enum"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesCesiumionAccessTokensCollection",
+            "OldName": "Item",
+            "NewName": "item"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesCesiumionAccessTokensCollection",
+            "OldName": "Add",
+            "NewName": "add"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesCesiumionAccessTokensCollection",
+            "OldName": "RemoveAt",
+            "NewName": "remove_at"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesGoogleMaps",
+            "OldName": "Server",
+            "NewName": "server"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesGoogleMaps",
+            "OldName": "EndPointURL",
+            "NewName": "end_point_url"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesGoogleMaps",
+            "OldName": "APIKey",
+            "NewName": "api_key"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesGoogleMaps",
+            "OldName": "UpdateGoogleMapsSettings",
+            "NewName": "update_google_maps_settings"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesMinerva",
+            "OldName": "Name",
+            "NewName": "name"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesMinerva",
+            "OldName": "ServerURL",
+            "NewName": "server_url"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesMinerva",
+            "OldName": "UpdateMinervaSettings",
+            "NewName": "update_minerva_settings"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesGrpcServer",
+            "OldName": "EnableServer",
+            "NewName": "enable_server"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesGrpcServer",
+            "OldName": "Host",
+            "NewName": "host"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesGrpcServer",
+            "OldName": "Port",
+            "NewName": "port"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesGrpcServer",
+            "OldName": "AllowRemoteConnections",
+            "NewName": "allow_remote_connections"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesGrpcServer",
+            "OldName": "AuthMode",
+            "NewName": "authentication_mode"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesGrpcServer",
+            "OldName": "TlsServerCertFile",
+            "NewName": "tls_server_cert_file"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesGrpcServer",
+            "OldName": "TlsServerKeyFile",
+            "NewName": "tls_server_key_file"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesGrpcServer",
+            "OldName": "TlsRootCertFile",
+            "NewName": "tls_root_cert_file"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesPropagatorDefaults",
+            "OldName": "StkPrefSGP4Propagator",
+            "NewName": "stk_preferences_sgp4_propagator"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesPropagatorDefaults",
+            "OldName": "StkPrefGPSPropagator",
+            "NewName": "stk_preferences_gps_propagator"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesSGP4Propagator",
+            "OldName": "UpdateMode",
+            "NewName": "update_mode"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesSGP4Propagator",
+            "OldName": "RetrieveMode",
+            "NewName": "retrieve_mode"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesSGP4Propagator",
+            "OldName": "SwitchMode",
+            "NewName": "switch_mode"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesSGP4Propagator",
+            "OldName": "Routine",
+            "NewName": "routine"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesSGP4Propagator",
+            "OldName": "AvailableRoutines",
+            "NewName": "available_routines"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesSGP4Propagator",
+            "OldName": "SourceFile",
+            "NewName": "source_file"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesSGP4Propagator",
+            "OldName": "Use1PointInterpolation",
+            "NewName": "use1_point_interpolation"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesSGP4Propagator",
+            "OldName": "Use1PointValidation",
+            "NewName": "use1_point_validation"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesSGP4Propagator",
+            "OldName": "Suppress1PtInterpolationWarning",
+            "NewName": "suppress1_point_interpolation_warning"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesGPSPropagator",
+            "OldName": "UpdateMode",
+            "NewName": "update_mode"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesGPSPropagator",
+            "OldName": "RetrieveMode",
+            "NewName": "retrieve_mode"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesGPSPropagator",
+            "OldName": "SwitchMode",
+            "NewName": "switch_mode"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesGPSPropagator",
+            "OldName": "SourceFile",
+            "NewName": "source_file"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesGPSPropagator",
+            "OldName": "WeekReference",
+            "NewName": "week_reference"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesGPSPropagator",
+            "OldName": "AvailableWeekReferences",
+            "NewName": "available_week_references"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesStandardObjectDataService",
+            "OldName": "Name",
+            "NewName": "name"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesStandardObjectDataService",
+            "OldName": "Description",
+            "NewName": "description"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesStandardObjectDataService",
+            "OldName": "Scheme",
+            "NewName": "scheme"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesStandardObjectDataService",
+            "OldName": "Port",
+            "NewName": "port"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesStandardObjectDataService",
+            "OldName": "Host",
+            "NewName": "host"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesStandardObjectDataService",
+            "OldName": "Path",
+            "NewName": "path"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesStandardObjectDataService",
+            "OldName": "IsActive",
+            "NewName": "is_active"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesStandardObjectDataService",
+            "OldName": "SetStandardObjectConnectionInfo",
+            "NewName": "set_standard_object_connection_info"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesCesiumionConfig",
+            "OldName": "ServerName",
+            "NewName": "server_name"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesCesiumionConfig",
+            "OldName": "EndPointURL",
+            "NewName": "end_point_url"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesCesiumionConfig",
+            "OldName": "AccessTokens",
+            "NewName": "access_tokens"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesCesiumionAccessToken",
+            "OldName": "Name",
+            "NewName": "name"
+        },
+        {
+            "ParentScope": "IAgStkPreferencesCesiumionAccessToken",
+            "OldName": "Value",
+            "NewName": "value"
+        },
+        {
             "ParentScope": "IAgVeAttMaximumSlewRate",
             "OldName": "Magnitude",
             "NewName": "magnitude"
@@ -30283,6 +31273,11 @@
             "ParentScope": "IAgVmAnalysisInterval",
             "OldName": "AvailableTimesFromTimeArray",
             "NewName": "available_times_from_time_array"
+        },
+        {
+            "ParentScope": "IAgVmAnalysisInterval",
+            "OldName": "StepSize2",
+            "NewName": "step_size2"
         },
         {
             "ParentScope": "IAgVmAdvanced",
@@ -31433,6 +32428,16 @@
             "ParentScope": "IAgStkObjectCutCopyPasteEventArgs",
             "OldName": "PastedObjectPaths",
             "NewName": "pasted_object_paths"
+        },
+        {
+            "ParentScope": "IAgDrDataSetCollection",
+            "OldName": "ToNumpyArray",
+            "NewName": "to_numpy_array"
+        },
+        {
+            "ParentScope": "IAgDrDataSetCollection",
+            "OldName": "ToPandasDataFrame",
+            "NewName": "to_pandas_dataframe"
         }
     ],
     "InterfaceMappings": [
@@ -31771,6 +32776,10 @@
         {
             "OldName": "IAgAccessConstraint",
             "NewName": "IAccessConstraint"
+        },
+        {
+            "OldName": "IAgAccessConstraint2",
+            "NewName": "IAccessConstraint2"
         },
         {
             "OldName": "IAgAccessCnstrTimeSlipRange",
@@ -32233,6 +33242,10 @@
             "NewName": "LaserEnvironment"
         },
         {
+            "OldName": "IAgScFonts",
+            "NewName": "ScenarioFonts"
+        },
+        {
             "OldName": "IAgScGraphics",
             "NewName": "ScenarioGraphics"
         },
@@ -32281,6 +33294,10 @@
             "NewName": "ScenarioDatabaseCollection"
         },
         {
+            "OldName": "IAgScFont",
+            "NewName": "ScenarioFont"
+        },
+        {
             "OldName": "IAgSc3dFont",
             "NewName": "Scenario3dFont"
         },
@@ -32295,6 +33312,10 @@
         {
             "OldName": "IAgScenario",
             "NewName": "Scenario"
+        },
+        {
+            "OldName": "IAgBoresightGraphics",
+            "NewName": "BoresightGraphics"
         },
         {
             "OldName": "IAgCelestialBodyInfo",
@@ -32391,6 +33412,14 @@
         {
             "OldName": "IAgSnSARPattern",
             "NewName": "SensorSARPattern"
+        },
+        {
+            "OldName": "IAgSnSARProjectionSide",
+            "NewName": "SensorSARProjectionSide"
+        },
+        {
+            "OldName": "IAgSnSARProjectionPattern",
+            "NewName": "SensorSARProjectionPattern"
         },
         {
             "OldName": "IAgSnRectangularPattern",
@@ -32893,6 +33922,10 @@
             "NewName": "AntennaHFSSDesignHelixQuadrifilarShort"
         },
         {
+            "OldName": "IAgAntennaHFSSDesignBladeMonopole",
+            "NewName": "AntennaHFSSDesignBladeMonopole"
+        },
+        {
             "OldName": "IAgAntennaModelHFSSDesign",
             "NewName": "AntennaModelHFSSDesign"
         },
@@ -33261,12 +34294,40 @@
             "NewName": "AntennaGraphics"
         },
         {
+            "OldName": "IAgAntennaVolumeColoringMethod",
+            "NewName": "IAntennaVolumeColoringMethod"
+        },
+        {
+            "OldName": "IAgAntennaVolumeColoringMethodColorRamp",
+            "NewName": "AntennaVolumeColoringMethodColorRamp"
+        },
+        {
+            "OldName": "IAgAntennaVolumeGridDefinitionMethod",
+            "NewName": "IAntennaVolumeGridDefinitionMethod"
+        },
+        {
+            "OldName": "IAgAntennaVolumeGridDefinitionMethodPolar",
+            "NewName": "AntennaVolumeGridDefinitionMethodPolar"
+        },
+        {
+            "OldName": "IAgAntennaVolumeGenerator",
+            "NewName": "AntennaVolumeGenerator"
+        },
+        {
+            "OldName": "IAgAntennaVolumeGeneratorFactory",
+            "NewName": "IAntennaVolumeGeneratorFactory"
+        },
+        {
             "OldName": "IAgAntenna",
             "NewName": "Antenna"
         },
         {
             "OldName": "IAgAntennaControl",
             "NewName": "AntennaControl"
+        },
+        {
+            "OldName": "IAgAntennaFarFieldDataPatternSource",
+            "NewName": "IAntennaFarFieldDataPatternSource"
         },
         {
             "OldName": "IAgAntennaBeamSelectionStrategy",
@@ -35869,6 +36930,10 @@
             "NewName": "IFigureOfMeritDefinitionDilutionOfPrecision"
         },
         {
+            "OldName": "IAgFmDefDilutionOfPrecision2",
+            "NewName": "IFigureOfMeritDefinitionDilutionOfPrecision2"
+        },
+        {
             "OldName": "IAgFmDefNavigationAccuracy",
             "NewName": "FigureOfMeritDefinitionNavigationAccuracy"
         },
@@ -36011,6 +37076,62 @@
         {
             "OldName": "IAgPathCollection",
             "NewName": "PathCollection"
+        },
+        {
+            "OldName": "IAgStkPreferencesDataServices",
+            "NewName": "STKPreferencesDataServices"
+        },
+        {
+            "OldName": "IAgStkPreferencesTerrainServer",
+            "NewName": "STKPreferencesTerrainServer"
+        },
+        {
+            "OldName": "IAgStkPreferencesStandardObjectDataServicesCollection",
+            "NewName": "STKPreferencesStandardObjectDataServicesCollection"
+        },
+        {
+            "OldName": "IAgStkPreferencesCesiumionConfigsCollection",
+            "NewName": "STKPreferencesCesiumIonConfigurationsCollection"
+        },
+        {
+            "OldName": "IAgStkPreferencesCesiumionAccessTokensCollection",
+            "NewName": "STKPreferencesCesiumIonAccessTokensCollection"
+        },
+        {
+            "OldName": "IAgStkPreferencesGoogleMaps",
+            "NewName": "STKPreferencesGoogleMaps"
+        },
+        {
+            "OldName": "IAgStkPreferencesMinerva",
+            "NewName": "STKPreferencesMinerva"
+        },
+        {
+            "OldName": "IAgStkPreferencesGrpcServer",
+            "NewName": "STKPreferencesGrpcServer"
+        },
+        {
+            "OldName": "IAgStkPreferencesPropagatorDefaults",
+            "NewName": "STKPreferencesPropagatorDefaults"
+        },
+        {
+            "OldName": "IAgStkPreferencesSGP4Propagator",
+            "NewName": "STKPreferencesSGP4Propagator"
+        },
+        {
+            "OldName": "IAgStkPreferencesGPSPropagator",
+            "NewName": "STKPreferencesGPSPropagator"
+        },
+        {
+            "OldName": "IAgStkPreferencesStandardObjectDataService",
+            "NewName": "STKPreferencesStandardObjectDataService"
+        },
+        {
+            "OldName": "IAgStkPreferencesCesiumionConfig",
+            "NewName": "STKPreferencesCesiumIonConfiguration"
+        },
+        {
+            "OldName": "IAgStkPreferencesCesiumionAccessToken",
+            "NewName": "STKPreferencesCesiumIonAccessToken"
         },
         {
             "OldName": "IAgVeAttMaximumSlewRate",
@@ -36543,6 +37664,14 @@
             "NewName": "SensorSARPattern"
         },
         {
+            "OldName": "AgSnSARProjectionSide",
+            "NewName": "SensorSARProjectionSide"
+        },
+        {
+            "OldName": "AgSnSARProjectionPattern",
+            "NewName": "SensorSARProjectionPattern"
+        },
+        {
             "OldName": "AgSnSimpleConicPattern",
             "NewName": "SensorSimpleConicPattern"
         },
@@ -36601,6 +37730,10 @@
         {
             "OldName": "AgSnGraphics",
             "NewName": "SensorGraphics"
+        },
+        {
+            "OldName": "AgBoresightGraphics",
+            "NewName": "BoresightGraphics"
         },
         {
             "OldName": "AgSnProjection",
@@ -36837,6 +37970,14 @@
         {
             "OldName": "AgSc3dFont",
             "NewName": "Scenario3dFont"
+        },
+        {
+            "OldName": "AgScFont",
+            "NewName": "ScenarioFont"
+        },
+        {
+            "OldName": "AgScFonts",
+            "NewName": "ScenarioFonts"
         },
         {
             "OldName": "AgVOBorderWall",
@@ -39107,6 +40248,18 @@
             "NewName": "Antenna"
         },
         {
+            "OldName": "AgAntennaVolumeGenerator",
+            "NewName": "AntennaVolumeGenerator"
+        },
+        {
+            "OldName": "AgAntennaVolumeColoringMethodColorRamp",
+            "NewName": "AntennaVolumeColoringMethodColorRamp"
+        },
+        {
+            "OldName": "AgAntennaVolumeGridDefinitionMethodPolar",
+            "NewName": "AntennaVolumeGridDefinitionMethodPolar"
+        },
+        {
             "OldName": "AgAntennaModel",
             "NewName": "AntennaModel"
         },
@@ -39157,6 +40310,10 @@
         {
             "OldName": "AgAntennaHFSSDesignWireDipole",
             "NewName": "AntennaHFSSDesignWireDipole"
+        },
+        {
+            "OldName": "AgAntennaHFSSDesignBladeMonopole",
+            "NewName": "AntennaHFSSDesignBladeMonopole"
         },
         {
             "OldName": "AgAntennaHFSSDesignSlotGap",
@@ -41029,6 +42186,62 @@
         {
             "OldName": "AgChainAnalysisOptions",
             "NewName": "ChainAnalysisOptions"
+        },
+        {
+            "OldName": "AgStkPreferencesDataServices",
+            "NewName": "STKPreferencesDataServices"
+        },
+        {
+            "OldName": "AgStkPreferencesTerrainServer",
+            "NewName": "STKPreferencesTerrainServer"
+        },
+        {
+            "OldName": "AgStkPreferencesStandardObjectDataService",
+            "NewName": "STKPreferencesStandardObjectDataService"
+        },
+        {
+            "OldName": "AgStkPreferencesStandardObjectDataServicesCollection",
+            "NewName": "STKPreferencesStandardObjectDataServicesCollection"
+        },
+        {
+            "OldName": "AgStkPreferencesCesiumionConfig",
+            "NewName": "STKPreferencesCesiumIonConfiguration"
+        },
+        {
+            "OldName": "AgStkPreferencesCesiumionConfigsCollection",
+            "NewName": "STKPreferencesCesiumIonConfigurationsCollection"
+        },
+        {
+            "OldName": "AgStkPreferencesCesiumionAccessToken",
+            "NewName": "STKPreferencesCesiumIonAccessToken"
+        },
+        {
+            "OldName": "AgStkPreferencesCesiumionAccessTokensCollection",
+            "NewName": "STKPreferencesCesiumIonAccessTokensCollection"
+        },
+        {
+            "OldName": "AgStkPreferencesGoogleMaps",
+            "NewName": "STKPreferencesGoogleMaps"
+        },
+        {
+            "OldName": "AgStkPreferencesMinerva",
+            "NewName": "STKPreferencesMinerva"
+        },
+        {
+            "OldName": "AgStkPreferencesGrpcServer",
+            "NewName": "STKPreferencesGrpcServer"
+        },
+        {
+            "OldName": "AgStkPreferencesPropagatorDefaults",
+            "NewName": "STKPreferencesPropagatorDefaults"
+        },
+        {
+            "OldName": "AgStkPreferencesSGP4Propagator",
+            "NewName": "STKPreferencesSGP4Propagator"
+        },
+        {
+            "OldName": "AgStkPreferencesGPSPropagator",
+            "NewName": "STKPreferencesGPSPropagator"
         }
     ],
     "EnumTypeMappings": [
@@ -41119,6 +42332,10 @@
         {
             "OldName": "AgESc3dPtSize",
             "NewName": "Scenario3dPointSize"
+        },
+        {
+            "OldName": "AgEScPointSize",
+            "NewName": "ScenarioPointSize"
         },
         {
             "OldName": "AgETerrainFileType",
@@ -41513,6 +42730,14 @@
             "NewName": "SensorAltitudeCrossingDirection"
         },
         {
+            "OldName": "AgESnSARProjectionReferenceDirection",
+            "NewName": "SensorSARProjectionReferenceDirection"
+        },
+        {
+            "OldName": "AgESnSARProjectionSideEnabled",
+            "NewName": "SensorSARProjectionSideEnabled"
+        },
+        {
             "OldName": "AgESnVOInheritFrom2D",
             "NewName": "SensorGraphics3DInheritFrom2D"
         },
@@ -41539,6 +42764,10 @@
         {
             "OldName": "AgEChStrandAnalysisComputeType",
             "NewName": "ChainStrandAnalysisComputeType"
+        },
+        {
+            "OldName": "AgEChNetworkThroughputType",
+            "NewName": "ChainNetworkThroughputType"
         },
         {
             "OldName": "AgEChOptimalStrandMetricType",
@@ -41679,6 +42908,10 @@
         {
             "OldName": "AgEGPSAttModelType",
             "NewName": "GPSAttitudeModelType"
+        },
+        {
+            "OldName": "AgEGPSAttModelType2",
+            "NewName": "GPSAttitudeModelType2"
         },
         {
             "OldName": "AgECnCnstrRestriction",
@@ -42037,28 +43270,36 @@
             "NewName": "ConnectAuthenticationMode"
         },
         {
+            "OldName": "AgESTKGrpcAuthMode",
+            "NewName": "STKGrpcAuthenticationMode"
+        },
+        {
+            "OldName": "AgESnEOIROverSampleFactor",
+            "NewName": "SensorEOIROverSampleFactor"
+        },
+        {
+            "OldName": "AgEPropagatorUpdateMode",
+            "NewName": "PropagatorUpdateMode"
+        },
+        {
+            "OldName": "AgEPropagatorSGP4RetrieveMode",
+            "NewName": "PropagatorSGP4RetrieveMode"
+        },
+        {
+            "OldName": "AgEPropagatorSwitchMode",
+            "NewName": "PropagatorSwitchMode"
+        },
+        {
+            "OldName": "AgEPropagatorGPSRetrieveMode",
+            "NewName": "PropagatorGPSRetrieveMode"
+        },
+        {
             "OldName": "AgEComponentLinkEmbedControlReferenceType",
             "NewName": "ComponentLinkEmbedControlReferenceType"
         },
         {
-            "OldName": "AgEExecMultiCmdResultAction",
-            "NewName": "ExecuteMultipleCommandsMode"
-        },
-        {
-            "OldName": "AgENotificationFilterMask",
-            "NewName": "NotificationFilterMask"
-        },
-        {
             "OldName": "AgESwathComputationalMethod",
             "NewName": "SwathComputationalMethod"
-        },
-        {
-            "OldName": "AgELineStyle",
-            "NewName": "LineStyle"
-        },
-        {
-            "OldName": "AgEFillStyle",
-            "NewName": "FillStyle"
         },
         {
             "OldName": "AgEClassicalLocation",
@@ -42103,26 +43344,6 @@
         {
             "OldName": "AgEEquinoctialFormulation",
             "NewName": "EquinoctialFormulation"
-        },
-        {
-            "OldName": "AgECoordinateSystem",
-            "NewName": "CoordinateSystem"
-        },
-        {
-            "OldName": "AgEOrbitStateType",
-            "NewName": "OrbitStateType"
-        },
-        {
-            "OldName": "AgEAzElAboutBoresight",
-            "NewName": "AzElAboutBoresight"
-        },
-        {
-            "OldName": "AgEEulerOrientationSequence",
-            "NewName": "EulerOrientationSequenceType"
-        },
-        {
-            "OldName": "AgEYPRAnglesSequence",
-            "NewName": "YPRAnglesSequence"
         },
         {
             "OldName": "AgEScatteringPointProviderType",
@@ -42230,11 +43451,19 @@
         },
         {
             "OldName": "AgETargetSelectionMethodType",
-            "NewName": "TargetSelectionMethod"
+            "NewName": "TargetSelectionMethodType"
         },
         {
             "OldName": "AgEAntennaGraphicsCoordinateSystem",
             "NewName": "AntennaGraphicsCoordinateSystem"
+        },
+        {
+            "OldName": "AgEAntennaVolumeColoringMethodType",
+            "NewName": "AntennaVolumeColoringMethodType"
+        },
+        {
+            "OldName": "AgEAntennaVolumeGridDefinitionMethodType",
+            "NewName": "AntennaVolumeGridDefinitionMethodType"
         },
         {
             "OldName": "AgEAntennaModelInputType",
@@ -42425,6 +43654,10 @@
             "NewName": "Graphics3DACAPCoefficientDataType"
         },
         {
+            "OldName": "AgEMultipathBoundingBoxMode",
+            "NewName": "MultipathBoundingBoxMode"
+        },
+        {
             "OldName": "AgELaserPropagationLossModelType",
             "NewName": "LaserPropagationLossModelType"
         },
@@ -42467,10 +43700,6 @@
         {
             "OldName": "AgECommSystemLinkSelectionCriteriaType",
             "NewName": "CommSystemLinkSelectionCriteriaType"
-        },
-        {
-            "OldName": "AgEDirectionType",
-            "NewName": "DirectionType"
         },
         {
             "OldName": "AgESpEnvNasaModelsActivity",
@@ -42539,6 +43768,46 @@
         {
             "OldName": "AgEVeSpEnvApSource",
             "NewName": "VehicleSpaceEnvironmentApSource"
+        },
+        {
+            "OldName": "AgENotificationFilterMask",
+            "NewName": "NotificationFilterMask"
+        },
+        {
+            "OldName": "AgEExecMultiCmdResultAction",
+            "NewName": "ExecuteMultipleCommandsMode"
+        },
+        {
+            "OldName": "AgELineStyle",
+            "NewName": "LineStyle"
+        },
+        {
+            "OldName": "AgEFillStyle",
+            "NewName": "FillStyle"
+        },
+        {
+            "OldName": "AgECoordinateSystem",
+            "NewName": "CoordinateSystem"
+        },
+        {
+            "OldName": "AgEOrbitStateType",
+            "NewName": "OrbitStateType"
+        },
+        {
+            "OldName": "AgEAzElAboutBoresight",
+            "NewName": "AzElAboutBoresight"
+        },
+        {
+            "OldName": "AgEEulerOrientationSequence",
+            "NewName": "EulerOrientationSequenceType"
+        },
+        {
+            "OldName": "AgEYPRAnglesSequence",
+            "NewName": "YPRAnglesSequence"
+        },
+        {
+            "OldName": "AgEDirectionType",
+            "NewName": "DirectionType"
         },
         {
             "OldName": "AgELogMsgType",
@@ -43191,6 +44460,86 @@
             "NewName": "FONT_SIZE_8"
         },
         {
+            "ParentScope": "AgEScPointSize",
+            "OldName": "eScFontSize72",
+            "NewName": "FONT_SIZE_72"
+        },
+        {
+            "ParentScope": "AgEScPointSize",
+            "OldName": "eScFontSize48",
+            "NewName": "FONT_SIZE_48"
+        },
+        {
+            "ParentScope": "AgEScPointSize",
+            "OldName": "eScFontSize36",
+            "NewName": "FONT_SIZE_36"
+        },
+        {
+            "ParentScope": "AgEScPointSize",
+            "OldName": "eScFontSize28",
+            "NewName": "FONT_SIZE_28"
+        },
+        {
+            "ParentScope": "AgEScPointSize",
+            "OldName": "eScFontSize26",
+            "NewName": "FONT_SIZE_26"
+        },
+        {
+            "ParentScope": "AgEScPointSize",
+            "OldName": "eScFontSize24",
+            "NewName": "FONT_SIZE_24"
+        },
+        {
+            "ParentScope": "AgEScPointSize",
+            "OldName": "eScFontSize22",
+            "NewName": "FONT_SIZE_22"
+        },
+        {
+            "ParentScope": "AgEScPointSize",
+            "OldName": "eScFontSize20",
+            "NewName": "FONT_SIZE_20"
+        },
+        {
+            "ParentScope": "AgEScPointSize",
+            "OldName": "eScFontSize18",
+            "NewName": "FONT_SIZE_18"
+        },
+        {
+            "ParentScope": "AgEScPointSize",
+            "OldName": "eScFontSize16",
+            "NewName": "FONT_SIZE_16"
+        },
+        {
+            "ParentScope": "AgEScPointSize",
+            "OldName": "eScFontSize14",
+            "NewName": "FONT_SIZE_14"
+        },
+        {
+            "ParentScope": "AgEScPointSize",
+            "OldName": "eScFontSize12",
+            "NewName": "FONT_SIZE_12"
+        },
+        {
+            "ParentScope": "AgEScPointSize",
+            "OldName": "eScFontSize11",
+            "NewName": "FONT_SIZE_11"
+        },
+        {
+            "ParentScope": "AgEScPointSize",
+            "OldName": "eScFontSize10",
+            "NewName": "FONT_SIZE_10"
+        },
+        {
+            "ParentScope": "AgEScPointSize",
+            "OldName": "eScFontSize9",
+            "NewName": "FONT_SIZE_9"
+        },
+        {
+            "ParentScope": "AgEScPointSize",
+            "OldName": "eScFontSize8",
+            "NewName": "FONT_SIZE_8"
+        },
+        {
             "ParentScope": "AgETerrainFileType",
             "OldName": "eArcInfoGridDepthMSLFile",
             "NewName": "ARC_INFO_GRID_DEPTH_MEAN_SEA_LEVEL"
@@ -43403,7 +44752,7 @@
         {
             "ParentScope": "AgEEphemSourceType",
             "OldName": "eEphemJPLDE",
-            "NewName": "JPL_DEVELOPMENTAL_EPHEMERIS"
+            "NewName": "JPLDE"
         },
         {
             "ParentScope": "AgEEphemSourceType",
@@ -43454,6 +44803,11 @@
             "ParentScope": "AgESnPattern",
             "OldName": "eSnUnknownPattern",
             "NewName": "UNKNOWN"
+        },
+        {
+            "ParentScope": "AgESnPattern",
+            "OldName": "eSnSARProjection",
+            "NewName": "SAR_PROJECTION"
         },
         {
             "ParentScope": "AgESnPattern",
@@ -44089,6 +45443,16 @@
             "ParentScope": "AgESTKObjectType",
             "OldName": "eAdvCat",
             "NewName": "ADVCAT"
+        },
+        {
+            "ParentScope": "AgEAccessConstraints",
+            "OldName": "eCstrDeticElevationAngleRate",
+            "NewName": "DETIC_ELEVATION_ANGLE_RATE"
+        },
+        {
+            "ParentScope": "AgEAccessConstraints",
+            "OldName": "eCstrDeticElevationAngle",
+            "NewName": "DETIC_ELEVATION_ANGLE"
         },
         {
             "ParentScope": "AgEAccessConstraints",
@@ -45813,7 +47177,7 @@
         {
             "ParentScope": "AgEThirdBodyGravSourceType",
             "OldName": "eJPLDE",
-            "NewName": "JPL_DEVELOPMENTAL_EPHEMERIS"
+            "NewName": "JPLDE"
         },
         {
             "ParentScope": "AgEThirdBodyGravSourceType",
@@ -46202,6 +47566,11 @@
         },
         {
             "ParentScope": "AgEVOXOrigin",
+            "OldName": "eXOriginCenter",
+            "NewName": "X_ORIGIN_CENTER"
+        },
+        {
+            "ParentScope": "AgEVOXOrigin",
             "OldName": "eXOriginRight",
             "NewName": "X_ORIGIN_RIGHT"
         },
@@ -46209,6 +47578,11 @@
             "ParentScope": "AgEVOXOrigin",
             "OldName": "eXOriginLeft",
             "NewName": "X_ORIGIN_LEFT"
+        },
+        {
+            "ParentScope": "AgEVOYOrigin",
+            "OldName": "eYOriginCenter",
+            "NewName": "Y_ORIGIN_CENTER"
         },
         {
             "ParentScope": "AgEVOYOrigin",
@@ -46516,6 +47890,41 @@
             "NewName": "UNKNOWN"
         },
         {
+            "ParentScope": "AgESnSARProjectionReferenceDirection",
+            "OldName": "eSARProjectionReferenceDirectionLocalHorizontalVelocity",
+            "NewName": "SAR_PROJECTION_REFERENCE_DIRECTION_LOCAL_HORIZONTAL_VELOCITY"
+        },
+        {
+            "ParentScope": "AgESnSARProjectionReferenceDirection",
+            "OldName": "eSARProjectionReferenceDirectionSubPointVelocity",
+            "NewName": "SAR_PROJECTION_REFERENCE_DIRECTION_SUB_POINT_VELOCITY"
+        },
+        {
+            "ParentScope": "AgESnSARProjectionReferenceDirection",
+            "OldName": "eSARProjectionReferenceDirectionUnknown",
+            "NewName": "UNKNOWN"
+        },
+        {
+            "ParentScope": "AgESnSARProjectionSideEnabled",
+            "OldName": "eSARProjectionSideEnabledLeftAndRight",
+            "NewName": "SAR_PROJECTION_SIDE_ENABLED_LEFT_AND_RIGHT"
+        },
+        {
+            "ParentScope": "AgESnSARProjectionSideEnabled",
+            "OldName": "eSARProjectionSideEnabledRightOnly",
+            "NewName": "SAR_PROJECTION_SIDE_ENABLED_RIGHT_ONLY"
+        },
+        {
+            "ParentScope": "AgESnSARProjectionSideEnabled",
+            "OldName": "eSARProjectionSideEnabledLeftOnly",
+            "NewName": "SAR_PROJECTION_SIDE_ENABLED_LEFT_ONLY"
+        },
+        {
+            "ParentScope": "AgESnSARProjectionSideEnabled",
+            "OldName": "eSARProjectionSideEnabledUnknown",
+            "NewName": "UNKNOWN"
+        },
+        {
             "ParentScope": "AgESnVOInheritFrom2D",
             "OldName": "eSnVOInheritFrom2DExtentOnly",
             "NewName": "EXTENT_ONLY"
@@ -46638,6 +48047,21 @@
         {
             "ParentScope": "AgEChStrandAnalysisComputeType",
             "OldName": "eChStrandAnalysisComputeTypeUnknown",
+            "NewName": "UNKNOWN"
+        },
+        {
+            "ParentScope": "AgEChNetworkThroughputType",
+            "OldName": "eChNetworkThroughputTypeMaxTotalThroughput",
+            "NewName": "MAX_TOTAL_THROUGHPUT"
+        },
+        {
+            "ParentScope": "AgEChNetworkThroughputType",
+            "OldName": "eChNetworkThroughputTypeBestStrands",
+            "NewName": "BEST_STRANDS"
+        },
+        {
+            "ParentScope": "AgEChNetworkThroughputType",
+            "OldName": "eChNetworkThroughputTypeUnknown",
             "NewName": "UNKNOWN"
         },
         {
@@ -48411,6 +49835,61 @@
             "NewName": "UNKNOWN"
         },
         {
+            "ParentScope": "AgEGPSAttModelType2",
+            "OldName": "eGPSModelQZSS",
+            "NewName": "QZSS"
+        },
+        {
+            "ParentScope": "AgEGPSAttModelType2",
+            "OldName": "eGPSModelGalileoFOC",
+            "NewName": "GALILEO_FOC"
+        },
+        {
+            "ParentScope": "AgEGPSAttModelType2",
+            "OldName": "eGPSModelGalileoIOV",
+            "NewName": "GALILEO_IOV"
+        },
+        {
+            "ParentScope": "AgEGPSAttModelType2",
+            "OldName": "eGPSModelGalileoNominal",
+            "NewName": "GALILEO_NOMINAL"
+        },
+        {
+            "ParentScope": "AgEGPSAttModelType2",
+            "OldName": "eGPSModelBlockIIF",
+            "NewName": "BLOCK_IIF"
+        },
+        {
+            "ParentScope": "AgEGPSAttModelType2",
+            "OldName": "eGPSModelBlockIIR",
+            "NewName": "BLOCK_IIR"
+        },
+        {
+            "ParentScope": "AgEGPSAttModelType2",
+            "OldName": "eGPSModelBlockIIFNominal",
+            "NewName": "BLOCK_IIF_NOMINAL"
+        },
+        {
+            "ParentScope": "AgEGPSAttModelType2",
+            "OldName": "eGPSModelBlockIIRNominal",
+            "NewName": "BLOCK_IIR_NOMINAL"
+        },
+        {
+            "ParentScope": "AgEGPSAttModelType2",
+            "OldName": "eGPSModelBlockIIANominal",
+            "NewName": "MODEL_BLOCK_IIA_NOMINAL"
+        },
+        {
+            "ParentScope": "AgEGPSAttModelType2",
+            "OldName": "eGPSModelBlockIIA",
+            "NewName": "MODEL_BLOCK_IIA"
+        },
+        {
+            "ParentScope": "AgEGPSAttModelType2",
+            "OldName": "eGPSModelType2Unknown",
+            "NewName": "UNKNOWN"
+        },
+        {
             "ParentScope": "AgECnCnstrRestriction",
             "OldName": "eCnCnstrRestrictionNoneOf",
             "NewName": "NONE_OF"
@@ -50116,6 +51595,121 @@
             "NewName": "SINGLE_USER_LOCAL"
         },
         {
+            "ParentScope": "AgESTKGrpcAuthMode",
+            "OldName": "eSTKGrpcAuthModeInsecure",
+            "NewName": "INSECURE"
+        },
+        {
+            "ParentScope": "AgESTKGrpcAuthMode",
+            "OldName": "eSTKGrpcAuthModeMutualTLS",
+            "NewName": "MUTUAL_TLS"
+        },
+        {
+            "ParentScope": "AgESTKGrpcAuthMode",
+            "OldName": "eSTKGrpcSingleUserLocal",
+            "NewName": "SINGLE_USER_LOCAL"
+        },
+        {
+            "ParentScope": "AgESnEOIROverSampleFactor",
+            "OldName": "eSnEOIROverSampleFactor91div5XUnderSampling",
+            "NewName": "SAMPLING_1_DIV_5X"
+        },
+        {
+            "ParentScope": "AgESnEOIROverSampleFactor",
+            "OldName": "eSnEOIROverSampleFactor81div4XUnderSampling",
+            "NewName": "SAMPLING_1_DIV_4X"
+        },
+        {
+            "ParentScope": "AgESnEOIROverSampleFactor",
+            "OldName": "eSnEOIROverSampleFactor71div3XUnderSampling",
+            "NewName": "SAMPLING_1_DIV_3X"
+        },
+        {
+            "ParentScope": "AgESnEOIROverSampleFactor",
+            "OldName": "eSnEOIROverSampleFactor61div2XUnderSampling",
+            "NewName": "SAMPLING_1_DIV_2X"
+        },
+        {
+            "ParentScope": "AgESnEOIROverSampleFactor",
+            "OldName": "eSnEOIROverSampleFactor51X",
+            "NewName": "SAMPLING_1X"
+        },
+        {
+            "ParentScope": "AgESnEOIROverSampleFactor",
+            "OldName": "eSnEOIROverSampleFactor42X",
+            "NewName": "SAMPLING_2X"
+        },
+        {
+            "ParentScope": "AgESnEOIROverSampleFactor",
+            "OldName": "eSnEOIROverSampleFactor34X",
+            "NewName": "SAMPLING_4X"
+        },
+        {
+            "ParentScope": "AgESnEOIROverSampleFactor",
+            "OldName": "eSnEOIROverSampleFactor28X",
+            "NewName": "SAMPLING_8X"
+        },
+        {
+            "ParentScope": "AgESnEOIROverSampleFactor",
+            "OldName": "eSnEOIROverSampleFactor116X",
+            "NewName": "SAMPLING_16X"
+        },
+        {
+            "ParentScope": "AgESnEOIROverSampleFactor",
+            "OldName": "eSnEOIROverSampleFactor032X",
+            "NewName": "SAMPLING_32X"
+        },
+        {
+            "ParentScope": "AgEPropagatorUpdateMode",
+            "OldName": "ePropagatorUpdateModeFromFiles",
+            "NewName": "FROM_FILES"
+        },
+        {
+            "ParentScope": "AgEPropagatorUpdateMode",
+            "OldName": "ePropagatorUpdateModeOnlineAGI",
+            "NewName": "ONLINE_AGI"
+        },
+        {
+            "ParentScope": "AgEPropagatorUpdateMode",
+            "OldName": "ePropagatorUpdateModeNone",
+            "NewName": "NONE"
+        },
+        {
+            "ParentScope": "AgEPropagatorSGP4RetrieveMode",
+            "OldName": "ePropagatorSGP4RetrieveModeFirst",
+            "NewName": "FIRST"
+        },
+        {
+            "ParentScope": "AgEPropagatorSGP4RetrieveMode",
+            "OldName": "ePropagatorSGP4RetrieveModeAllTLEs",
+            "NewName": "ALL_TLES"
+        },
+        {
+            "ParentScope": "AgEPropagatorSwitchMode",
+            "OldName": "ePropagatorSwitchModeTCA",
+            "NewName": "TCA"
+        },
+        {
+            "ParentScope": "AgEPropagatorSwitchMode",
+            "OldName": "ePropagatorSwitchModeMidpoint",
+            "NewName": "MIDPOINT"
+        },
+        {
+            "ParentScope": "AgEPropagatorSwitchMode",
+            "OldName": "ePropagatorUpdateModeEpoch",
+            "NewName": "UPDATE_MODE_EPOCH"
+        },
+        {
+            "ParentScope": "AgEPropagatorGPSRetrieveMode",
+            "OldName": "ePropagatorGPSRetrieveModeFirst",
+            "NewName": "FIRST"
+        },
+        {
+            "ParentScope": "AgEPropagatorGPSRetrieveMode",
+            "OldName": "ePropagatorGPSRetrieveModeAllElements",
+            "NewName": "ALL_ELEMENTS"
+        },
+        {
             "ParentScope": "AgEComponentLinkEmbedControlReferenceType",
             "OldName": "eComponentLinkEmbedControlReferenceTypeLinked",
             "NewName": "LINKED"
@@ -50812,6 +52406,11 @@
         },
         {
             "ParentScope": "AgEAntennaHFSSDesignType",
+            "OldName": "eAntennaHFSSDesignTypeBladeMonopole",
+            "NewName": "BLADE_MONOPOLE"
+        },
+        {
+            "ParentScope": "AgEAntennaHFSSDesignType",
             "OldName": "eAntennaHFSSDesignTypeHelixQuadrifilarShort",
             "NewName": "HELIX_QUADRIFILAR_SHORT"
         },
@@ -51103,6 +52702,16 @@
         {
             "ParentScope": "AgEAntennaGraphicsCoordinateSystem",
             "OldName": "eAgEAntennaGraphicsCoordinateSystemPolar",
+            "NewName": "POLAR"
+        },
+        {
+            "ParentScope": "AgEAntennaVolumeColoringMethodType",
+            "OldName": "eAgEAntennaVolumeColoringMethodTypeColorRamp",
+            "NewName": "COLOR_RAMP"
+        },
+        {
+            "ParentScope": "AgEAntennaVolumeGridDefinitionMethodType",
+            "OldName": "eAgEAntennaVolumeGridDefinitionMethodTypePolar",
             "NewName": "POLAR"
         },
         {
@@ -52289,6 +53898,26 @@
             "ParentScope": "AgEVoacapCoefficientDataType",
             "OldName": "eVoacapCoefficientDataTypeCcir",
             "NewName": "CCIR"
+        },
+        {
+            "ParentScope": "AgEMultipathBoundingBoxMode",
+            "OldName": "eMultipathBoundingBoxModeCustom",
+            "NewName": "CUSTOM"
+        },
+        {
+            "ParentScope": "AgEMultipathBoundingBoxMode",
+            "OldName": "eMultipathBoundingBoxModeFullScene",
+            "NewName": "FULL_SCENE"
+        },
+        {
+            "ParentScope": "AgEMultipathBoundingBoxMode",
+            "OldName": "eMultipathBoundingBoxModeDefault",
+            "NewName": "DEFAULT"
+        },
+        {
+            "ParentScope": "AgEMultipathBoundingBoxMode",
+            "OldName": "eMultipathBoundingBoxModeUnknown",
+            "NewName": "UNKNOWN"
         },
         {
             "ParentScope": "AgELaserPropagationLossModelType",

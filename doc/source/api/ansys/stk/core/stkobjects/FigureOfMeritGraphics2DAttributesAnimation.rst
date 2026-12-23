@@ -24,7 +24,6 @@ Overview
               - Accumulation method to control the sense and persistence of the animation graphics.
 
 
-
 Import detail
 -------------
 

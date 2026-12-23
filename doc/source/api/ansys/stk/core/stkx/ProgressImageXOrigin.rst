@@ -5,7 +5,6 @@ ProgressImageXOrigin
 
    IntEnum
 
-
 .. py:currentmodule:: ProgressImageXOrigin
 
 Overview

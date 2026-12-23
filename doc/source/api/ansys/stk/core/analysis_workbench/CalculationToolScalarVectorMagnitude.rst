@@ -24,7 +24,6 @@ Overview
               - Specify any vector in VGT. Note that its magnitude is reference axes independent which is why it is not specified.
 
 
-
 Import detail
 -------------
 

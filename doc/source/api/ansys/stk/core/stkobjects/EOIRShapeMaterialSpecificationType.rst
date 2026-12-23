@@ -5,7 +5,6 @@ EOIRShapeMaterialSpecificationType
 
    IntEnum
 
-
 .. py:currentmodule:: EOIRShapeMaterialSpecificationType
 
 Overview

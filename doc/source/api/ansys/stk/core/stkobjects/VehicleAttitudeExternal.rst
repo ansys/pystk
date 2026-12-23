@@ -49,7 +49,6 @@ Overview
               - Get the stop time for the external attitude data. Uses DateFormat Dimension.
 
 
-
 Import detail
 -------------
 
@@ -109,10 +108,8 @@ Property detail
 
     Get the stop time for the external attitude data. Uses DateFormat Dimension.
 
-
 Method detail
 -------------
-
 
 .. py:method:: disable(self) -> None
     :canonical: ansys.stk.core.stkobjects.VehicleAttitudeExternal.disable
@@ -122,9 +119,6 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
-
-
 
 .. py:method:: load(self, filename: str) -> None
     :canonical: ansys.stk.core.stkobjects.VehicleAttitudeExternal.load
@@ -140,10 +134,6 @@ Method detail
 
         :obj:`~None`
 
-
-
-
-
 .. py:method:: reload(self) -> None
     :canonical: ansys.stk.core.stkobjects.VehicleAttitudeExternal.reload
 
@@ -152,6 +142,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

@@ -5,7 +5,6 @@ BasicManeuverFuelFlowType
 
    IntEnum
 
-
 .. py:currentmodule:: BasicManeuverFuelFlowType
 
 Overview

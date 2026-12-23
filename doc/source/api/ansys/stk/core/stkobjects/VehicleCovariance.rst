@@ -47,7 +47,6 @@ Overview
               - Get the representation for the covariance.
 
 
-
 Import detail
 -------------
 
@@ -113,22 +112,8 @@ Property detail
 
     Get the representation for the covariance.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: validate(self) -> None
     :canonical: ansys.stk.core.stkobjects.VehicleCovariance.validate
@@ -138,4 +123,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
+
 

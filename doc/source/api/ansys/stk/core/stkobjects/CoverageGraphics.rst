@@ -28,7 +28,6 @@ Overview
               - 2D static graphics options.
 
 
-
 Import detail
 -------------
 

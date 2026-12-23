@@ -5,7 +5,6 @@ AccelerationPerformanceModelOverride
 
    IntEnum
 
-
 .. py:currentmodule:: AccelerationPerformanceModelOverride
 
 Overview

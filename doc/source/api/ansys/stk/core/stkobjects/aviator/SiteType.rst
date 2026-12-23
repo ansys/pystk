@@ -5,7 +5,6 @@ SiteType
 
    IntEnum
 
-
 .. py:currentmodule:: SiteType
 
 Overview

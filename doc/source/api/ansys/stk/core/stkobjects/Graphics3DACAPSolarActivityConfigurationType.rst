@@ -5,7 +5,6 @@ Graphics3DACAPSolarActivityConfigurationType
 
    IntEnum
 
-
 .. py:currentmodule:: Graphics3DACAPSolarActivityConfigurationType
 
 Overview

@@ -51,7 +51,6 @@ Overview
               - Get or set the wavelength.
 
 
-
 Import detail
 -------------
 
@@ -129,26 +128,8 @@ Property detail
 
     Get or set the wavelength.
 
-
 Method detail
 -------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 .. py:method:: set_polarization_type(self, value: PolarizationType) -> None
     :canonical: ansys.stk.core.stkobjects.RadarTransmitter.set_polarization_type
@@ -163,6 +144,5 @@ Method detail
     :Returns:
 
         :obj:`~None`
-
 
 

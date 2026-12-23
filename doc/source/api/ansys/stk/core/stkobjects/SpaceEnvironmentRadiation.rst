@@ -71,7 +71,6 @@ Overview
               - Flag to model nuclear attenuation.
 
 
-
 Import detail
 -------------
 
@@ -173,15 +172,8 @@ Property detail
 
     Flag to model nuclear attenuation.
 
-
 Method detail
 -------------
-
-
-
-
-
-
 
 .. py:method:: compute_dose_rates(self, time: typing.Any) -> SpaceEnvironmentRadiationDoseRateCollection
     :canonical: ansys.stk.core.stkobjects.SpaceEnvironmentRadiation.compute_dose_rates
@@ -253,19 +245,6 @@ Method detail
 
         :obj:`~list`
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 .. py:method:: get_electron_energies(self) -> list
     :canonical: ansys.stk.core.stkobjects.SpaceEnvironmentRadiation.get_electron_energies
 
@@ -283,13 +262,5 @@ Method detail
     :Returns:
 
         :obj:`~list`
-
-
-
-
-
-
-
-
 
 

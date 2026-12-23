@@ -47,7 +47,6 @@ Overview
               - Return number of elements in the collection.
 
 
-
 Examples
 --------
 
@@ -134,7 +133,7 @@ Extract Elements from Data Providers with Groups
     satvz = satVelDP.data_sets.get_data_set_by_name("z").get_values()
 
 
-Use a Time Dependent Data Provider and requesting only specified elements
+Use a time-dependent data provider and request only specified elements
 
 .. code-block:: python
 
@@ -203,10 +202,8 @@ Property detail
 
     Return number of elements in the collection.
 
-
 Method detail
 -------------
-
 
 .. py:method:: get_data_provider_fixed_from_path(self, data_provider_path: str) -> DataProviderFixed
     :canonical: ansys.stk.core.stkobjects.DataProviderCollection.get_data_provider_fixed_from_path

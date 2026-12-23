@@ -43,7 +43,6 @@ Overview
               - Whether to display the first point in the same color as the other points.
 
 
-
 Import detail
 -------------
 
@@ -79,7 +78,6 @@ Property detail
 
     Whether to display the first point in the same color as the other points.
 
-
 Method detail
 -------------
 
@@ -91,9 +89,6 @@ Method detail
     :Returns:
 
         :obj:`~VehicleGraphics3DBPlanePoint`
-
-
-
 
 .. py:method:: item(self, index: int) -> VehicleGraphics3DBPlanePoint
     :canonical: ansys.stk.core.stkobjects.VehicleGraphics3DBPlanePointCollection.item
@@ -108,8 +103,6 @@ Method detail
     :Returns:
 
         :obj:`~VehicleGraphics3DBPlanePoint`
-
-
 
 .. py:method:: remove_all(self) -> None
     :canonical: ansys.stk.core.stkobjects.VehicleGraphics3DBPlanePointCollection.remove_all
