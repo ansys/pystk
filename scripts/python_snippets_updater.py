@@ -108,6 +108,7 @@ class SnippetsRSTGenerator(object):
             "earth": "Earth",
             "euler": "Euler",
             "hpop": "HPOP",
+            "istkobject": "ISTKObject",
             "mcs": "MCS",
             "mto": "MTO",
             "stk engine": "STK Engine",
@@ -164,7 +165,7 @@ class SnippetsRSTGenerator(object):
 
             snippet_tree = self._build_snippet_tree()
             for category_name, category_tree in snippet_tree["sub_cats"].items():
-                self._write_category(out_file, category_name, category_tree, depth=0)
+                self._write_category(out_file, category_name, category_tree, 0)
 
 
 class SnippetsRSTInjector(object):
@@ -196,7 +197,6 @@ class SnippetsRSTInjector(object):
         print("Done checking for updates to class docstrings in .rst files.")
 
         print("Checking for updates to method docstrings in .rst files...")
-        self._remove_method_docstring_examples()
         self._add_method_docstring_examples()
         print("Done checking for updates to method docstrings in .rst files.")
 
@@ -229,53 +229,46 @@ class SnippetsRSTInjector(object):
 
         return ""
 
-    def _remove_method_docstring_examples(self):
-        for filename in self.api_doc_dir.rglob("*.rst"):
-            with Path(filename).open("r", encoding="utf-8") as in_file:
-                original_content = in_file.read()
-                in_file.close()
-
-            matched = re.findall(
-                r"(?:property::|method::)[\S\s]*?([ \t]*Examples\s*--------[\S\s]*?)(?:\.\. py:|Method detail|$)",
-                original_content,
-            )
-
-            for method_examples in matched:
-                original_content = original_content.replace(method_examples, "")
-
-                with Path.open(filename, "w", encoding="utf-8") as out_file:
-                    out_file.seek(0)
-                    out_file.write(original_content)
-                    out_file.truncate()
-                    out_file.close()
-
     def _add_method_docstring_examples(self):
         for target in self.method_targets:
-            filename = target.rsplit(":", 1)[0]
-            method_name = target.rsplit(":", 1)[1]
+            filename, method_name = target.rsplit(":", 1)
 
             with Path(filename).open("r", encoding="utf-8") as in_file:
                 original_content = in_file.read()
-                in_file.close()
 
             matched = re.match(
-                r"(?:[\S\s]*)(\.\. py:property:: "
-                + method_name
+                r"([\S\s]*?)(\.\. py:property:: "
+                + re.escape(method_name)
                 + r"\n[\S\s]*?|\.\. py:method:: "
-                + method_name
-                + r"\([\S\s]*?)(?:\.\. py:|Method detail|$)",
+                + re.escape(method_name)
+                + r"\([\S\s]*?)(?=\.\. py:|Method detail|$)",
                 original_content,
             )
 
-            if matched:
-                formatted_examples = self._format_method_examples(target)
-                original_content = original_content.replace(matched.group(1), matched.group(1) + formatted_examples)
+            if not matched:
+                continue
 
-                with Path.open(filename, "w", encoding="utf-8") as out_file:
-                    out_file.seek(0)
-                    out_file.write(original_content)
-                    out_file.truncate()
-                    out_file.close()
+            method_content = matched.group(2)
+            formatted_examples = self._format_method_examples(target)
+
+            existing_examples = re.search(
+                r"([ \t]+Examples\s*\n[ \t]+--------[\S\s]*)$",
+                method_content,
+            )
+
+            if existing_examples:
+                if existing_examples.group(1).rstrip() == formatted_examples.rstrip():
+                    continue
+
+                updated_method_content = method_content[: existing_examples.start(1)] + formatted_examples
+            else:
+                updated_method_content = method_content + formatted_examples
+
+            updated_content = (
+                original_content[: matched.start(2)] + updated_method_content + original_content[matched.end(2) :]
+            )
+            with Path(filename).open("w", encoding="utf-8") as out_file:
+                out_file.write(updated_content)
 
     def _format_method_examples(self, target):
         if target in self.method_targets.keys():
