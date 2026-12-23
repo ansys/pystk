@@ -33,9 +33,7 @@ from ansys.stk.extensions.api_doc._terms import STOP_WORDS, prepare_query, segme
 
 _MAX_CANDIDATES = 5
 _KIND_RANK = {"class": 0, "enumeration": 1, "property": 2, "method": 2, "enum_member": 3}
-_BM25_WEIGHTS = "10.0, 2.0, 2.0, 3.0, 1.0"
 _MEMBER_KINDS = ("property", "method", "enum_member")
-_HIT_COLUMNS = "records.id, records.kind, records.parent_id, records.summary, records.signature"
 
 
 def fetch_api_details(
@@ -290,8 +288,17 @@ def _normalize_identifier(identifier: str) -> str:
     return normalized
 
 
+_ID_MATCH = "SELECT * FROM records WHERE lower(id) IN (?, ?, ?) ORDER BY id"
+_ID_SUFFIX_MATCH = "SELECT * FROM records WHERE lower(id) LIKE ? ESCAPE '\\' ORDER BY id"
+_NAME_MATCH = (
+    "SELECT * FROM records "
+    "WHERE lower(title) = ? OR lower(id) = ? OR lower(id) LIKE ? ESCAPE '\\' "
+    "ORDER BY id"
+)
+
+
 def _select_identifier_matches(
-    connection: sqlite3.Connection, normalized: str, record_filter: str = "", record_parameters: list[str] | None = None
+    connection: sqlite3.Connection, normalized: str, kinds: list[str] | None = None, module: str = ""
 ) -> list[sqlite3.Row]:
     """Select the records that a normalized identifier matches, ignoring case.
 
@@ -301,10 +308,11 @@ def _select_identifier_matches(
         Connection to the documentation database, with ``sqlite3.Row`` rows.
     normalized : str
         One word, without trailing ``()`` or ``.``.
-    record_filter : str, default: ""
-        Condition from ``_make_record_filter``.
-    record_parameters : list of str, optional
-        Parameters of ``record_filter``.
+    kinds : list of str, optional
+        Keep only these kinds. ``None`` or an empty list keeps every kind.
+    module : str, default: ""
+        Lowercase dotted segment that the id of a record must contain, see ``_passes_filter``.
+        Empty keeps every module.
 
     Returns
     -------
@@ -322,22 +330,40 @@ def _select_identifier_matches(
             if name and name.lower() not in names:
                 names.append(name.lower())
     queries = [
-        (
-            "lower(id) IN (?, ?, ?)",
-            (normalized.lower(), f"{normalized.lower()}:class", f"{normalized.lower()}:enumeration"),
-        ),
-        ("lower(id) LIKE ? ESCAPE '\\'", (_like_suffix(normalized),)),
+        (_ID_MATCH, (normalized.lower(), f"{normalized.lower()}:class", f"{normalized.lower()}:enumeration")),
+        (_ID_SUFFIX_MATCH, (_like_suffix(normalized),)),
     ]
-    queries += [
-        ("lower(title) = ? OR lower(id) = ? OR lower(id) LIKE ? ESCAPE '\\'", (name, name, _like_suffix(name)))
-        for name in names
-    ]
+    queries += [(_NAME_MATCH, (name, name, _like_suffix(name))) for name in names]
     found: dict[str, sqlite3.Row] = {}
-    for condition, parameters in queries:
-        statement = f"SELECT * FROM records WHERE ({condition}) {record_filter} ORDER BY id"
-        for row in connection.execute(statement, (*parameters, *(record_parameters or []))):
-            found.setdefault(row["id"], row)
+    for statement, parameters in queries:
+        for row in connection.execute(statement, parameters):
+            if _passes_filter(row, kinds, module):
+                found.setdefault(row["id"], row)
     return list(found.values())
+
+
+def _passes_filter(row: sqlite3.Row, kinds: list[str] | None, module: str) -> bool:
+    """Return whether a record has one of some kinds, and is in a module.
+
+    Parameters
+    ----------
+    row : sqlite3.Row
+        A row with ``id`` and ``kind``.
+    kinds : list of str, optional
+        Kinds to keep. ``None`` or an empty list keeps every kind.
+    module : str
+        Lowercase dotted segment that the id of the record must contain, such as ``stkobjects``,
+        ignoring the ``:class`` and ``:enumeration`` endings. Empty keeps every module.
+
+    Returns
+    -------
+    bool
+        ``True`` when the record is kept.
+    """
+    if kinds and row["kind"] not in kinds:
+        return False
+    dotted = row["id"].lower().replace(":class", "").replace(":enumeration", "")
+    return not module or f".{module}." in f".{dotted}."
 
 
 def _like_suffix(text: str) -> str:
@@ -388,12 +414,11 @@ def _describe_candidates(connection: sqlite3.Connection, record_ids: list[str]) 
     list of dict
         One ``{"id", "kind", "summary"}`` entry per id, in the order of ``record_ids``.
     """
-    if not record_ids:
-        return []
-    placeholders = ", ".join("?" * len(record_ids))
-    rows = connection.execute(f"SELECT id, kind, summary FROM records WHERE id IN ({placeholders})", record_ids)
-    by_id = {row["id"]: dict(row) for row in rows}
-    return [by_id[record_id] for record_id in record_ids]
+    rows = (
+        connection.execute("SELECT id, kind, summary FROM records WHERE id = ?", (record_id,)).fetchone()
+        for record_id in record_ids
+    )
+    return [dict(row) for row in rows]
 
 
 def _suggest_candidates(connection: sqlite3.Connection, identifier: str) -> list[str]:
@@ -605,51 +630,20 @@ def search_api(
     if not expression or limit <= 0:
         return []
 
-    record_filter, record_parameters = _make_record_filter(kinds, (module or "").strip().lower())
+    module_name = (module or "").strip().lower()
     name_tokens = [token for token in " ".join(words).split() if token.lower() not in STOP_WORDS]
-    hits = _select_name_matches(connection, name_tokens, record_filter, record_parameters)[:limit]
+    hits = _select_name_matches(connection, name_tokens, kinds, module_name)[:limit]
     if len(hits) < limit:
         # Ask for enough rows that dropping the ones already found still leaves `limit` hits.
         found = {hit["id"] for hit in hits}
-        for hit in _select_text_matches(connection, expression, record_filter, record_parameters, limit + len(found)):
+        for hit in _select_text_matches(connection, expression, kinds, module_name, limit + len(found)):
             if hit["id"] not in found:
                 hits.append(hit)
     return hits[:limit]
 
 
-def _make_record_filter(kinds: list[str], module: str) -> tuple[str, list[str]]:
-    """Return the SQL condition that keeps only some kinds of record, or the ones of a module.
-
-    Parameters
-    ----------
-    kinds : list of str
-        Kinds to keep. Empty keeps every kind.
-    module : str
-        Lowercase dotted segment that the id of a record must contain, such as ``stkobjects``,
-        ignoring the ``:class`` and ``:enumeration`` endings. Empty keeps every module.
-
-    Returns
-    -------
-    tuple
-        An ``AND ...`` condition for a query on ``records``, and its parameters. Both are
-        empty when ``kinds`` and ``module`` are empty.
-    """
-    conditions = []
-    parameters: list[str] = []
-    if kinds:
-        conditions.append(f"AND records.kind IN ({', '.join('?' * len(kinds))})")
-        parameters.extend(kinds)
-    if module:
-        conditions.append(
-            "AND instr('.' || replace(replace(lower(records.id), ':class', ''), ':enumeration', '') || '.', "
-            "'.' || ? || '.') > 0"
-        )
-        parameters.append(module)
-    return " ".join(conditions), parameters
-
-
 def _select_name_matches(
-    connection: sqlite3.Connection, tokens: list[str], record_filter: str, record_parameters: list[str]
+    connection: sqlite3.Connection, tokens: list[str], kinds: list[str], module: str
 ) -> list[dict[str, Any]]:
     """Return the records that the query names, best first.
 
@@ -666,10 +660,11 @@ def _select_name_matches(
         Connection to the documentation database, with ``sqlite3.Row`` rows.
     tokens : list of str
         The query split on whitespace.
-    record_filter : str
-        Condition from ``_make_record_filter``.
-    record_parameters : list of str
-        Parameters of ``record_filter``.
+    kinds : list of str
+        Keep only these kinds. An empty list keeps every kind.
+    module : str
+        Lowercase dotted segment that the id of a record must contain, see ``_passes_filter``.
+        Empty keeps every module.
 
     Returns
     -------
@@ -678,23 +673,22 @@ def _select_name_matches(
     """
     if len(tokens) == 1:
         normalized = _normalize_identifier(tokens[0])
-        rows = (
-            _select_identifier_matches(connection, normalized, record_filter, record_parameters) if normalized else []
-        )
+        rows = _select_identifier_matches(connection, normalized, kinds, module) if normalized else []
         ranked = sorted(rows, key=lambda row: (not _is_case_exact(normalized, row), _KIND_RANK[row["kind"]]))
     elif tokens:
         rows = connection.execute(
-            f"SELECT * FROM records WHERE lower(title) IN (?, ?) {record_filter} ORDER BY id",
-            ["_".join(tokens).lower(), "".join(tokens).lower(), *record_parameters],
+            "SELECT * FROM records WHERE lower(title) IN (?, ?) ORDER BY id",
+            ("_".join(tokens).lower(), "".join(tokens).lower()),
         )
-        ranked = sorted(rows, key=lambda row: _KIND_RANK[row["kind"]])
+        kept = [row for row in rows if _passes_filter(row, kinds, module)]
+        ranked = sorted(kept, key=lambda row: _KIND_RANK[row["kind"]])
     else:
         ranked = []
     return [_make_hit(row) for row in ranked]
 
 
 def _select_text_matches(
-    connection: sqlite3.Connection, expression: str, record_filter: str, record_parameters: list[str], limit: int
+    connection: sqlite3.Connection, expression: str, kinds: list[str], module: str, limit: int
 ) -> list[dict[str, Any]]:
     """Return the records that match a full-text expression, best first.
 
@@ -704,10 +698,11 @@ def _select_text_matches(
         Connection to the documentation database.
     expression : str
         FTS5 expression from ``prepare_query``.
-    record_filter : str
-        Condition from ``_make_record_filter``.
-    record_parameters : list of str
-        Parameters of ``record_filter``.
+    kinds : list of str
+        Keep only these kinds. An empty list keeps every kind.
+    module : str
+        Lowercase dotted segment that the id of a record must contain, see ``_passes_filter``.
+        Empty keeps every module.
     limit : int
         Maximum number of hits.
 
@@ -717,17 +712,23 @@ def _select_text_matches(
         Hits ordered by relevance, then id.
     """
     rows = connection.execute(
-        f"""
-        SELECT {_HIT_COLUMNS}
+        """
+        SELECT records.id, records.kind, records.parent_id, records.summary, records.signature
         FROM records_fts
         JOIN records ON records.record_key = records_fts.rowid
-        WHERE records_fts MATCH ? {record_filter}
-        ORDER BY bm25(records_fts, {_BM25_WEIGHTS}), records.id
-        LIMIT ?
+        WHERE records_fts MATCH ?
+        ORDER BY bm25(records_fts, 10.0, 2.0, 2.0, 3.0, 1.0), records.id
         """,
-        [expression, *record_parameters, limit],
+        (expression,),
     )
-    return [_make_hit(row) for row in rows]
+    # Stop reading once there are enough hits, so the rest of the matches are never fetched.
+    hits = []
+    for row in rows:
+        if _passes_filter(row, kinds, module):
+            hits.append(_make_hit(row))
+            if len(hits) >= limit:
+                break
+    return hits
 
 
 def _make_hit(row: sqlite3.Row) -> dict[str, Any]:
