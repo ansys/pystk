@@ -73,6 +73,14 @@ repos:
         exclude: "^examples/|.*_pb2.*\\.py"
         args:
           - --start_year=2022
+      - id: add-license-headers
+        name: Add License Headers (scripts)
+        # The hook only checks src/, examples/ and tests/ by default, and "files"
+        # replaces that default instead of extending it. This second entry checks
+        # the scripts so the first one keeps the hook's default pattern.
+        files: ^scripts/api_reference_extractor/.*\.py$
+        args:
+          - --start_year=2022
 
   - repo: https://github.com/google/yamlfmt
     rev: b5ca1890231d5e1e5181fef75a1be609d1e25029 # frozen: v0.21.0

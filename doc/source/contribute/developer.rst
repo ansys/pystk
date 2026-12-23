@@ -45,6 +45,13 @@ Contributing as a developer
 
         Verify your changes by testing the project.
 
+    .. grid-item-card:: :fa:`file-code` Regenerate API documentation assets
+        :padding: 2 2 2 2
+        :link: regenerate-api-documentation-assets
+        :link-type: ref
+
+        Rebuild the generated assets for the API documentation extension.
+
     .. grid-item-card:: :fa:`arrows-spin` Run the CI/CD pipelines
         :padding: 2 2 2 2
         :link: run-pipelines
@@ -539,6 +546,33 @@ dedicated `Tox`_ environment.
               - python -m tox -e {{ name }}
             {% endif %}
             {% endfor %}
+
+
+.. _regenerate-api-documentation-assets:
+
+Regenerate API documentation assets
+====================================
+
+The API documentation extension reads generated assets from
+``src/ansys/stk/extensions/api_doc/assets``. Regenerate an asset
+after the public Python API changes. Each extractor below writes one of those
+assets.
+
+API reference
+-------------
+
+The API reference extractor reads the sources under ``src`` and writes
+``src/ansys/stk/extensions/api_doc/assets/api_reference/api_reference.json``.
+``ansys.stk.core.internal`` and ``ansys.stk.core.tools`` are excluded because
+they are not part of the public API. Members whose name starts with an
+underscore are skipped, so constructors (``__init__``) are not listed. The
+extractor creates the output directory when that directory is missing.
+
+Regenerate the API reference from the repository root:
+
+.. code-block:: text
+
+    python -m tox -e extract-api-reference
 
 
 .. _run-pipelines:

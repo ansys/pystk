@@ -77,6 +77,7 @@ scripts.pystk-migration-assistant = "ansys.stk.core.tools.api_migration_assistan
 dev = [
   { include-group = "doc" },
   { include-group = "docstyle" },
+  { include-group = "extractors" },
   { include-group = "tests" },
   { include-group = "vulnerabilities" },
 ]
@@ -106,6 +107,11 @@ doc = [
 ]
 docstyle = [
   "vale==3.31.0.0",
+]
+extractors = [
+  "docstring-parser==0.18.0",
+  "tree-sitter==0.27.0",
+  "tree-sitter-python==0.25.0",
 ]
 tests = [
   "numpy==2.4.6",
