@@ -14,6 +14,8 @@ Summary
             :header-rows: 0
             :widths: auto
 
+            * - :py:obj:`~ansys.stk.extensions.api_doc`
+
             * - :py:obj:`~ansys.stk.extensions.data_analysis`
 
     .. tab-item:: Submodules
@@ -40,6 +42,7 @@ A set of high-level workflows for automating common tasks with PySTK.
     :maxdepth: 1
     :hidden:
 
+     🖿 api_doc<extensions/api_doc>
      🖿 data_analysis<extensions/data_analysis>
 .. toctree::
     :titlesonly:
