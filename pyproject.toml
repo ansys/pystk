@@ -90,7 +90,7 @@ doc = [
   "jupytext==1.19.8",
   "libcst==1.9.0",
   "matplotlib==3.11.2",
-  "myst-parser==5.2.0",
+  "myst-parser==5.2.1",
   "nbconvert==7.18.0",
   "nbsphinx==0.9.8",
   "numpydoc==1.11.0",
