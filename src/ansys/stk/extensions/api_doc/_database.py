@@ -142,20 +142,20 @@ def ensure_database(json_path: Path, directory: Path, pystk_version: str) -> Pat
         ``json_path`` does not exist. No file is created in that case.
     """
     content_hash = compute_content_hash(json_path)
-    target = directory / format_database_name(pystk_version, content_hash)
-    if target.is_file():
-        return target
+    database_path = directory / format_database_name(pystk_version, content_hash)
+    if database_path.is_file():
+        return database_path
     directory.mkdir(parents=True, exist_ok=True)
     handle, temporary = tempfile.mkstemp(dir=directory, prefix=_FILE_PREFIX, suffix=".tmp")
     os.close(handle)
     try:
         build_database(json_path, Path(temporary), pystk_version, content_hash)
-        _publish(Path(temporary), target)
+        _publish(Path(temporary), database_path)
     except BaseException:
         Path(temporary).unlink(missing_ok=True)
         raise
-    _remove_stale_databases(directory, pystk_version, keep=target)
-    return target
+    _remove_older_databases(directory, pystk_version, current_database_path=database_path)
+    return database_path
 
 
 def _publish(temporary: Path, target: Path) -> None:
@@ -186,25 +186,27 @@ def _publish(temporary: Path, target: Path) -> None:
             temporary.unlink()
 
 
-def _remove_stale_databases(directory: Path, pystk_version: str, keep: Path) -> None:
+def _remove_older_databases(directory: Path, current_pystk_version: str, current_database_path: Path) -> None:
     """Delete databases of the same version with another content hash, and abandoned temporary files.
 
-    Databases of other PySTK versions are never removed. Deletion errors are ignored,
-    so a file still open elsewhere is simply left for a later build.
+    Databases of other PySTK versions are never removed. This only cleans up stale databases for the
+    current version.
+
+    Deletion errors are ignored, so a file still open elsewhere is simply left for a later run.
 
     Parameters
     ----------
     directory : pathlib.Path
         Cache directory.
-    pystk_version : str
-        Version whose older databases may be removed.
-    keep : pathlib.Path
-        Database that was just built. It is never removed.
+    current_pystk_version : str
+        PySTK version whose older databases may be removed.
+    current_database_path : pathlib.Path
+        Database that was just built by this run and that needs to be preserved.
     """
-    same_version = re.compile(rf"{re.escape(_FILE_PREFIX + pystk_version)}-[0-9a-f]{{32}}\.sqlite")
+    same_version = re.compile(rf"{re.escape(_FILE_PREFIX + current_pystk_version)}-[0-9a-f]{{32}}\.sqlite")
     now = time.time()
     for path in directory.iterdir():
-        if path == keep:
+        if path == current_database_path:
             continue
         try:
             if same_version.fullmatch(path.name):

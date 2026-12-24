@@ -24,8 +24,6 @@ import json
 
 import ansys.stk.extensions.api_doc as package
 
-SATELLITE = "ansys.stk.core.stkobjects.Satellite"
-
 
 def test_package_imports():
     assert package.__doc__
@@ -36,7 +34,7 @@ def test_sample_lists_expected_entries(sample_json):
 
     assert {entry["name"] for entry in entries} == {
         "ansys.stk.core.stkobjects.ISTKObject",
-        SATELLITE,
+        "ansys.stk.core.stkobjects.Satellite",
         "ansys.stk.core.stkobjects.Propagator",
         "ansys.stk.core.stkobjects.CoverageDefinition",
         "ansys.stk.core.stkobjects.PropagatorType",
