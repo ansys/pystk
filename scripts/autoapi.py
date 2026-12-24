@@ -125,7 +125,7 @@ class ManualRSTGenerator:
                         and not is_private_entry
                     ):
                         submodules.append(entry.stem)
-                    elif entry.is_dir() and entry.name != "__pycache__":
+                    elif entry.is_dir() and entry.name != "__pycache__" and any(entry.glob("*.py")):
                         subpackages.append(entry.name)
 
             type_definitions = [node for node in tree.body if isinstance(node, ast.ClassDef)]
@@ -273,6 +273,8 @@ class ManualRSTGenerator:
                 arg_str += f": collections.abc.Callable[[{formatted_callable_arg_types}], {callable_return_type}]"
             elif isinstance(arg.annotation, ast.Subscript):
                 arg_str += f": {(arg.annotation.value.id).lower()}[{ManualRSTGenerator._parse_nested_type(arg.annotation.slice)}]"
+            elif isinstance(arg.annotation, ast.BinOp):
+                arg_str += f": {ast.unparse(arg.annotation)}"
             else:
                 arg_str += f": {ManualRSTGenerator._parse_nested_type(arg.annotation)}"
             if i >= default_offset and defaults:
@@ -300,6 +302,8 @@ class ManualRSTGenerator:
         if isinstance(node, ast.Constant):
             return "None"
         if isinstance(node, ast.Subscript):
+            if getattr(node.value, "id", "").lower() != "tuple":
+                return [ast.unparse(node)]
             elts = node.slice.elts
             return [ManualRSTGenerator._parse_nested_type(elt) for elt in elts]
         if node:
@@ -589,7 +593,7 @@ class ManualRSTGenerator:
                                 f.write(
                                     f"        **{param.name}** : :obj:`~collections.abc.Callable` [[{formatted_callable_parameter_types}], :obj:`~{callable_return_type}`]\n"
                                 )
-                            elif "of" in param.type:
+                            elif "of" in param.type and " or " not in param.type and "," not in param.type:
                                 param_types = param.type.split()
                                 if len(param_types) == 3:
                                     f.write(
