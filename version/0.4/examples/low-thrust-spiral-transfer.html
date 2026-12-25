@@ -1,0 +1,1730 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Low-thrust spiral transfer &#8212; PySTK</title>
+  
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=0790524f97105ba85085" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=0790524f97105ba85085" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/ansys-sphinx-theme.css?v=5ffe81b6" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/ansys-sphinx-theme.css?v=5ffe81b6" />
+    <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/1.10.23/css/jquery.dataTables.min.css" />
+    <link rel="stylesheet" type="text/css" href="https://www.nerdfonts.com/assets/css/webfont.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/nbsphinx-code-cells.css?v=789c53a9" />
+    <link rel="stylesheet" type="text/css" href="../_static/css/highlight.css?v=e507d2d0" />
+    <link rel="stylesheet" type="text/css" href="../_static/css/search.css?v=6f836f60" />
+    <link rel="stylesheet" type="text/css" href="../_static/css/datatable.css?v=cb1cc588" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=0790524f97105ba85085"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=0790524f97105ba85085" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=0790524f97105ba85085" />
+
+
+  <!-- Include desired assets -->
+  <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+  
+  
+  
+  
+
+  
+    <link href="../_static/css/breadcrumbs.css" rel="stylesheet" />
+  
+    <script src="../_static/jquery.js?v=5d32c60e"></script>
+    <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+    <script src="../_static/documentation_options.js?v=1d7551ff"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script src="https://cdn.datatables.net/1.10.23/js/jquery.dataTables.min.js"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@jupyter-widgets/html-manager@^1.0.1/dist/embed-amd.js"></script>
+    <script>window.MathJax = {"tex": {"inlineMath": [["$", "$"], ["\\(", "\\)"]], "processEscapes": true}, "options": {"ignoreHtmlClass": "tex2jax_ignore|mathjax_ignore|document", "processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'examples/low-thrust-spiral-transfer';</script>
+    <script>
+        DOCUMENTATION_OPTIONS.theme_version = '0.18.0';
+        DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://stk.docs.pyansys.com/versions.json';
+        DOCUMENTATION_OPTIONS.theme_switcher_version_match = '0.4';
+        DOCUMENTATION_OPTIONS.show_version_warning_banner =
+            false;
+        </script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="../_static/js/download.js?v=ef68161c"></script>
+    <link rel="icon" href="../_static/ansys-favicon.png"/>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Porkchop plots" href="porkchop-plots.html" />
+    <link rel="prev" title="Inclination change maneuver" href="inclination-maneuver.html" />
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="release/0.4" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  
+  
+  
+  
+  <link rel="canonical" href="https://stk.docs.pyansys.com/version/stable/examples/low-thrust-spiral-transfer.html" />
+  <meta name="robots" content="noindex, follow" />
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+
+<a class="navbar-brand logo" href="https://docs.pyansys.com/">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../_static/pyansys_logo_transparent_black.png" class="logo__image only-light" alt="PySTK - Home"/>
+    <img src="../_static/pyansys_logo_transparent_white.png" class="logo__image only-dark pst-js-only" alt="PySTK - Home"/>
+  
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../index.html" title="PySTK home">Home</a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../getting-started.html">
+    Getting started
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../user-guide.html">
+    User guide
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../api.html">
+    API reference
+  </a>
+</li>
+
+
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="../examples.html">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../contribute.html">
+    Contribute
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../artifacts.html">
+    Artifacts
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../changelog.html">
+    Release notes
+  </a>
+</li>
+
+  </ul>
+</nav>
+</div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+      
+        <div class="navbar-item">
+<div class="search-bar pst-js-only" id="search-bar">
+  <form class="bd-search d-flex align-items-center" action="../search.html" method="get">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <input type="search" class="form-control" name="q" placeholder="Search the docs ..."
+      aria-label="Search the docs ..." autocomplete="off" autocorrect="off"
+      autocapitalize="off" spellcheck="false" />
+    <span class="search-button__kbd-shortcut">
+      <kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd>
+    </span>
+  </form>
+  
+  <div id="static-search-results" class="static-search-results" style="display:none;" tabindex="0"></div>
+  
+</div></div>
+      
+        <div class="navbar-item">
+<div class="version-switcher__container dropdown pst-js-only">
+  <button id="pst-version-switcher-button-2"
+    type="button"
+    class="version-switcher__button btn btn-sm dropdown-toggle"
+    data-bs-toggle="dropdown"
+    aria-haspopup="listbox"
+    aria-controls="pst-version-switcher-list-2"
+    aria-label="Version switcher list"
+  >
+    Choose version  <!-- this text may get changed later by javascript -->
+    <span class="caret"></span>
+  </button>
+  <div id="pst-version-switcher-list-2"
+    class="version-switcher__menu dropdown-menu list-group-flush py-0"
+    role="listbox" aria-labelledby="pst-version-switcher-button-2">
+    <!-- dropdown will be populated by javascript on page load -->
+  </div>
+</div></div>
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/ansys/pystk" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+  
+    
+<!--
+  Announcement Version Loader
+  Dynamically loads the announcement.html content into the announcement_msg div.
+-->
+<div id="announcement_msg" aria-live="polite"></div>
+<script>
+  // Fetch and inject the announcement HTML content
+  fetch("announcement.html")
+    .then((response) => {
+      if (!response.ok) {
+        throw new Error(`HTTP error: ${response.status} Announcement.html file not found, Please ignore this, if you are in dev/stable documentation`);
+      }
+      return response.text();
+    })
+    .then((text) => {
+      var msgDiv = document.getElementById("announcement_msg");
+      if (msgDiv) {
+        msgDiv.innerHTML = text;
+      }
+    })
+    .catch((error) => {
+      // Log only unexpected fetch errors
+      if (!(error.message && error.message.startsWith("HTTP error: 404"))) {
+        console.error(`Fetch problem: ${error.message} Announcement.html could not be loaded.`);
+      }
+    });
+</script>
+  
+
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../index.html" title="PySTK home">Home</a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../getting-started.html">
+    Getting started
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../user-guide.html">
+    User guide
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../api.html">
+    API reference
+  </a>
+</li>
+
+
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="../examples.html">
+    Examples
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../contribute.html">
+    Contribute
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../artifacts.html">
+    Artifacts
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../changelog.html">
+    Release notes
+  </a>
+</li>
+
+  </ul>
+</nav>
+</div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+<div class="search-bar pst-js-only" id="search-bar">
+  <form class="bd-search d-flex align-items-center" action="../search.html" method="get">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <input type="search" class="form-control" name="q" placeholder="Search the docs ..."
+      aria-label="Search the docs ..." autocomplete="off" autocorrect="off"
+      autocapitalize="off" spellcheck="false" />
+    <span class="search-button__kbd-shortcut">
+      <kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd>
+    </span>
+  </form>
+  
+  <div id="static-search-results" class="static-search-results" style="display:none;" tabindex="0"></div>
+  
+</div></div>
+        
+          <div class="navbar-item">
+<div class="version-switcher__container dropdown pst-js-only">
+  <button id="pst-version-switcher-button-3"
+    type="button"
+    class="version-switcher__button btn btn-sm dropdown-toggle"
+    data-bs-toggle="dropdown"
+    aria-haspopup="listbox"
+    aria-controls="pst-version-switcher-list-3"
+    aria-label="Version switcher list"
+  >
+    Choose version  <!-- this text may get changed later by javascript -->
+    <span class="caret"></span>
+  </button>
+  <div id="pst-version-switcher-list-3"
+    class="version-switcher__menu dropdown-menu list-group-flush py-0"
+    role="listbox" aria-labelledby="pst-version-switcher-button-3">
+    <!-- dropdown will be populated by javascript on page load -->
+  </div>
+</div></div>
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/ansys/pystk" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item pst-sidebar-collapse"><button id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar"><svg class="pst-icon svg-inline--fa" role="img" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+    <path fill="currentColor" d="M3 15.5C2.36232 15.5 1.74874 15.2564 1.28478 14.8189C0.820828 14.3815 0.541576 13.7832 0.504167 13.1467L0.5 13L0.5 3C0.499965 2.36232 0.743605 1.74874 1.18107 1.28478C1.61854 0.820828 2.21676 0.541576 2.85333 0.504167L3 0.5L13 0.5C13.6377 0.499965 14.2513 0.743605 14.7152 1.18107C15.1792 1.61854 15.4584 2.21676 15.4958 2.85333L15.5 3L15.5 13C15.5 13.6377 15.2564 14.2513 14.8189 14.7152C14.3815 15.1792 13.7832 15.4584 13.1467 15.4958L13 15.5L3 15.5ZM3 13.8333L10.5 13.8333L10.5 2.16667L3 2.16667C2.79589 2.16669 2.59889 2.24163 2.44636 2.37726C2.29383 2.5129 2.19638 2.69979 2.1725 2.9025L2.16667 3L2.16667 13C2.16669 13.2041 2.24163 13.4011 2.37726 13.5536C2.5129 13.7062 2.69979 13.8036 2.9025 13.8275L3 13.8333ZM6.65583 10.325L6.5775 10.2558L4.91083 8.58917C4.76735 8.44567 4.68116 8.25476 4.66843 8.05223C4.65569 7.84971 4.71729 7.6495 4.84167 7.48917L4.91083 7.41083L6.5775 5.74417C6.72747 5.59471 6.9287 5.50794 7.14032 5.50148C7.35194 5.49502 7.55809 5.56935 7.7169 5.70937C7.8757 5.8494 7.97525 6.04463 7.99533 6.25539C8.01541 6.46616 7.95451 6.67667 7.825 6.84417L7.75583 6.9225L6.67917 8L7.75583 9.0775C7.89931 9.22099 7.98551 9.41191 7.99824 9.61443C8.01097 9.81695 7.94938 10.0172 7.825 10.1775L7.75583 10.2558C7.61234 10.3993 7.42142 10.4855 7.2189 10.4982C7.01638 10.511 6.81617 10.4494 6.65583 10.325Z"/>
+  </svg>
+  <span class="pst-collapse-sidebar-label">Collapse Sidebar</span>
+  <span class="pst-expand-sidebar-label">Expand Sidebar</span>
+</button></div>
+        <div class="sidebar-primary-item">
+
+
+<nav class="bd-docs-nav bd-links"
+     aria-label="Section Navigation">
+  <p class="bd-links__title" role="heading" aria-level="1">Section Navigation</p>
+  <div class="bd-toc-item navbar-nav"><p aria-level="2" class="caption" role="heading"><span class="caption-text">Fundamental concepts</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="create-load-scenarios.html">Create and load scenarios</a></li>
+<li class="toctree-l1"><a class="reference internal" href="results-graphs.html">Results and graphs</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Basic examples</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="create-load-scenarios.html">Create and load scenarios</a></li>
+<li class="toctree-l1"><a class="reference internal" href="facility-to-satellite-access.html">Access between facility and satellite calculator</a></li>
+<li class="toctree-l1"><a class="reference internal" href="results-graphs.html">Results and graphs</a></li>
+<li class="toctree-l1"><a class="reference internal" href="sensor-access.html">Sensors and access</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Coverage examples</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="satellite-coverage-calculator.html">Satellite coverage area calculator</a></li>
+<li class="toctree-l1"><a class="reference internal" href="satellite-coverage-analysis.html">Satellite coverage analysis</a></li>
+<li class="toctree-l1"><a class="reference internal" href="solar-eclipse-path-of-totality.html">Solar eclipse coverage: path of totality over Spain</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Orbital maneuvers</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="hohmann-transfer.html">Hohmann transfer</a></li>
+<li class="toctree-l1"><a class="reference internal" href="bielliptic-transfer.html">Bi-elliptic transfer</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lambert-transfer.html">Lambert transfer</a></li>
+<li class="toctree-l1"><a class="reference internal" href="phasing-geo-orbits.html">GEO Orbit Phasing</a></li>
+<li class="toctree-l1"><a class="reference internal" href="inclination-maneuver.html">Inclination change maneuver</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Low-thrust spiral transfer</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Mission analysis</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="porkchop-plots.html">Porkchop plots</a></li>
+<li class="toctree-l1"><a class="reference internal" href="sun-synchronous-orbit.html">Sun-synchronous orbit design</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Communications and radar</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="radar-cross-section-detection.html">Radar cross section detection calculator</a></li>
+<li class="toctree-l1"><a class="reference internal" href="communication-link-calculator.html">Communication link budget calculator</a></li>
+<li class="toctree-l1"><a class="reference internal" href="multifunction-radar-parametric-study.html">Multifunction radar parametric study</a></li>
+<li class="toctree-l1"><a class="reference internal" href="multifunction-radar-design.html">Multifunction radar design</a></li>
+<li class="toctree-l1"><a class="reference internal" href="missile-interference-test.html">Missile Interference Test</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="radio-frequency-spectrum-filters.html">Radio Frequency (RF) Spectrum Filters</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Aviator mission planning</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="aviator-fuel-calculator.html">Commercial aircraft fuel calculator with Aviator</a></li>
+<li class="toctree-l1"><a class="reference internal" href="aircraft-carrier-landing.html">Multi-aircraft carrier landing with Aviator</a></li>
+</ul>
+</div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+<nav aria-label="Breadcrumb">
+  <ul class="bd-breadcrumbs">
+         
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="https://docs.pyansys.com/" class="nav-link">PyAnsys</a>
+    </li>
+     
+    <li class="breadcrumb-item">
+      <a
+        href="../index.html"
+        class="nav-link"
+        aria-label="Home"
+      >
+        <i class="fa-solid fa-home"></i>
+      </a>
+    </li>
+     
+    <li class="breadcrumb-item">
+      <a href="../examples.html" class="nav-link">Examples</a>
+    </li>
+      
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">Low-thrust spiral transfer</span></li>
+    
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <div class="sd-container-fluid sd-sphinx-override sd-mb-4 docutils">
+<div class="sd-row sd-row-cols-3 sd-row-cols-xs-3 sd-row-cols-sm-3 sd-row-cols-md-3 sd-row-cols-lg-3 sd-g-1 sd-g-xs-1 sd-g-sm-1 sd-g-md-1 sd-g-lg-1 docutils">
+<div class="sd-col sd-d-flex-column sd-align-major-center docutils">
+<p><a class="sd-sphinx-override sd-btn sd-text-wrap sd-btn-primary sd-shadow-sm reference external" href="https://stk.docs.pyansys.com/version/0.4/examples/low-thrust-spiral-transfer.py"><span> Download as Python script <span class="fab fa-python"></span></span></a></p>
+</div>
+<div class="sd-col sd-d-flex-column sd-align-major-center docutils">
+<p><a class="sd-sphinx-override sd-btn sd-text-wrap sd-btn-primary sd-shadow-sm reference external" href="https://stk.docs.pyansys.com/version/0.4/examples/low-thrust-spiral-transfer.ipynb"><span> Download as Jupyter notebook <span class="fas fa-book"></span></span></a></p>
+</div>
+<div class="sd-col sd-d-flex-column sd-align-major-center docutils">
+<p><a class="sd-sphinx-override sd-btn sd-text-wrap sd-btn-primary sd-shadow-sm reference external" href="https://stk.docs.pyansys.com/version/0.4/examples/low-thrust-spiral-transfer.pdf"><span> Download as PDF document <span class="fas fa-file-pdf"></span></span></a></p>
+</div>
+</div>
+</div>
+<hr class="docutils" />
+<section id="Low-thrust-spiral-transfer">
+<h1>Low-thrust spiral transfer<a class="headerlink" href="#Low-thrust-spiral-transfer" title="Link to this heading">#</a></h1>
+<p>This tutorial provides a practical example on how to model a low-thrust orbit raising maneuver with an electric thruster using Python and PySTK.</p>
+<section id="What-is-a-low-thrust-spiral-transfer?">
+<h2>What is a low-thrust spiral transfer?<a class="headerlink" href="#What-is-a-low-thrust-spiral-transfer?" title="Link to this heading">#</a></h2>
+<p>Electric propulsion systems, such as Hall-effect and gridded ion thrusters, deliver a specific impulse (<span class="math notranslate nohighlight">\(I_{sp}\)</span>) between <span class="math notranslate nohighlight">\(1000\text{ s}\)</span> and <span class="math notranslate nohighlight">\(3000\text{ s}\)</span>, several times higher than chemical thrusters (<span class="math notranslate nohighlight">\(I_{sp} \approx 300\text{ s}\)</span>). The price for this efficiency is a very small thrust, typically tens to hundreds of millinewtons. The thrust acceleration is then several orders of magnitude smaller than the local gravitational acceleration, so an orbit transfer can’t be
+modeled as a set of impulses. Instead, the thruster fires continuously for days or months and the spacecraft slowly spirals outward over hundreds of revolutions.</p>
+<p>If the thrust is aligned with the velocity vector and the thrust acceleration is small, the orbit remains nearly circular at every instant. For a circular orbit, the orbital velocity is <span class="math notranslate nohighlight">\(v = \sqrt{\mu / r}\)</span>, where <span class="math notranslate nohighlight">\(\mu\)</span> is Earth’s gravitational parameter and <span class="math notranslate nohighlight">\(r\)</span> is the orbital radius. Raising the orbit therefore decreases the orbital velocity. Under these assumptions, the velocity change (<span class="math notranslate nohighlight">\(\Delta v\)</span>) that the thruster must provide to move between two coplanar circular
+orbits is the difference between their circular velocities, a special case of the Edelbaum approximation without plane change:</p>
+<div class="math notranslate nohighlight">
+\[\Delta v_{\text{spiral}} = v_0 - v_f = \sqrt{\frac{\mu}{r_0}} - \sqrt{\frac{\mu}{r_f}}\]</div>
+<p>This value is always greater than the <span class="math notranslate nohighlight">\(\Delta v\)</span> of a Hohmann transfer between two distinct orbits, because the thruster continuously circularizes the orbit at intermediate radii instead of concentrating two impulsive burns at the periapsis and apoapsis of an elliptical transfer orbit. However, the high <span class="math notranslate nohighlight">\(I_{sp}\)</span> of the thruster greatly reduces the propellant mass <span class="math notranslate nohighlight">\(m_p\)</span> predicted by the Tsiolkovsky rocket equation:</p>
+<div class="math notranslate nohighlight">
+\[m_p = m_0 \left(1 - e^{-\Delta v / \left(g_0 I_{sp}\right)}\right)\]</div>
+<p>where <span class="math notranslate nohighlight">\(m_0\)</span> is the initial mass of the spacecraft and <span class="math notranslate nohighlight">\(g_0 = 9.80665\text{ m/s}^2\)</span> is the standard gravitational acceleration. For a thruster with constant thrust <span class="math notranslate nohighlight">\(F\)</span>, the mass flow rate is <span class="math notranslate nohighlight">\(\dot{m} = F / \left(g_0 I_{sp}\right)\)</span>, and the transfer time is <span class="math notranslate nohighlight">\(t = m_p / \dot{m}\)</span>.</p>
+</section>
+<section id="Problem-statement">
+<h2>Problem statement<a class="headerlink" href="#Problem-statement" title="Link to this heading">#</a></h2>
+<p>A rideshare launch releases a small satellite into a circular orbit at an altitude of <span class="math notranslate nohighlight">\(500\text{ km}\)</span> with an inclination of <span class="math notranslate nohighlight">\(53^\circ\)</span>. The satellite must reach a circular operational orbit at <span class="math notranslate nohighlight">\(1200\text{ km}\)</span> altitude in the same plane. The satellite has a dry mass of <span class="math notranslate nohighlight">\(250\text{ kg}\)</span> and carries <span class="math notranslate nohighlight">\(50\text{ kg}\)</span> of xenon propellant. Its Hall-effect thruster provides a constant thrust of <span class="math notranslate nohighlight">\(50\text{ mN}\)</span> at a specific impulse of <span class="math notranslate nohighlight">\(1500\text{ s}\)</span>.</p>
+<p>First, model the spiral transfer in Astrogator with a finite maneuver that thrusts along the velocity vector until the satellite reaches the target orbital radius. Next, compare the propagated altitude, eccentricity, and mass history with the analytical model. Finally, perform a parametric analysis to study how the thrust level and the specific impulse change the transfer time, the <span class="math notranslate nohighlight">\(\Delta v\)</span>, and the propellant consumption, and when the near-circular spiral assumption stops being valid.</p>
+</section>
+<section id="Define-the-problem-parameters">
+<h2>Define the problem parameters<a class="headerlink" href="#Define-the-problem-parameters" title="Link to this heading">#</a></h2>
+<p>Start by defining the physical constants of the Earth, the orbits, and the propulsion system:</p>
+<div class="nbinput nblast docutils container">
+<div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[1]:
+</pre></div>
+</div>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
+
+
+<span class="n">mu_earth</span> <span class="o">=</span> <span class="mf">398600.4418</span>  <span class="c1"># km^3/s^2</span>
+<span class="n">r_earth</span> <span class="o">=</span> <span class="mf">6378.137</span>  <span class="c1"># km</span>
+<span class="n">g0</span> <span class="o">=</span> <span class="mf">9.80665</span>  <span class="c1"># m/s^2</span>
+
+<span class="n">initial_altitude</span> <span class="o">=</span> <span class="mf">500.0</span>  <span class="c1"># km</span>
+<span class="n">final_altitude</span> <span class="o">=</span> <span class="mf">1200.0</span>  <span class="c1"># km</span>
+<span class="n">inclination</span> <span class="o">=</span> <span class="mf">53.0</span>  <span class="c1"># deg</span>
+<span class="n">initial_radius</span> <span class="o">=</span> <span class="n">r_earth</span> <span class="o">+</span> <span class="n">initial_altitude</span>  <span class="c1"># km</span>
+<span class="n">final_radius</span> <span class="o">=</span> <span class="n">r_earth</span> <span class="o">+</span> <span class="n">final_altitude</span>  <span class="c1"># km</span>
+
+<span class="n">dry_mass</span> <span class="o">=</span> <span class="mf">250.0</span>  <span class="c1"># kg</span>
+<span class="n">propellant_mass</span> <span class="o">=</span> <span class="mf">50.0</span>  <span class="c1"># kg</span>
+<span class="n">initial_mass</span> <span class="o">=</span> <span class="n">dry_mass</span> <span class="o">+</span> <span class="n">propellant_mass</span>  <span class="c1"># kg</span>
+
+<span class="n">thrust</span> <span class="o">=</span> <span class="mf">0.05</span>  <span class="c1"># N</span>
+<span class="n">specific_impulse</span> <span class="o">=</span> <span class="mf">1500.0</span>  <span class="c1"># s</span>
+</pre></div>
+</div>
+</div>
+<p>Calculate the analytical estimates for the spiral transfer and compare its <span class="math notranslate nohighlight">\(\Delta v\)</span> with the <span class="math notranslate nohighlight">\(\Delta v\)</span> of a Hohmann transfer between the same orbits:</p>
+<div class="nbinput docutils container">
+<div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[2]:
+</pre></div>
+</div>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">spiral_delta_v</span><span class="p">(</span><span class="n">r_0</span><span class="p">,</span> <span class="n">r_f</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Return the delta-v in m/s of a tangential low-thrust spiral between circular orbits."""</span>
+    <span class="k">return</span> <span class="mf">1000.0</span> <span class="o">*</span> <span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">mu_earth</span> <span class="o">/</span> <span class="n">r_0</span><span class="p">)</span> <span class="o">-</span> <span class="n">math</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">mu_earth</span> <span class="o">/</span> <span class="n">r_f</span><span class="p">))</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">hohmann_delta_v</span><span class="p">(</span><span class="n">r_0</span><span class="p">,</span> <span class="n">r_f</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Return the total delta-v in m/s of a Hohmann transfer between circular orbits."""</span>
+    <span class="n">v_0</span> <span class="o">=</span> <span class="n">math</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">mu_earth</span> <span class="o">/</span> <span class="n">r_0</span><span class="p">)</span>
+    <span class="n">v_f</span> <span class="o">=</span> <span class="n">math</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">mu_earth</span> <span class="o">/</span> <span class="n">r_f</span><span class="p">)</span>
+    <span class="n">dv_1</span> <span class="o">=</span> <span class="n">v_0</span> <span class="o">*</span> <span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="mf">2.0</span> <span class="o">*</span> <span class="n">r_f</span> <span class="o">/</span> <span class="p">(</span><span class="n">r_0</span> <span class="o">+</span> <span class="n">r_f</span><span class="p">))</span> <span class="o">-</span> <span class="mf">1.0</span><span class="p">)</span>
+    <span class="n">dv_2</span> <span class="o">=</span> <span class="n">v_f</span> <span class="o">*</span> <span class="p">(</span><span class="mf">1.0</span> <span class="o">-</span> <span class="n">math</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="mf">2.0</span> <span class="o">*</span> <span class="n">r_0</span> <span class="o">/</span> <span class="p">(</span><span class="n">r_0</span> <span class="o">+</span> <span class="n">r_f</span><span class="p">)))</span>
+    <span class="k">return</span> <span class="mf">1000.0</span> <span class="o">*</span> <span class="p">(</span><span class="n">dv_1</span> <span class="o">+</span> <span class="n">dv_2</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">propellant_used</span><span class="p">(</span><span class="n">delta_v</span><span class="p">,</span> <span class="n">isp</span><span class="p">,</span> <span class="n">m_0</span><span class="o">=</span><span class="n">initial_mass</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Return the propellant mass in kg given by the rocket equation."""</span>
+    <span class="k">return</span> <span class="n">m_0</span> <span class="o">*</span> <span class="p">(</span><span class="mf">1.0</span> <span class="o">-</span> <span class="n">math</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="o">-</span><span class="n">delta_v</span> <span class="o">/</span> <span class="p">(</span><span class="n">g0</span> <span class="o">*</span> <span class="n">isp</span><span class="p">)))</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">spiral_transfer_time</span><span class="p">(</span><span class="n">delta_v</span><span class="p">,</span> <span class="n">force</span><span class="p">,</span> <span class="n">isp</span><span class="p">,</span> <span class="n">m_0</span><span class="o">=</span><span class="n">initial_mass</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Return the transfer time in days of a constant-thrust spiral."""</span>
+    <span class="n">mass_flow_rate</span> <span class="o">=</span> <span class="n">force</span> <span class="o">/</span> <span class="p">(</span><span class="n">g0</span> <span class="o">*</span> <span class="n">isp</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">propellant_used</span><span class="p">(</span><span class="n">delta_v</span><span class="p">,</span> <span class="n">isp</span><span class="p">,</span> <span class="n">m_0</span><span class="p">)</span> <span class="o">/</span> <span class="n">mass_flow_rate</span> <span class="o">/</span> <span class="mf">86400.0</span>
+
+
+<span class="n">dv_spiral</span> <span class="o">=</span> <span class="n">spiral_delta_v</span><span class="p">(</span><span class="n">initial_radius</span><span class="p">,</span> <span class="n">final_radius</span><span class="p">)</span>
+<span class="n">dv_hohmann</span> <span class="o">=</span> <span class="n">hohmann_delta_v</span><span class="p">(</span><span class="n">initial_radius</span><span class="p">,</span> <span class="n">final_radius</span><span class="p">)</span>
+<span class="n">mp_spiral</span> <span class="o">=</span> <span class="n">propellant_used</span><span class="p">(</span><span class="n">dv_spiral</span><span class="p">,</span> <span class="n">specific_impulse</span><span class="p">)</span>
+<span class="n">t_spiral</span> <span class="o">=</span> <span class="n">spiral_transfer_time</span><span class="p">(</span><span class="n">dv_spiral</span><span class="p">,</span> <span class="n">thrust</span><span class="p">,</span> <span class="n">specific_impulse</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span>
+    <span class="sa">f</span><span class="s2">"Spiral delta-v: </span><span class="si">{</span><span class="n">dv_spiral</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> m/s</span><span class="se">\n</span><span class="s2">"</span>
+    <span class="sa">f</span><span class="s2">"Hohmann delta-v: </span><span class="si">{</span><span class="n">dv_hohmann</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> m/s</span><span class="se">\n</span><span class="s2">"</span>
+    <span class="sa">f</span><span class="s2">"Spiral propellant mass: </span><span class="si">{</span><span class="n">mp_spiral</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2"> kg</span><span class="se">\n</span><span class="s2">"</span>
+    <span class="sa">f</span><span class="s2">"Spiral transfer time: </span><span class="si">{</span><span class="n">t_spiral</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> days"</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="nboutput nblast docutils container">
+<div class="prompt empty docutils container">
+</div>
+<div class="output_area docutils container">
+<div class="highlight"><pre>
+Spiral delta-v: 360.11 m/s
+Hohmann delta-v: 359.90 m/s
+Spiral propellant mass: 7.255 kg
+Spiral transfer time: 24.70 days
+</pre></div></div>
+</div>
+</section>
+<section id="Launch-a-new-STK-instance">
+<h2>Launch a new STK instance<a class="headerlink" href="#Launch-a-new-STK-instance" title="Link to this heading">#</a></h2>
+<p>Start by launching a new STK instance. In this example, <code class="docutils literal notranslate"><span class="pre">STKEngine</span></code> is used with the graphical user interface (GUI) components enabled:</p>
+<div class="nbinput docutils container">
+<div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[3]:
+</pre></div>
+</div>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">ansys.stk.core.stkengine</span><span class="w"> </span><span class="kn">import</span> <span class="n">STKEngine</span>
+
+
+<span class="n">stk</span> <span class="o">=</span> <span class="n">STKEngine</span><span class="o">.</span><span class="n">start_application</span><span class="p">(</span><span class="n">no_graphics</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Using </span><span class="si">{</span><span class="n">stk</span><span class="o">.</span><span class="n">version</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="nboutput nblast docutils container">
+<div class="prompt empty docutils container">
+</div>
+<div class="output_area docutils container">
+<div class="highlight"><pre>
+Using STK Engine v13.2.0
+</pre></div></div>
+</div>
+</section>
+<section id="Create-a-new-scenario">
+<h2>Create a new scenario<a class="headerlink" href="#Create-a-new-scenario" title="Link to this heading">#</a></h2>
+<p>Start by creating a new scenario in STK:</p>
+<div class="nbinput nblast docutils container">
+<div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[4]:
+</pre></div>
+</div>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">root</span> <span class="o">=</span> <span class="n">stk</span><span class="o">.</span><span class="n">new_object_root</span><span class="p">()</span>
+<span class="n">root</span><span class="o">.</span><span class="n">new_scenario</span><span class="p">(</span><span class="s2">"LowThrustSpiral"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<p>Set the analysis period of the scenario to <span class="math notranslate nohighlight">\(1\)</span> year. This period is long enough to cover the slowest transfer of the parametric analysis:</p>
+<div class="nbinput nblast docutils container">
+<div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[5]:
+</pre></div>
+</div>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">scenario</span> <span class="o">=</span> <span class="n">root</span><span class="o">.</span><span class="n">current_scenario</span>
+<span class="n">scenario</span><span class="o">.</span><span class="n">set_time_period</span><span class="p">(</span><span class="s2">"1 Jan 2026 12:00:00.000"</span><span class="p">,</span> <span class="s2">"1 Jan 2027 12:00:00.000"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<p>Once created, show a 3D graphics window by running:</p>
+<div class="nbinput docutils container">
+<div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[6]:
+</pre></div>
+</div>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">ansys.stk.core.experimental.jupyterwidgets</span><span class="w"> </span><span class="kn">import</span> <span class="n">GlobeWidget</span>
+
+
+<span class="n">plotter</span> <span class="o">=</span> <span class="n">GlobeWidget</span><span class="p">(</span><span class="n">root</span><span class="p">,</span> <span class="mi">640</span><span class="p">,</span> <span class="mi">480</span><span class="p">)</span>
+<span class="n">plotter</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="nboutput docutils container">
+<div class="prompt empty docutils container">
+</div>
+<div class="output_area docutils container">
+<script type="application/vnd.jupyter.widget-view+json">{"version_major": 2, "version_minor": 0, "model_id": "737cff06820044aa912aac5f451785c4"}</script></div>
+</div>
+<div class="nboutput nblast docutils container">
+<div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[6]:
+</pre></div>
+</div>
+<div class="output_area docutils container">
+<img alt="../_images/examples_low-thrust-spiral-transfer_12_1.png" src="../_images/examples_low-thrust-spiral-transfer_12_1.png" />
+</div>
+</div>
+</section>
+<section id="Define-the-electric-thruster">
+<h2>Define the electric thruster<a class="headerlink" href="#Define-the-electric-thruster" title="Link to this heading">#</a></h2>
+<p>Astrogator models engines as components of the scenario. Duplicate the <code class="docutils literal notranslate"><span class="pre">Constant</span> <span class="pre">Thrust</span> <span class="pre">and</span> <span class="pre">Isp</span></code> engine model and set the thrust and the specific impulse of the Hall-effect thruster:</p>
+<div class="nbinput nblast docutils container">
+<div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[7]:
+</pre></div>
+</div>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">ansys.stk.core.stkobjects</span><span class="w"> </span><span class="kn">import</span> <span class="n">Component</span>
+
+
+<span class="n">engine_models</span> <span class="o">=</span> <span class="n">scenario</span><span class="o">.</span><span class="n">component_directory</span><span class="o">.</span><span class="n">get_components</span><span class="p">(</span>
+    <span class="n">Component</span><span class="o">.</span><span class="n">ASTROGATOR</span>
+<span class="p">)</span><span class="o">.</span><span class="n">get_folder</span><span class="p">(</span><span class="s2">"Engine Models"</span><span class="p">)</span>
+<span class="n">hall_thruster</span> <span class="o">=</span> <span class="n">engine_models</span><span class="o">.</span><span class="n">duplicate_component</span><span class="p">(</span>
+    <span class="s2">"Constant Thrust and Isp"</span><span class="p">,</span> <span class="s2">"Hall Thruster"</span>
+<span class="p">)</span>
+<span class="n">hall_thruster</span><span class="o">.</span><span class="n">thrust</span> <span class="o">=</span> <span class="n">thrust</span>
+<span class="n">hall_thruster</span><span class="o">.</span><span class="n">isp</span> <span class="o">=</span> <span class="n">specific_impulse</span>
+</pre></div>
+</div>
+</div>
+</section>
+<section id="Set-up-the-satellite">
+<h2>Set up the satellite<a class="headerlink" href="#Set-up-the-satellite" title="Link to this heading">#</a></h2>
+<p>Add a satellite to the scenario and configure its Astrogator propagator. The initial state defines the circular parking orbit and the mass properties of the spacecraft:</p>
+<div class="nbinput nblast docutils container">
+<div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[8]:
+</pre></div>
+</div>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">ansys.stk.core.stkobjects</span><span class="w"> </span><span class="kn">import</span> <span class="n">PropagatorType</span><span class="p">,</span> <span class="n">STKObjectType</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">ansys.stk.core.stkobjects.astrogator</span><span class="w"> </span><span class="kn">import</span> <span class="n">ElementSetType</span><span class="p">,</span> <span class="n">SegmentType</span>
+
+
+<span class="n">satellite</span> <span class="o">=</span> <span class="n">scenario</span><span class="o">.</span><span class="n">children</span><span class="o">.</span><span class="n">new</span><span class="p">(</span><span class="n">STKObjectType</span><span class="o">.</span><span class="n">SATELLITE</span><span class="p">,</span> <span class="s2">"SpiralSat"</span><span class="p">)</span>
+<span class="n">satellite</span><span class="o">.</span><span class="n">set_propagator_type</span><span class="p">(</span><span class="n">PropagatorType</span><span class="o">.</span><span class="n">ASTROGATOR</span><span class="p">)</span>
+<span class="n">satellite</span><span class="o">.</span><span class="n">propagator</span><span class="o">.</span><span class="n">main_sequence</span><span class="o">.</span><span class="n">remove_all</span><span class="p">()</span>
+<span class="n">satellite</span><span class="o">.</span><span class="n">propagator</span><span class="o">.</span><span class="n">options</span><span class="o">.</span><span class="n">draw_trajectory_in_3d</span> <span class="o">=</span> <span class="kc">True</span>
+
+<span class="n">initial_state</span> <span class="o">=</span> <span class="n">satellite</span><span class="o">.</span><span class="n">propagator</span><span class="o">.</span><span class="n">main_sequence</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span>
+    <span class="n">SegmentType</span><span class="o">.</span><span class="n">INITIAL_STATE</span><span class="p">,</span> <span class="s2">"Initial State"</span><span class="p">,</span> <span class="s2">"-"</span>
+<span class="p">)</span>
+<span class="n">initial_state</span><span class="o">.</span><span class="n">set_element_type</span><span class="p">(</span><span class="n">ElementSetType</span><span class="o">.</span><span class="n">KEPLERIAN</span><span class="p">)</span>
+<span class="n">initial_state</span><span class="o">.</span><span class="n">orbit_epoch</span> <span class="o">=</span> <span class="n">scenario</span><span class="o">.</span><span class="n">start_time</span>
+<span class="n">initial_state</span><span class="o">.</span><span class="n">element</span><span class="o">.</span><span class="n">semimajor_axis</span> <span class="o">=</span> <span class="n">initial_radius</span>
+<span class="n">initial_state</span><span class="o">.</span><span class="n">element</span><span class="o">.</span><span class="n">eccentricity</span> <span class="o">=</span> <span class="mf">0.0</span>
+<span class="n">initial_state</span><span class="o">.</span><span class="n">element</span><span class="o">.</span><span class="n">inclination</span> <span class="o">=</span> <span class="n">inclination</span>
+<span class="n">initial_state</span><span class="o">.</span><span class="n">element</span><span class="o">.</span><span class="n">raan</span> <span class="o">=</span> <span class="mf">0.0</span>
+<span class="n">initial_state</span><span class="o">.</span><span class="n">element</span><span class="o">.</span><span class="n">arg_of_periapsis</span> <span class="o">=</span> <span class="mf">0.0</span>
+<span class="n">initial_state</span><span class="o">.</span><span class="n">element</span><span class="o">.</span><span class="n">true_anomaly</span> <span class="o">=</span> <span class="mf">0.0</span>
+<span class="n">initial_state</span><span class="o">.</span><span class="n">spacecraft_parameters</span><span class="o">.</span><span class="n">dry_mass</span> <span class="o">=</span> <span class="n">dry_mass</span>
+<span class="n">initial_state</span><span class="o">.</span><span class="n">fuel_tank</span><span class="o">.</span><span class="n">fuel_mass</span> <span class="o">=</span> <span class="n">propellant_mass</span>
+</pre></div>
+</div>
+</div>
+</section>
+<section id="Set-up-the-spiral-transfer">
+<h2>Set up the spiral transfer<a class="headerlink" href="#Set-up-the-spiral-transfer" title="Link to this heading">#</a></h2>
+<p>Insert a finite maneuver segment that fires the Hall thruster along the velocity vector. The maneuver uses the <code class="docutils literal notranslate"><span class="pre">Earth</span> <span class="pre">Point</span> <span class="pre">Mass</span></code> propagator, so the propagated trajectory and the analytical model share the same force model. The burn stops when the orbital radius first reaches the radius of the target orbit. Because the orbit stays nearly circular during the spiral, this radius is a good proxy for the semimajor axis. Remove the default <code class="docutils literal notranslate"><span class="pre">Duration</span></code> stopping condition and disable the maximum
+propagation time of the segment, so that the burn lasts as long as the transfer requires:</p>
+<div class="nbinput nblast docutils container">
+<div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[9]:
+</pre></div>
+</div>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">ansys.stk.core.stkobjects.astrogator</span><span class="w"> </span><span class="kn">import</span> <span class="p">(</span>
+    <span class="n">AttitudeControl</span><span class="p">,</span>
+    <span class="n">ManeuverType</span><span class="p">,</span>
+    <span class="n">PropulsionMethod</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">ansys.stk.core.utilities.colors</span><span class="w"> </span><span class="kn">import</span> <span class="n">Colors</span>
+
+
+<span class="n">spiral</span> <span class="o">=</span> <span class="n">satellite</span><span class="o">.</span><span class="n">propagator</span><span class="o">.</span><span class="n">main_sequence</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span>
+    <span class="n">SegmentType</span><span class="o">.</span><span class="n">MANEUVER</span><span class="p">,</span> <span class="s2">"Spiral Transfer"</span><span class="p">,</span> <span class="s2">"-"</span>
+<span class="p">)</span>
+<span class="n">spiral</span><span class="o">.</span><span class="n">properties</span><span class="o">.</span><span class="n">color</span> <span class="o">=</span> <span class="n">Colors</span><span class="o">.</span><span class="n">Orange</span>
+<span class="n">spiral</span><span class="o">.</span><span class="n">set_maneuver_type</span><span class="p">(</span><span class="n">ManeuverType</span><span class="o">.</span><span class="n">FINITE</span><span class="p">)</span>
+
+<span class="n">finite_burn</span> <span class="o">=</span> <span class="n">spiral</span><span class="o">.</span><span class="n">maneuver</span>
+<span class="n">finite_burn</span><span class="o">.</span><span class="n">set_attitude_control_type</span><span class="p">(</span><span class="n">AttitudeControl</span><span class="o">.</span><span class="n">VELOCITY_VECTOR</span><span class="p">)</span>
+<span class="n">finite_burn</span><span class="o">.</span><span class="n">set_propulsion_method</span><span class="p">(</span><span class="n">PropulsionMethod</span><span class="o">.</span><span class="n">ENGINE_MODEL</span><span class="p">,</span> <span class="s2">"Hall Thruster"</span><span class="p">)</span>
+
+<span class="n">burn_propagator</span> <span class="o">=</span> <span class="n">finite_burn</span><span class="o">.</span><span class="n">propagator</span>
+<span class="n">burn_propagator</span><span class="o">.</span><span class="n">propagator_name</span> <span class="o">=</span> <span class="s2">"Earth Point Mass"</span>
+<span class="n">burn_propagator</span><span class="o">.</span><span class="n">stopping_conditions</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="s2">"R Magnitude"</span><span class="p">)</span><span class="o">.</span><span class="n">properties</span><span class="o">.</span><span class="n">trip</span> <span class="o">=</span> <span class="n">final_radius</span>
+<span class="n">burn_propagator</span><span class="o">.</span><span class="n">stopping_conditions</span><span class="o">.</span><span class="n">remove</span><span class="p">(</span><span class="s2">"Duration"</span><span class="p">)</span>
+<span class="n">burn_propagator</span><span class="o">.</span><span class="n">enable_max_propagation_time</span> <span class="o">=</span> <span class="kc">False</span>
+</pre></div>
+</div>
+</div>
+<p>After the burn, propagate the final orbit for <span class="math notranslate nohighlight">\(1\)</span> day:</p>
+<div class="nbinput nblast docutils container">
+<div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[10]:
+</pre></div>
+</div>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">coast</span> <span class="o">=</span> <span class="n">satellite</span><span class="o">.</span><span class="n">propagator</span><span class="o">.</span><span class="n">main_sequence</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span>
+    <span class="n">SegmentType</span><span class="o">.</span><span class="n">PROPAGATE</span><span class="p">,</span> <span class="s2">"Final Orbit"</span><span class="p">,</span> <span class="s2">"-"</span>
+<span class="p">)</span>
+<span class="n">coast</span><span class="o">.</span><span class="n">properties</span><span class="o">.</span><span class="n">color</span> <span class="o">=</span> <span class="n">Colors</span><span class="o">.</span><span class="n">DodgerBlue</span>
+<span class="n">coast</span><span class="o">.</span><span class="n">propagator_name</span> <span class="o">=</span> <span class="s2">"Earth Point Mass"</span>
+<span class="n">coast</span><span class="o">.</span><span class="n">stopping_conditions</span><span class="p">[</span><span class="s2">"Duration"</span><span class="p">]</span><span class="o">.</span><span class="n">properties</span><span class="o">.</span><span class="n">trip</span> <span class="o">=</span> <span class="mf">86400.0</span>
+</pre></div>
+</div>
+</div>
+</section>
+<section id="Run-the-main-control-sequence">
+<h2>Run the main control sequence<a class="headerlink" href="#Run-the-main-control-sequence" title="Link to this heading">#</a></h2>
+<p>Define a function that runs the mission control sequence, verifies that it succeeded, and returns the main figures of the spiral transfer from the <code class="docutils literal notranslate"><span class="pre">Maneuver</span> <span class="pre">Summary</span></code> data provider. The function also returns the eccentricity at the end of the burn. This function is reused in the parametric analysis:</p>
+<div class="nbinput docutils container">
+<div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[11]:
+</pre></div>
+</div>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">ansys.stk.core.stkobjects.astrogator</span><span class="w"> </span><span class="kn">import</span> <span class="n">RunCode</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">run_spiral_transfer</span><span class="p">():</span>
+<span class="w">    </span><span class="sd">"""Run the main control sequence and return the results of the spiral transfer.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    dict</span>
+<span class="sd">        Burn stop time, transfer time in days, delta-v in m/s, propellant used in kg,</span>
+<span class="sd">        and eccentricity at the end of the burn.</span>
+<span class="sd">    """</span>
+    <span class="n">run_code</span> <span class="o">=</span> <span class="n">satellite</span><span class="o">.</span><span class="n">propagator</span><span class="o">.</span><span class="n">run_mcs</span><span class="p">()</span>
+    <span class="k">if</span> <span class="n">run_code</span> <span class="o">!=</span> <span class="n">RunCode</span><span class="o">.</span><span class="n">MARCHING</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">RuntimeError</span><span class="p">(</span>
+            <span class="sa">f</span><span class="s2">"The main control sequence failed with code </span><span class="si">{</span><span class="n">run_code</span><span class="o">.</span><span class="n">name</span><span class="si">}</span><span class="s2">."</span>
+        <span class="p">)</span>
+
+    <span class="n">summary</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="n">satellite</span><span class="o">.</span><span class="n">data_providers</span><span class="p">[</span><span class="s2">"Maneuver Summary"</span><span class="p">]</span>
+        <span class="o">.</span><span class="n">execute</span><span class="p">(</span><span class="n">scenario</span><span class="o">.</span><span class="n">start_time</span><span class="p">,</span> <span class="n">scenario</span><span class="o">.</span><span class="n">stop_time</span><span class="p">)</span>
+        <span class="o">.</span><span class="n">data_sets</span><span class="o">.</span><span class="n">to_pandas_dataframe</span><span class="p">()</span>
+    <span class="p">)</span>
+    <span class="n">burn_stop_time</span> <span class="o">=</span> <span class="n">summary</span><span class="p">[</span><span class="s2">"stop time"</span><span class="p">]</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+    <span class="n">final_elements</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="n">satellite</span><span class="o">.</span><span class="n">data_providers</span><span class="p">[</span><span class="s2">"Astrogator Values"</span><span class="p">]</span>
+        <span class="o">.</span><span class="n">group</span><span class="p">[</span><span class="s2">"Keplerian Elems"</span><span class="p">]</span>
+        <span class="o">.</span><span class="n">execute_single</span><span class="p">(</span><span class="n">burn_stop_time</span><span class="p">)</span>
+        <span class="o">.</span><span class="n">data_sets</span><span class="o">.</span><span class="n">to_pandas_dataframe</span><span class="p">()</span>
+    <span class="p">)</span>
+    <span class="k">return</span> <span class="p">{</span>
+        <span class="s2">"stop_time"</span><span class="p">:</span> <span class="n">burn_stop_time</span><span class="p">,</span>
+        <span class="s2">"duration_days"</span><span class="p">:</span> <span class="nb">float</span><span class="p">(</span><span class="n">summary</span><span class="p">[</span><span class="s2">"finite burn duration"</span><span class="p">]</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span> <span class="o">/</span> <span class="mf">86400.0</span><span class="p">,</span>
+        <span class="s2">"delta_v"</span><span class="p">:</span> <span class="nb">float</span><span class="p">(</span><span class="n">summary</span><span class="p">[</span><span class="s2">"delta v"</span><span class="p">]</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="mi">0</span><span class="p">]),</span>
+        <span class="s2">"propellant"</span><span class="p">:</span> <span class="nb">float</span><span class="p">(</span><span class="n">summary</span><span class="p">[</span><span class="s2">"fuel used"</span><span class="p">]</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="mi">0</span><span class="p">]),</span>
+        <span class="s2">"eccentricity"</span><span class="p">:</span> <span class="nb">float</span><span class="p">(</span><span class="n">final_elements</span><span class="p">[</span><span class="s2">"eccentricity"</span><span class="p">]</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="mi">0</span><span class="p">]),</span>
+    <span class="p">}</span>
+
+
+<span class="n">nominal</span> <span class="o">=</span> <span class="n">run_spiral_transfer</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span>
+    <span class="sa">f</span><span class="s2">"Transfer time: </span><span class="si">{</span><span class="n">nominal</span><span class="p">[</span><span class="s1">'duration_days'</span><span class="p">]</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> days "</span>
+    <span class="sa">f</span><span class="s2">"(analytical </span><span class="si">{</span><span class="n">t_spiral</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> days)</span><span class="se">\n</span><span class="s2">"</span>
+    <span class="sa">f</span><span class="s2">"Delta-v: </span><span class="si">{</span><span class="n">nominal</span><span class="p">[</span><span class="s1">'delta_v'</span><span class="p">]</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> m/s (analytical </span><span class="si">{</span><span class="n">dv_spiral</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> m/s)</span><span class="se">\n</span><span class="s2">"</span>
+    <span class="sa">f</span><span class="s2">"Propellant used: </span><span class="si">{</span><span class="n">nominal</span><span class="p">[</span><span class="s1">'propellant'</span><span class="p">]</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2"> kg "</span>
+    <span class="sa">f</span><span class="s2">"(analytical </span><span class="si">{</span><span class="n">mp_spiral</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2"> kg)</span><span class="se">\n</span><span class="s2">"</span>
+    <span class="sa">f</span><span class="s2">"Eccentricity at the end of the burn: </span><span class="si">{</span><span class="n">nominal</span><span class="p">[</span><span class="s1">'eccentricity'</span><span class="p">]</span><span class="si">:</span><span class="s2">.2e</span><span class="si">}</span><span class="s2">"</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="nboutput nblast docutils container">
+<div class="prompt empty docutils container">
+</div>
+<div class="output_area docutils container">
+<div class="highlight"><pre>
+Transfer time: 24.71 days (analytical 24.70 days)
+Delta-v: 360.23 m/s (analytical 360.11 m/s)
+Propellant used: 7.257 kg (analytical 7.255 kg)
+Eccentricity at the end of the burn: 7.63e-05
+</pre></div></div>
+</div>
+<p>The propagated transfer agrees with the analytical model. The small differences come from the stopping condition: the burn stops when the osculating radius first reaches the target radius, which happens slightly before or after the semimajor axis reaches the same value.</p>
+<p>Visualize the spiral in the 3D globe widget. The orange trajectory corresponds to the spiral transfer and the blue trajectory to the final orbit:</p>
+<div class="nbinput docutils container">
+<div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[12]:
+</pre></div>
+</div>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">plotter</span><span class="o">.</span><span class="n">camera</span><span class="o">.</span><span class="n">position</span> <span class="o">=</span> <span class="p">[</span><span class="mi">25000</span><span class="p">,</span> <span class="mi">25000</span><span class="p">,</span> <span class="mi">15000</span><span class="p">]</span>
+<span class="n">plotter</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="nboutput nblast docutils container">
+<div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[12]:
+</pre></div>
+</div>
+<div class="output_area docutils container">
+<img alt="../_images/examples_low-thrust-spiral-transfer_25_0.png" src="../_images/examples_low-thrust-spiral-transfer_25_0.png" />
+</div>
+</div>
+</section>
+<section id="Retrieve-and-plot-the-transfer-history">
+<h2>Retrieve and plot the transfer history<a class="headerlink" href="#Retrieve-and-plot-the-transfer-history" title="Link to this heading">#</a></h2>
+<p>Retrieve the Keplerian elements and the mass of the satellite every <span class="math notranslate nohighlight">\(10\)</span> minutes from the start of the transfer to the end of the final orbit. Define a helper function to extract a group of Astrogator values as a pandas DataFrame:</p>
+<div class="nbinput nblast docutils container">
+<div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[13]:
+</pre></div>
+</div>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">get_astrogator_dataframe</span><span class="p">(</span><span class="n">group</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">stop_time</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">step</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">600.0</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Return a group of Astrogator values of the satellite.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    group : str</span>
+<span class="sd">        Name of the group of Astrogator values.</span>
+<span class="sd">    stop_time : str</span>
+<span class="sd">        Last time of the requested interval.</span>
+<span class="sd">    step : float, default=600.0</span>
+<span class="sd">        Time step in seconds.</span>
+
+<span class="sd">    Returns</span>
+<span class="sd">    -------</span>
+<span class="sd">    pd.DataFrame</span>
+<span class="sd">        DataFrame with the requested elements.</span>
+
+<span class="sd">    """</span>
+    <span class="n">df</span> <span class="o">=</span> <span class="p">(</span>
+        <span class="n">satellite</span><span class="o">.</span><span class="n">data_providers</span><span class="p">[</span><span class="s2">"Astrogator Values"</span><span class="p">]</span>
+        <span class="o">.</span><span class="n">group</span><span class="p">[</span><span class="n">group</span><span class="p">]</span>
+        <span class="o">.</span><span class="n">execute</span><span class="p">(</span><span class="n">scenario</span><span class="o">.</span><span class="n">start_time</span><span class="p">,</span> <span class="n">stop_time</span><span class="p">,</span> <span class="n">step</span><span class="p">)</span>
+        <span class="o">.</span><span class="n">data_sets</span><span class="o">.</span><span class="n">to_pandas_dataframe</span><span class="p">()</span>
+    <span class="p">)</span>
+    <span class="n">df</span><span class="p">[</span><span class="s2">"time"</span><span class="p">]</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">to_datetime</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"time"</span><span class="p">])</span>
+    <span class="n">df</span><span class="p">[</span><span class="s2">"elapsed_days"</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"time"</span><span class="p">]</span> <span class="o">-</span> <span class="n">df</span><span class="p">[</span><span class="s2">"time"</span><span class="p">]</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">total_seconds</span><span class="p">()</span> <span class="o">/</span> <span class="mf">86400.0</span>
+    <span class="k">return</span> <span class="n">df</span>
+
+
+<span class="n">history_stop_time</span> <span class="o">=</span> <span class="n">coast</span><span class="o">.</span><span class="n">final_state</span><span class="o">.</span><span class="n">epoch</span>
+<span class="n">df_elements</span> <span class="o">=</span> <span class="n">get_astrogator_dataframe</span><span class="p">(</span><span class="s2">"Keplerian Elems"</span><span class="p">,</span> <span class="n">history_stop_time</span><span class="p">)</span>
+<span class="n">df_mass</span> <span class="o">=</span> <span class="n">get_astrogator_dataframe</span><span class="p">(</span><span class="s2">"Maneuver"</span><span class="p">,</span> <span class="n">history_stop_time</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<p>Compute the analytical history of the near-circular spiral. The mass decreases linearly with time, the accumulated <span class="math notranslate nohighlight">\(\Delta v\)</span> follows from the rocket equation, and the circular radius follows from <span class="math notranslate nohighlight">\(r = \mu / v^2\)</span>:</p>
+<div class="nbinput docutils container">
+<div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[14]:
+</pre></div>
+</div>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+
+
+<span class="n">mass_flow_rate</span> <span class="o">=</span> <span class="n">thrust</span> <span class="o">/</span> <span class="p">(</span><span class="n">g0</span> <span class="o">*</span> <span class="n">specific_impulse</span><span class="p">)</span>  <span class="c1"># kg/s</span>
+<span class="n">t_analytical</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">t_spiral</span> <span class="o">*</span> <span class="mf">86400.0</span><span class="p">,</span> <span class="mi">500</span><span class="p">)</span>  <span class="c1"># s</span>
+<span class="n">mass_analytical</span> <span class="o">=</span> <span class="n">initial_mass</span> <span class="o">-</span> <span class="n">mass_flow_rate</span> <span class="o">*</span> <span class="n">t_analytical</span>
+<span class="n">dv_analytical</span> <span class="o">=</span> <span class="n">g0</span> <span class="o">*</span> <span class="n">specific_impulse</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="n">initial_mass</span> <span class="o">/</span> <span class="n">mass_analytical</span><span class="p">)</span>
+<span class="n">velocity_analytical</span> <span class="o">=</span> <span class="n">math</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">mu_earth</span> <span class="o">/</span> <span class="n">initial_radius</span><span class="p">)</span> <span class="o">-</span> <span class="n">dv_analytical</span> <span class="o">/</span> <span class="mf">1000.0</span>
+<span class="n">altitude_analytical</span> <span class="o">=</span> <span class="n">mu_earth</span> <span class="o">/</span> <span class="n">velocity_analytical</span><span class="o">**</span><span class="mi">2</span> <span class="o">-</span> <span class="n">r_earth</span>
+
+<span class="n">orbital_period</span> <span class="o">=</span> <span class="mf">2.0</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">pi</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">((</span><span class="n">altitude_analytical</span> <span class="o">+</span> <span class="n">r_earth</span><span class="p">)</span> <span class="o">**</span> <span class="mi">3</span> <span class="o">/</span> <span class="n">mu_earth</span><span class="p">)</span>
+<span class="n">revolutions</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">trapezoid</span><span class="p">(</span><span class="mf">1.0</span> <span class="o">/</span> <span class="n">orbital_period</span><span class="p">,</span> <span class="n">t_analytical</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Number of revolutions during the spiral: </span><span class="si">{</span><span class="n">revolutions</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="nboutput nblast docutils container">
+<div class="prompt empty docutils container">
+</div>
+<div class="output_area docutils container">
+<div class="highlight"><pre>
+Number of revolutions during the spiral: 350
+</pre></div></div>
+</div>
+<p>Plot the altitude of the apsides, the eccentricity, and the mass of the satellite over the transfer and the final orbit:</p>
+<div class="nbinput docutils container">
+<div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[15]:
+</pre></div>
+</div>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+
+
+<span class="n">fig</span><span class="p">,</span> <span class="n">axs</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">10</span><span class="p">),</span> <span class="n">sharex</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">fig</span><span class="o">.</span><span class="n">suptitle</span><span class="p">(</span><span class="s2">"Low-Thrust Spiral From 500 km to 1200 km"</span><span class="p">)</span>
+
+<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+    <span class="n">df_elements</span><span class="p">[</span><span class="s2">"elapsed_days"</span><span class="p">],</span>
+    <span class="n">df_elements</span><span class="p">[</span><span class="s2">"altitude_of_apoapsis"</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">float</span><span class="p">),</span>
+    <span class="n">color</span><span class="o">=</span><span class="s2">"tomato"</span><span class="p">,</span>
+    <span class="n">linewidth</span><span class="o">=</span><span class="mf">1.2</span><span class="p">,</span>
+    <span class="n">label</span><span class="o">=</span><span class="s2">"Apoapsis altitude (Astrogator)"</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+    <span class="n">df_elements</span><span class="p">[</span><span class="s2">"elapsed_days"</span><span class="p">],</span>
+    <span class="n">df_elements</span><span class="p">[</span><span class="s2">"altitude_of_periapsis"</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">float</span><span class="p">),</span>
+    <span class="n">color</span><span class="o">=</span><span class="s2">"dodgerblue"</span><span class="p">,</span>
+    <span class="n">linewidth</span><span class="o">=</span><span class="mf">1.2</span><span class="p">,</span>
+    <span class="n">label</span><span class="o">=</span><span class="s2">"Periapsis altitude (Astrogator)"</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+    <span class="n">t_analytical</span> <span class="o">/</span> <span class="mf">86400.0</span><span class="p">,</span>
+    <span class="n">altitude_analytical</span><span class="p">,</span>
+    <span class="n">color</span><span class="o">=</span><span class="s2">"black"</span><span class="p">,</span>
+    <span class="n">linestyle</span><span class="o">=</span><span class="s2">"--"</span><span class="p">,</span>
+    <span class="n">linewidth</span><span class="o">=</span><span class="mf">1.2</span><span class="p">,</span>
+    <span class="n">label</span><span class="o">=</span><span class="s2">"Circular altitude (analytical)"</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"Altitude (km)"</span><span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+
+<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+    <span class="n">df_elements</span><span class="p">[</span><span class="s2">"elapsed_days"</span><span class="p">],</span>
+    <span class="n">df_elements</span><span class="p">[</span><span class="s2">"eccentricity"</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">float</span><span class="p">),</span>
+    <span class="n">color</span><span class="o">=</span><span class="s2">"green"</span><span class="p">,</span>
+    <span class="n">linewidth</span><span class="o">=</span><span class="mf">1.2</span><span class="p">,</span>
+    <span class="n">label</span><span class="o">=</span><span class="s2">"Osculating eccentricity (Astrogator)"</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"Eccentricity"</span><span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+
+<span class="n">axs</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+    <span class="n">df_mass</span><span class="p">[</span><span class="s2">"elapsed_days"</span><span class="p">],</span>
+    <span class="n">df_mass</span><span class="p">[</span><span class="s2">"total_mass"</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">float</span><span class="p">),</span>
+    <span class="n">color</span><span class="o">=</span><span class="s2">"purple"</span><span class="p">,</span>
+    <span class="n">linewidth</span><span class="o">=</span><span class="mf">1.5</span><span class="p">,</span>
+    <span class="n">label</span><span class="o">=</span><span class="s2">"Total mass (Astrogator)"</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+    <span class="n">t_analytical</span> <span class="o">/</span> <span class="mf">86400.0</span><span class="p">,</span>
+    <span class="n">mass_analytical</span><span class="p">,</span>
+    <span class="n">color</span><span class="o">=</span><span class="s2">"black"</span><span class="p">,</span>
+    <span class="n">linestyle</span><span class="o">=</span><span class="s2">"--"</span><span class="p">,</span>
+    <span class="n">linewidth</span><span class="o">=</span><span class="mf">1.2</span><span class="p">,</span>
+    <span class="n">label</span><span class="o">=</span><span class="s2">"Total mass (analytical)"</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">"Elapsed time (days)"</span><span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"Mass (kg)"</span><span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+
+<span class="k">for</span> <span class="n">ax</span> <span class="ow">in</span> <span class="n">axs</span><span class="p">:</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">set_facecolor</span><span class="p">(</span><span class="s2">"whitesmoke"</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">grid</span><span class="p">(</span><span class="n">visible</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">which</span><span class="o">=</span><span class="s2">"both"</span><span class="p">,</span> <span class="n">linestyle</span><span class="o">=</span><span class="s2">"--"</span><span class="p">)</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="nboutput nblast docutils container">
+<div class="prompt empty docutils container">
+</div>
+<div class="output_area docutils container">
+<img alt="../_images/examples_low-thrust-spiral-transfer_31_0.png" src="../_images/examples_low-thrust-spiral-transfer_31_0.png" />
+</div>
+</div>
+<p>The apoapsis and periapsis altitudes overlap during the whole transfer and follow the analytical circular altitude, which confirms that the orbit stays nearly circular. The osculating eccentricity oscillates between <span class="math notranslate nohighlight">\(0\)</span> and about <span class="math notranslate nohighlight">\(4 a_T / g &lt; 10^{-4}\)</span> once per revolution without secular growth, because tangential thrust on opposite sides of the orbit shifts the eccentricity vector in opposite directions that cancel over each full revolution. The rate of climb increases slightly
+toward the end of the transfer for two reasons: the spacecraft is lighter, so the thrust acceleration <span class="math notranslate nohighlight">\(a_T\)</span> is larger, and a given velocity increment <span class="math notranslate nohighlight">\(d(\Delta v) = -dv\)</span> produces a larger change of radius at higher altitudes, since <span class="math notranslate nohighlight">\(dr / d(\Delta v) = 2 r / v\)</span>. The mass decreases linearly with time because the thrust and the specific impulse are constant.</p>
+</section>
+<section id="Parametric-analysis">
+<h2>Parametric analysis<a class="headerlink" href="#Parametric-analysis" title="Link to this heading">#</a></h2>
+<p>Having modeled the nominal spiral, perform a parametric analysis to evaluate how the propulsion system affects the transfer.</p>
+<section id="Influence-of-the-thrust-level">
+<h3>Influence of the thrust level<a class="headerlink" href="#Influence-of-the-thrust-level" title="Link to this heading">#</a></h3>
+<p>First, sweep the thrust of the engine from <span class="math notranslate nohighlight">\(20\text{ mN}\)</span> to <span class="math notranslate nohighlight">\(20\text{ N}\)</span> while keeping the specific impulse at <span class="math notranslate nohighlight">\(1500\text{ s}\)</span>. A higher thrust shortens the transfer, but the thrust acceleration also becomes a larger fraction of the local gravitational acceleration. The ratio between both accelerations at the start of the transfer measures how well the near-circular spiral assumption holds:</p>
+<div class="nbinput docutils container">
+<div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[16]:
+</pre></div>
+</div>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">thrust_sweep</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">geomspace</span><span class="p">(</span><span class="mf">0.02</span><span class="p">,</span> <span class="mf">20.0</span><span class="p">,</span> <span class="mi">10</span><span class="p">)</span>  <span class="c1"># N</span>
+<span class="n">thrust_results</span> <span class="o">=</span> <span class="p">[]</span>
+
+<span class="k">for</span> <span class="n">force</span> <span class="ow">in</span> <span class="n">thrust_sweep</span><span class="p">:</span>
+    <span class="n">hall_thruster</span><span class="o">.</span><span class="n">thrust</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">force</span><span class="p">)</span>
+    <span class="n">thrust_results</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">run_spiral_transfer</span><span class="p">())</span>
+
+<span class="n">hall_thruster</span><span class="o">.</span><span class="n">thrust</span> <span class="o">=</span> <span class="n">thrust</span>
+
+<span class="n">df_thrust</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">thrust_results</span><span class="p">)</span>
+<span class="n">df_thrust</span><span class="p">[</span><span class="s2">"thrust"</span><span class="p">]</span> <span class="o">=</span> <span class="n">thrust_sweep</span>
+<span class="n">df_thrust</span><span class="p">[</span><span class="s2">"acceleration_ratio"</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">thrust_sweep</span> <span class="o">/</span> <span class="n">initial_mass</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span>
+    <span class="mf">1000.0</span> <span class="o">*</span> <span class="n">mu_earth</span> <span class="o">/</span> <span class="n">initial_radius</span><span class="o">**</span><span class="mi">2</span>
+<span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span>
+    <span class="n">df_thrust</span><span class="p">[</span>
+        <span class="p">[</span><span class="s2">"thrust"</span><span class="p">,</span> <span class="s2">"acceleration_ratio"</span><span class="p">,</span> <span class="s2">"duration_days"</span><span class="p">,</span> <span class="s2">"delta_v"</span><span class="p">,</span> <span class="s2">"eccentricity"</span><span class="p">]</span>
+    <span class="p">]</span><span class="o">.</span><span class="n">to_string</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">float_format</span><span class="o">=</span><span class="s2">"</span><span class="si">{:.4g}</span><span class="s2">"</span><span class="o">.</span><span class="n">format</span><span class="p">)</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="nboutput nblast docutils container">
+<div class="prompt empty docutils container">
+</div>
+<div class="output_area docutils container">
+<div class="highlight"><pre>
+ thrust  acceleration_ratio  duration_days  delta_v  eccentricity
+   0.02           7.912e-06          61.76    360.1     3.432e-05
+0.04309           1.705e-05          28.67    360.1       7.4e-05
+0.09283           3.673e-05           13.3      360     0.0001563
+    0.2           7.912e-05          6.174      360     0.0003457
+ 0.4309           0.0001705          2.862    359.5     0.0007247
+ 0.9283           0.0003673          1.321    357.6      0.001176
+      2           0.0007912           0.61    355.6      0.003073
+  4.309            0.001705         0.2949    370.6      0.003977
+  9.283            0.003673          0.124    335.2       0.01079
+     20            0.007912        0.05278    307.2       0.02367
+</pre></div></div>
+</div>
+<p>Plot the transfer time, the <span class="math notranslate nohighlight">\(\Delta v\)</span>, and the eccentricity at the end of the burn against the thrust:</p>
+<div class="nbinput docutils container">
+<div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[17]:
+</pre></div>
+</div>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">thrust_fine</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">geomspace</span><span class="p">(</span><span class="mf">0.02</span><span class="p">,</span> <span class="mf">20.0</span><span class="p">,</span> <span class="mi">200</span><span class="p">)</span>
+
+<span class="n">fig</span><span class="p">,</span> <span class="n">axs</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">10</span><span class="p">),</span> <span class="n">sharex</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">fig</span><span class="o">.</span><span class="n">suptitle</span><span class="p">(</span><span class="s2">"Influence of the Thrust Level on the Spiral Transfer"</span><span class="p">)</span>
+
+<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">loglog</span><span class="p">(</span>
+    <span class="n">thrust_fine</span><span class="p">,</span>
+    <span class="p">[</span><span class="n">spiral_transfer_time</span><span class="p">(</span><span class="n">dv_spiral</span><span class="p">,</span> <span class="n">f</span><span class="p">,</span> <span class="n">specific_impulse</span><span class="p">)</span> <span class="k">for</span> <span class="n">f</span> <span class="ow">in</span> <span class="n">thrust_fine</span><span class="p">],</span>
+    <span class="n">color</span><span class="o">=</span><span class="s2">"black"</span><span class="p">,</span>
+    <span class="n">linestyle</span><span class="o">=</span><span class="s2">"--"</span><span class="p">,</span>
+    <span class="n">linewidth</span><span class="o">=</span><span class="mf">1.2</span><span class="p">,</span>
+    <span class="n">label</span><span class="o">=</span><span class="s2">"Analytical"</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">loglog</span><span class="p">(</span>
+    <span class="n">df_thrust</span><span class="p">[</span><span class="s2">"thrust"</span><span class="p">],</span>
+    <span class="n">df_thrust</span><span class="p">[</span><span class="s2">"duration_days"</span><span class="p">],</span>
+    <span class="n">color</span><span class="o">=</span><span class="s2">"tomato"</span><span class="p">,</span>
+    <span class="n">marker</span><span class="o">=</span><span class="s2">"o"</span><span class="p">,</span>
+    <span class="n">linestyle</span><span class="o">=</span><span class="s2">"None"</span><span class="p">,</span>
+    <span class="n">label</span><span class="o">=</span><span class="s2">"Astrogator"</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"Transfer time (days)"</span><span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+
+<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">semilogx</span><span class="p">(</span>
+    <span class="n">df_thrust</span><span class="p">[</span><span class="s2">"thrust"</span><span class="p">],</span>
+    <span class="n">df_thrust</span><span class="p">[</span><span class="s2">"delta_v"</span><span class="p">],</span>
+    <span class="n">color</span><span class="o">=</span><span class="s2">"tomato"</span><span class="p">,</span>
+    <span class="n">marker</span><span class="o">=</span><span class="s2">"o"</span><span class="p">,</span>
+    <span class="n">linestyle</span><span class="o">=</span><span class="s2">"None"</span><span class="p">,</span>
+    <span class="n">label</span><span class="o">=</span><span class="s2">"Astrogator"</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">axhline</span><span class="p">(</span>
+    <span class="n">dv_spiral</span><span class="p">,</span>
+    <span class="n">color</span><span class="o">=</span><span class="s2">"black"</span><span class="p">,</span>
+    <span class="n">linestyle</span><span class="o">=</span><span class="s2">"--"</span><span class="p">,</span>
+    <span class="n">linewidth</span><span class="o">=</span><span class="mf">1.2</span><span class="p">,</span>
+    <span class="n">label</span><span class="o">=</span><span class="sa">f</span><span class="s2">"Spiral, analytical (</span><span class="si">{</span><span class="n">dv_spiral</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> m/s)"</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">axhline</span><span class="p">(</span>
+    <span class="n">dv_hohmann</span><span class="p">,</span>
+    <span class="n">color</span><span class="o">=</span><span class="s2">"navy"</span><span class="p">,</span>
+    <span class="n">linestyle</span><span class="o">=</span><span class="s2">":"</span><span class="p">,</span>
+    <span class="n">linewidth</span><span class="o">=</span><span class="mf">1.5</span><span class="p">,</span>
+    <span class="n">label</span><span class="o">=</span><span class="sa">f</span><span class="s2">"Hohmann (</span><span class="si">{</span><span class="n">dv_hohmann</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> m/s)"</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"Delta-v (m/s)"</span><span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+
+<span class="n">axs</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">.</span><span class="n">loglog</span><span class="p">(</span>
+    <span class="n">df_thrust</span><span class="p">[</span><span class="s2">"thrust"</span><span class="p">],</span>
+    <span class="n">df_thrust</span><span class="p">[</span><span class="s2">"eccentricity"</span><span class="p">],</span>
+    <span class="n">color</span><span class="o">=</span><span class="s2">"green"</span><span class="p">,</span>
+    <span class="n">marker</span><span class="o">=</span><span class="s2">"o"</span><span class="p">,</span>
+    <span class="n">linestyle</span><span class="o">=</span><span class="s2">"-"</span><span class="p">,</span>
+    <span class="n">label</span><span class="o">=</span><span class="s2">"Astrogator"</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">"Thrust (N)"</span><span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"Eccentricity at burn end"</span><span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+
+<span class="k">for</span> <span class="n">ax</span> <span class="ow">in</span> <span class="n">axs</span><span class="p">:</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">set_facecolor</span><span class="p">(</span><span class="s2">"whitesmoke"</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">grid</span><span class="p">(</span><span class="n">visible</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">which</span><span class="o">=</span><span class="s2">"both"</span><span class="p">,</span> <span class="n">linestyle</span><span class="o">=</span><span class="s2">"--"</span><span class="p">)</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="nboutput nblast docutils container">
+<div class="prompt empty docutils container">
+</div>
+<div class="output_area docutils container">
+<img alt="../_images/examples_low-thrust-spiral-transfer_36_0.png" src="../_images/examples_low-thrust-spiral-transfer_36_0.png" />
+</div>
+</div>
+<p>For thrust levels up to about <span class="math notranslate nohighlight">\(0.5\text{ N}\)</span>, the thrust acceleration is less than <span class="math notranslate nohighlight">\(2 \times 10^{-4}\)</span> times the gravitational acceleration and the transfer takes more than two days. In this regime, the Astrogator transfer time follows the analytical <span class="math notranslate nohighlight">\(1/F\)</span> law, the <span class="math notranslate nohighlight">\(\Delta v\)</span> stays within <span class="math notranslate nohighlight">\(0.2\%\)</span> of the analytical value of the spiral, and the eccentricity stays below <span class="math notranslate nohighlight">\(10^{-3}\)</span>. As the thrust increases further, the transfer lasts only a few revolutions and the
+eccentricity at the end of the burn grows to <span class="math notranslate nohighlight">\(0.024\)</span> at <span class="math notranslate nohighlight">\(20\text{ N}\)</span>. Because the stopping condition checks the osculating radius <span class="math notranslate nohighlight">\(r\)</span> rather than the semimajor axis <span class="math notranslate nohighlight">\(a\)</span>, the cutoff depends on the orbital phase: at <span class="math notranslate nohighlight">\(4.31\text{ N}\)</span>, <span class="math notranslate nohighlight">\(r\)</span> reaches the target radius near the periapsis side of the osculating cycle after <span class="math notranslate nohighlight">\(a\)</span> has already overshot <span class="math notranslate nohighlight">\(r_f\)</span> (<span class="math notranslate nohighlight">\(\Delta v = 370.6\text{ m/s}\)</span>), whereas at <span class="math notranslate nohighlight">\(9.28\text{ N}\)</span> and <span class="math notranslate nohighlight">\(20\text{ N}\)</span>,
+<span class="math notranslate nohighlight">\(r\)</span> reaches <span class="math notranslate nohighlight">\(r_f\)</span> near apoapsis while <span class="math notranslate nohighlight">\(a\)</span> is still well below <span class="math notranslate nohighlight">\(r_f\)</span> (<span class="math notranslate nohighlight">\(\Delta v = 335.2\text{ m/s}\)</span> and <span class="math notranslate nohighlight">\(307.2\text{ m/s}\)</span>, below the Hohmann <span class="math notranslate nohighlight">\(\Delta v\)</span> because the target semimajor axis hasn’t been reached). Moreover, at <span class="math notranslate nohighlight">\(e \approx 0.024\)</span> and <span class="math notranslate nohighlight">\(a \approx 7500\text{ km}\)</span>, the periapsis and apoapsis altitudes differ by <span class="math notranslate nohighlight">\(2 a e \approx 360\text{ km}\)</span>, so reaching the circular target orbit would require an additional circularization maneuver.
+As the thrust grows, the transfer approaches the impulsive regime, where a two-burn Hohmann transfer is the appropriate model.</p>
+</section>
+<section id="Influence-of-the-specific-impulse">
+<h3>Influence of the specific impulse<a class="headerlink" href="#Influence-of-the-specific-impulse" title="Link to this heading">#</a></h3>
+<p>Next, sweep the specific impulse from <span class="math notranslate nohighlight">\(300\text{ s}\)</span>, a value typical of chemical thrusters, to <span class="math notranslate nohighlight">\(3000\text{ s}\)</span>, a value typical of gridded ion thrusters, while keeping the nominal thrust of <span class="math notranslate nohighlight">\(50\text{ mN}\)</span>:</p>
+<div class="nbinput docutils container">
+<div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[18]:
+</pre></div>
+</div>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">isp_sweep</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">300.0</span><span class="p">,</span> <span class="mf">500.0</span><span class="p">,</span> <span class="mf">750.0</span><span class="p">,</span> <span class="mf">1000.0</span><span class="p">,</span> <span class="mf">1500.0</span><span class="p">,</span> <span class="mf">2000.0</span><span class="p">,</span> <span class="mf">3000.0</span><span class="p">])</span>  <span class="c1"># s</span>
+<span class="n">isp_results</span> <span class="o">=</span> <span class="p">[]</span>
+
+<span class="k">for</span> <span class="n">isp</span> <span class="ow">in</span> <span class="n">isp_sweep</span><span class="p">:</span>
+    <span class="n">hall_thruster</span><span class="o">.</span><span class="n">isp</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">isp</span><span class="p">)</span>
+    <span class="n">isp_results</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">run_spiral_transfer</span><span class="p">())</span>
+
+<span class="n">hall_thruster</span><span class="o">.</span><span class="n">isp</span> <span class="o">=</span> <span class="n">specific_impulse</span>
+
+<span class="n">df_isp</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">isp_results</span><span class="p">)</span>
+<span class="n">df_isp</span><span class="p">[</span><span class="s2">"isp"</span><span class="p">]</span> <span class="o">=</span> <span class="n">isp_sweep</span>
+<span class="nb">print</span><span class="p">(</span>
+    <span class="n">df_isp</span><span class="p">[[</span><span class="s2">"isp"</span><span class="p">,</span> <span class="s2">"duration_days"</span><span class="p">,</span> <span class="s2">"delta_v"</span><span class="p">,</span> <span class="s2">"propellant"</span><span class="p">]]</span><span class="o">.</span><span class="n">to_string</span><span class="p">(</span>
+        <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">float_format</span><span class="o">=</span><span class="s2">"</span><span class="si">{:.4g}</span><span class="s2">"</span><span class="o">.</span><span class="n">format</span>
+    <span class="p">)</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="nboutput nblast docutils container">
+<div class="prompt empty docutils container">
+</div>
+<div class="output_area docutils container">
+<div class="highlight"><pre>
+ isp  duration_days  delta_v  propellant
+ 300          23.55    360.2       34.57
+ 500          24.12    360.2       21.25
+ 750          24.41    360.2       14.34
+1000          24.56    360.2       10.82
+1500          24.71    360.2       7.257
+2000          24.79    360.2       5.459
+3000          24.86    360.2       3.651
+</pre></div></div>
+</div>
+<p>Plot the propellant mass and the transfer time against the specific impulse. As a reference, add the propellant mass of a Hohmann transfer performed with a chemical thruster of <span class="math notranslate nohighlight">\(I_{sp} = 320\text{ s}\)</span>:</p>
+<div class="nbinput docutils container">
+<div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[19]:
+</pre></div>
+</div>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">isp_fine</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mf">300.0</span><span class="p">,</span> <span class="mf">3000.0</span><span class="p">,</span> <span class="mi">200</span><span class="p">)</span>
+<span class="n">chemical_isp</span> <span class="o">=</span> <span class="mf">320.0</span>
+<span class="n">mp_hohmann_chemical</span> <span class="o">=</span> <span class="n">propellant_used</span><span class="p">(</span><span class="n">dv_hohmann</span><span class="p">,</span> <span class="n">chemical_isp</span><span class="p">)</span>
+
+<span class="n">fig</span><span class="p">,</span> <span class="n">axs</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="n">sharex</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">fig</span><span class="o">.</span><span class="n">suptitle</span><span class="p">(</span><span class="s2">"Influence of the Specific Impulse on the Spiral Transfer"</span><span class="p">)</span>
+
+<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+    <span class="n">isp_fine</span><span class="p">,</span>
+    <span class="p">[</span><span class="n">propellant_used</span><span class="p">(</span><span class="n">dv_spiral</span><span class="p">,</span> <span class="n">isp</span><span class="p">)</span> <span class="k">for</span> <span class="n">isp</span> <span class="ow">in</span> <span class="n">isp_fine</span><span class="p">],</span>
+    <span class="n">color</span><span class="o">=</span><span class="s2">"black"</span><span class="p">,</span>
+    <span class="n">linestyle</span><span class="o">=</span><span class="s2">"--"</span><span class="p">,</span>
+    <span class="n">linewidth</span><span class="o">=</span><span class="mf">1.2</span><span class="p">,</span>
+    <span class="n">label</span><span class="o">=</span><span class="s2">"Spiral, rocket equation"</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+    <span class="n">df_isp</span><span class="p">[</span><span class="s2">"isp"</span><span class="p">],</span>
+    <span class="n">df_isp</span><span class="p">[</span><span class="s2">"propellant"</span><span class="p">],</span>
+    <span class="n">color</span><span class="o">=</span><span class="s2">"purple"</span><span class="p">,</span>
+    <span class="n">marker</span><span class="o">=</span><span class="s2">"o"</span><span class="p">,</span>
+    <span class="n">linestyle</span><span class="o">=</span><span class="s2">"None"</span><span class="p">,</span>
+    <span class="n">label</span><span class="o">=</span><span class="s2">"Spiral, Astrogator"</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+    <span class="n">chemical_isp</span><span class="p">,</span>
+    <span class="n">mp_hohmann_chemical</span><span class="p">,</span>
+    <span class="n">color</span><span class="o">=</span><span class="s2">"navy"</span><span class="p">,</span>
+    <span class="n">marker</span><span class="o">=</span><span class="s2">"*"</span><span class="p">,</span>
+    <span class="n">markersize</span><span class="o">=</span><span class="mi">12</span><span class="p">,</span>
+    <span class="n">linestyle</span><span class="o">=</span><span class="s2">"None"</span><span class="p">,</span>
+    <span class="n">label</span><span class="o">=</span><span class="sa">f</span><span class="s2">"Chemical Hohmann (Isp = </span><span class="si">{</span><span class="n">chemical_isp</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2"> s)"</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"Propellant mass (kg)"</span><span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+
+<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+    <span class="n">isp_fine</span><span class="p">,</span>
+    <span class="p">[</span><span class="n">spiral_transfer_time</span><span class="p">(</span><span class="n">dv_spiral</span><span class="p">,</span> <span class="n">thrust</span><span class="p">,</span> <span class="n">isp</span><span class="p">)</span> <span class="k">for</span> <span class="n">isp</span> <span class="ow">in</span> <span class="n">isp_fine</span><span class="p">],</span>
+    <span class="n">color</span><span class="o">=</span><span class="s2">"black"</span><span class="p">,</span>
+    <span class="n">linestyle</span><span class="o">=</span><span class="s2">"--"</span><span class="p">,</span>
+    <span class="n">linewidth</span><span class="o">=</span><span class="mf">1.2</span><span class="p">,</span>
+    <span class="n">label</span><span class="o">=</span><span class="s2">"Analytical"</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+    <span class="n">df_isp</span><span class="p">[</span><span class="s2">"isp"</span><span class="p">],</span>
+    <span class="n">df_isp</span><span class="p">[</span><span class="s2">"duration_days"</span><span class="p">],</span>
+    <span class="n">color</span><span class="o">=</span><span class="s2">"purple"</span><span class="p">,</span>
+    <span class="n">marker</span><span class="o">=</span><span class="s2">"o"</span><span class="p">,</span>
+    <span class="n">linestyle</span><span class="o">=</span><span class="s2">"None"</span><span class="p">,</span>
+    <span class="n">label</span><span class="o">=</span><span class="s2">"Astrogator"</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">"Specific impulse (s)"</span><span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"Transfer time (days)"</span><span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+
+<span class="k">for</span> <span class="n">ax</span> <span class="ow">in</span> <span class="n">axs</span><span class="p">:</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">set_facecolor</span><span class="p">(</span><span class="s2">"whitesmoke"</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">grid</span><span class="p">(</span><span class="n">visible</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">which</span><span class="o">=</span><span class="s2">"both"</span><span class="p">,</span> <span class="n">linestyle</span><span class="o">=</span><span class="s2">"--"</span><span class="p">)</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="nboutput nblast docutils container">
+<div class="prompt empty docutils container">
+</div>
+<div class="output_area docutils container">
+<img alt="../_images/examples_low-thrust-spiral-transfer_41_0.png" src="../_images/examples_low-thrust-spiral-transfer_41_0.png" />
+</div>
+</div>
+<p>Astrogator reproduces the rocket equation for every specific impulse. Increasing the specific impulse from <span class="math notranslate nohighlight">\(300\text{ s}\)</span> to <span class="math notranslate nohighlight">\(3000\text{ s}\)</span> reduces the propellant mass by a factor of almost <span class="math notranslate nohighlight">\(10\)</span>, from <span class="math notranslate nohighlight">\(34.6\text{ kg}\)</span> to <span class="math notranslate nohighlight">\(3.7\text{ kg}\)</span>. At <span class="math notranslate nohighlight">\(I_{sp} = 300\text{ s}\)</span>, the spiral consumes slightly more propellant than the chemical Hohmann transfer because its <span class="math notranslate nohighlight">\(\Delta v\)</span> is larger and its specific impulse is lower. The transfer time increases slightly with
+the specific impulse. At constant thrust, a higher specific impulse means a lower mass flow rate, so the spacecraft stays heavier during the transfer and its thrust acceleration is lower.</p>
+</section>
+<section id="Design-space-across-target-orbits">
+<h3>Design space across target orbits<a class="headerlink" href="#Design-space-across-target-orbits" title="Link to this heading">#</a></h3>
+<p>Finally, use the analytical model to compare the spiral and the Hohmann transfer for coplanar target orbits from the initial orbit up to the geosynchronous radius of <span class="math notranslate nohighlight">\(42164\text{ km}\)</span>. The first plot compares the <span class="math notranslate nohighlight">\(\Delta v\)</span> of both transfers. The second plot compares the propellant mass fraction <span class="math notranslate nohighlight">\(m_p / m_0\)</span> of an electric spiral with <span class="math notranslate nohighlight">\(I_{sp} = 1500\text{ s}\)</span> and of a chemical Hohmann transfer with <span class="math notranslate nohighlight">\(I_{sp} = 320\text{ s}\)</span>:</p>
+<div class="nbinput docutils container">
+<div class="prompt highlight-none notranslate"><div class="highlight"><pre><span></span>[20]:
+</pre></div>
+</div>
+<div class="input_area highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">geo_radius</span> <span class="o">=</span> <span class="mf">42164.137</span>  <span class="c1"># km</span>
+<span class="n">radius_fine</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="n">initial_radius</span><span class="p">,</span> <span class="n">geo_radius</span><span class="p">,</span> <span class="mi">300</span><span class="p">)</span>
+<span class="n">dv_spiral_fine</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">spiral_delta_v</span><span class="p">(</span><span class="n">initial_radius</span><span class="p">,</span> <span class="n">r</span><span class="p">)</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">radius_fine</span><span class="p">])</span>
+<span class="n">dv_hohmann_fine</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">hohmann_delta_v</span><span class="p">(</span><span class="n">initial_radius</span><span class="p">,</span> <span class="n">r</span><span class="p">)</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">radius_fine</span><span class="p">])</span>
+<span class="n">fraction_spiral</span> <span class="o">=</span> <span class="mf">1.0</span> <span class="o">-</span> <span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="o">-</span><span class="n">dv_spiral_fine</span> <span class="o">/</span> <span class="p">(</span><span class="n">g0</span> <span class="o">*</span> <span class="n">specific_impulse</span><span class="p">))</span>
+<span class="n">fraction_hohmann</span> <span class="o">=</span> <span class="mf">1.0</span> <span class="o">-</span> <span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="o">-</span><span class="n">dv_hohmann_fine</span> <span class="o">/</span> <span class="p">(</span><span class="n">g0</span> <span class="o">*</span> <span class="n">chemical_isp</span><span class="p">))</span>
+
+<span class="n">fig</span><span class="p">,</span> <span class="n">axs</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">8</span><span class="p">),</span> <span class="n">sharex</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">fig</span><span class="o">.</span><span class="n">suptitle</span><span class="p">(</span><span class="s2">"Spiral and Hohmann Transfers From a 500 km Circular Orbit"</span><span class="p">)</span>
+
+<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+    <span class="n">radius_fine</span> <span class="o">/</span> <span class="n">initial_radius</span><span class="p">,</span>
+    <span class="n">dv_spiral_fine</span> <span class="o">/</span> <span class="mf">1000.0</span><span class="p">,</span>
+    <span class="n">color</span><span class="o">=</span><span class="s2">"tomato"</span><span class="p">,</span>
+    <span class="n">linewidth</span><span class="o">=</span><span class="mf">1.5</span><span class="p">,</span>
+    <span class="n">label</span><span class="o">=</span><span class="s2">"Low-thrust spiral"</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+    <span class="n">radius_fine</span> <span class="o">/</span> <span class="n">initial_radius</span><span class="p">,</span>
+    <span class="n">dv_hohmann_fine</span> <span class="o">/</span> <span class="mf">1000.0</span><span class="p">,</span>
+    <span class="n">color</span><span class="o">=</span><span class="s2">"navy"</span><span class="p">,</span>
+    <span class="n">linewidth</span><span class="o">=</span><span class="mf">1.5</span><span class="p">,</span>
+    <span class="n">label</span><span class="o">=</span><span class="s2">"Hohmann transfer"</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"Delta-v (km/s)"</span><span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+
+<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+    <span class="n">radius_fine</span> <span class="o">/</span> <span class="n">initial_radius</span><span class="p">,</span>
+    <span class="n">fraction_spiral</span><span class="p">,</span>
+    <span class="n">color</span><span class="o">=</span><span class="s2">"tomato"</span><span class="p">,</span>
+    <span class="n">linewidth</span><span class="o">=</span><span class="mf">1.5</span><span class="p">,</span>
+    <span class="n">label</span><span class="o">=</span><span class="sa">f</span><span class="s2">"Electric spiral (Isp = </span><span class="si">{</span><span class="n">specific_impulse</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2"> s)"</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span>
+    <span class="n">radius_fine</span> <span class="o">/</span> <span class="n">initial_radius</span><span class="p">,</span>
+    <span class="n">fraction_hohmann</span><span class="p">,</span>
+    <span class="n">color</span><span class="o">=</span><span class="s2">"navy"</span><span class="p">,</span>
+    <span class="n">linewidth</span><span class="o">=</span><span class="mf">1.5</span><span class="p">,</span>
+    <span class="n">label</span><span class="o">=</span><span class="sa">f</span><span class="s2">"Chemical Hohmann (Isp = </span><span class="si">{</span><span class="n">chemical_isp</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2"> s)"</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">"Radius ratio r_f / r_0"</span><span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"Propellant mass fraction"</span><span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+
+<span class="k">for</span> <span class="n">ax</span> <span class="ow">in</span> <span class="n">axs</span><span class="p">:</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">axvline</span><span class="p">(</span>
+        <span class="n">final_radius</span> <span class="o">/</span> <span class="n">initial_radius</span><span class="p">,</span>
+        <span class="n">color</span><span class="o">=</span><span class="s2">"gray"</span><span class="p">,</span>
+        <span class="n">linestyle</span><span class="o">=</span><span class="s2">":"</span><span class="p">,</span>
+        <span class="n">linewidth</span><span class="o">=</span><span class="mf">1.2</span><span class="p">,</span>
+    <span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">axvline</span><span class="p">(</span>
+        <span class="n">geo_radius</span> <span class="o">/</span> <span class="n">initial_radius</span><span class="p">,</span>
+        <span class="n">color</span><span class="o">=</span><span class="s2">"gray"</span><span class="p">,</span>
+        <span class="n">linestyle</span><span class="o">=</span><span class="s2">"-."</span><span class="p">,</span>
+        <span class="n">linewidth</span><span class="o">=</span><span class="mf">1.2</span><span class="p">,</span>
+    <span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">set_facecolor</span><span class="p">(</span><span class="s2">"whitesmoke"</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">grid</span><span class="p">(</span><span class="n">visible</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">which</span><span class="o">=</span><span class="s2">"both"</span><span class="p">,</span> <span class="n">linestyle</span><span class="o">=</span><span class="s2">"--"</span><span class="p">)</span>
+
+<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="n">final_radius</span> <span class="o">/</span> <span class="n">initial_radius</span><span class="p">,</span> <span class="mf">0.2</span><span class="p">,</span> <span class="s2">" 1200 km"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"gray"</span><span class="p">)</span>
+<span class="n">axs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="n">geo_radius</span> <span class="o">/</span> <span class="n">initial_radius</span><span class="p">,</span> <span class="mf">0.2</span><span class="p">,</span> <span class="s2">" GSO"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"gray"</span><span class="p">)</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="nboutput nblast docutils container">
+<div class="prompt empty docutils container">
+</div>
+<div class="output_area docutils container">
+<img alt="../_images/examples_low-thrust-spiral-transfer_44_0.png" src="../_images/examples_low-thrust-spiral-transfer_44_0.png" />
+</div>
+</div>
+<p>For small radius ratios, such as the <span class="math notranslate nohighlight">\(500\text{ km}\)</span> to <span class="math notranslate nohighlight">\(1200\text{ km}\)</span> transfer of this example, the <span class="math notranslate nohighlight">\(\Delta v\)</span> of the spiral and of the Hohmann transfer are almost identical. The <span class="math notranslate nohighlight">\(\Delta v\)</span> penalty of the spiral grows with the radius ratio. For a coplanar transfer from <span class="math notranslate nohighlight">\(500\text{ km}\)</span> to the geosynchronous radius, the spiral requires <span class="math notranslate nohighlight">\(4.54\text{ km/s}\)</span>, about <span class="math notranslate nohighlight">\(19\%\)</span> more than the <span class="math notranslate nohighlight">\(3.82\text{ km/s}\)</span> of the Hohmann transfer. Despite this penalty,
+the electric spiral consumes about <span class="math notranslate nohighlight">\(27\%\)</span> of the initial mass in propellant, while the chemical Hohmann transfer consumes about <span class="math notranslate nohighlight">\(70\%\)</span>. The cost of this saving is time: with the <span class="math notranslate nohighlight">\(50\text{ mN}\)</span> thruster of this example, the spiral to the geosynchronous radius would last about <span class="math notranslate nohighlight">\(270\)</span> days. Reaching an equatorial geostationary orbit (<span class="math notranslate nohighlight">\(i = 0^\circ\)</span>) from an inclined parking orbit also requires a plane change, which increases the <span class="math notranslate nohighlight">\(\Delta v\)</span> of both transfers.</p>
+<script type="application/vnd.jupyter.widget-state+json">
+{"state": {"546ab7e7b84c43f9bd9941a7fd03d48f": {"model_name": "LayoutModel", "model_module": "@jupyter-widgets/base", "model_module_version": "2.0.0", "state": {"_model_module": "@jupyter-widgets/base", "_model_module_version": "2.0.0", "_model_name": "LayoutModel", "_view_count": null, "_view_module": "@jupyter-widgets/base", "_view_module_version": "2.0.0", "_view_name": "LayoutView", "align_content": null, "align_items": null, "align_self": null, "border_bottom": null, "border_left": null, "border_right": null, "border_top": null, "bottom": null, "display": null, "flex": null, "flex_flow": null, "grid_area": null, "grid_auto_columns": null, "grid_auto_flow": null, "grid_auto_rows": null, "grid_column": null, "grid_gap": null, "grid_row": null, "grid_template_areas": null, "grid_template_columns": null, "grid_template_rows": null, "height": null, "justify_content": null, "justify_items": null, "left": null, "margin": null, "max_height": null, "max_width": null, "min_height": null, "min_width": null, "object_fit": null, "object_position": null, "order": null, "overflow": null, "padding": null, "right": null, "top": null, "visibility": null, "width": null}}, "4799f47de52e46c883357ee0780f923f": {"model_name": "AnyModel", "model_module": "anywidget", "model_module_version": "~0.11.*", "state": {"_anywidget_id": "ansys.stk.core.experimental.jupyterwidgets.GlobeWidget", "_css": "/*************************************************************************************************\n  renderview.css\n\n  This file is dedicated to the public domain under CC0 1.0.\n  This file is developed at https://github.com/pygfx/renderview, please contribute changes there.\n\n *************************************************************************************************/\n\ndiv.renderview-wrapper {\n    display: inline-block;\n    position: relative;\n    box-sizing: border-box;\n    overflow: visible;\n    min-width: 32px;\n    min-height: 32px;\n}\n\ndiv.renderview-wrapper .renderview-view {\n    display: block;\n    box-sizing: border-box;\n    width: 100%;\n    height: 100%;\n    background: none;\n    border-radius: 6px;\n    border: 1px solid rgba(127, 127, 127, 0.2);\n}\n\ndiv.renderview-wrapper .renderview-hidden {\n    display: none;\n}\n\ndiv.renderview-wrapper .renderview-top {\n    display: none;\n    position: absolute;\n    box-sizing: border-box;\n    z-index: 2;\n    top: -1.5em;\n    height: 1.5em;\n    width: 100%;\n    border-radius: 6px 6px 0 0;\n    border: 1px solid rgba(127, 127, 127, 0.2);\n    border-bottom: 0;\n}\n\ndiv.renderview-wrapper .renderview-top span {\n    display: inline-block;\n    box-sizing: border-box;\n    overflow: hidden;\n    text-overflow: ellipsis;\n    white-space: nowrap;\n    padding: 0.1em 0.5em;\n    width: 100%;\n}\n\ndiv.renderview-wrapper .renderview-resizer {\n    display: none;\n    position: absolute;\n    box-sizing: border-box;\n    z-index: 3;\n    bottom: 0;\n    right: 0;\n    width: 14px;\n    height: 14px;\n    cursor: nwse-resize;\n}\n\ndiv.renderview-wrapper.has-titlebar {\n    margin-top: 2em !important;\n}\n\ndiv.renderview-wrapper.has-titlebar .renderview-top {\n    display: block;\n}\n\ndiv.renderview-wrapper.has-titlebar .renderview-view {\n    border-top-left-radius: 0 !important;\n    border-top-right-radius: 0 !important;\n}\n\ndiv.renderview-wrapper.is-resizable .renderview-resizer {\n    display: block;\n}", "_dom_classes": [], "_esm": "/*************************************************************************************************\n  renderview.js\n\n  This file is dedicated to the public domain under CC0 1.0.\n  This file is developed at https://github.com/pygfx/renderview, please contribute changes there.\n\n  This module implements a common event spec for render targets in a browser.\n  The code is written with little assumptions about the application, so that it\n  can be shared between different use-cases, such as rendercanvas backends\n  (pyodide, anywidget, remote-browser), jupyter_rfb, and other projects.\n\n  Code that loads this script should avoid loading it in the global scope.\n  Either by putting it in a ``<script type='module>``, or wrapping it in an IIFE\n  with ``(() => {\\n{JS}\\n})();``\n\n  This code is formatted and linted with standardjs (quite similar to Ruff in\n  Python). It adheres to common JS practices, but also has some Python habits,\n  like underscore prefix for private attributes.\n\n *************************************************************************************************/\n\n'use strict'\n\nconst Element = window.Element\nconst IntersectionObserver = window.IntersectionObserver\nconst ResizeObserver = window.ResizeObserver\n\nconst LOOKS_LIKE_MOBILE = /mobi|android|iphone|ipad|ipod|tablet/.test(\n  navigator.userAgent.toLowerCase()\n)\n\nconst KEY_MAP = {\n  Ctrl: 'Control',\n  Del: 'Delete',\n  Esc: 'Escape'\n}\n\nconst KEY_MOD_MAP = {\n  altKey: 'Alt',\n  ctrlKey: 'Control',\n  metaKey: 'Meta',\n  shiftKey: 'Shift'\n}\n\nconst MOUSE_BUTTON_MAP = {\n  0: 1, // left\n  1: 3, // middle/wheel\n  2: 2, // right\n  3: 4, // backwards\n  4: 5 // forwards\n}\n\nfunction getButtons (ev) {\n  // Note that ev.button has a historic awkward mapping, but ev.buttons is in the order that we want\n  const button = MOUSE_BUTTON_MAP[ev.button] || 0\n  const buttons = []\n  for (const b of [0, 1, 2, 3, 4, 5]) {\n    if ((1 << b) & ev.buttons) {\n      buttons.push(b + 1)\n    }\n  }\n  return [button, buttons]\n}\n\nfunction getModifiers (ev) {\n  return Object.entries(KEY_MOD_MAP)\n    .filter(([k]) => ev[k])\n    .map(([, v]) => v)\n}\n\nfunction getTimestamp () {\n  return performance.now() / 1000\n}\n\nfunction arraysEqual (a, b) {\n  return a.length === b.length && a.every((val, i) => val === b[i])\n}\n\n/**\n * The BaseRenderView handles the client-side logic for a render target (typically a <canvas> or <img>).\n *\n * It observes events and calls `this.OnEvent()`.\n * It provides convenience methods for setting the size, cursor, and more.\n *\n * When used with a wrapper element, more features are enabled:\n *\n * - It can be manually resized if the wrapper element has the 'is-resizable' class.\n * - A title bar is shown if the wrapper has the 'has-titlebar' class.\n * - The above mentioned classes can also be programmatically set via `setResizable()` and `showTitlebar()`.\n * - The title can be set using `setTitle()`.\n *\n */\nclass BaseRenderView {\n  /**\n   * Create a new RenderView.\n   *\n   * If a single element is given, the view directly manages that element, nice and simple.\n   * No styling is applied except for `width` and `height`.\n   *\n   * If a wrapper element is also given, the view supports features like manual resizing and a title-bar.\n   * In this case, any user styling that effects positioning should be applied to the wrapper.\n   * The wrapper may contain placeholder content; on initialization, it's innerHTML and padding are reset.\n   *\n   * @param {HTMLElement} viewElement - The element (e.g. canvas or img) used for rendering.\n   * @param {HTMLElement} wrapperElement - The wrapper element (optional; can be null).\n   */\n  constructor (viewElement, wrapperElement) {\n    // Check given element\n    if (viewElement === undefined || !(viewElement instanceof Element)) {\n      throw new Error('BaseRenderView: viewElement must be an Element.')\n    }\n    if (wrapperElement !== null) {\n      if (wrapperElement === undefined || !(wrapperElement instanceof Element)) {\n        throw new Error('BaseRenderView: wrapperElement must be null or an Element.')\n      }\n      wrapperElement.innerHTML = ''\n      wrapperElement.style.padding = '0'\n      wrapperElement.style.background = ''\n    }\n\n    // Tweak viewElement\n    viewElement.tabIndex = -1\n    // Prevent context menu on RMB. Firefox still shows it when shift is pressed. It seems\n    // impossible to override this (tips welcome!), so let's make this the actual behavior.\n    viewElement.oncontextmenu = (e) => {\n      if (!e.shiftKey) {\n        e.preventDefault()\n        e.stopPropagation()\n        return false\n      }\n    }\n\n    this.viewElement = viewElement\n    this.wrapperElement = wrapperElement\n    this.sizeElement = (wrapperElement === null) ? viewElement : wrapperElement\n    this.titleElement = null // is set in _initElements() if wrapperElement is given\n\n    this._lsize = null // cached logical size\n    this._wheelThrottle = 20 // to avoid flooding wheel events\n    this._moveThrottle = 20 // to avoid flooding move events\n    this._isVisible = false // set by intersection observer\n\n    this._focusElement = null\n    this._abortController = new AbortController()\n    this._resizeObserver = null\n    this._intersectionObserver = null\n\n    this._initElements()\n    this._registerEvents()\n  }\n\n  /**\n   * Close the view, disconnecting observers and clearing callbacks.\n   * This does not remove the the element from the DOM; that's up to the caller.\n   */\n  close () {\n    if (this._focusElement) {\n      this._focusElement.remove()\n      this._focusElement = null\n    }\n    if (this._abortController) {\n      this._abortController.abort()\n      this._abortController = null\n    }\n    if (this._resizeObserver) {\n      this._resizeObserver.disconnect()\n      this._resizeObserver = null\n    }\n    if (this._intersectionObserver) {\n      this._intersectionObserver.disconnect()\n      this._intersectionObserver = null\n    }\n    this.viewElement = null\n    this.sizeElement = null\n    this.titleElement = null\n    if (this.wrapperElement) {\n      this.wrapperElement.innerHTML = ''\n      this.wrapperElement = null\n    }\n    const event = {\n      type: 'close',\n      timestamp: getTimestamp()\n    }\n    this.onEvent(event)\n  }\n\n  /**\n   * Set the view's size in logical pixels.\n   *\n   * @param {string} width - The requested width.\n   * @param {string} height - The requested height.\n   */\n  setLogicalSize (width, height) {\n    this.sizeElement.style.maxWidth = ''\n    this.sizeElement.style.maxHeight = ''\n    this.sizeElement.style.width = width + 'px'\n    this.sizeElement.style.height = height + 'px'\n  }\n\n  /**\n   * Set the width of the view as a CSS string.\n   *\n   * @param {string} cssWidth - The requested width as a css string, e.g. '640px' or '90%' or 'calc(100% - 10px)'.\n   */\n  setCssWidth (cssWidth) {\n    this.sizeElement.style.maxWidth = ''\n    this.sizeElement.style.width = cssWidth\n  }\n\n  /**\n   * Set the height of the view as a CSS string.\n   *\n   * @param {string} cssHeight - The requested height as a css string, e.g. '480px' or '40vh'.\n   */\n  setCssHeight (cssHeight) {\n    this.sizeElement.style.maxHeight = ''\n    this.sizeElement.style.height = cssHeight\n  }\n\n  /**\n   * Set whether the view is manually resizable.\n   * Note that the view can only be made resizable if it was instantiated with a wrapper.\n   *\n   * @param {boolean} resizable - Whether to make it resizable or not.\n   */\n  setResizable (resizable) {\n    if (this.wrapperElement) {\n      if (resizable) {\n        this.wrapperElement.classList.add('is-resizable')\n      } else {\n        this.wrapperElement.classList.remove('is-resizable')\n      }\n    }\n  }\n\n  /**\n   * Set whether the view has a titlebar.\n   * Note that the view can only have a titlebar if it was instantiated with a wrapper.\n   *\n   * @param {boolean} titlebar - Whether to show the titlebar or not.\n   */\n  showTitlebar (titlebar) {\n    if (this.wrapperElement) {\n      if (titlebar) {\n        this.wrapperElement.classList.add('has-titlebar')\n      } else {\n        this.wrapperElement.classList.remove('has-titlebar')\n      }\n    }\n  }\n\n  /**\n   * Set the view's title in the titlebar.\n   *\n   * Note that the title is only visible if the view was instantiated with a wrapper,\n   * and the titlebar is shown.\n   *\n   * @param {string} title - The title to set.\n   */\n  setTitle (title) {\n    if (this.titleElement) {\n      this.titleElement.innerText = title\n    }\n  }\n\n  /**\n   * Set the `style.cursor`.\n   *\n   * @param {string} cursor - A valid string for CSS cursor.\n   */\n  setCursor (cursor) {\n    this.viewElement.style.cursor = cursor\n  }\n\n  /**\n   * Set the throttle setting. Set to zero to disable throttling.\n   *\n   * @param {number} throttle - The timeout (in ms) to wait before sending a move/wheel event.\n   */\n  setThrottle (throttle) {\n    this._wheelThrottle = throttle\n    this._moveThrottle = throttle\n  }\n\n  /**\n   * The subclass should implement this to handle events.\n   *\n   * @param {object} event - The event object as a 'dictionary', following the spec.\n   */\n  onEvent (event) { }\n\n  /**\n   * Internal method to initialize the view's helper elements.\n   */\n  _initElements () {\n    const signal = this._abortController.signal\n\n    // Obtain container to put our hidden focus element.\n    // Putting the focusElement as a child of the canvas prevents chrome from emitting input events.\n    const focusElementContainerId = 'rendercanvas-focus-element-container'\n    let focusElementContainer = document.getElementById(focusElementContainerId)\n\n    if (!focusElementContainer) {\n      focusElementContainer = document.createElement('div')\n      focusElementContainer.setAttribute('id', focusElementContainerId)\n      focusElementContainer.style.position = 'absolute'\n      focusElementContainer.style.top = '0'\n      focusElementContainer.style.left = '-9999px'\n      document.body.appendChild(focusElementContainer)\n    }\n\n    // Create an element to which we transfer focus, so we can capture key events and prevent global shortcuts\n    const focusElement = document.createElement('input')\n    this._focusElement = focusElement\n    focusElement.type = 'text'\n    focusElement.tabIndex = -1\n    focusElement.autocomplete = 'off'\n    focusElement.autocorrect = 'off'\n    focusElement.autocapitalize = 'off'\n    focusElement.spellcheck = false\n    focusElement.style.width = '1px'\n    focusElement.style.height = '1px'\n    focusElement.style.padding = '0'\n    focusElement.style.opacity = 0\n    focusElement.style.pointerEvents = 'none'\n    focusElementContainer.appendChild(focusElement)\n\n    const wrapperElement = this.wrapperElement\n\n    if (wrapperElement !== null) {\n      this.viewElement.classList.add('renderview-view')\n\n      // Wrap it\n      wrapperElement.classList.add('renderview-wrapper')\n      wrapperElement.appendChild(this.viewElement)\n\n      // Debug element\n      const debugElement = document.createElement('div')\n      debugElement.innerHTML = '<b>If you can read this, the rendercanvas.css is likely not applied.</b>'\n      debugElement.classList.add('renderview-hidden')\n      wrapperElement.appendChild(debugElement)\n\n      // Create title bar\n      const topElement = document.createElement('div')\n      topElement.classList.add('renderview-top')\n      const titleElement = document.createElement('span')\n      this.titleElement = titleElement\n      titleElement.innerText = 'RenderView'\n      topElement.appendChild(titleElement)\n      wrapperElement.appendChild(topElement)\n\n      // Enable resizing\n      const resizeElement = document.createElement('div')\n      resizeElement.classList.add('renderview-resizer')\n      wrapperElement.appendChild(resizeElement)\n      let resizeInfo = null\n      resizeElement.addEventListener('pointerdown', (ev) => {\n        if (this._lsize) {\n          resizeInfo = { w: this._lsize[0], h: this._lsize[1], x: ev.clientX, y: ev.clientY }\n          resizeElement.setPointerCapture(ev.pointerId)\n        }\n      },\n      { signal }\n      )\n      resizeElement.addEventListener('pointermove', (ev) => {\n        if (resizeInfo !== null) {\n          this.sizeElement.style.maxWidth = ''\n          this.sizeElement.style.maxHeight = ''\n          this.sizeElement.style.width = resizeInfo.w + (ev.clientX - resizeInfo.x) + 'px'\n          this.sizeElement.style.height = resizeInfo.h + (ev.clientY - resizeInfo.y) + 'px'\n        }\n      },\n      { signal }\n      )\n      resizeElement.addEventListener('lostpointercapture', (ev) => {\n        resizeInfo = null\n      },\n      { signal }\n      )\n    } // wrapperElement !== null\n  }\n\n  /**\n   * Internal method to setup listeners and register callbacks.\n   */\n  _registerEvents () {\n    // Register events\n\n    const viewElement = this.viewElement\n    const signal = this._abortController.signal // to unregister/abort stuff\n\n    // ----- visibility ---------------\n\n    this._intersectionObserver = new IntersectionObserver((entries, observer) => {\n      // This gets called when one of the observed elements becomes visible/invisible.\n      // Note that entries only contains the *changed* elements, so we keep track ourselves.\n      let isVisible = false\n      for (const entry of entries) {\n        isVisible = isVisible || entry.isIntersecting\n      }\n      if (isVisible !== this._isVisible) {\n        this._isVisible = isVisible\n        const event = {\n          type: isVisible ? 'show' : 'hide',\n          timestamp: getTimestamp()\n        }\n        this.onEvent(event)\n      }\n    })\n    this._intersectionObserver.observe(viewElement)\n\n    // ----- resize ---------------\n\n    this._resizeObserver = new ResizeObserver((entries) => {\n      // The physical size is easy. The logical size can be much more tricky\n      // to obtain due to all the CSS stuff. But the base class will just calculate that\n      // from the physical size and the pixel ratio.\n\n      // Select entry matching our element\n      const ourEntries = entries.filter((entry) => entry.target.id === viewElement.id)\n      if (!ourEntries.length) {\n        return\n      }\n\n      const entry = ourEntries[0]\n      const ratio = window.devicePixelRatio\n      let physicalWidth\n      let physicalHeight\n\n      if (entry.devicePixelContentBoxSize) {\n        physicalWidth = entry.devicePixelContentBoxSize[0].inlineSize\n        physicalHeight = entry.devicePixelContentBoxSize[0].blockSize\n      } else {\n        // Some browsers don't support devicePixelContentBoxSize\n        let lsize\n        if (entry.contentBoxSize) {\n          lsize = [\n            entry.contentBoxSize[0].inlineSize,\n            entry.contentBoxSize[0].blockSize\n          ]\n        } else {\n          lsize = [entry.contentRect.width, entry.contentRect.height]\n        }\n        physicalWidth = Math.floor(lsize[0] * ratio)\n        physicalHeight = Math.floor(lsize[1] * ratio)\n      }\n\n      // If the container element does not have its size set via its style, we set it to the logical size.\n      const logicalWidth = physicalWidth / ratio\n      const logicalHeight = physicalHeight / ratio\n\n      // prevent massive size due to auto-scroll (https://github.com/vispy/jupyter_rfb/issues/62)\n      if (!this.sizeElement.style.width) {\n        this.sizeElement.style.width = `${logicalWidth}px`\n        this.sizeElement.style.maxWidth = '90vmin'\n      }\n      if (!this.sizeElement.style.height) {\n        this.sizeElement.style.height = `${logicalHeight}px`\n        this.sizeElement.style.maxHeight = '90vmin'\n      }\n\n      // Store logical size\n      this._lsize = [logicalWidth, logicalHeight]\n\n      const event = {\n        type: 'resize',\n        width: logicalWidth,\n        height: logicalHeight,\n        pwidth: physicalWidth,\n        pheight: physicalHeight,\n        ratio,\n        timestamp: getTimestamp()\n      }\n      this.onEvent(event)\n    })\n\n    this._resizeObserver.observe(this.viewElement)\n\n    // ----- pointer ---------------\n\n    // Current pointer ids, mapping to initial button\n    const pointerToButton = {}\n\n    // The last used buttons, so we can pass to wheel event\n    let lastButtons = []\n\n    viewElement.addEventListener('pointerdown', (ev) => {\n      // When pointer is down, set focus to the focus-element.\n      if (!LOOKS_LIKE_MOBILE) {\n        this._focusElement.focus({ preventScroll: true, focusVisble: false })\n      }\n      // capture the pointing device.\n      // Because we capture the event, there will be no other events when buttons are pressed down,\n      // although they will end up in the 'buttons'. The lost/release will only get fired when all buttons\n      // are released/lost. Which is why we look up the original button in our `pointers` list.\n      viewElement.setPointerCapture(ev.pointerId)\n      // Prevent default unless alt is pressed\n      if (!ev.altKey) {\n        ev.preventDefault()\n      }\n\n      // Collect info\n      const [button, buttons] = getButtons(ev)\n      const modifiers = getModifiers(ev)\n\n      // Manage\n      pointerToButton[ev.pointerId] = button\n      lastButtons = buttons\n\n      const event = {\n        type: 'pointer_down',\n        x: ev.offsetX,\n        y: ev.offsetY,\n        button,\n        buttons,\n        modifiers,\n        ntouches: 0, // TODO later: maybe via https://developer.mozilla.org/en-US/docs/Web/API/TouchEvent\n        touches: {},\n        timestamp: getTimestamp()\n      }\n      this.onEvent(event)\n    },\n    { signal }\n    )\n\n    let pendingMoveEvent = null\n\n    const sendMoveEvent = () => {\n      if (pendingMoveEvent !== null) {\n        const event = pendingMoveEvent\n        pendingMoveEvent = null\n        this.onEvent(event)\n      }\n    }\n\n    viewElement.addEventListener('pointermove', (ev) => {\n      // If this pointer is not down, but other pointers are, don't emit an event.\n      if (pointerToButton[ev.pointerId] === undefined) {\n        if (Object.keys(pointerToButton).length > 0) {\n          return\n        }\n      }\n\n      // Collect info, use button that started this drag-action\n      let [button, buttons] = getButtons(ev)\n      const modifiers = getModifiers(ev)\n      button = pointerToButton[ev.pointerId] || 0\n\n      // Manage\n      lastButtons = buttons\n\n      // This event is throttled. We either update the pending event or create a new one\n      if (\n        pendingMoveEvent !== null &&\n        arraysEqual(pendingMoveEvent.buttons, buttons) &&\n        arraysEqual(pendingMoveEvent.modifiers, modifiers)\n      ) {\n        pendingMoveEvent.x = ev.offsetX\n        pendingMoveEvent.y = ev.offsetY\n      } else {\n        const event = {\n          type: 'pointer_move',\n          x: ev.offsetX,\n          y: ev.offsetY,\n          button,\n          buttons,\n          modifiers,\n          ntouches: 0,\n          touches: {},\n          timestamp: getTimestamp()\n        }\n        if (this._moveThrottle > 0) {\n          sendMoveEvent() // Send previous (if any)\n          pendingMoveEvent = event\n          window.setTimeout(sendMoveEvent, this._moveThrottle)\n        } else {\n          this.onEvent(event)\n        }\n      }\n    },\n    { signal }\n    )\n\n    viewElement.addEventListener('lostpointercapture', (ev) => {\n      // This happens on pointer-up or pointer-cancel. We threat them the same.\n\n      // Get info, use the button stat started the drag-action\n      const modifiers = getModifiers(ev)\n      const button = pointerToButton[ev.pointerId] || 0\n      const buttons = []\n\n      // Manage\n      delete pointerToButton[ev.pointerId]\n      lastButtons = buttons\n\n      const event = {\n        type: 'pointer_up',\n        x: ev.offsetX,\n        y: ev.offsetY,\n        button,\n        buttons,\n        modifiers,\n        ntouches: 0,\n        touches: {},\n        timestamp: getTimestamp()\n      }\n      this.onEvent(event)\n    },\n    { signal }\n    )\n\n    viewElement.addEventListener('pointerenter', (ev) => {\n      // If this pointer is not down, but other pointers are, don't emit an event.\n      if (pointerToButton[ev.pointerId] === undefined) {\n        if (Object.keys(pointerToButton).length > 0) {\n          return\n        }\n      }\n\n      // Collect info, but use button 0. It usually is, and should be.\n      let [button, buttons] = getButtons(ev)\n      const modifiers = getModifiers(ev)\n      button = 0\n\n      const event = {\n        type: 'pointer_enter',\n        x: ev.offsetX,\n        y: ev.offsetY,\n        button,\n        buttons,\n        modifiers,\n        ntouches: 0,\n        touches: {},\n        timestamp: getTimestamp()\n      }\n      this.onEvent(event)\n    },\n    { signal }\n    )\n\n    viewElement.addEventListener('pointerleave', (ev) => {\n      // If this pointer is not down, but other pointers are, don't emit an event.\n      if (pointerToButton[ev.pointerId] === undefined) {\n        if (Object.keys(pointerToButton).length > 0) {\n          return\n        }\n      }\n\n      // Collect info, but use button 0. It usually is, and should be.\n      let [button, buttons] = getButtons(ev)\n      const modifiers = getModifiers(ev)\n      button = 0\n\n      const event = {\n        type: 'pointer_leave',\n        x: ev.offsetX,\n        y: ev.offsetY,\n        button,\n        buttons,\n        modifiers,\n        ntouches: 0,\n        touches: {},\n        timestamp: getTimestamp()\n      }\n      this.onEvent(event)\n    },\n    { signal }\n    )\n\n    // ----- click ---------------\n\n    // Click events are not pointer events. In most apps that this targets, click events\n    // don't add much over pointer events. But double-click can be useful.\n    viewElement.addEventListener('dblclick', (ev) => {\n      // Prevent default unless alt is pressed\n      if (!ev.altKey) {\n        ev.preventDefault()\n      }\n\n      // Collect info\n      const [button, buttons] = getButtons(ev)\n      const modifiers = getModifiers(ev)\n\n      const event = {\n        type: 'double_click',\n        x: ev.offsetX,\n        y: ev.offsetY,\n        button,\n        buttons,\n        modifiers,\n        // no touches here\n        timestamp: getTimestamp()\n      }\n      this.onEvent(event)\n    },\n    { signal }\n    )\n\n    // ----- wheel ---------------\n\n    let pendingWheelEvent = null\n\n    const sendWheelEvent = () => {\n      if (pendingWheelEvent !== null) {\n        const event = pendingWheelEvent\n        pendingWheelEvent = null\n        this.onEvent(event)\n      }\n    }\n\n    viewElement.addEventListener('wheel', (ev) => {\n      // Only scroll if we have focus\n      if (window.document.activeElement !== this._focusElement) {\n        return\n      }\n      // Prevent default unless alt is pressed\n      if (!ev.altKey) {\n        ev.preventDefault()\n      }\n\n      // Collect info\n      const scales = [1 / window.devicePixelRatio, 16, 600] // pixel, line, page\n      const scale = scales[ev.deltaMode]\n      const modifiers = getModifiers(ev)\n      const buttons = [...lastButtons]\n\n      // This event is throttled. We either update the pending event or create a new one\n      if (\n        pendingWheelEvent !== null &&\n        arraysEqual(pendingWheelEvent.buttons, buttons) &&\n        arraysEqual(pendingWheelEvent.modifiers, modifiers)\n      ) {\n        pendingWheelEvent.x = ev.offsetX\n        pendingWheelEvent.y = ev.offsetY\n        pendingWheelEvent.dx += ev.deltaX * scale\n        pendingWheelEvent.dy += ev.deltaY * scale\n      } else {\n        const event = {\n          type: 'wheel',\n          x: ev.offsetX,\n          y: ev.offsetY,\n          dx: ev.deltaX * scale,\n          dy: ev.deltaY * scale,\n          buttons,\n          modifiers,\n          timestamp: getTimestamp()\n        }\n        if (this._wheelThrottle > 0) {\n          sendWheelEvent() // Send previous (if any)\n          pendingWheelEvent = event\n          window.setTimeout(sendWheelEvent, this._wheelThrottle)\n        } else {\n          this.onEvent(event)\n        }\n      }\n    },\n    { signal }\n    )\n\n    // ----- key ---------------\n\n    this._focusElement.addEventListener('keydown', (ev) => {\n      // Failsafe in case the element is deleted or detached.\n      if (this.sizeElement.offsetParent === null) {\n        return\n      }\n      // Ignore repeated events (key being held down)\n      if (ev.repeat) {\n        return\n      }\n      // No need for stopPropagation or preventDefault because we are in a text-input.\n\n      const modifiers = getModifiers(ev)\n\n      const event = {\n        type: 'key_down',\n        key: KEY_MAP[ev.key] || ev.key,\n        modifiers,\n        timestamp: getTimestamp()\n      }\n      this.onEvent(event)\n    },\n    { signal }\n    )\n\n    this._focusElement.addEventListener('keyup', (ev) => {\n      if (this.sizeElement.offsetParent === null) {\n        return\n      }\n\n      const modifiers = getModifiers(ev)\n\n      const event = {\n        type: 'key_up',\n        key: KEY_MAP[ev.key] || ev.key,\n        modifiers,\n        timestamp: getTimestamp()\n      }\n      this.onEvent(event)\n    },\n    { signal }\n    )\n\n    this._focusElement.addEventListener('input', (ev) => {\n      // Failsafe in case the element is deleted or detached.\n      if (this.sizeElement.offsetParent === null) {\n        return\n      }\n      // Prevent the text box from growing\n      if (!ev.isComposing) {\n        this.focus_el.value = ''\n      }\n\n      const event = {\n        type: 'char',\n        data: ev.data,\n        is_composing: ev.isComposing,\n        input_type: ev.inputType,\n        // repeat: ev.repeat,  // n.a.\n        timestamp: getTimestamp()\n      }\n      this.onEvent(event)\n    },\n    { signal }\n    )\n  }\n}\n\n// Export\nwindow.BaseRenderView = BaseRenderView\n\n\n/* global BaseRenderView getTimestamp */\n\n/**\n * An object that represents the model (wrapping the anywidget model object), that can have multiple views.\n */\nclass RendercanvasAnywidgetModel {\n  constructor (anymodel) {\n    this.anymodel = anymodel\n    this.views = []\n    this._hasVisibleViews = false\n\n    // Variables to store frames and the last frame\n    this._frames = []\n    this._lastSrc = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR42mOor68HAAL+AX6E2KOJAAAAAElFTkSuQmCC'\n    this._lastFrame = {\n      src: this._lastSrc,\n      index: 0,\n      timestamp: 0\n    }\n\n    // Register callbacks\n    anymodel.on('msg:custom', (msg, buffers) => {\n      if (msg.type === 'framebufferdata') {\n        this._frames.push({ ...msg, buffers })\n        this._request_animation_frame()\n      }\n    })\n    // For traits we allow the public and private version, this means we can use the\n    // same JS code for multiple anywidget implementations (specifically rendercanvas.anywidget vs jupyter_rfb)\n    for (const prefix of ['', '_']) {\n      anymodel.on(`change:${prefix}css_width`, () => {\n        const cssWidth = anymodel.get(`${prefix}css_width`)\n        for (const view of this.views) {\n          view.setCssWidth(cssWidth)\n        }\n      })\n      anymodel.on(`change:${prefix}css_height`, () => {\n        const cssHeight = anymodel.get(`${prefix}css_height`)\n        for (const view of this.views) {\n          view.setCssHeight(cssHeight)\n        }\n      })\n      anymodel.on(`change:${prefix}resizable`, () => {\n        const resizable = anymodel.get(`${prefix}resizable`)\n        for (const view of this.views) {\n          view.setResizable(resizable)\n        }\n      })\n      anymodel.on(`change:${prefix}has_titlebar`, () => {\n        const titlebar = anymodel.get(`${prefix}has_titlebar`)\n        for (const view of this.views) {\n          view.showTitlebar(titlebar)\n        }\n      })\n      anymodel.on(`change:${prefix}title`, () => {\n        const title = anymodel.get(`${prefix}title`)\n        for (const view of this.views) {\n          view.setTitle(title)\n        }\n      })\n      anymodel.on(`change:${prefix}cursor`, () => {\n        const cursor = anymodel.get(`${prefix}cursor`)\n        for (const view of this.views) {\n          view.setCursor(cursor)\n        }\n      })\n    }\n\n    // Start the animation loop\n    this._img_update_pending = false\n    this._request_animation_frame()\n  }\n\n  close () {\n    URL.revokeObjectURL(this._lastSrc)\n    this._lastSrc = null\n    this._lastFrame = null\n    this._frames = []\n    for (const view of this.views) {\n      view.close()\n    }\n    // This gets called when the model is closed and the comm is removed. Notify Py just in time!\n    const t = getTimestamp()\n    const event = {\n      type: 'close',\n      timestamp: t\n    }\n    this.onEvent(event)\n  }\n\n  addView (view) {\n    this.views.push(view)\n    this.updateVisibility()\n    // Init attrs\n    const anymodel = this.anymodel\n    view.setCssWidth(anymodel.get('_css_width') ?? anymodel.get('css_width'))\n    view.setCssHeight(anymodel.get('_css_height') ?? anymodel.get('css_height'))\n    view.setResizable(anymodel.get('_resizable') ?? anymodel.get('resizable'))\n    view.showTitlebar(anymodel.get('_has_titlebar') ?? anymodel.get('has_titlebar'))\n    view.setTitle(anymodel.get('_title') ?? anymodel.get('title'))\n    view.setCursor(anymodel.get('_cursor') ?? anymodel.get('cursor'))\n    // Init view\n    if (this._lastSrc) {\n      view.viewElement.src = this._lastSrc\n    }\n  }\n\n  removeView (view) {\n    this.views = this.views.filter(v => v !== view)\n    this.updateVisibility()\n  }\n\n  updateVisibility () {\n    let visibleViewsCount = 0\n    for (const view of this.views) {\n      if (view.isVisible) { visibleViewsCount += 1 }\n    }\n    const hasVisibleViews = visibleViewsCount > 0\n    this.anymodel.set('_has_visible_views', hasVisibleViews)\n    this.anymodel.save_changes()\n    if (hasVisibleViews) {\n      this._request_animation_frame()\n    }\n  }\n\n  _send_response () {\n    // Let Python know what we have at the frame. This prop is a dict, making it \"atomic\".\n    const frame = this._lastFrame\n    const frameFeedback = { index: frame.index, timestamp: frame.timestamp, localtime: Date.now() / 1000 }\n    this.anymodel.set('_frame_feedback', frameFeedback)\n    this.anymodel.save_changes()\n  }\n\n  _request_animation_frame () {\n    // Request an animation frame.\n    // Before the anywidget refactor, we did this via a tiny delay, which supposedly made things more smooth,\n    // but it also increases the delay for a frame to hit the screen, and limits the max fps, so let's not do that.\n    if (!this._img_update_pending) {\n      this._img_update_pending = true\n      window.requestAnimationFrame(this._animate.bind(this))\n      // window.setTimeout(window.requestAnimationFrame, 5, this._animate.bind(this)) // via a delay\n    }\n  }\n\n  _animate () {\n    this._img_update_pending = false\n    if (this._frames.length === 0) { return };\n\n    // Pick the oldest frame from the stack, and get its source\n    const frame = this._frames.shift()\n    let newSrc\n    if (frame.buffers.length > 0) {\n      const blob = new Blob([frame.buffers[0].buffer], { type: frame.mimetype })\n      newSrc = URL.createObjectURL(blob)\n    } else {\n      newSrc = frame.data_b64\n    }\n\n    // Revoke last objectURL\n    URL.revokeObjectURL(this._lastSrc)\n    this._lastSrc = newSrc\n\n    // Update the image sources\n    for (const view of this.views) {\n      view.viewElement.src = newSrc\n      view.viewElement.onload = this._request_animation_frame.bind(this)\n    }\n\n    // Let the server know we processed the image (even if it's not shown yet)\n    this._lastFrame = frame\n    this._send_response()\n  }\n\n  onEvent (event) {\n    try {\n      this.anymodel.send(event)\n    } catch { } // probably attempt to send when widget is closed\n  }\n}\n\n/**\n * View to show the anywidget output and observe events, based on renderview.js.\n */\nclass AnywidgetRenderView extends BaseRenderView {\n  constructor (model, containerElement) {\n    // Create the wrapper element\n    const wrapperElement = document.createElement('div')\n    wrapperElement.classList.add('renderview-wrapper')\n    wrapperElement.classList.add('is-resizable')\n    // wrapperElement.classList.add('has-titlebar') -> not by default\n    containerElement.appendChild(wrapperElement)\n\n    // Create img element\n    const viewElement = document.createElement('img')\n    viewElement.decoding = 'sync'\n    viewElement.loading = 'eager'\n    viewElement.style.touchAction = 'none' // prevent default pan/zoom behavior\n    viewElement.ondragstart = () => false // prevent browser's built-in image drag\n\n    // Call super\n    super(viewElement, wrapperElement)\n    this.setThrottle(20) // 20ms -> max 50 move/wheel events per second\n\n    // Connect to the model, it will initialize it with the current size and frame-data\n    this.model = model\n    this.model.addView(this)\n  }\n\n  close () {\n    super.close()\n    this.model.removeView(this)\n  }\n\n  onEvent (event) {\n    if (event.type === 'resize') {\n      // Note that there can be multiple views that can possibly be individually resized.\n      // TODO: keep logical size in check between different views?\n      if (event.width * event.height <= 0) {\n        return // The element of a new view is temporarily zero-sized at initialization\n      }\n    } else if (event.type === 'close') {\n      return // we don't close when one view closes, only when the widget closes\n    } else if (event.type === 'show') {\n      this.isVisible = true\n      this.model.updateVisibility()\n    } else if (event.type === 'hide') {\n      this.isVisible = false\n      this.model.updateVisibility()\n    }\n\n    this.model.onEvent(event)\n  }\n}\n\n// anywidget lifecycle export\nexport default () => {\n  let model\n  return {\n    initialize (ctx) {\n      model = new RendercanvasAnywidgetModel(ctx.model)\n      // window.model = model // debug\n      return () => { model.close() }\n    },\n    render (ctx) {\n      const view = new AnywidgetRenderView(model, ctx.el)\n      return () => { view.close() }\n    }\n  }\n}\n\n\n", "_frame_feedback": {}, "_has_visible_views": false, "_model_module": "anywidget", "_model_module_version": "~0.11.*", "_model_name": "AnyModel", "_view_count": null, "_view_module": "anywidget", "_view_module_version": "~0.11.*", "_view_name": "AnyView", "css_height": "480px", "css_width": "640px", "cursor": "default", "has_titlebar": false, "layout": "IPY_MODEL_546ab7e7b84c43f9bd9941a7fd03d48f", "resizable": true, "tabbable": null, "title": "LowThrustSpiral", "tooltip": null}}, "a05eaa2b0e8740e38345ff1a94b69e8f": {"model_name": "LayoutModel", "model_module": "@jupyter-widgets/base", "model_module_version": "2.0.0", "state": {"_model_module": "@jupyter-widgets/base", "_model_module_version": "2.0.0", "_model_name": "LayoutModel", "_view_count": null, "_view_module": "@jupyter-widgets/base", "_view_module_version": "2.0.0", "_view_name": "LayoutView", "align_content": null, "align_items": null, "align_self": null, "border_bottom": null, "border_left": null, "border_right": null, "border_top": null, "bottom": null, "display": null, "flex": null, "flex_flow": null, "grid_area": null, "grid_auto_columns": null, "grid_auto_flow": null, "grid_auto_rows": null, "grid_column": null, "grid_gap": null, "grid_row": null, "grid_template_areas": null, "grid_template_columns": null, "grid_template_rows": null, "height": null, "justify_content": null, "justify_items": null, "left": null, "margin": null, "max_height": null, "max_width": null, "min_height": null, "min_width": null, "object_fit": null, "object_position": null, "order": null, "overflow": null, "padding": null, "right": null, "top": null, "visibility": null, "width": null}}, "737cff06820044aa912aac5f451785c4": {"model_name": "OutputModel", "model_module": "@jupyter-widgets/output", "model_module_version": "1.0.0", "state": {"_dom_classes": [], "_model_module": "@jupyter-widgets/output", "_model_module_version": "1.0.0", "_model_name": "OutputModel", "_view_count": null, "_view_module": "@jupyter-widgets/output", "_view_module_version": "1.0.0", "_view_name": "OutputView", "layout": "IPY_MODEL_a05eaa2b0e8740e38345ff1a94b69e8f", "msg_id": "", "outputs": [], "tabbable": null, "tooltip": null}}}, "version_major": 2, "version_minor": 0}
+</script></section>
+</section>
+</section>
+
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="inclination-maneuver.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Inclination change maneuver</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="porkchop-plots.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Porkchop plots</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#What-is-a-low-thrust-spiral-transfer?">What is a low-thrust spiral transfer?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#Problem-statement">Problem statement</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#Define-the-problem-parameters">Define the problem parameters</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#Launch-a-new-STK-instance">Launch a new STK instance</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#Create-a-new-scenario">Create a new scenario</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#Define-the-electric-thruster">Define the electric thruster</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#Set-up-the-satellite">Set up the satellite</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#Set-up-the-spiral-transfer">Set up the spiral transfer</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#Run-the-main-control-sequence">Run the main control sequence</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#Retrieve-and-plot-the-transfer-history">Retrieve and plot the transfer history</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#Parametric-analysis">Parametric analysis</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Influence-of-the-thrust-level">Influence of the thrust level</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Influence-of-the-specific-impulse">Influence of the specific impulse</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#Design-space-across-target-orbits">Design space across target orbits</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+  <div class="sidebar-secondary-item">
+
+
+  
+  <nav class="tocsection editthispage" aria-label="Edit this page">
+    <a href="https://github.com/ansys/pystk/blob/main/examples/low-thrust-spiral-transfer.py" rel="noopener noreferrer">
+      <i class="fa-solid fa-pencil" aria-hidden="true"></i>
+      
+      
+        
+          Edit on GitHub
+        
+      
+    </a>
+  </nav>
+</div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=0790524f97105ba85085"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=0790524f97105ba85085"></script>
+
+
+  <!-- Include desired assets -->
+  
+  
+  
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.7/require.min.js"></script>
+
+<script>
+// Passing the search options to the search.js file
+const SEARCH_OPTIONS = JSON.parse('{"keys": ["title", "text", "objectID"], "limit": 10, "minMatchCharLength": 2, "threshold": 0.2}');
+const SEARCH_FILE = "../_static/search.json";
+const ADVANCE_SEARCH_PATH = "../search.html";
+const EXTRA_SOURCES = JSON.parse('""');
+</script>
+
+
+<script src="../_static/js/search.js"></script>
+
+  
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
+      <br/>
+    
+  </p>
+</div>
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.0.4.
+    <br/>
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+<!--
+  Theme Version Footer
+  Displays the Sphinx theme version and the last updated date.
+  Accessibility and semantic improvements included.
+-->
+<footer class="theme-version" aria-label="Theme version and last update">
+  <span>
+    
+      Built with the
+      <a href="https://sphinxdocs.ansys.com/version/stable/index.html" target="_blank" rel="noopener noreferrer">
+        Ansys Sphinx Theme
+      </a>
+      1.9.0.
+    
+  </span>
+  <br />
+  <span>Last updated on <time id="ast_build_date"></time></span>
+</footer>
+<script>
+  // Set the last updated date in a readable format
+  (function() {
+    var options = { day: "numeric", month: "long", year: "numeric" };
+    var ast_lastModifiedDate = new Date(document.lastModified);
+    var ast_build_date = ast_lastModifiedDate.toLocaleDateString("en-US", options);
+    var dateElem = document.getElementById("ast_build_date");
+    if (dateElem) {
+      dateElem.textContent = ast_build_date;
+    }
+  })();
+</script></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>
