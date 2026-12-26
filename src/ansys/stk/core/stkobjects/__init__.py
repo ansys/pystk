@@ -20813,8 +20813,10 @@ class STKObjectRoot(ISTKObject, ILifetimeInformation, IAnimation, SupportsDelete
     >>> from ansys.stk.core.stkdesktop import STKDesktop
     >>> from ansys.stk.core.stkobjects import STKObjectType
     >>>
+    >>>
     >>> def on_stk_object_added_custom_callback(path: str):
     >>>     print(f"{path} has been added.")
+    >>>
     >>>
     >>> stk = STKDesktop.start_application(visible=True)
     >>> root = stk.root
@@ -20839,6 +20841,7 @@ class STKObjectRoot(ISTKObject, ILifetimeInformation, IAnimation, SupportsDelete
     >>> # STKObjectRoot root: STK Object Model Root
     >>> def on_scenario_new_custom_callback(path: str):
     >>>     print(f"Scenario {path} has been created.")
+    >>>
     >>>
     >>> stk_object_root_events = root.subscribe()
     >>> stk_object_root_events.on_scenario_new += on_scenario_new_custom_callback
@@ -37136,7 +37139,7 @@ class Planet(ISTKObject, ILifetimeInformation, SupportsDeleteCallback):
     Create a New Planet:
     >>> # Scenario scenario: Scenario object
     >>> planet = scenario.children.new(STKObjectType.PLANET, "Mars")
-    >>> planet.common_tasks.set_position_source_central_body("Mars", EphemSourceType.JPL_DEVELOPMENTAL_EPHEMERIS)
+    >>> planet.common_tasks.set_position_source_central_body("Mars", EphemSourceType.JPLDE)
     """
 
     _num_methods = 8
