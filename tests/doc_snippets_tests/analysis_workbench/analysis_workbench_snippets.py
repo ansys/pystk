@@ -542,7 +542,7 @@ class AnalysisWorkbenchSnippets(CodeSnippetsTestBase):
         paraSetOribit.orbiting_point = vgtSat.points.item("Center")
         paraSetOribit.central_body = "Sun"
         paraSetOribit.use_central_body_gravitational_parameter = False
-        paraSetOribit.gravitational_parameter = 398600  # km^3/sec^2
+        paraSetOribit.gravitational_parameter = 1.3271244e11  # km^3/sec^2
 
     def test_GetTimesFromTimeInstantSnippet(self):
         try:
