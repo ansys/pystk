@@ -191,9 +191,9 @@ linkcheck_ignore = [
     # Spurious failures
     r"https://www.khronos.org/collada/",
     r"https://www.khronos.org/gltf/",
+    r"https://ntrs.nasa.gov/citations/19840010158",
     # New example not yet published. Remove after the next documentation deploy.
-    rf"https://{cname}/version/.*/examples/high-frequency-communication\.(py|ipynb|pdf)",
-    rf"https://{cname}/version/.*/examples/(inclination-maneuver|low-thrust-spiral-transfer)\.(py|ipynb|pdf)",
+    #rf"https://{cname}/version/.*/examples/high-frequency-communication\.(py|ipynb|pdf)",
 ]
 
 # -- Declare the Jinja context -----------------------------------------------
