@@ -1,0 +1,138 @@
+[
+  {
+    "name": "ansys.stk.core.stkobjects.ISTKObject",
+    "type": "class",
+    "description": "Base interface for STK objects.",
+    "parents": [],
+    "children": [
+      "ansys.stk.core.stkobjects.Satellite"
+    ],
+    "provides": [],
+    "members": {
+      "properties": [
+        {
+          "name": "name",
+          "mode": "r",
+          "type": "str",
+          "description": "Return the object name."
+        }
+      ],
+      "methods": []
+    }
+  },
+  {
+    "name": "ansys.stk.core.stkobjects.Satellite",
+    "type": "class",
+    "description": "A satellite object.\n\nPropagation is configured through its propagator.",
+    "parents": [
+      "ansys.stk.core.stkobjects.ISTKObject"
+    ],
+    "children": [],
+    "provides": [
+      "ansys.stk.core.stkobjects.Propagator"
+    ],
+    "members": {
+      "properties": [
+        {
+          "name": "propagator_type",
+          "mode": "rw",
+          "type": "ansys.stk.core.stkobjects.PropagatorType",
+          "description": "Get or set the propagator type. The type selects the algorithm."
+        }
+      ],
+      "methods": [
+        {
+          "name": "set_propagator_type",
+          "arguments": [
+            {
+              "name": "propagator_type",
+              "type": "ansys.stk.core.stkobjects.PropagatorType",
+              "description": null
+            }
+          ],
+          "returns": "None",
+          "description": "Set the propagator type for this satellite."
+        },
+        {
+          "name": "get_propagator",
+          "arguments": [],
+          "returns": "ansys.stk.core.stkobjects.Propagator",
+          "description": "Return the propagator."
+        },
+        {
+          "name": "reset",
+          "arguments": [],
+          "returns": null,
+          "description": "Reset the satellite."
+        }
+      ]
+    }
+  },
+  {
+    "name": "ansys.stk.core.stkobjects.Propagator",
+    "type": "class",
+    "description": "Propagates a satellite orbit.",
+    "parents": [],
+    "children": [],
+    "provides": [],
+    "members": {
+      "properties": [],
+      "methods": []
+    }
+  },
+  {
+    "name": "ansys.stk.core.stkobjects.CoverageDefinition",
+    "type": "class",
+    "description": "Defines a coverage analysis.",
+    "parents": [],
+    "children": [],
+    "provides": [],
+    "members": {
+      "properties": [],
+      "methods": []
+    }
+  },
+  {
+    "name": "ansys.stk.core.stkobjects.PropagatorType",
+    "type": "enumeration",
+    "description": "Propagator algorithms.",
+    "members": {
+      "values": [
+        {
+          "name": "J2_PERTURBATION",
+          "description": "J2 perturbation propagator."
+        },
+        {
+          "name": "SGP4",
+          "description": null
+        }
+      ]
+    }
+  },
+  {
+    "name": "ansys.stk.core.stkobjects.PolarizationType",
+    "type": "enumeration",
+    "description": "Polarization types.",
+    "members": {
+      "values": [
+        {
+          "name": "LINEAR",
+          "description": "Linear polarization."
+        }
+      ]
+    }
+  },
+  {
+    "name": "ansys.stk.core.stkrfchannelmodeler.PolarizationType",
+    "type": "enumeration",
+    "description": "RF polarization types.",
+    "members": {
+      "values": [
+        {
+          "name": "CIRCULAR",
+          "description": "Circular polarization."
+        }
+      ]
+    }
+  }
+]
